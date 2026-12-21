@@ -1,6 +1,6 @@
 # Alexandría para agentes · Investigar finanzas y mercados
 
-Categoría 14 completa (26 repos, 4 subcategorías). Generado el 2026-12-20 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 14 completa (27 repos, 4 subcategorías). Generado el 2026-12-21 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=14 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -31,19 +31,20 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `nautilus-trader` | cuant | Motor de trading y backtesting con arquitectura orientada a eventos para… | 2 Intermedio | 72 | LGPL-3.0 (OSI copyleft) | sin grupo |
 | `yfinance` | cuant | Biblioteca Python no oficial para descargar datos de mercado y fundamentales de… | 2 Intermedio | 72 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `qlib` | cuant | Plataforma de Microsoft para investigación cuantitativa con datos, modelos y… | 3 Avanzado | 64 | MIT (OSI permisiva) | sin grupo |
-| `ta-lib-python` | cuant | Calcula indicadores como medias móviles y RSI a partir de series numéricas… | 2 Intermedio | 60 | BSD-2-Clause (OSI permisiva) | sin grupo |
+| `ta-lib-python` | cuant | Calcula indicadores como medias móviles y RSI a partir de series numéricas… | 2 Intermedio | 61 | BSD-2-Clause (OSI permisiva) | sin grupo |
 | `finrl` | cuant | Biblioteca y ejemplos para investigar estrategias de trading mediante… | 3 Avanzado | 56 | MIT (OSI permisiva) | sin grupo |
 | `lumibot` | cuant | Framework de Python para desarrollar estrategias, realizar backtesting y… | 2 Intermedio | 56 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `vectorbt` | cuant | Biblioteca de análisis cuantitativo para explorar señales y comparar… | 2 Intermedio | 56 | Apache-2.0 + Commons Clause (source-available) | recomendado |
 | `backtesting-py` | cuant | Framework ligero de Python para hacer backtesting de estrategias de trading… | 2 Intermedio | 51 | AGPL-3.0 (OSI copyleft) | alternativa |
 | `quantstats` | cuant | Convierte una serie de rendimientos en un informe con gráficos de rentabilidad… | 2 Intermedio | 51 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `prediction-market-backtesting` | cuant | Añade ejemplos y componentes de backtesting para analizar mercados de… | 2 Intermedio | 33 | MIT y LGPL-3.0-or-later según archivo (sin licencia detectada) | sin grupo |
-| `ccxt` | bots | Biblioteca que unifica APIs de exchanges para consultar mercados y desarrollar… | 2 Intermedio | 81 | MIT (OSI permisiva) | sin grupo |
+| `ccxt` | bots | Biblioteca que unifica APIs de exchanges para consultar mercados y desarrollar… | 2 Intermedio | 80 | MIT (OSI permisiva) | sin grupo |
 | `freqtrade` | bots | Bot de trading de criptomonedas con herramientas para preparar estrategias… | 2 Intermedio | 79 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `hummingbot` | bots | Software para desarrollar y ejecutar bots de trading de criptomonedas mediante… | 2 Intermedio | 67 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `py-sdk` | bots | SDK Python de Polymarket para integrar funciones de su plataforma mediante las… | 2 Intermedio | 54 | MIT (OSI permisiva) | sin grupo |
+| `py-sdk` | bots | SDK Python de Polymarket para integrar funciones de su plataforma mediante las… | 2 Intermedio | 55 | MIT (OSI permisiva) | sin grupo |
 | `open-sol-bot` | bots | Bot abierto de Solana que reúne seguimiento de operaciones y funciones de… | 3 Avanzado | 43 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `machine-learning-for-trading` | aprender | Material y código de Machine Learning for Trading para estudiar datos, modelos… | 1 Básico | 62 | MIT (OSI permisiva) | sin grupo |
+| `machine-learning-for-trading` | aprender | Material y código de Machine Learning for Trading para estudiar datos, modelos… | 1 Básico | 64 | MIT (OSI permisiva) | sin grupo |
+| `quant-trading-math` | aprender | Curso y librería Python para practicar estadística, series de tiempo y… | 3 Avanzado | 53 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -214,7 +215,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### TA-Lib para Python (`ta-lib-python`)
 
-- **Repo:** https://github.com/TA-Lib/ta-lib-python · BSD-2-Clause · nivel 2 · 60/100
+- **Repo:** https://github.com/TA-Lib/ta-lib-python · BSD-2-Clause · nivel 2 · 61/100
 - **Qué es:** Una librería de Python que expone las funciones de análisis técnico de TA-Lib.
 - **Cuándo elegirlo:** Casos: Comprobar a mano una media móvil antes de usarla en un cuaderno.; Comparar qué sucede con el periodo sin datos al cambiar el tamaño de la ventana.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Cython, Dockerfile, Makefile, pyproject.toml, requirements.txt, setup.py; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
@@ -297,7 +298,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### ccxt (`ccxt`)
 
-- **Repo:** https://github.com/ccxt/ccxt · MIT · nivel 2 · 81/100
+- **Repo:** https://github.com/ccxt/ccxt · MIT · nivel 2 · 80/100
 - **Qué es:** CCXT, librería que, según el proyecto, unifica las APIs de más de 100 exchanges de criptomonedas y mercados de predicción. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Unificar consultas de varios mercados; Construir una integración de datos de exchange.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node o paquete de tu lenguaje; exchange elegido; credenciales solo para funciones privadas; hardware prerequisites; API de IA: no; Node o paquete de tu lenguaje; exchange elegido; credenciales solo para funciones privadas.
@@ -343,7 +344,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### py-sdk (`py-sdk`)
 
-- **Repo:** https://github.com/Polymarket/py-sdk · MIT · nivel 2 · 54/100
+- **Repo:** https://github.com/Polymarket/py-sdk · MIT · nivel 2 · 55/100
 - **Qué es:** SDK oficial de Polymarket para Python (`polymarket-client`). Licencia MIT.
 - **Cuándo elegirlo:** Casos: Estudiar la API pública de Polymarket; Preparar una migración desde el cliente antiguo.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python y uv o pip; API y permisos según función; consulta de datos públicos; hardware prerequisites; API de IA: no; Python y uv o pip; API y permisos según función; consulta de datos públicos.
@@ -365,7 +366,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### machine-learning-for-trading (`machine-learning-for-trading`)
 
-- **Repo:** https://github.com/stefan-jansen/machine-learning-for-trading · MIT · nivel 1 · 62/100
+- **Repo:** https://github.com/stefan-jansen/machine-learning-for-trading · MIT · nivel 1 · 64/100
 - **Qué es:** Código de *Machine Learning for Trading* (3.ª edición) de Stefan Jansen: 27 capítulos y nueve casos de estudio. El código es MIT; el contenido del libro está protegido.
 - **Cuándo elegirlo:** Casos: Aprender investigación cuantitativa; Estudiar costes y sesgos de un backtest.
 - **Requisitos:** nivel 1: material de consulta: se lee, no se instala; Docker o entorno del capítulo; datasets; cuaderno elegido; hardware prerequisites; API de IA: opcional; Docker o entorno del capítulo; datasets; cuaderno elegido.
@@ -373,6 +374,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Reproduce un notebook introductorio con datos gratuitos y separa entrenamiento y prueba temporal Éxito: Puedes explicar los supuestos y reproducir una métrica fuera de muestra
 - **Combina con:** `qlib` [14/cuant], `vectorbt` [14/cuant], `marimo` [25/apps], `finrl` [14/cuant]
 - **Riesgos y avisos:** Sin alternativas declaradas. Es material de aprendizaje con ejemplos y skills; cada capítulo o recurso define su entorno y cliente compatible.
+
+### Quant Trading Math (`quant-trading-math`)
+
+- **Repo:** https://github.com/51bodila/quant-trading-math · MIT · nivel 3 · 53/100
+- **Qué es:** Material educativo con módulos de estadística aplicada, series de tiempo y evaluación de simulaciones.
+- **Cuándo elegirlo:** Casos: Repetir un ejercicio de falsos positivos con un conjunto ficticio de simulaciones.; Comparar la volatilidad de dos series inventadas para practicar el concepto sin usar cotizaciones reales.
+- **Requisitos:** nivel 3: preparación media, requiere programar con él, necesita GPU; Python, pyproject.toml; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
+- **Instalación (documentada en la fuente; no ejecutada):** `pip install git+https://github.com/51bodila/quant-trading-math` — fuente: https://github.com/51bodila/quant-trading-math/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Abre Statistics y, tras instalar, reproduce qm.prob_at_least_one_false_win(20) con el ejemplo del README. Éxito: El cálculo devuelve aproximadamente 0,64 para los supuestos del ejercicio.
+- **Combina con:** `marimo` [25/apps], `vectorbt` [14/cuant], `lightweight-charts` [10/graficos]
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

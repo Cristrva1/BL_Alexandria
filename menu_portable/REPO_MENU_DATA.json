@@ -57,7 +57,7 @@
     {
       "num": 9,
       "title": "Diseñar y construir interfaces web",
-      "count": 33
+      "count": 34
     },
     {
       "num": 10,
@@ -82,7 +82,7 @@
     {
       "num": 14,
       "title": "Investigar finanzas y mercados",
-      "count": 26
+      "count": 27
     },
     {
       "num": 15,
@@ -1459,11 +1459,12 @@
           "repo_ids": [
             "excalidraw",
             "onlook",
+            "op-studio",
             "open-design",
             "penpot",
             "plasmic"
           ],
-          "count": 5
+          "count": 6
         },
         {
           "id": "web-componentes",
@@ -1815,6 +1816,7 @@
         "mui",
         "normalize.css",
         "onlook",
+        "op-studio",
         "open-design",
         "openui",
         "penpot",
@@ -1854,7 +1856,7 @@
         "webgl-noise",
         "zdog"
       ],
-      "count": 76
+      "count": 77
     },
     {
       "id": "ciberseguridad",
@@ -3293,9 +3295,10 @@
             "machine-learning-for-trading"
           ],
           "repo_ids": [
-            "machine-learning-for-trading"
+            "machine-learning-for-trading",
+            "quant-trading-math"
           ],
-          "count": 1
+          "count": 2
         }
       ],
       "repo_ids": [
@@ -3319,6 +3322,7 @@
         "prediction-market-backtesting",
         "py-sdk",
         "qlib",
+        "quant-trading-math",
         "quantharness",
         "quantstats",
         "ta-lib-python",
@@ -3328,7 +3332,7 @@
         "vibe-trading",
         "yfinance"
       ],
-      "count": 28
+      "count": 29
     },
     {
       "id": "automatizacion",
@@ -44408,7 +44412,7 @@
       "exec": "hybrid",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 55,
+      "puntuacion": 56,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -44770,7 +44774,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 2,
-      "puntuacion": 55,
+      "puntuacion": 54,
       "grupo": "g-componentes-animados-para-react",
       "mcp": false,
       "prov": [],
@@ -45378,6 +45382,134 @@
       ]
     },
     {
+      "id": "op-studio",
+      "name": "OP Studio (antes OpenPencil)",
+      "cat": 9,
+      "role": "app",
+      "exec": "hybrid",
+      "setup": "medium",
+      "complejidad": 2,
+      "puntuacion": 61,
+      "grupo": null,
+      "mcp": true,
+      "prov": [],
+      "tags": [
+        "diseño de interfaz",
+        "prototipo",
+        "vectorial",
+        "escenas 3D",
+        "GLB"
+      ],
+      "routes": [
+        "no_api",
+        "claude",
+        "codex",
+        "api"
+      ],
+      "access": {
+        "api": "optional",
+        "local_model": "not_applicable",
+        "claude_code": "connector",
+        "codex": "connector",
+        "antigravity": "not_documented",
+        "cost": "choice",
+        "hardware": "prerequisites",
+        "scope": "Diseño manual de escritorio, guardado de un .op y exportación GLB.",
+        "api_note": "La edición manual y la exportación del ejemplo no requieren una clave de API de IA. Los perfiles de IA tienen sus propios requisitos.",
+        "subscription_note": "El repositorio documenta el servidor MCP para Claude Code y Codex. La sesión y el acceso del cliente se configuran por separado. No se verificó una configuración para Antigravity.",
+        "local_note": "El editor y el archivo de prueba se usan en el equipo sin cargar modelos. La ficha no acredita inferencia local en los perfiles de IA.",
+        "cost_note": "La descarga de escritorio con licencia MIT y la prueba manual son gratuitas. El uso de un modelo alojado o de un agente se rige por el acceso que elijas.",
+        "hardware_note": "Elige un binario de escritorio para tu arquitectura. En Windows, comprueba el requisito de Visual C++. La documentación consultada no fija un mínimo de memoria o GPU para la escena.",
+        "checked_at": "2026-12-21",
+        "review": "documented",
+        "sources": [
+          "https://github.com/ZSeven-W/op-studio/releases/tag/v0.10.0",
+          "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/README.md",
+          "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/docs/3d-stage.md",
+          "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/docs/security/antivirus-false-positives.md",
+          "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/Cargo.lock",
+          "https://github.com/ZSeven-W/op-studio/security/advisories",
+          "https://github.com/ZSeven-W/op-studio/actions/runs/50814042265",
+          "https://github.com/ZSeven-W/op-studio/blob/main/README.md"
+        ],
+        "mode": "software",
+        "source_blob_sha": "09001f4fece0f243e736c30e4c146c4354a1eea3"
+      },
+      "getting_started": {
+        "kind": "source",
+        "audience": "ready_app",
+        "prerequisites": [
+          "Un sistema compatible y una copia de datos o archivos para la primera prueba."
+        ],
+        "steps": [
+          "Abre GitHub Releases y elige el archivo de escritorio de la versión v0.10.0 para tu sistema y arquitectura. En macOS hay DMG para Apple Silicon e Intel. En Linux, elige AppImage o DEB según tu distribución.",
+          "En Windows puedes elegir el ZIP de escritorio y extraerlo a una carpeta de prueba. El proyecto indica que el ZIP requiere el Visual C++ Redistributable de Microsoft. Compara la huella SHA-256 del archivo con la que publica el mantenedor y detente si tu sistema lo bloquea.",
+          "Abre el editor y crea un documento vacío. En la barra, pulsa el icono de cubo para abrir 3D Stage. Añade una figura básica, muévela y guarda el documento .op.",
+          "Vuelve a abrir el .op y comprueba que la figura sigue siendo editable. Usa Export GLB si quieres llevar una copia del modelo a otra herramienta."
+        ],
+        "command": "",
+        "command_status": "readme",
+        "entry_url": "https://github.com/ZSeven-W/op-studio/releases/tag/v0.10.0",
+        "source": "https://github.com/ZSeven-W/op-studio/blob/main/README.md",
+        "checked_at": "2026-12-21",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Crea una escena ficticia con un cubo, guarda el .op y usa Export GLB.",
+        "success": "Puedes reabrir la escena editable y localizar el archivo .glb exportado.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Diseñar la maqueta de una página con dos variantes y guardar sus capas editables.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Crear una escena con una figura de prueba y exportarla para revisarla en Blender.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-21",
+        "source": "https://github.com/ZSeven-W/op-studio/blob/main/README.md",
+        "source_blob_sha": "09001f4fece0f243e736c30e4c146c4354a1eea3",
+        "previous_category": [
+          9,
+          "diseno"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Se verificaron los archivos de la versión v0.10.0, el manifiesto de dependencias, los avisos públicos y la guía del editor. Se consultó también una ejecución pública de CI posterior a la versión.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Editor visual de escritorio para diseñar pantallas y prototipos vectoriales, crear escenas 3D editables y exportarlas como archivos GLB.",
+      "desc": "Editor visual de escritorio para diseñar pantallas y prototipos vectoriales, crear escenas 3D editables y exportarlas como archivos GLB.",
+      "stack": "Rust, Cargo.toml",
+      "repo": "https://github.com/ZSeven-W/op-studio",
+      "install": "Seguir la instalación original: https://github.com/ZSeven-W/op-studio/blob/main/README.md",
+      "install_conf": "clone",
+      "install_note": "No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Diseñar la maqueta de una página con dos variantes y guardar sus capas editables.; Crear una escena con una figura de prueba y exportarla para revisarla en Blender.",
+      "avoid_if": "necesitas una instalación sin cuentas ni dependencias adicionales",
+      "combines_with": [
+        "blender",
+        "three.js",
+        "react-three-fiber"
+      ],
+      "alt": []
+    },
+    {
       "id": "open-design",
       "name": "open-design",
       "cat": 9,
@@ -45638,7 +45770,7 @@
       "exec": "local",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 67,
+      "puntuacion": 65,
       "grupo": null,
       "mcp": true,
       "prov": [],
@@ -45761,7 +45893,7 @@
       "exec": "hybrid",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 53,
+      "puntuacion": 51,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -49040,7 +49172,8 @@
       "combines_with": [
         "duckdb",
         "pandas",
-        "playwright"
+        "playwright",
+        "quant-trading-math"
       ],
       "alt": []
     },
@@ -59284,7 +59417,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 81,
+      "puntuacion": 80,
       "grupo": null,
       "mcp": true,
       "prov": [],
@@ -60386,7 +60519,7 @@
       "exec": "hybrid",
       "setup": "heavy",
       "complejidad": 1,
-      "puntuacion": 62,
+      "puntuacion": 64,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -61092,7 +61225,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 54,
+      "puntuacion": 55,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -61329,6 +61462,131 @@
         "marimo",
         "finceptterminal",
         "machine-learning-for-trading"
+      ],
+      "alt": []
+    },
+    {
+      "id": "quant-trading-math",
+      "name": "Quant Trading Math",
+      "cat": 14,
+      "role": "library",
+      "exec": "local",
+      "setup": "medium",
+      "complejidad": 3,
+      "puntuacion": 53,
+      "grupo": null,
+      "mcp": true,
+      "prov": [],
+      "tags": [
+        "estadística",
+        "simulación",
+        "educación financiera",
+        "python",
+        "MCP"
+      ],
+      "routes": [
+        "no_api",
+        "claude",
+        "codex"
+      ],
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "connector",
+        "codex": "connector",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Lectura y ejercicios locales de Python con datos sintéticos. Primera prueba sin API ni cuenta de inversión.",
+        "api_note": "Las funciones y la lectura son gratuitas y no requieren claves. PyPI y GitHub pueden servir archivos durante la instalación.",
+        "subscription_note": "El README documenta Claude Code y Codex CLI como clientes MCP. El coste del agente se determina por separado. No se verificó Antigravity.",
+        "local_note": "Los cálculos básicos se ejecutan en Python en tu equipo y no requieren un modelo de IA.",
+        "cost_note": "Código MIT y ejemplos públicos. Solo se necesita un equipo con Python para el ejercicio básico. No hay una compra obligatoria.",
+        "hardware_note": "Python 3.10 o posterior, Git para la instalación documentada y un entorno virtual. Los ejercicios básicos no requieren GPU.",
+        "checked_at": "2026-12-21",
+        "review": "documented",
+        "sources": [
+          "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/README.md",
+          "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/pyproject.toml",
+          "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/qtmath/mcp_server.py",
+          "https://github.com/51bodila/quant-trading-math/actions/runs/48605191913",
+          "https://github.com/51bodila/quant-trading-math/security/advisories",
+          "https://github.com/51bodila/quant-trading-math/blob/main/README.md"
+        ],
+        "mode": "software",
+        "source_blob_sha": "80d1624d91c0844ae8cd4c0e9a61ee9486fd75ea"
+      },
+      "getting_started": {
+        "kind": "source",
+        "audience": "developer",
+        "prerequisites": [
+          "Un entorno de desarrollo compatible con el lenguaje y los requisitos del README."
+        ],
+        "steps": [
+          "Empieza por el nivel Statistics del README. Lee el ejemplo sobre comparar muchas pruebas y anota por qué aparece un resultado por azar cuando repites el experimento.",
+          "Si quieres calcularlo en tu equipo, prepara Python 3.10 o posterior y Git. Crea y activa un entorno virtual Python en una carpeta de práctica.",
+          "Con el entorno activo, ejecuta el comando de instalación del README. Abre Python en esa terminal y prueba import qtmath as qm. Las dependencias declaradas son NumPy y SciPy.",
+          "Ejecuta qm.prob_at_least_one_false_win(20) con los valores del ejemplo. El resultado esperado ronda 0,64 bajo ese supuesto. Si vas a usar MCP, empieza con datos sintéticos y revisa la configuración del cliente antes de conectarlo."
+        ],
+        "command": "pip install git+https://github.com/51bodila/quant-trading-math",
+        "command_status": "documented",
+        "entry_url": "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/README.md",
+        "source": "https://github.com/51bodila/quant-trading-math/blob/main/README.md",
+        "checked_at": "2026-12-21",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Abre Statistics y, tras instalar, reproduce qm.prob_at_least_one_false_win(20) con el ejemplo del README.",
+        "success": "El cálculo devuelve aproximadamente 0,64 para los supuestos del ejercicio.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Repetir un ejercicio de falsos positivos con un conjunto ficticio de simulaciones.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Comparar la volatilidad de dos series inventadas para practicar el concepto sin usar cotizaciones reales.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-21",
+        "source": "https://github.com/51bodila/quant-trading-math/blob/main/README.md",
+        "source_blob_sha": "80d1624d91c0844ae8cd4c0e9a61ee9486fd75ea",
+        "previous_category": [
+          14,
+          "aprender"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Se contrastaron el código de instalación y el ejemplo contra el README del commit con pruebas públicas satisfactorias. No se instaló el paquete.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Curso y librería Python para practicar estadística, series de tiempo y evaluación de simulaciones de mercado con datos ficticios.",
+      "desc": "Curso y librería Python para practicar estadística, series de tiempo y evaluación de simulaciones de mercado con datos ficticios.",
+      "stack": "Python, pyproject.toml",
+      "repo": "https://github.com/51bodila/quant-trading-math",
+      "install": "pip install git+https://github.com/51bodila/quant-trading-math",
+      "install_conf": "ok",
+      "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Repetir un ejercicio de falsos positivos con un conjunto ficticio de simulaciones.; Comparar la volatilidad de dos series inventadas para practicar el concepto sin usar cotizaciones reales.",
+      "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
+      "combines_with": [
+        "marimo",
+        "vectorbt",
+        "lightweight-charts"
       ],
       "alt": []
     },
@@ -61583,7 +61841,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 60,
+      "puntuacion": 61,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -114565,7 +114823,8 @@
         "react-three-rapier",
         "motion",
         "threejs-skills",
-        "webgl-noise"
+        "webgl-noise",
+        "op-studio"
       ],
       "alt": []
     },

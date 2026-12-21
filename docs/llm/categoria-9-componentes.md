@@ -1,6 +1,6 @@
 # Alexandría para agentes · Componentes, iconos y sistemas de diseño
 
-Categoría 9 «Diseñar y construir interfaces web» › subcategoría `componentes`. 15 repos. Generado el 2026-12-20 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 9 «Diseñar y construir interfaces web» › subcategoría `componentes`. 15 repos. Generado el 2026-12-21 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=9&sub=componentes · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -31,7 +31,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=9
 | `mantine` | Biblioteca de componentes React completa con más de 100 componentes, hooks… | 2 Intermedio | 58 | MIT (OSI permisiva) | alternativa |
 | `konva` | Biblioteca de canvas para construir editores gráficos, diagramas e interfaces… | 2 Intermedio | 57 | MIT (OSI permisiva) | sin grupo |
 | `react-bits` | Efectos de texto, fondos gráficos y componentes interactivos para añadir… | 2 Intermedio | 57 | MIT + Commons Clause (source-available) | recomendado |
-| `magicui` | Componentes React para componer secciones de página con shadcn y Tailwind, como… | 2 Intermedio | 55 | MIT (OSI permisiva) | alternativa |
+| `magicui` | Componentes React para componer secciones de página con shadcn y Tailwind, como… | 2 Intermedio | 54 | MIT (OSI permisiva) | alternativa |
 | `radix-primitives` | Componentes React sin estilos y accesibles para construir sistemas de diseño… | 2 Intermedio | 53 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -191,7 +191,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### magicui (`magicui`)
 
-- **Repo:** https://github.com/magicuidesign/magicui · MIT · nivel 2 · 55/100 · alternativa en «Componentes animados para React»
+- **Repo:** https://github.com/magicuidesign/magicui · MIT · nivel 2 · 54/100 · alternativa en «Componentes animados para React»
 - **Qué es:** Biblioteca de componentes UI animados (MIT) para 'design engineers', de Magic UI.
 - **Cuándo elegirlo:** Quieres componer una sección React con una cuadrícula de funcionalidades, un bloque de video o un registro de componentes bajo MIT.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React; dependencias del componente elegido; proyecto de prueba; hardware prerequisites; API de IA: no; React; dependencias del componente elegido; proyecto de prueba.

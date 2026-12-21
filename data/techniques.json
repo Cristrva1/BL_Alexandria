@@ -201,7 +201,8 @@
         "Busca reglas absolutas con 'never', órdenes de pensar menos y aprobaciones que no nombran la acción concreta.",
         "Pide solo recomendaciones primero, en modo plan, y aplica tú los cambios mínimos.",
         "Si tu organización usa Gemini CLI, revisa el contexto efectivo antes de cambiar tus instrucciones: en un proyecto de prueba, añade una regla visible a GEMINI.md y confirma con /memory show que aparece en la sesión. Desde el 18 de junio de 2026, Gemini CLI queda para licencias de Gemini Code Assist Standard o Enterprise; el acceso gratuito individual y los planes Google AI Pro y Ultra pasaron a Antigravity CLI, que lee los mismos GEMINI.md y AGENTS.md.",
-        "Escoge una tarea pequeña que ya tenga prueba y crea una copia del archivo de instrucciones. Prueba la misma tarea con y sin una sola regla repetida. Conserva la regla si evita un fallo que puedas reproducir y registra la diferencia observada."
+        "Escoge una tarea pequeña que ya tenga prueba y crea una copia del archivo de instrucciones. Prueba la misma tarea con y sin una sola regla repetida. Conserva la regla si evita un fallo que puedas reproducir y registra la diferencia observada.",
+        "En Codex, abre una sesión desde la subcarpeta que vas a editar. Pide una lista de los archivos de instrucciones que cargó y comprueba si un AGENTS.override.md cambió las reglas de ese ámbito. Compara con una sesión iniciada en la raíz antes de quitar una regla."
       ],
       "why": "Si dos instrucciones se contradicen, el modelo puede elegir una al azar o detenerse antes de terminar.",
       "caution": "Separa siempre las propuestas que tocan permisos o seguridad. La guía de Anthropic advierte que el modelo trata como absoluta una instrucción con «never»: escribe el alcance y el motivo de cada regla en lugar de prohibiciones genéricas.",
@@ -235,6 +236,10 @@
         {
           "title": "Antigravity CLI: migrar desde Gemini CLI",
           "url": "https://antigravity.google/docs/cli/gcli-migration/"
+        },
+        {
+          "title": "OpenAI, orden de carga de AGENTS.md y AGENTS.override.md",
+          "url": "https://learn.chatgpt.com/docs/agent-configuration/agents-md"
         }
       ],
       "commands": [
@@ -1600,7 +1605,8 @@
         "Nombra el patrón: fundido cruzado al cambiar de pestaña, elemento compartido de tarjeta a página, iconos que crecen al acercar el cursor o desenfoque para dirigir la mirada.",
         "Indica el estilo y la duración de forma específica.",
         "Corrige una escena a la vez en lugar de regenerarlo todo.",
-        "Activa la preferencia de movimiento reducido de tu sistema y repite el recorrido en el navegador. Comprueba que el texto, los enlaces y los botones sigan disponibles cuando desaparece la animación al desplazar la página."
+        "Activa la preferencia de movimiento reducido de tu sistema y repite el recorrido en el navegador. Comprueba que el texto, los enlaces y los botones sigan disponibles cuando desaparece la animación al desplazar la página.",
+        "Prueba una sola interacción, como abrir el detalle de una tarjeta. Haz que el foco y el título indiquen cuál se abrió. Repite con movimiento reducido y comprueba que, aunque quites el zoom, esos indicadores permitan terminar el recorrido."
       ],
       "why": "Un nombre preciso evita interpretaciones vagas y movimientos genéricos.",
       "caution": "Demasiadas animaciones distraen y pueden afectar el rendimiento; respeta la preferencia de movimiento reducido de cada usuario.",
@@ -1631,6 +1637,10 @@
         {
           "title": "MDN, preferencias de accesibilidad en CSS",
           "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries/Using_for_accessibility"
+        },
+        {
+          "title": "W3C, animación que se activa al interactuar",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html"
         }
       ],
       "commands": []
@@ -2760,7 +2770,8 @@
         "Incluye en cada título de página el servicio y el nombre del negocio.",
         "Comprueba que robots.txt no bloquee todo el sitio y que el dominio no tenga errores de DNS.",
         "Si las visitas cambian coincidiendo con una actualización de Google, consulta su panel de estado para confirmar cuándo terminó. Luego compara periodos equivalentes en el informe de rendimiento de Search Console y separa los resultados por página y consulta.",
-        "Antes de publicar como invitado, revisa que el tema sirva al público habitual del sitio y tenga valor por sí mismo. Consulta la política de abuso de reputación de Google si el motivo principal de alojarlo allí es aprovechar la posición del sitio anfitrión."
+        "Antes de publicar como invitado, revisa que el tema sirva al público habitual del sitio y tenga valor por sí mismo. Consulta la política de abuso de reputación de Google si el motivo principal de alojarlo allí es aprovechar la posición del sitio anfitrión.",
+        "Si buscas aparecer en las funciones de IA de la Búsqueda de Google, empieza por una página útil que se pueda indexar. Comprueba que la respuesta clave aparezca como texto visible y que un enlace interno lleve a ella. Evita crear un marcado especial solo para ese objetivo."
       ],
       "why": "Muchos sitios invisibles fallan en uno de estos pasos sencillos.",
       "caution": "La inspección en directo comprueba el acceso de Google. Una coincidencia de fechas tampoco demuestra qué causó el cambio de tráfico. Evita cambiar todo el sitio por variaciones pequeñas.",
@@ -2786,6 +2797,10 @@
         {
           "title": "Google Search Central: política de abuso de reputación de sitios",
           "url": "https://developers.google.com/search/docs/essentials/spam-policies?hl=es#site-reputation-abuse"
+        },
+        {
+          "title": "Google Search Central, optimización para funciones de IA en la Búsqueda",
+          "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=es"
         }
       ],
       "commands": []
@@ -4024,7 +4039,8 @@
         "Pregunta a qué hora cierra la sala Olmo. Revisa los fragmentos recuperados y anota si aparece el documento de Olmo.",
         "Comprueba qué hora entrega la respuesta y abre su cita. Si la fuente aparece en la búsqueda pero la hora o la cita son incorrectas, revisa cómo el sistema entrega los fragmentos al modelo y cómo pide citar.",
         "Pregunta cuánto cuesta reservar la sala Olmo. El resultado esperado es que el sistema avise que ese dato falta. Guarda ambos casos y repítelos cuando cambies el índice, el modelo o las instrucciones.",
-        "Si vas a cambiar de buscador, repite una consulta con el nombre exacto «Sala Olmo» y otra que use una descripción equivalente. Mantén los mismos documentos y cuenta en cuántos casos aparece el fragmento correcto antes de cambiar el modelo que redacta."
+        "Si vas a cambiar de buscador, repite una consulta con el nombre exacto «Sala Olmo» y otra que use una descripción equivalente. Mantén los mismos documentos y cuenta en cuántos casos aparece el fragmento correcto antes de cambiar el modelo que redacta.",
+        "Prueba dos formas de cortar un mismo documento ficticio. Coloca el título de la sala justo antes de un límite y su horario justo después. Compara el corte fijo frente al corte por sección y registra si la búsqueda devuelve ambos datos juntos, manteniendo iguales la pregunta y el modelo."
       ],
       "why": "Permite localizar si hay que mejorar la búsqueda de documentos o el uso que hace el modelo de los fragmentos.",
       "caution": "Puedes revisar los resultados a mano con dos documentos de ejemplo. Si usas una API de IA o un evaluador alojado, revisa su tarifa por separado.",
@@ -4050,6 +4066,10 @@
         {
           "title": "Microsoft Learn, búsqueda por texto, por significado y combinada",
           "url": "https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview"
+        },
+        {
+          "title": "Microsoft Learn, separar documentos por tamaño o por estructura",
+          "url": "https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-chunk-documents"
         }
       ],
       "commands": []
@@ -4195,6 +4215,36 @@
           "url": "https://github.com/cursor/plugins/blob/main/pstack/docs/guide/06-verify-and-ship.md"
         }
       ]
+    },
+    {
+      "id": "probar-movimiento-de-camara-en-google-flow",
+      "title": "Probar un movimiento de cámara en Google Flow",
+      "area": "contenido",
+      "kind": "Técnica",
+      "level": "inicial",
+      "summary": "Cambia solo el movimiento de cámara en un clip breve para descubrir qué parte del prompt cambia el encuadre.",
+      "steps": [
+        "Abre Google Flow en un navegador de escritorio. Revisa si tu cuenta y región tienen acceso y mira cuántos créditos requiere el modelo antes de generar.",
+        "Empieza con un objeto inventado y sin marcas. Escribe «Una taza azul sobre una mesa blanca, luz suave, cámara fija». Configura un solo resultado con la menor duración disponible en ese modelo.",
+        "Si el saldo permite una segunda generación, conserva la escena y cambia únicamente «cámara fija» por «la cámara se acerca lentamente». Reproduce los clips y observa si cambió el encuadre y si el objeto conservó su forma."
+      ],
+      "why": "Cambiar una sola instrucción ayuda a detectar si el encuadre se entiende antes de gastar más créditos en escenas largas.",
+      "caution": "A la fecha de consulta, Google documenta 50 créditos diarios de Flow sin suscripción para cuentas aptas. Se exige una cuenta con edad verificada y una región admitida. Comprueba el coste del modelo en pantalla y empieza con un objeto ficticio. No hace falta una API ni se genera video en tu equipo.",
+      "tools": [
+        "Google Flow"
+      ],
+      "github": [],
+      "sources": [
+        {
+          "title": "Google, primeros pasos, cuentas admitidas y créditos de prueba",
+          "url": "https://support.google.com/flow/answer/16353333?hl=en-PT"
+        },
+        {
+          "title": "Google, generar clips y describir el movimiento",
+          "url": "https://support.google.com/flow/answer/16353334?hl=en"
+        }
+      ],
+      "commands": []
     }
   ],
   "sites": [

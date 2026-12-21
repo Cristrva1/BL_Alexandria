@@ -588,6 +588,36 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `mlflow`, `finrl`, `marimo`, `finceptterminal`, `machine-learning-for-trading`
 
+## `quant-trading-math`
+role=library · exec=local · setup=medium · mcp=True · prov=— · tags=estadística,simulación,educación financiera,python,MCP
+
+**Qué es:** Curso y librería Python para practicar estadística, series de tiempo y evaluación de simulaciones de mercado con datos ficticios.
+**Stack:** Python, pyproject.toml
+**Acceso y costes:**
+- API de IA: Sin clave propia de API de IA en la ruta básica. Las funciones y la lectura son gratuitas y no requieren claves. PyPI y GitHub pueden servir archivos durante la instalación.
+- Claude Code: Herramienta MCP para el agente
+- Codex: Herramienta MCP para el agente
+- Antigravity: Integración no documentada
+- Modelos locales: La función básica no necesita un modelo. Los cálculos básicos se ejecutan en Python en tu equipo y no requieren un modelo de IA.
+- Coste: Sin pago a un modelo en la ruta básica. Código MIT y ejemplos públicos. Solo se necesita un equipo con Python para el ejercicio básico. No hay una compra obligatoria.
+- Equipo: Equipo normal; revisar dependencias. Python 3.10 o posterior, Git para la instalación documentada y un entorno virtual. Los ejercicios básicos no requieren GPU.
+**Repo:** https://github.com/51bodila/quant-trading-math
+
+**Instalación** [+]:
+
+```
+pip install git+https://github.com/51bodila/quant-trading-math
+```
+
+_Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Repetir un ejercicio de falsos positivos con un conjunto ficticio de simulaciones.; Comparar la volatilidad de dos series inventadas para practicar el concepto sin usar cotizaciones reales.
+**Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código
+**Primera prueba propuesta:** Abre Statistics y, tras instalar, reproduce qm.prob_at_least_one_false_win(20) con el ejemplo del README.
+**Qué comprobar:** El cálculo devuelve aproximadamente 0,64 para los supuestos del ejercicio.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `marimo`, `vectorbt`, `lightweight-charts`
+
 ## `quantharness`
 role=runtime · exec=cloud · setup=medium · mcp=False · prov=— · tags=finanzas,agentic-ai,large-language-models,html
 

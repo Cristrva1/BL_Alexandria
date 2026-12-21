@@ -14,7 +14,7 @@ Diseña una página, construye su interfaz y prepara su publicación. Empieza po
 
 Diseñar y construir pantallas desde una interfaz visual.
 
-`excalidraw`, `onlook`, `open-design`, `penpot`, `plasmic`
+`excalidraw`, `onlook`, `op-studio`, `open-design`, `penpot`, `plasmic`
 
 ### Componentes, iconos y estilos
 
@@ -266,7 +266,7 @@ Código y SDKs para conectar plataformas y automatizar operaciones.
 
 Referencias y demostraciones para entender los sistemas de inversión.
 
-`machine-learning-for-trading`
+`machine-learning-for-trading`, `quant-trading-math`
 
 ## Automatización, negocios y marketing
 

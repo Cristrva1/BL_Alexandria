@@ -1,6 +1,6 @@
 # Alexandría para agentes · Diseñar y construir interfaces web
 
-Categoría 9 completa (33 repos, 4 subcategorías). Generado el 2026-12-20 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 9 completa (34 repos, 4 subcategorías). Generado el 2026-12-21 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=9 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -31,7 +31,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=9
 | `mantine` | componentes | Biblioteca de componentes React completa con más de 100 componentes, hooks… | 2 Intermedio | 58 | MIT (OSI permisiva) | alternativa |
 | `konva` | componentes | Biblioteca de canvas para construir editores gráficos, diagramas e interfaces… | 2 Intermedio | 57 | MIT (OSI permisiva) | sin grupo |
 | `react-bits` | componentes | Efectos de texto, fondos gráficos y componentes interactivos para añadir… | 2 Intermedio | 57 | MIT + Commons Clause (source-available) | recomendado |
-| `magicui` | componentes | Componentes React para componer secciones de página con shadcn y Tailwind, como… | 2 Intermedio | 55 | MIT (OSI permisiva) | alternativa |
+| `magicui` | componentes | Componentes React para componer secciones de página con shadcn y Tailwind, como… | 2 Intermedio | 54 | MIT (OSI permisiva) | alternativa |
 | `radix-primitives` | componentes | Componentes React sin estilos y accesibles para construir sistemas de diseño… | 2 Intermedio | 53 | MIT (OSI permisiva) | sin grupo |
 | `tailwindcss` | estilos | Framework CSS utility-first para construir interfaces rápido y consistente… | 2 Intermedio | 78 | MIT (OSI permisiva) | sin grupo |
 | `daisyui` | estilos | Librería de componentes para Tailwind CSS con clases semánticas y temas listos… | 2 Intermedio | 61 | MIT (OSI permisiva) | sin grupo |
@@ -39,17 +39,18 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=9
 | `flexoki` | estilos | Paleta de color para texto, código e interfaces que puede servir de referencia… | 1 Básico | 46 | MIT (OSI permisiva) | sin grupo |
 | `open-design` | diseno | Espacio de diseño colaborativo con IA que genera, maqueta y anima interfaces… | 2 Intermedio | 76 | Apache-2.0 (OSI permisiva) | recomendado |
 | `excalidraw` | diseno | Pizarra virtual open source para diagramas con estilo dibujado a mano… | 1 Básico | 69 | MIT (OSI permisiva) | recomendado |
-| `penpot` | diseno | Plataforma open-source de diseño y prototipado colaborativo, pensada para… | 3 Avanzado | 67 | MPL-2.0 (OSI copyleft) | sin grupo |
+| `penpot` | diseno | Plataforma open-source de diseño y prototipado colaborativo, pensada para… | 3 Avanzado | 65 | MPL-2.0 (OSI copyleft) | sin grupo |
+| `op-studio` | diseno | Editor visual de escritorio para diseñar pantallas y prototipos vectoriales… | 2 Intermedio | 61 | MIT (OSI permisiva) | sin grupo |
 | `onlook` | diseno | Aplicación de escritorio para diseñar sobre tu app real en un lienzo visual… | 1 Básico | 59 | Apache-2.0 (OSI permisiva) | alternativa |
 | `tldraw` | diseno | SDK para construir apps de lienzo infinito en React, como pizarras y… | 2 Intermedio | 54 | tldraw license (no OSI) (source-available) | alternativa |
-| `plasmic` | diseno | Builder visual para apps y sitios conectado a tu propia base de código, que… | 2 Intermedio | 53 | MIT (OSI permisiva) | sin grupo |
+| `plasmic` | diseno | Builder visual para apps y sitios conectado a tu propia base de código, que… | 2 Intermedio | 51 | MIT (OSI permisiva) | sin grupo |
 | `copilotkit` | ia-ui | Stack frontend para agentes y UI generativa en React, creadores del protocolo… | 2 Intermedio | 70 | MIT (OSI permisiva) | recomendado |
 | `ui-sdk` | ia-ui | Colección de comportamientos y recursos para que agentes construyan interfaces… | 2 Intermedio | 65 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `ai-website-cloner-template` | ia-ui | Plantilla para que un agente de código estudie una web de referencia y prepare… | 2 Intermedio | 64 | MIT (OSI permisiva) | sin grupo |
 | `assistant-ui` | ia-ui | Librería React y TypeScript para interfaces de chat con IA de calidad… | 2 Intermedio | 64 | MIT (OSI permisiva) | alternativa |
 | `openui` | ia-ui | Estándar abierto de Thesys para UI generativa: el LLM responde con interfaces… | 2 Intermedio | 62 | MIT (OSI permisiva) | sin grupo |
 | `screenshot-to-code` | ia-ui | Convierte capturas, mockups o diseños de Figma en código limpio HTML, Tailwind… | 2 Intermedio | 61 | MIT (OSI permisiva) | recomendado |
-| `json-render` | ia-ui | Framework para generar interfaces desde una representación JSON y un catálogo… | 2 Intermedio | 55 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `json-render` | ia-ui | Framework para generar interfaces desde una representación JSON y un catálogo… | 2 Intermedio | 56 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `stitch-sdk` | ia-ui | SDK de Google Labs para generar pantallas de UI desde texto y extraer su HTML y… | 2 Intermedio | 50 | Apache-2.0 (OSI permisiva) | alternativa |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -209,7 +210,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### magicui (`magicui`)
 
-- **Repo:** https://github.com/magicuidesign/magicui · MIT · nivel 2 · 55/100 · alternativa en «Componentes animados para React»
+- **Repo:** https://github.com/magicuidesign/magicui · MIT · nivel 2 · 54/100 · alternativa en «Componentes animados para React»
 - **Qué es:** Biblioteca de componentes UI animados (MIT) para 'design engineers', de Magic UI.
 - **Cuándo elegirlo:** Quieres componer una sección React con una cuadrícula de funcionalidades, un bloque de video o un registro de componentes bajo MIT.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; React; dependencias del componente elegido; proyecto de prueba; hardware prerequisites; API de IA: no; React; dependencias del componente elegido; proyecto de prueba.
@@ -310,7 +311,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### penpot (`penpot`)
 
-- **Repo:** https://github.com/penpot/penpot · MPL-2.0 · nivel 3 · 67/100
+- **Repo:** https://github.com/penpot/penpot · MPL-2.0 · nivel 3 · 65/100
 - **Qué es:** Plataforma open source de diseño y prototipado colaborativo (MPL-2.0) para equipos de producto, pensada para autoalojarse. Es madura y activa (2.19.1). Tiene un plan de pago, Penpot Enterprise, para organizaciones.
 - **Cuándo elegirlo:** Casos: Diseñar una interfaz antes de programarla; Colaborar en un sistema de diseño.
 - **Requisitos:** nivel 3: preparación pesada; Navegador y cuenta o despliegue propio; MCP y plugin solo para agentes; hardware prerequisites; API de IA: no; Navegador y cuenta o despliegue propio; MCP y plugin solo para agentes.
@@ -318,6 +319,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Dibuja una tarjeta con texto y botón y comparte un prototipo de prueba Éxito: Se pueden inspeccionar componentes y recorrer la interacción
 - **Combina con:** `claude-code` [20/terminal], `excalidraw`, `tailwindcss` [9/estilos]
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Sin alternativas declaradas en el catálogo (Figma no es open source). Combinación anterior con plasmic eliminada: sin integración documentada. MCP puede leer y modificar el workspace mediante su plugin; es opcional para diseñar manualmente.
+
+### OP Studio (antes OpenPencil) (`op-studio`)
+
+- **Repo:** https://github.com/ZSeven-W/op-studio · MIT · nivel 2 · 61/100
+- **Qué es:** Aplicación de diseño vectorial y prototipado con editor nativo y un espacio de trabajo tridimensional.
+- **Cuándo elegirlo:** Casos: Diseñar la maqueta de una página con dos variantes y guardar sus capas editables.; Crear una escena con una figura de prueba y exportarla para revisarla en Blender.
+- **Requisitos:** nivel 2: preparación media, app o instalador listo para usar; Rust, Cargo.toml; hardware prerequisites; API de IA: opcional; Un sistema compatible y una copia de datos o archivos para la primera prueba..
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/ZSeven-W/op-studio/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Crea una escena ficticia con un cubo, guarda el .op y usa Export GLB. Éxito: Puedes reabrir la escena editable y localizar el archivo .glb exportado.
+- **Combina con:** `blender` [26/creacion-3d], `three.js` [26/animacion], `react-three-fiber` [26/animacion]
 
 ### Onlook (`onlook`)
 
@@ -345,7 +356,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### plasmic (`plasmic`)
 
-- **Repo:** https://github.com/plasmicapp/plasmic · MIT · nivel 2 · 53/100
+- **Repo:** https://github.com/plasmicapp/plasmic · MIT · nivel 2 · 51/100
 - **Qué es:** Constructor visual open source de Plasmic para apps y sitios conectado a tu propio código. La licencia es mixta: MIT fuera de `platform/` y AGPL dentro de `platform/` (el editor y servidor).
 - **Cuándo elegirlo:** Casos: Permitir editar contenido visual de una web; Prototipar una página conectada a React.
 - **Requisitos:** nivel 2: preparación media; Cuenta o despliegue Studio; proyecto Next.js para este loader; Node; hardware prerequisites; API de IA: no; Cuenta o despliegue Studio; proyecto Next.js para este loader; Node.
@@ -425,7 +436,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### json-render (`json-render`)
 
-- **Repo:** https://github.com/vercel-labs/json-render · Apache-2.0 · nivel 2 · 55/100
+- **Repo:** https://github.com/vercel-labs/json-render · Apache-2.0 · nivel 2 · 56/100
 - **Qué es:** Framework de UI generativa (Apache-2.0) de Vercel Labs: la IA genera interfaces desde prompts, restringidas a un catálogo de componentes definido por ti. Sigue en versión 0.x.
 - **Cuándo elegirlo:** Casos: Crear interfaces dinámicas desde datos; Acotar la UI que puede proponer un modelo.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; renderer del framework; catálogo y esquema; modelo solo para generación; hardware prerequisites; API de IA: opcional; Node; renderer del framework; catálogo y esquema; modelo solo para generación.

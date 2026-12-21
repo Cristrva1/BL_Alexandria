@@ -35,6 +35,7 @@ Se instala con `npm install three @types/three @react-three/fiber`. El ecosistem
 | [motion](motion.md) | Animación de UI alrededor del canvas. (combinación por arquitectura) | Combina en la misma app. |
 | [threejs-skills](threejs-skills.md) | Combinación recíproca: threejs-skills lo enlaza como «Versión cubierta (9.8, con drei 10.7)». | Orden indicado desde threejs-skills: Fija las versiones indicadas. |
 | [webgl-noise](webgl-noise.md) | Combinación recíproca: webgl-noise lo enlaza como «Shaders personalizados en R3F. (combinación por arquitectura)». | Orden indicado desde webgl-noise: Usa un shaderMaterial con las funciones. |
+| [OP Studio (antes OpenPencil)](op-studio.md) | Combinación recíproca: OP Studio (antes OpenPencil) lo enlaza como «Muestra la escena exportada dentro de un componente React que renderice el modelo GLB». | Orden indicado desde OP Studio (antes OpenPencil): sin orden específico |
 
 **Notas:** Sin alternativas declaradas.
 

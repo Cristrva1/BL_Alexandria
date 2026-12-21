@@ -4,7 +4,7 @@
 
 Agentes de investigación, análisis cuantitativo, backtesting y bots de ejemplo. Distingue una explicación o simulación de una operación con fondos reales.
 
-26 repos · 4 secciones
+27 repos · 4 secciones
 
 ## Puntos de partida
 
@@ -22,7 +22,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 - [Agentes de investigación financiera](#agentes-de-investigación-financiera) — 9 repos
 - [Modelos y backtesting cuantitativo](#modelos-y-backtesting-cuantitativo) — 11 repos
 - [Bots y conexiones a exchanges](#bots-y-conexiones-a-exchanges) — 5 repos
-- [Ejemplos y aprendizaje](#ejemplos-y-aprendizaje) — 1 repos
+- [Ejemplos y aprendizaje](#ejemplos-y-aprendizaje) — 2 repos
 
 ## Agentes de investigación financiera
 
@@ -69,6 +69,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | Repo | Para qué sirve | Elígelo si… | API de IA |
 |---|---|---|---|
 | [machine-learning-for-trading](../fichas/machine-learning-for-trading.md) | Material y código de Machine Learning for Trading para estudiar datos, modelos y evaluación de estrategias. | Tu objetivo encaja con estos ejemplos: Aprender investigación cuantitativa; Estudiar costes y sesgos de un backtest | API de IA opcional |
+| [Quant Trading Math](../fichas/quant-trading-math.md) | Curso y librería Python para practicar estadística, series de tiempo y evaluación de simulaciones de mercado con datos ficticios. | Tu objetivo encaja con estos ejemplos: Repetir un ejercicio de falsos positivos con un conjunto ficticio de simulaciones.; Comparar la volatilidad de dos series inventadas para practicar el concepto sin usar cotizaciones reales. | Sin clave propia de API de IA en la ruta básica |
 
 [Comparar alternativas](../comparativas/README.md) · [Cómo empezar](../instalar.md)
 

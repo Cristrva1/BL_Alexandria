@@ -255,7 +255,7 @@ Trabaja sobre un proyecto desde CLI, editor o escritorio; las superficies y perm
 
 **Cuenta y compatibilidad:** ChatGPT y API son métodos de acceso distintos. Para instrucciones duraderas usa AGENTS.md; las opciones del cliente se configuran según su superficie.
 
-**Costes:** El plan, cuotas y método de autenticación determinan el consumo. Una API de tu aplicación conserva su propia facturación. Skydive comparte la cuota con ChatGPT Work y Codex donde está disponible. En su lanzamiento requería ChatGPT para macOS y un plan Pro en las regiones habilitadas o Business Premium.
+**Costes:** El plan, cuotas y método de autenticación determinan el consumo. Una API de tu aplicación conserva su propia facturación. Skydive comparte el uso incluido de ChatGPT Work y Codex en Pro y Business Premium. OpenAI documenta una prueba temporal de hasta 60 minutos por semana a velocidad Default para cuentas Plus o Business Standard que cumplan las condiciones, hasta el 2 de enero de 2027 a las 10:00 PT.
 
 ### Mejoras después de la primera prueba
 
@@ -264,6 +264,7 @@ Trabaja sobre un proyecto desde CLI, editor o escritorio; las superficies y perm
 - Aplica ajustes del proyecto en .codex/config.toml cuando esa superficie los admita y conserva una copia anterior.
 - Si SVG & 3D Design aparece en Plugins en tu cliente de escritorio, crea un icono sencillo en una carpeta de prueba. Solicita un SVG con formas editables y pide un cambio de color. Vuelve a abrir el archivo para comprobar el cambio.
 - Si prefieres no instalar nada en tu equipo, prueba Codex Cloud: en una tarea nueva elige Work in > Cloud. Si aparece Default environment en el selector, puedes empezar sin elegir repositorio. Para un proyecto propio, crea un entorno con Create environment, revisa el informe de configuración y pulsa Publish.
+- Si Skydive aparece en la barra lateral de ChatGPT para Windows o Mac, abre antes un documento ficticio y pide que señale un botón sin pulsarlo. Revisa los permisos de pantalla y control de aplicaciones antes de solicitar cambios.
 
 ### Límites
 
@@ -307,8 +308,8 @@ Fichas del catálogo: [codex](fichas/codex.md)
 - [Entornos de Codex Cloud](https://learn.chatgpt.com/docs/environments/cloud-environments) · 2026-12-05
 - [OpenAI, modelos disponibles y selección en Codex CLI](https://learn.chatgpt.com/docs/models) · 2026-12-14
 - [OpenAI, despliegue de GPT-6.3 Astra por superficie](https://learn.chatgpt.com/docs/whats-new/gpt-63-astra) · 2026-12-14
-- [OpenAI, disponibilidad inicial de Skydive](https://openai.com/index/meet-skydive/) · 2026-12-15
-- [Ayuda de OpenAI, cuota de Skydive compartida con Codex y ChatGPT Work](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac) · 2026-12-15
+- [OpenAI, llegada de Skydive a Windows el 18 de diciembre](https://openai.com/index/meet-skydive/) · 2026-12-21
+- [OpenAI, uso de Skydive en Mac y Windows, permisos y prueba temporal](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows) · 2026-12-21
 
 <a id="claude-code"></a>
 
@@ -4389,6 +4390,7 @@ Cuando tu sitio o app está casi listo y quieres encontrar fallos de diseño, m�
 Quiero revisar [sitio o app] antes de lanzarlo. Reparte el trabajo entre [4 o 5] subagentes, uno por área, y que ninguno edite archivos.
 Áreas: coherencia visual (colores, tamaños, espaciados, bordes), uso en móvil, estados de carga, vacío y error, recorrido completo de [recorridos clave] con teclado y ratón, y detalles de publicación (título, descripción, icono, textos de relleno).
 Cada hallazgo indica página, archivo probable, cómo reproducirlo y gravedad. Antes de empezar, dime qué supones sobre el público y los navegadores.
+En las pruebas de formularios, usa datos ficticios. Verifica que al corregir un error se conserven los campos válidos, y registra qué estado ve la persona si el envío falla o se completa.
 Une todo en una sola lista sin duplicados, ordenada por gravedad, y detente hasta que yo elija qué se corrige.
 Con mi confirmación, corrige en una pasada solo lo aprobado. No toques textos legales, precios ni datos reales sin preguntarme.
 Entrega capturas antes y después de cada corrección y marca lo que no pudiste verificar.

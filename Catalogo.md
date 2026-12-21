@@ -1,6 +1,6 @@
 # 📚 Catálogo de BL_Alexandria
 
-**993 repos** de IA y automatización en **32 categorías**, con una línea por repo. Estrellas de GitHub al 2026-11-14.
+**995 repos** de IA y automatización en **32 categorías**, con una línea por repo. Estrellas de GitHub al 2026-11-14.
 
 [🗺️ Guía humana](human/README.md) · [🔎 Explorador interactivo](docs/index.html) · [🧪 Recetas](human/playbooks/README.md) · [🆕 Novedades](human/novedades.md) · [🤖 Para agentes](AGENTS.md)
 
@@ -16,12 +16,12 @@
 6. [🧬 Memoria, RAG y búsqueda de conocimiento](#-6-memoria-rag-y-búsqueda-de-conocimiento) — 31
 7. [🧑‍💻 Entender código y comprobar su calidad](#-7-entender-código-y-comprobar-su-calidad) — 32
 8. [🏠 Chats, modelos locales y espacios privados](#-8-chats-modelos-locales-y-espacios-privados) — 33
-9. [🎨 Diseñar y construir interfaces web](#-9-diseñar-y-construir-interfaces-web) — 33
+9. [🎨 Diseñar y construir interfaces web](#-9-diseñar-y-construir-interfaces-web) — 34
 10. [📊 Dashboards, analítica y mapas](#-10-dashboards-analítica-y-mapas) — 36
 11. [🖼️ Generar y editar imágenes con IA](#️-11-generar-y-editar-imágenes-con-ia) — 12
 12. [🎬 Editar, grabar y generar video](#-12-editar-grabar-y-generar-video) — 24
 13. [📄 PDF, OCR y procesamiento de documentos](#-13-pdf-ocr-y-procesamiento-de-documentos) — 24
-14. [📈 Investigar finanzas y mercados](#-14-investigar-finanzas-y-mercados) — 26
+14. [📈 Investigar finanzas y mercados](#-14-investigar-finanzas-y-mercados) — 27
 15. [🗂️ Organizar notas, archivos y servicios personales](#️-15-organizar-notas-archivos-y-servicios-personales) — 52
 16. [🔍 Analizar software y comprobar su seguridad](#-16-analizar-software-y-comprobar-su-seguridad) — 145
 17. [🤖 WhatsApp, mensajería y chatbots](#-17-whatsapp-mensajería-y-chatbots) — 18
@@ -480,6 +480,7 @@ _Componentes, estilos, editores visuales y herramientas de UI con IA. Elige la b
 | [penpot](human/fichas/penpot.md) | Plataforma open-source de diseño y prototipado colaborativo, pensada para equipos de producto y diseño que quieren soberanía sobre sus archivos. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🔴 pesado |
 | [tldraw](human/fichas/tldraw.md) | SDK para construir apps de lienzo infinito en React, como pizarras y herramientas de diagramas. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🟢 fácil |
 | [Onlook](human/fichas/onlook.md) | Aplicación de escritorio para diseñar sobre tu app real en un lienzo visual mientras tu agente de código (Claude Code o Codex) escribe los cambios. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
+| [OP Studio (antes OpenPencil)](human/fichas/op-studio.md) | Editor visual de escritorio para diseñar pantallas y prototipos vectoriales, crear escenas 3D editables y exportarlas como archivos GLB. | API de IA opcional | 🖥️ app | 🟡 medio |
 | [plasmic](human/fichas/plasmic.md) | Builder visual para apps y sitios conectado a tu propia base de código, que permite diseñar y publicar sin perder el control del código real. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟡 medio |
 
 ### UI generada con IA y frontends para agentes
@@ -731,6 +732,7 @@ _Agentes de investigación, análisis cuantitativo, backtesting y bots de ejempl
 | Repo | Qué hace | API de IA | Tipo | Preparación |
 |---|---|---|---|---|
 | ⭐ [machine-learning-for-trading](human/fichas/machine-learning-for-trading.md) | Material y código de Machine Learning for Trading para estudiar datos, modelos y evaluación de estrategias. | API de IA opcional | 📂 catálogo/recurso | 🔴 pesado |
+| [Quant Trading Math](human/fichas/quant-trading-math.md) | Curso y librería Python para practicar estadística, series de tiempo y evaluación de simulaciones de mercado con datos ficticios. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🟡 medio |
 
 ## 🗂️ 15. Organizar notas, archivos y servicios personales
 

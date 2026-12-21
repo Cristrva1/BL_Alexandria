@@ -1,6 +1,6 @@
 # Alexandría para agentes · Animación y 3D
 
-Categoría 26 «Animación, gráficos y creación 3D» › subcategoría `animacion`. 14 repos. Generado el 2026-12-20 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 26 «Animación, gráficos y creación 3D» › subcategoría `animacion`. 14 repos. Generado el 2026-12-21 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=26&sub=animacion · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -62,7 +62,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; React; Three.js; versiones compatibles; navegador; hardware prerequisites; API de IA: no; React; Three.js; versiones compatibles; navegador.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm install three @types/three @react-three/fiber` — fuente: https://github.com/pmndrs/react-three-fiber/blob/master/readme.md
 - **Primera prueba propuesta (no ejecutada):** Monta una escena con un cubo y cambia una propiedad mediante estado de React Éxito: Puedes observar la actualización declarativa del objeto
-- **Combina con:** `three.js`, `react-three-rapier` [26/simulacion], `motion`, `threejs-skills` [27/skills], `webgl-noise`
+- **Combina con:** `three.js`, `react-three-rapier` [26/simulacion], `motion`, `threejs-skills` [27/skills], `webgl-noise`, `op-studio` [9/diseno]
 - **Riesgos y avisos:** Sin alternativas declaradas. Es un renderer React sobre Three.js; hay que alinear la versión de React y Fiber y no es un editor 3D para uso directo.
 
 ### PixiJS (`pixijs`)

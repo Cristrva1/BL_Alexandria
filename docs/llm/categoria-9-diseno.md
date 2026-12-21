@@ -1,6 +1,6 @@
 # Alexandría para agentes · Diseño visual, canvas y builders
 
-Categoría 9 «Diseñar y construir interfaces web» › subcategoría `diseno`. 6 repos. Generado el 2026-12-20 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 9 «Diseñar y construir interfaces web» › subcategoría `diseno`. 7 repos. Generado el 2026-12-21 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=9&sub=diseno · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -20,10 +20,11 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=9
 |---|---|---|---:|---|---|
 | `open-design` | Espacio de diseño colaborativo con IA que genera, maqueta y anima interfaces… | 2 Intermedio | 76 | Apache-2.0 (OSI permisiva) | recomendado |
 | `excalidraw` | Pizarra virtual open source para diagramas con estilo dibujado a mano… | 1 Básico | 69 | MIT (OSI permisiva) | recomendado |
-| `penpot` | Plataforma open-source de diseño y prototipado colaborativo, pensada para… | 3 Avanzado | 67 | MPL-2.0 (OSI copyleft) | sin grupo |
+| `penpot` | Plataforma open-source de diseño y prototipado colaborativo, pensada para… | 3 Avanzado | 65 | MPL-2.0 (OSI copyleft) | sin grupo |
+| `op-studio` | Editor visual de escritorio para diseñar pantallas y prototipos vectoriales… | 2 Intermedio | 61 | MIT (OSI permisiva) | sin grupo |
 | `onlook` | Aplicación de escritorio para diseñar sobre tu app real en un lienzo visual… | 1 Básico | 59 | Apache-2.0 (OSI permisiva) | alternativa |
 | `tldraw` | SDK para construir apps de lienzo infinito en React, como pizarras y… | 2 Intermedio | 54 | tldraw license (no OSI) (source-available) | alternativa |
-| `plasmic` | Builder visual para apps y sitios conectado a tu propia base de código, que… | 2 Intermedio | 53 | MIT (OSI permisiva) | sin grupo |
+| `plasmic` | Builder visual para apps y sitios conectado a tu propia base de código, que… | 2 Intermedio | 51 | MIT (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -64,7 +65,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### penpot (`penpot`)
 
-- **Repo:** https://github.com/penpot/penpot · MPL-2.0 · nivel 3 · 67/100
+- **Repo:** https://github.com/penpot/penpot · MPL-2.0 · nivel 3 · 65/100
 - **Qué es:** Plataforma open source de diseño y prototipado colaborativo (MPL-2.0) para equipos de producto, pensada para autoalojarse. Es madura y activa (2.19.1). Tiene un plan de pago, Penpot Enterprise, para organizaciones.
 - **Cuándo elegirlo:** Casos: Diseñar una interfaz antes de programarla; Colaborar en un sistema de diseño.
 - **Requisitos:** nivel 3: preparación pesada; Navegador y cuenta o despliegue propio; MCP y plugin solo para agentes; hardware prerequisites; API de IA: no; Navegador y cuenta o despliegue propio; MCP y plugin solo para agentes.
@@ -72,6 +73,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Dibuja una tarjeta con texto y botón y comparte un prototipo de prueba Éxito: Se pueden inspeccionar componentes y recorrer la interacción
 - **Combina con:** `claude-code` [20/terminal], `excalidraw`, `tailwindcss` [9/estilos]
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Sin alternativas declaradas en el catálogo (Figma no es open source). Combinación anterior con plasmic eliminada: sin integración documentada. MCP puede leer y modificar el workspace mediante su plugin; es opcional para diseñar manualmente.
+
+### OP Studio (antes OpenPencil) (`op-studio`)
+
+- **Repo:** https://github.com/ZSeven-W/op-studio · MIT · nivel 2 · 61/100
+- **Qué es:** Aplicación de diseño vectorial y prototipado con editor nativo y un espacio de trabajo tridimensional.
+- **Cuándo elegirlo:** Casos: Diseñar la maqueta de una página con dos variantes y guardar sus capas editables.; Crear una escena con una figura de prueba y exportarla para revisarla en Blender.
+- **Requisitos:** nivel 2: preparación media, app o instalador listo para usar; Rust, Cargo.toml; hardware prerequisites; API de IA: opcional; Un sistema compatible y una copia de datos o archivos para la primera prueba..
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/ZSeven-W/op-studio/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Crea una escena ficticia con un cubo, guarda el .op y usa Export GLB. Éxito: Puedes reabrir la escena editable y localizar el archivo .glb exportado.
+- **Combina con:** `blender` [26/creacion-3d], `three.js` [26/animacion], `react-three-fiber` [26/animacion]
 
 ### Onlook (`onlook`)
 
@@ -99,7 +110,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### plasmic (`plasmic`)
 
-- **Repo:** https://github.com/plasmicapp/plasmic · MIT · nivel 2 · 53/100
+- **Repo:** https://github.com/plasmicapp/plasmic · MIT · nivel 2 · 51/100
 - **Qué es:** Constructor visual open source de Plasmic para apps y sitios conectado a tu propio código. La licencia es mixta: MIT fuera de `platform/` y AGPL dentro de `platform/` (el editor y servidor).
 - **Cuándo elegirlo:** Casos: Permitir editar contenido visual de una web; Prototipar una página conectada a React.
 - **Requisitos:** nivel 2: preparación media; Cuenta o despliegue Studio; proyecto Next.js para este loader; Node; hardware prerequisites; API de IA: no; Cuenta o despliegue Studio; proyecto Next.js para este loader; Node.

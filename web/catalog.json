@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20",
-  "title": "Índice IA — 993 repos curados de IA, automatización y herramientas",
+  "generated_at": "2026-12-21",
+  "title": "Índice IA — 995 repos curados de IA, automatización y herramientas",
   "counts": {
-    "repos": 993,
+    "repos": 995,
     "categories": 32,
     "areas": 17,
     "work_areas": 14,
@@ -10,7 +10,7 @@
     "topics": 134,
     "technical_subs": 118,
     "recipes": 14,
-    "mcp": 141,
+    "mcp": 143,
     "labs": 396
   },
   "labels": {
@@ -4968,13 +4968,14 @@
         ],
         "verify": "El cambio queda identificado en Git y la prueba indicada termina con el resultado esperado.",
         "access": "ChatGPT y API son métodos de acceso distintos. Para instrucciones duraderas usa AGENTS.md; las opciones del cliente se configuran según su superficie.",
-        "cost": "El plan, cuotas y método de autenticación determinan el consumo. Una API de tu aplicación conserva su propia facturación. Skydive comparte la cuota con ChatGPT Work y Codex donde está disponible. En su lanzamiento requería ChatGPT para macOS y un plan Pro en las regiones habilitadas o Business Premium.",
+        "cost": "El plan, cuotas y método de autenticación determinan el consumo. Una API de tu aplicación conserva su propia facturación. Skydive comparte el uso incluido de ChatGPT Work y Codex en Pro y Business Premium. OpenAI documenta una prueba temporal de hasta 60 minutos por semana a velocidad Default para cuentas Plus o Business Standard que cumplan las condiciones, hasta el 2 de enero de 2027 a las 10:00 PT.",
         "improve": [
           "Escribe en AGENTS.md cómo arrancar y verificar el proyecto.",
           "Usa una skill para procedimientos repetidos y un conector o MCP para datos vivos; añade solo lo que necesites.",
           "Aplica ajustes del proyecto en .codex/config.toml cuando esa superficie los admita y conserva una copia anterior.",
           "Si SVG & 3D Design aparece en Plugins en tu cliente de escritorio, crea un icono sencillo en una carpeta de prueba. Solicita un SVG con formas editables y pide un cambio de color. Vuelve a abrir el archivo para comprobar el cambio.",
-          "Si prefieres no instalar nada en tu equipo, prueba Codex Cloud: en una tarea nueva elige Work in > Cloud. Si aparece Default environment en el selector, puedes empezar sin elegir repositorio. Para un proyecto propio, crea un entorno con Create environment, revisa el informe de configuración y pulsa Publish."
+          "Si prefieres no instalar nada en tu equipo, prueba Codex Cloud: en una tarea nueva elige Work in > Cloud. Si aparece Default environment en el selector, puedes empezar sin elegir repositorio. Para un proyecto propio, crea un entorno con Create environment, revisa el informe de configuración y pulsa Publish.",
+          "Si Skydive aparece en la barra lateral de ChatGPT para Windows o Mac, abre antes un documento ficticio y pide que señale un botón sin pulsarlo. Revisa los permisos de pantalla y control de aplicaciones antes de solicitar cambios."
         ],
         "limits": [
           "Una configuración local no habilita por sí misma funciones cloud, conectores o permisos de una organización.",
@@ -5019,14 +5020,14 @@
             "checked_at": "2026-12-14"
           },
           {
-            "title": "OpenAI, disponibilidad inicial de Skydive",
+            "title": "OpenAI, llegada de Skydive a Windows el 18 de diciembre",
             "url": "https://openai.com/index/meet-skydive/",
-            "checked_at": "2026-12-15"
+            "checked_at": "2026-12-21"
           },
           {
-            "title": "Ayuda de OpenAI, cuota de Skydive compartida con Codex y ChatGPT Work",
-            "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac",
-            "checked_at": "2026-12-15"
+            "title": "OpenAI, uso de Skydive en Mac y Windows, permisos y prueba temporal",
+            "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows",
+            "checked_at": "2026-12-21"
           }
         ],
         "repo_ids": [
@@ -9499,7 +9500,7 @@
           "Recorridos clave (registro, compra, contacto)",
           "Datos de prueba"
         ],
-        "body": "Quiero revisar [sitio o app] antes de lanzarlo. Reparte el trabajo entre [4 o 5] subagentes, uno por área, y que ninguno edite archivos.\nÁreas: coherencia visual (colores, tamaños, espaciados, bordes), uso en móvil, estados de carga, vacío y error, recorrido completo de [recorridos clave] con teclado y ratón, y detalles de publicación (título, descripción, icono, textos de relleno).\nCada hallazgo indica página, archivo probable, cómo reproducirlo y gravedad. Antes de empezar, dime qué supones sobre el público y los navegadores.\nUne todo en una sola lista sin duplicados, ordenada por gravedad, y detente hasta que yo elija qué se corrige.\nCon mi confirmación, corrige en una pasada solo lo aprobado. No toques textos legales, precios ni datos reales sin preguntarme.\nEntrega capturas antes y después de cada corrección y marca lo que no pudiste verificar.",
+        "body": "Quiero revisar [sitio o app] antes de lanzarlo. Reparte el trabajo entre [4 o 5] subagentes, uno por área, y que ninguno edite archivos.\nÁreas: coherencia visual (colores, tamaños, espaciados, bordes), uso en móvil, estados de carga, vacío y error, recorrido completo de [recorridos clave] con teclado y ratón, y detalles de publicación (título, descripción, icono, textos de relleno).\nCada hallazgo indica página, archivo probable, cómo reproducirlo y gravedad. Antes de empezar, dime qué supones sobre el público y los navegadores.\nEn las pruebas de formularios, usa datos ficticios. Verifica que al corregir un error se conserven los campos válidos, y registra qué estado ve la persona si el envío falla o se completa.\nUne todo en una sola lista sin duplicados, ordenada por gravedad, y detente hasta que yo elija qué se corrige.\nCon mi confirmación, corrige en una pasada solo lo aprobado. No toques textos legales, precios ni datos reales sin preguntarme.\nEntrega capturas antes y después de cada corrección y marca lo que no pudiste verificar.",
         "expect": "Una lista priorizada de problemas, las correcciones aprobadas aplicadas y capturas que muestran cada cambio.",
         "works_with": [
           "Claude Code",
@@ -9515,7 +9516,7 @@
           "checked_at": "2026-12-05"
         },
         "authorship": "Plantilla original de Alexandría",
-        "checked_at": "2026-12-05",
+        "checked_at": "2026-12-21",
         "featured": true
       },
       {
@@ -11159,7 +11160,8 @@
           "Busca reglas absolutas con 'never', órdenes de pensar menos y aprobaciones que no nombran la acción concreta.",
           "Pide solo recomendaciones primero, en modo plan, y aplica tú los cambios mínimos.",
           "Si tu organización usa Gemini CLI, revisa el contexto efectivo antes de cambiar tus instrucciones: en un proyecto de prueba, añade una regla visible a GEMINI.md y confirma con /memory show que aparece en la sesión. Desde el 18 de junio de 2026, Gemini CLI queda para licencias de Gemini Code Assist Standard o Enterprise; el acceso gratuito individual y los planes Google AI Pro y Ultra pasaron a Antigravity CLI, que lee los mismos GEMINI.md y AGENTS.md.",
-          "Escoge una tarea pequeña que ya tenga prueba y crea una copia del archivo de instrucciones. Prueba la misma tarea con y sin una sola regla repetida. Conserva la regla si evita un fallo que puedas reproducir y registra la diferencia observada."
+          "Escoge una tarea pequeña que ya tenga prueba y crea una copia del archivo de instrucciones. Prueba la misma tarea con y sin una sola regla repetida. Conserva la regla si evita un fallo que puedas reproducir y registra la diferencia observada.",
+          "En Codex, abre una sesión desde la subcarpeta que vas a editar. Pide una lista de los archivos de instrucciones que cargó y comprueba si un AGENTS.override.md cambió las reglas de ese ámbito. Compara con una sesión iniciada en la raíz antes de quitar una regla."
         ],
         "why": "Si dos instrucciones se contradicen, el modelo puede elegir una al azar o detenerse antes de terminar.",
         "caution": "Separa siempre las propuestas que tocan permisos o seguridad. La guía de Anthropic advierte que el modelo trata como absoluta una instrucción con «never»: escribe el alcance y el motivo de cada regla en lugar de prohibiciones genéricas.",
@@ -11193,6 +11195,10 @@
           {
             "title": "Antigravity CLI: migrar desde Gemini CLI",
             "url": "https://antigravity.google/docs/cli/gcli-migration/"
+          },
+          {
+            "title": "OpenAI, orden de carga de AGENTS.md y AGENTS.override.md",
+            "url": "https://learn.chatgpt.com/docs/agent-configuration/agents-md"
           }
         ],
         "commands": [
@@ -12625,7 +12631,8 @@
           "Nombra el patrón: fundido cruzado al cambiar de pestaña, elemento compartido de tarjeta a página, iconos que crecen al acercar el cursor o desenfoque para dirigir la mirada.",
           "Indica el estilo y la duración de forma específica.",
           "Corrige una escena a la vez en lugar de regenerarlo todo.",
-          "Activa la preferencia de movimiento reducido de tu sistema y repite el recorrido en el navegador. Comprueba que el texto, los enlaces y los botones sigan disponibles cuando desaparece la animación al desplazar la página."
+          "Activa la preferencia de movimiento reducido de tu sistema y repite el recorrido en el navegador. Comprueba que el texto, los enlaces y los botones sigan disponibles cuando desaparece la animación al desplazar la página.",
+          "Prueba una sola interacción, como abrir el detalle de una tarjeta. Haz que el foco y el título indiquen cuál se abrió. Repite con movimiento reducido y comprueba que, aunque quites el zoom, esos indicadores permitan terminar el recorrido."
         ],
         "why": "Un nombre preciso evita interpretaciones vagas y movimientos genéricos.",
         "caution": "Demasiadas animaciones distraen y pueden afectar el rendimiento; respeta la preferencia de movimiento reducido de cada usuario.",
@@ -12656,6 +12663,10 @@
           {
             "title": "MDN, preferencias de accesibilidad en CSS",
             "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries/Using_for_accessibility"
+          },
+          {
+            "title": "W3C, animación que se activa al interactuar",
+            "url": "https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html"
           }
         ],
         "commands": [],
@@ -13854,7 +13865,8 @@
           "Incluye en cada título de página el servicio y el nombre del negocio.",
           "Comprueba que robots.txt no bloquee todo el sitio y que el dominio no tenga errores de DNS.",
           "Si las visitas cambian coincidiendo con una actualización de Google, consulta su panel de estado para confirmar cuándo terminó. Luego compara periodos equivalentes en el informe de rendimiento de Search Console y separa los resultados por página y consulta.",
-          "Antes de publicar como invitado, revisa que el tema sirva al público habitual del sitio y tenga valor por sí mismo. Consulta la política de abuso de reputación de Google si el motivo principal de alojarlo allí es aprovechar la posición del sitio anfitrión."
+          "Antes de publicar como invitado, revisa que el tema sirva al público habitual del sitio y tenga valor por sí mismo. Consulta la política de abuso de reputación de Google si el motivo principal de alojarlo allí es aprovechar la posición del sitio anfitrión.",
+          "Si buscas aparecer en las funciones de IA de la Búsqueda de Google, empieza por una página útil que se pueda indexar. Comprueba que la respuesta clave aparezca como texto visible y que un enlace interno lleve a ella. Evita crear un marcado especial solo para ese objetivo."
         ],
         "why": "Muchos sitios invisibles fallan en uno de estos pasos sencillos.",
         "caution": "La inspección en directo comprueba el acceso de Google. Una coincidencia de fechas tampoco demuestra qué causó el cambio de tráfico. Evita cambiar todo el sitio por variaciones pequeñas.",
@@ -13880,6 +13892,10 @@
           {
             "title": "Google Search Central: política de abuso de reputación de sitios",
             "url": "https://developers.google.com/search/docs/essentials/spam-policies?hl=es#site-reputation-abuse"
+          },
+          {
+            "title": "Google Search Central, optimización para funciones de IA en la Búsqueda",
+            "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=es"
           }
         ],
         "commands": [],
@@ -15193,7 +15209,8 @@
           "Pregunta a qué hora cierra la sala Olmo. Revisa los fragmentos recuperados y anota si aparece el documento de Olmo.",
           "Comprueba qué hora entrega la respuesta y abre su cita. Si la fuente aparece en la búsqueda pero la hora o la cita son incorrectas, revisa cómo el sistema entrega los fragmentos al modelo y cómo pide citar.",
           "Pregunta cuánto cuesta reservar la sala Olmo. El resultado esperado es que el sistema avise que ese dato falta. Guarda ambos casos y repítelos cuando cambies el índice, el modelo o las instrucciones.",
-          "Si vas a cambiar de buscador, repite una consulta con el nombre exacto «Sala Olmo» y otra que use una descripción equivalente. Mantén los mismos documentos y cuenta en cuántos casos aparece el fragmento correcto antes de cambiar el modelo que redacta."
+          "Si vas a cambiar de buscador, repite una consulta con el nombre exacto «Sala Olmo» y otra que use una descripción equivalente. Mantén los mismos documentos y cuenta en cuántos casos aparece el fragmento correcto antes de cambiar el modelo que redacta.",
+          "Prueba dos formas de cortar un mismo documento ficticio. Coloca el título de la sala justo antes de un límite y su horario justo después. Compara el corte fijo frente al corte por sección y registra si la búsqueda devuelve ambos datos juntos, manteniendo iguales la pregunta y el modelo."
         ],
         "why": "Permite localizar si hay que mejorar la búsqueda de documentos o el uso que hace el modelo de los fragmentos.",
         "caution": "Puedes revisar los resultados a mano con dos documentos de ejemplo. Si usas una API de IA o un evaluador alojado, revisa su tarifa por separado.",
@@ -15219,6 +15236,10 @@
           {
             "title": "Microsoft Learn, búsqueda por texto, por significado y combinada",
             "url": "https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview"
+          },
+          {
+            "title": "Microsoft Learn, separar documentos por tamaño o por estructura",
+            "url": "https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-chunk-documents"
           }
         ],
         "commands": [],
@@ -15369,6 +15390,37 @@
             "url": "https://github.com/cursor/plugins/blob/main/pstack/docs/guide/06-verify-and-ship.md"
           }
         ],
+        "repo_ids": []
+      },
+      {
+        "id": "probar-movimiento-de-camara-en-google-flow",
+        "title": "Probar un movimiento de cámara en Google Flow",
+        "area": "contenido",
+        "kind": "Técnica",
+        "level": "inicial",
+        "summary": "Cambia solo el movimiento de cámara en un clip breve para descubrir qué parte del prompt cambia el encuadre.",
+        "steps": [
+          "Abre Google Flow en un navegador de escritorio. Revisa si tu cuenta y región tienen acceso y mira cuántos créditos requiere el modelo antes de generar.",
+          "Empieza con un objeto inventado y sin marcas. Escribe «Una taza azul sobre una mesa blanca, luz suave, cámara fija». Configura un solo resultado con la menor duración disponible en ese modelo.",
+          "Si el saldo permite una segunda generación, conserva la escena y cambia únicamente «cámara fija» por «la cámara se acerca lentamente». Reproduce los clips y observa si cambió el encuadre y si el objeto conservó su forma."
+        ],
+        "why": "Cambiar una sola instrucción ayuda a detectar si el encuadre se entiende antes de gastar más créditos en escenas largas.",
+        "caution": "A la fecha de consulta, Google documenta 50 créditos diarios de Flow sin suscripción para cuentas aptas. Se exige una cuenta con edad verificada y una región admitida. Comprueba el coste del modelo en pantalla y empieza con un objeto ficticio. No hace falta una API ni se genera video en tu equipo.",
+        "tools": [
+          "Google Flow"
+        ],
+        "github": [],
+        "sources": [
+          {
+            "title": "Google, primeros pasos, cuentas admitidas y créditos de prueba",
+            "url": "https://support.google.com/flow/answer/16353333?hl=en-PT"
+          },
+          {
+            "title": "Google, generar clips y describir el movimiento",
+            "url": "https://support.google.com/flow/answer/16353334?hl=en"
+          }
+        ],
+        "commands": [],
         "repo_ids": []
       }
     ],
@@ -16389,6 +16441,7 @@
         ],
         "categories": [
           5,
+          9,
           24,
           26,
           27
@@ -16675,11 +16728,12 @@
             "repo_ids": [
               "excalidraw",
               "onlook",
+              "op-studio",
               "open-design",
               "penpot",
               "plasmic"
             ],
-            "count": 5
+            "count": 6
           },
           {
             "id": "web-componentes",
@@ -17031,6 +17085,7 @@
           "mui",
           "normalize.css",
           "onlook",
+          "op-studio",
           "open-design",
           "openui",
           "penpot",
@@ -17070,7 +17125,7 @@
           "webgl-noise",
           "zdog"
         ],
-        "count": 76
+        "count": 77
       },
       {
         "id": "ciberseguridad",
@@ -18509,9 +18564,10 @@
               "machine-learning-for-trading"
             ],
             "repo_ids": [
-              "machine-learning-for-trading"
+              "machine-learning-for-trading",
+              "quant-trading-math"
             ],
-            "count": 1
+            "count": 2
           }
         ],
         "repo_ids": [
@@ -18535,6 +18591,7 @@
           "prediction-market-backtesting",
           "py-sdk",
           "qlib",
+          "quant-trading-math",
           "quantharness",
           "quantstats",
           "ta-lib-python",
@@ -18544,7 +18601,7 @@
           "vibe-trading",
           "yfinance"
         ],
-        "count": 28
+        "count": 29
       },
       {
         "id": "automatizacion",
@@ -29344,7 +29401,7 @@
           "title": "UI generada con IA y frontends para agentes"
         }
       ],
-      "count": 33,
+      "count": 34,
       "starters": [
         "excalidraw",
         "onlook",
@@ -29495,7 +29552,7 @@
           "title": "Ejemplos y aprendizaje"
         }
       ],
-      "count": 26,
+      "count": 27,
       "starters": [
         "polyweather",
         "backtesting-py",
@@ -94844,7 +94901,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 76.7,
+        "puntuacion": 76.6,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -94867,42 +94924,42 @@
           {
             "id": "ant-design",
             "posicion": 1,
-            "puntuacion": 76.7,
+            "puntuacion": 76.6,
             "papel": "recomendado",
             "cuando": "Si construyes paneles empresariales densos en datos."
           },
           {
             "id": "ui",
             "posicion": 2,
-            "puntuacion": 74.8,
+            "puntuacion": 74.7,
             "papel": "alternativa",
             "cuando": "Si quieres copiar componentes Tailwind+Radix a tu proyecto y adaptarlos (shadcn/ui)."
           },
           {
             "id": "mui",
             "posicion": 3,
-            "puntuacion": 71.2,
+            "puntuacion": 71.0,
             "papel": "alternativa",
             "cuando": "Si quieres componentes React que sigan Material Design de Google."
           },
           {
             "id": "chakra-ui",
             "posicion": 4,
-            "puntuacion": 64.1,
+            "puntuacion": 64.0,
             "papel": "alternativa",
             "cuando": "Si priorizas accesibilidad y estilos por props."
           },
           {
             "id": "heroui",
             "posicion": 5,
-            "puntuacion": 59.3,
+            "puntuacion": 59.2,
             "papel": "alternativa",
             "cuando": "Si quieres componentes bonitos sobre Tailwind (antes NextUI)."
           },
           {
             "id": "mantine",
             "posicion": 6,
-            "puntuacion": 58.4,
+            "puntuacion": 58.3,
             "papel": "alternativa",
             "cuando": "Si quieres componentes y hooks completos con buena documentación y poca configuración."
           }
@@ -95130,7 +95187,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 63.5,
+        "puntuacion": 63.6,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -95153,14 +95210,14 @@
           {
             "id": "copilotkit",
             "posicion": 1,
-            "puntuacion": 69.9,
+            "puntuacion": 70.0,
             "papel": "recomendado",
             "cuando": "Si tu agente debe generar partes de la interfaz o actuar dentro de la app con el protocolo AG-UI, no solo chatear."
           },
           {
             "id": "assistant-ui",
             "posicion": 2,
-            "puntuacion": 63.5,
+            "puntuacion": 63.6,
             "papel": "alternativa",
             "cuando": "Si lo que necesitas es una ventana de chat React completa y personalizable conectada a tu backend de IA."
           }
@@ -95353,7 +95410,7 @@
       "homepage": "http://astryx.atmeta.com",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 72.0,
+        "puntuacion": 72.2,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -95557,7 +95614,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 64.1,
+        "puntuacion": 64.0,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -95580,42 +95637,42 @@
           {
             "id": "ant-design",
             "posicion": 1,
-            "puntuacion": 76.7,
+            "puntuacion": 76.6,
             "papel": "recomendado",
             "cuando": "Si construyes paneles empresariales densos en datos."
           },
           {
             "id": "ui",
             "posicion": 2,
-            "puntuacion": 74.8,
+            "puntuacion": 74.7,
             "papel": "alternativa",
             "cuando": "Si quieres copiar componentes Tailwind+Radix a tu proyecto y adaptarlos (shadcn/ui)."
           },
           {
             "id": "mui",
             "posicion": 3,
-            "puntuacion": 71.2,
+            "puntuacion": 71.0,
             "papel": "alternativa",
             "cuando": "Si quieres componentes React que sigan Material Design de Google."
           },
           {
             "id": "chakra-ui",
             "posicion": 4,
-            "puntuacion": 64.1,
+            "puntuacion": 64.0,
             "papel": "alternativa",
             "cuando": "Si priorizas accesibilidad y estilos por props."
           },
           {
             "id": "heroui",
             "posicion": 5,
-            "puntuacion": 59.3,
+            "puntuacion": 59.2,
             "papel": "alternativa",
             "cuando": "Si quieres componentes bonitos sobre Tailwind (antes NextUI)."
           },
           {
             "id": "mantine",
             "posicion": 6,
-            "puntuacion": 58.4,
+            "puntuacion": 58.3,
             "papel": "alternativa",
             "cuando": "Si quieres componentes y hooks completos con buena documentación y poca configuración."
           }
@@ -95858,7 +95915,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 69.9,
+        "puntuacion": 70.0,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -95881,14 +95938,14 @@
           {
             "id": "copilotkit",
             "posicion": 1,
-            "puntuacion": 69.9,
+            "puntuacion": 70.0,
             "papel": "recomendado",
             "cuando": "Si tu agente debe generar partes de la interfaz o actuar dentro de la app con el protocolo AG-UI, no solo chatear."
           },
           {
             "id": "assistant-ui",
             "posicion": 2,
-            "puntuacion": 63.5,
+            "puntuacion": 63.6,
             "papel": "alternativa",
             "cuando": "Si lo que necesitas es una ventana de chat React completa y personalizable conectada a tu backend de IA."
           }
@@ -96387,7 +96444,7 @@
           {
             "id": "tldraw",
             "posicion": 2,
-            "puntuacion": 54.0,
+            "puntuacion": 53.8,
             "papel": "alternativa",
             "cuando": "Si vas a programar tu propia pizarra o lienzo infinito dentro de una app React; revisa su licencia antes de usarlo en producción."
           }
@@ -96634,7 +96691,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 45.7,
+        "puntuacion": 45.6,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -96864,7 +96921,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 59.3,
+        "puntuacion": 59.2,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -96887,42 +96944,42 @@
           {
             "id": "ant-design",
             "posicion": 1,
-            "puntuacion": 76.7,
+            "puntuacion": 76.6,
             "papel": "recomendado",
             "cuando": "Si construyes paneles empresariales densos en datos."
           },
           {
             "id": "ui",
             "posicion": 2,
-            "puntuacion": 74.8,
+            "puntuacion": 74.7,
             "papel": "alternativa",
             "cuando": "Si quieres copiar componentes Tailwind+Radix a tu proyecto y adaptarlos (shadcn/ui)."
           },
           {
             "id": "mui",
             "posicion": 3,
-            "puntuacion": 71.2,
+            "puntuacion": 71.0,
             "papel": "alternativa",
             "cuando": "Si quieres componentes React que sigan Material Design de Google."
           },
           {
             "id": "chakra-ui",
             "posicion": 4,
-            "puntuacion": 64.1,
+            "puntuacion": 64.0,
             "papel": "alternativa",
             "cuando": "Si priorizas accesibilidad y estilos por props."
           },
           {
             "id": "heroui",
             "posicion": 5,
-            "puntuacion": 59.3,
+            "puntuacion": 59.2,
             "papel": "alternativa",
             "cuando": "Si quieres componentes bonitos sobre Tailwind (antes NextUI)."
           },
           {
             "id": "mantine",
             "posicion": 6,
-            "puntuacion": 58.4,
+            "puntuacion": 58.3,
             "papel": "alternativa",
             "cuando": "Si quieres componentes y hooks completos con buena documentación y poca configuración."
           }
@@ -97154,7 +97211,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 55.4,
+        "puntuacion": 55.5,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -97369,7 +97426,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 57.0,
+        "puntuacion": 56.9,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -97620,7 +97677,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 65.1,
+        "puntuacion": 65.0,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -97870,7 +97927,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 54.6,
+        "puntuacion": 54.5,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -97900,7 +97957,7 @@
           {
             "id": "magicui",
             "posicion": 2,
-            "puntuacion": 54.6,
+            "puntuacion": 54.5,
             "papel": "alternativa",
             "cuando": "Si necesitas secciones de página animadas, como una cuadrícula Bento o un bloque de video, sobre shadcn y Tailwind con licencia MIT."
           }
@@ -98138,7 +98195,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 58.4,
+        "puntuacion": 58.3,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -98161,42 +98218,42 @@
           {
             "id": "ant-design",
             "posicion": 1,
-            "puntuacion": 76.7,
+            "puntuacion": 76.6,
             "papel": "recomendado",
             "cuando": "Si construyes paneles empresariales densos en datos."
           },
           {
             "id": "ui",
             "posicion": 2,
-            "puntuacion": 74.8,
+            "puntuacion": 74.7,
             "papel": "alternativa",
             "cuando": "Si quieres copiar componentes Tailwind+Radix a tu proyecto y adaptarlos (shadcn/ui)."
           },
           {
             "id": "mui",
             "posicion": 3,
-            "puntuacion": 71.2,
+            "puntuacion": 71.0,
             "papel": "alternativa",
             "cuando": "Si quieres componentes React que sigan Material Design de Google."
           },
           {
             "id": "chakra-ui",
             "posicion": 4,
-            "puntuacion": 64.1,
+            "puntuacion": 64.0,
             "papel": "alternativa",
             "cuando": "Si priorizas accesibilidad y estilos por props."
           },
           {
             "id": "heroui",
             "posicion": 5,
-            "puntuacion": 59.3,
+            "puntuacion": 59.2,
             "papel": "alternativa",
             "cuando": "Si quieres componentes bonitos sobre Tailwind (antes NextUI)."
           },
           {
             "id": "mantine",
             "posicion": 6,
-            "puntuacion": 58.4,
+            "puntuacion": 58.3,
             "papel": "alternativa",
             "cuando": "Si quieres componentes y hooks completos con buena documentación y poca configuración."
           }
@@ -98431,7 +98488,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 71.2,
+        "puntuacion": 71.0,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -98454,42 +98511,42 @@
           {
             "id": "ant-design",
             "posicion": 1,
-            "puntuacion": 76.7,
+            "puntuacion": 76.6,
             "papel": "recomendado",
             "cuando": "Si construyes paneles empresariales densos en datos."
           },
           {
             "id": "ui",
             "posicion": 2,
-            "puntuacion": 74.8,
+            "puntuacion": 74.7,
             "papel": "alternativa",
             "cuando": "Si quieres copiar componentes Tailwind+Radix a tu proyecto y adaptarlos (shadcn/ui)."
           },
           {
             "id": "mui",
             "posicion": 3,
-            "puntuacion": 71.2,
+            "puntuacion": 71.0,
             "papel": "alternativa",
             "cuando": "Si quieres componentes React que sigan Material Design de Google."
           },
           {
             "id": "chakra-ui",
             "posicion": 4,
-            "puntuacion": 64.1,
+            "puntuacion": 64.0,
             "papel": "alternativa",
             "cuando": "Si priorizas accesibilidad y estilos por props."
           },
           {
             "id": "heroui",
             "posicion": 5,
-            "puntuacion": 59.3,
+            "puntuacion": 59.2,
             "papel": "alternativa",
             "cuando": "Si quieres componentes bonitos sobre Tailwind (antes NextUI)."
           },
           {
             "id": "mantine",
             "posicion": 6,
-            "puntuacion": 58.4,
+            "puntuacion": 58.3,
             "papel": "alternativa",
             "cuando": "Si quieres componentes y hooks completos con buena documentación y poca configuración."
           }
@@ -98967,7 +99024,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 59.3,
+        "puntuacion": 59.4,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -98990,14 +99047,14 @@
           {
             "id": "open-design",
             "posicion": 1,
-            "puntuacion": 75.9,
+            "puntuacion": 75.8,
             "papel": "recomendado",
             "cuando": "Si quieres generar y maquetar pantallas o prototipos desde un encargo en lenguaje natural, en un espacio colaborativo."
           },
           {
             "id": "onlook",
             "posicion": 2,
-            "puntuacion": 59.3,
+            "puntuacion": 59.4,
             "papel": "alternativa",
             "cuando": "Si ya tienes una app React con Tailwind y quieres editar su interfaz visualmente sobre el código real."
           }
@@ -99060,6 +99117,232 @@
         {
           "id": "ui",
           "label": "ui"
+        }
+      ],
+      "areas": [
+        "frontend"
+      ],
+      "topics": [
+        "web-editores"
+      ],
+      "discovery_text": " Frontend y creación de páginas web frontend paginas web crear una pagina web landing pages sitios web Crear páginas con editores visuales"
+    },
+    {
+      "id": "op-studio",
+      "name": "OP Studio (antes OpenPencil)",
+      "cat": 9,
+      "role": "app",
+      "exec": "hybrid",
+      "setup": "medium",
+      "mcp": true,
+      "prov": [],
+      "tags": [
+        "diseño de interfaz",
+        "prototipo",
+        "vectorial",
+        "escenas 3D",
+        "GLB"
+      ],
+      "one": "Editor visual de escritorio para diseñar pantallas y prototipos vectoriales, crear escenas 3D editables y exportarlas como archivos GLB.",
+      "desc": "Editor visual de escritorio para diseñar pantallas y prototipos vectoriales, crear escenas 3D editables y exportarlas como archivos GLB.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Diseñar la maqueta de una página con dos variantes y guardar sus capas editables.; Crear una escena con una figura de prueba y exportarla para revisarla en Blender.",
+      "avoid_if": "necesitas una instalación sin cuentas ni dependencias adicionales",
+      "combines_with": [
+        "blender",
+        "three.js",
+        "react-three-fiber"
+      ],
+      "alt": [],
+      "stack": "Rust, Cargo.toml",
+      "repo_url": "https://github.com/ZSeven-W/op-studio",
+      "doc": "human/fichas/op-studio.md",
+      "agent_tools": [],
+      "sub": "diseno",
+      "how": "El editor guarda capas y escenas en archivos .op. Puedes trabajar manualmente y añadir un asistente por separado con el servidor MCP incluido.",
+      "why": "Usos propuestos: Diseñar la maqueta de una página con dos variantes y guardar sus capas editables.; Crear una escena con una figura de prueba y exportarla para revisarla en Blender..",
+      "cases": [
+        "Diseñar la maqueta de una página con dos variantes y guardar sus capas editables.",
+        "Crear una escena con una figura de prueba y exportarla para revisarla en Blender."
+      ],
+      "gh": "ZSeven-W/op-studio",
+      "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. El mantenedor documenta alertas del antivirus en algunos instaladores de Windows. Conserva activas tus protecciones y omite el binario si persiste el aviso. Con MCP, usa una copia de prueba sin notas privadas.",
+      "getting_started": {
+        "kind": "source",
+        "audience": "ready_app",
+        "prerequisites": [
+          "Un sistema compatible y una copia de datos o archivos para la primera prueba."
+        ],
+        "steps": [
+          "Abre GitHub Releases y elige el archivo de escritorio de la versión v0.10.0 para tu sistema y arquitectura. En macOS hay DMG para Apple Silicon e Intel. En Linux, elige AppImage o DEB según tu distribución.",
+          "En Windows puedes elegir el ZIP de escritorio y extraerlo a una carpeta de prueba. El proyecto indica que el ZIP requiere el Visual C++ Redistributable de Microsoft. Compara la huella SHA-256 del archivo con la que publica el mantenedor y detente si tu sistema lo bloquea.",
+          "Abre el editor y crea un documento vacío. En la barra, pulsa el icono de cubo para abrir 3D Stage. Añade una figura básica, muévela y guarda el documento .op.",
+          "Vuelve a abrir el .op y comprueba que la figura sigue siendo editable. Usa Export GLB si quieres llevar una copia del modelo a otra herramienta."
+        ],
+        "command": "",
+        "command_status": "readme",
+        "entry_url": "https://github.com/ZSeven-W/op-studio/releases/tag/v0.10.0",
+        "source": "https://github.com/ZSeven-W/op-studio/blob/main/README.md",
+        "checked_at": "2026-12-21",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Crea una escena ficticia con un cubo, guarda el .op y usa Export GLB.",
+        "success": "Puedes reabrir la escena editable y localizar el archivo .glb exportado.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Diseñar la maqueta de una página con dos variantes y guardar sus capas editables.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Crear una escena con una figura de prueba y exportarla para revisarla en Blender.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-21",
+        "source": "https://github.com/ZSeven-W/op-studio/blob/main/README.md",
+        "source_blob_sha": "09001f4fece0f243e736c30e4c146c4354a1eea3",
+        "previous_category": [
+          9,
+          "diseno"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Se verificaron los archivos de la versión v0.10.0, el manifiesto de dependencias, los avisos públicos y la guía del editor. Se consultó también una ejecución pública de CI posterior a la versión.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "access": {
+        "api": "optional",
+        "local_model": "not_applicable",
+        "claude_code": "connector",
+        "codex": "connector",
+        "antigravity": "not_documented",
+        "cost": "choice",
+        "hardware": "prerequisites",
+        "scope": "Diseño manual de escritorio, guardado de un .op y exportación GLB.",
+        "api_note": "La edición manual y la exportación del ejemplo no requieren una clave de API de IA. Los perfiles de IA tienen sus propios requisitos.",
+        "subscription_note": "El repositorio documenta el servidor MCP para Claude Code y Codex. La sesión y el acceso del cliente se configuran por separado. No se verificó una configuración para Antigravity.",
+        "local_note": "El editor y el archivo de prueba se usan en el equipo sin cargar modelos. La ficha no acredita inferencia local en los perfiles de IA.",
+        "cost_note": "La descarga de escritorio con licencia MIT y la prueba manual son gratuitas. El uso de un modelo alojado o de un agente se rige por el acceso que elijas.",
+        "hardware_note": "Elige un binario de escritorio para tu arquitectura. En Windows, comprueba el requisito de Visual C++. La documentación consultada no fija un mínimo de memoria o GPU para la escena.",
+        "checked_at": "2026-12-21",
+        "review": "documented",
+        "sources": [
+          "https://github.com/ZSeven-W/op-studio/releases/tag/v0.10.0",
+          "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/README.md",
+          "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/docs/3d-stage.md",
+          "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/docs/security/antivirus-false-positives.md",
+          "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/Cargo.lock",
+          "https://github.com/ZSeven-W/op-studio/security/advisories",
+          "https://github.com/ZSeven-W/op-studio/actions/runs/50814042265",
+          "https://github.com/ZSeven-W/op-studio/blob/main/README.md"
+        ],
+        "mode": "software",
+        "source_blob_sha": "09001f4fece0f243e736c30e4c146c4354a1eea3"
+      },
+      "routes": [
+        "no_api",
+        "claude",
+        "codex",
+        "api"
+      ],
+      "goals": [
+        "web",
+        "3d"
+      ],
+      "added_at": "2026-12-21",
+      "status": "",
+      "pick": false,
+      "stars": 7793,
+      "license": "MIT",
+      "homepage": "https://op.zseven.tech",
+      "combina_con": [
+        {
+          "id": "blender",
+          "motivo": "Importa el GLB de prueba para inspeccionar el modelo y continuar su edición en una aplicación 3D."
+        },
+        {
+          "id": "three.js",
+          "motivo": "Carga el GLB exportado con el cargador glTF para mostrar el modelo en una página."
+        },
+        {
+          "id": "react-three-fiber",
+          "motivo": "Muestra la escena exportada dentro de un componente React que renderice el modelo GLB."
+        }
+      ],
+      "calidad": {
+        "puntuacion": 61.2,
+        "fecha": "2026-12-21"
+      },
+      "complejidad": {
+        "nivel": 2,
+        "nombre": "Intermedio",
+        "motivos": [
+          "preparación media",
+          "app o instalador listo para usar"
+        ],
+        "origen": "auto"
+      },
+      "que_es": "Aplicación de diseño vectorial y prototipado con editor nativo y un espacio de trabajo tridimensional.",
+      "que_hace": "Permite diseñar pantallas, editar figuras tridimensionales y sacar un modelo a formato GLB para continuar en otra aplicación.",
+      "como_lo_hace": "Combina un lienzo de capas con el editor 3D Stage. El documento .op conserva la edición y la exportación GLB genera una copia del modelo.",
+      "descripcion_fuentes": [
+        "https://github.com/ZSeven-W/op-studio/releases/tag/v0.10.0",
+        "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/README.md",
+        "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/docs/3d-stage.md",
+        "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/docs/security/antivirus-false-positives.md",
+        "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/Cargo.lock",
+        "https://github.com/ZSeven-W/op-studio/security/advisories",
+        "https://github.com/ZSeven-W/op-studio/actions/runs/50814042265"
+      ],
+      "descripcion_revision": {
+        "batch": "altas-drive-2026-12-21",
+        "checked_at": "2026-12-21",
+        "status": "source_reviewed",
+        "installation_tested": false
+      },
+      "descripcion_github": {
+        "name_with_owner": "ZSeven-W/op-studio",
+        "archived": false,
+        "pushed_at": "2026-12-21",
+        "license": "MIT",
+        "primary_language": "Rust",
+        "checked_at": "2026-12-21",
+        "latest_release": "v0.10.0 (2026-12-20)"
+      },
+      "lead": "Editor visual de escritorio para diseñar pantallas y prototipos vectoriales, crear escenas 3D editables y exportarlas como archivos GLB.",
+      "body": "Editor visual de escritorio para diseñar pantallas y prototipos vectoriales, crear escenas 3D editables y exportarlas como archivos GLB.",
+      "install": {
+        "command": "Seguir la instalación original: https://github.com/ZSeven-W/op-studio/blob/main/README.md",
+        "confidence": "clone",
+        "note": "No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo."
+      },
+      "alt_refs": [],
+      "combine_refs": [
+        {
+          "id": "blender",
+          "label": "blender"
+        },
+        {
+          "id": "three.js",
+          "label": "three.js"
+        },
+        {
+          "id": "react-three-fiber",
+          "label": "react-three-fiber"
         }
       ],
       "areas": [
@@ -99234,7 +99517,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 75.9,
+        "puntuacion": 75.8,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -99257,14 +99540,14 @@
           {
             "id": "open-design",
             "posicion": 1,
-            "puntuacion": 75.9,
+            "puntuacion": 75.8,
             "papel": "recomendado",
             "cuando": "Si quieres generar y maquetar pantallas o prototipos desde un encargo en lenguaje natural, en un espacio colaborativo."
           },
           {
             "id": "onlook",
             "posicion": 2,
-            "puntuacion": 59.3,
+            "puntuacion": 59.4,
             "papel": "alternativa",
             "cuando": "Si ya tienes una app React con Tailwind y quieres editar su interfaz visualmente sobre el código real."
           }
@@ -99498,7 +99781,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 61.9,
+        "puntuacion": 62.0,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -99722,7 +100005,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 67.2,
+        "puntuacion": 64.9,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -99943,7 +100226,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 53.1,
+        "puntuacion": 51.2,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -100416,7 +100699,7 @@
           {
             "id": "magicui",
             "posicion": 2,
-            "puntuacion": 54.6,
+            "puntuacion": 54.5,
             "papel": "alternativa",
             "cuando": "Si necesitas secciones de página animadas, como una cuadrícula Bento o un bloque de video, sobre shadcn y Tailwind con licencia MIT."
           }
@@ -100690,7 +100973,7 @@
           {
             "id": "stitch-sdk",
             "posicion": 2,
-            "puntuacion": 50.2,
+            "puntuacion": 50.1,
             "papel": "alternativa",
             "cuando": "Si quieres generar pantallas nuevas desde una descripción con el servicio Stitch de Google y obtener su HTML por código."
           }
@@ -100917,7 +101200,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 50.2,
+        "puntuacion": 50.1,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -100948,7 +101231,7 @@
           {
             "id": "stitch-sdk",
             "posicion": 2,
-            "puntuacion": 50.2,
+            "puntuacion": 50.1,
             "papel": "alternativa",
             "cuando": "Si quieres generar pantallas nuevas desde una descripción con el servicio Stitch de Google y obtener su HTML por código."
           }
@@ -101721,7 +102004,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 77.9,
+        "puntuacion": 77.8,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -102232,7 +102515,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 54.0,
+        "puntuacion": 53.8,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -102262,7 +102545,7 @@
           {
             "id": "tldraw",
             "posicion": 2,
-            "puntuacion": 54.0,
+            "puntuacion": 53.8,
             "papel": "alternativa",
             "cuando": "Si vas a programar tu propia pizarra o lienzo infinito dentro de una app React; revisa su licencia antes de usarlo en producción."
           }
@@ -102518,7 +102801,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 74.8,
+        "puntuacion": 74.7,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -102541,42 +102824,42 @@
           {
             "id": "ant-design",
             "posicion": 1,
-            "puntuacion": 76.7,
+            "puntuacion": 76.6,
             "papel": "recomendado",
             "cuando": "Si construyes paneles empresariales densos en datos."
           },
           {
             "id": "ui",
             "posicion": 2,
-            "puntuacion": 74.8,
+            "puntuacion": 74.7,
             "papel": "alternativa",
             "cuando": "Si quieres copiar componentes Tailwind+Radix a tu proyecto y adaptarlos (shadcn/ui)."
           },
           {
             "id": "mui",
             "posicion": 3,
-            "puntuacion": 71.2,
+            "puntuacion": 71.0,
             "papel": "alternativa",
             "cuando": "Si quieres componentes React que sigan Material Design de Google."
           },
           {
             "id": "chakra-ui",
             "posicion": 4,
-            "puntuacion": 64.1,
+            "puntuacion": 64.0,
             "papel": "alternativa",
             "cuando": "Si priorizas accesibilidad y estilos por props."
           },
           {
             "id": "heroui",
             "posicion": 5,
-            "puntuacion": 59.3,
+            "puntuacion": 59.2,
             "papel": "alternativa",
             "cuando": "Si quieres componentes bonitos sobre Tailwind (antes NextUI)."
           },
           {
             "id": "mantine",
             "posicion": 6,
-            "puntuacion": 58.4,
+            "puntuacion": 58.3,
             "papel": "alternativa",
             "cuando": "Si quieres componentes y hooks completos con buena documentación y poca configuración."
           }
@@ -102842,7 +103125,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 65.0,
+        "puntuacion": 65.1,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -106432,7 +106715,8 @@
       "combines_with": [
         "duckdb",
         "pandas",
-        "playwright"
+        "playwright",
+        "quant-trading-math"
       ],
       "alt": [],
       "stack": "TypeScript, package.json",
@@ -106558,6 +106842,12 @@
         {
           "id": "playwright",
           "motivo": "Comprueba en el navegador si el gráfico responde al cursor."
+        },
+        {
+          "id": "quant-trading-math",
+          "motivo": "Combinación recíproca: Quant Trading Math lo enlaza como «Dibuja en el navegador una serie ficticia o un resultado que hayas exportado para explicar el ejercicio».",
+          "orden_instalacion": "Orden indicado desde Quant Trading Math: sin orden específico",
+          "reciproca_de": "quant-trading-math"
         }
       ],
       "calidad": {
@@ -106618,6 +106908,10 @@
         {
           "id": "playwright",
           "label": "playwright"
+        },
+        {
+          "id": "quant-trading-math",
+          "label": "quant-trading-math"
         }
       ],
       "areas": [
@@ -127305,7 +127599,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 51.2,
+        "puntuacion": 51.3,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -127328,14 +127622,14 @@
           {
             "id": "vectorbt",
             "posicion": 1,
-            "puntuacion": 55.6,
+            "puntuacion": 55.9,
             "papel": "recomendado",
             "cuando": "Si quieres comparar muchas combinaciones de parámetros o activos con cálculos vectorizados."
           },
           {
             "id": "backtesting-py",
             "posicion": 2,
-            "puntuacion": 51.2,
+            "puntuacion": 51.3,
             "papel": "alternativa",
             "cuando": "Si quieres un primer backtest legible sobre datos OHLC, con gráficos interactivos."
           }
@@ -127568,7 +127862,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 80.6,
+        "puntuacion": 80.5,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -127802,7 +128096,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 78.8,
+        "puntuacion": 78.9,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -128016,7 +128310,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 48.7,
+        "puntuacion": 49.0,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -128458,7 +128752,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 56.1,
+        "puntuacion": 56.2,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -128675,7 +128969,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 55.7,
+        "puntuacion": 55.8,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -128903,7 +129197,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 79.2,
+        "puntuacion": 79.1,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -129117,7 +129411,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 66.6,
+        "puntuacion": 66.7,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -129337,7 +129631,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 55.9,
+        "puntuacion": 56.0,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -129574,7 +129868,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 62.5,
+        "puntuacion": 64.3,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -130022,7 +130316,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 43.2,
+        "puntuacion": 43.4,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -130441,7 +130735,7 @@
       "homepage": "https://polyweather.top/",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 43.6,
+        "puntuacion": 43.7,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -130833,7 +131127,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 54.5,
+        "puntuacion": 54.7,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -131070,7 +131364,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 64.1,
+        "puntuacion": 64.2,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -131141,6 +131435,227 @@
         "trading-backtesting"
       ],
       "discovery_text": " Trading, inversión y finanzas trading bolsa inversion finanzas mercados Estrategias y backtesting"
+    },
+    {
+      "id": "quant-trading-math",
+      "name": "Quant Trading Math",
+      "cat": 14,
+      "role": "library",
+      "exec": "local",
+      "setup": "medium",
+      "mcp": true,
+      "prov": [],
+      "tags": [
+        "estadística",
+        "simulación",
+        "educación financiera",
+        "python",
+        "MCP"
+      ],
+      "one": "Curso y librería Python para practicar estadística, series de tiempo y evaluación de simulaciones de mercado con datos ficticios.",
+      "desc": "Curso y librería Python para practicar estadística, series de tiempo y evaluación de simulaciones de mercado con datos ficticios.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Repetir un ejercicio de falsos positivos con un conjunto ficticio de simulaciones.; Comparar la volatilidad de dos series inventadas para practicar el concepto sin usar cotizaciones reales.",
+      "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
+      "combines_with": [
+        "marimo",
+        "vectorbt",
+        "lightweight-charts"
+      ],
+      "alt": [],
+      "stack": "Python, pyproject.toml",
+      "repo_url": "https://github.com/51bodila/quant-trading-math",
+      "doc": "human/fichas/quant-trading-math.md",
+      "agent_tools": [],
+      "sub": "aprender",
+      "how": "El material une explicaciones con funciones de Python y pruebas. La librería opera sobre los datos que le entregas y permite repetir ejemplos numéricos sin usar una cuenta de inversión.",
+      "why": "Usos propuestos: Repetir un ejercicio de falsos positivos con un conjunto ficticio de simulaciones.; Comparar la volatilidad de dos series inventadas para practicar el concepto sin usar cotizaciones reales..",
+      "cases": [
+        "Repetir un ejercicio de falsos positivos con un conjunto ficticio de simulaciones.",
+        "Comparar la volatilidad de dos series inventadas para practicar el concepto sin usar cotizaciones reales."
+      ],
+      "gh": "51bodila/quant-trading-math",
+      "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Material de aprendizaje. Las cifras cambian con los datos y supuestos. La prueba propuesta trabaja con datos inventados y no acredita resultados de inversión.",
+      "getting_started": {
+        "kind": "source",
+        "audience": "developer",
+        "prerequisites": [
+          "Un entorno de desarrollo compatible con el lenguaje y los requisitos del README."
+        ],
+        "steps": [
+          "Empieza por el nivel Statistics del README. Lee el ejemplo sobre comparar muchas pruebas y anota por qué aparece un resultado por azar cuando repites el experimento.",
+          "Si quieres calcularlo en tu equipo, prepara Python 3.10 o posterior y Git. Crea y activa un entorno virtual Python en una carpeta de práctica.",
+          "Con el entorno activo, ejecuta el comando de instalación del README. Abre Python en esa terminal y prueba import qtmath as qm. Las dependencias declaradas son NumPy y SciPy.",
+          "Ejecuta qm.prob_at_least_one_false_win(20) con los valores del ejemplo. El resultado esperado ronda 0,64 bajo ese supuesto. Si vas a usar MCP, empieza con datos sintéticos y revisa la configuración del cliente antes de conectarlo."
+        ],
+        "command": "pip install git+https://github.com/51bodila/quant-trading-math",
+        "command_status": "documented",
+        "entry_url": "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/README.md",
+        "source": "https://github.com/51bodila/quant-trading-math/blob/main/README.md",
+        "checked_at": "2026-12-21",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Abre Statistics y, tras instalar, reproduce qm.prob_at_least_one_false_win(20) con el ejemplo del README.",
+        "success": "El cálculo devuelve aproximadamente 0,64 para los supuestos del ejercicio.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Repetir un ejercicio de falsos positivos con un conjunto ficticio de simulaciones.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Comparar la volatilidad de dos series inventadas para practicar el concepto sin usar cotizaciones reales.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-21",
+        "source": "https://github.com/51bodila/quant-trading-math/blob/main/README.md",
+        "source_blob_sha": "80d1624d91c0844ae8cd4c0e9a61ee9486fd75ea",
+        "previous_category": [
+          14,
+          "aprender"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Se contrastaron el código de instalación y el ejemplo contra el README del commit con pruebas públicas satisfactorias. No se instaló el paquete.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "connector",
+        "codex": "connector",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Lectura y ejercicios locales de Python con datos sintéticos. Primera prueba sin API ni cuenta de inversión.",
+        "api_note": "Las funciones y la lectura son gratuitas y no requieren claves. PyPI y GitHub pueden servir archivos durante la instalación.",
+        "subscription_note": "El README documenta Claude Code y Codex CLI como clientes MCP. El coste del agente se determina por separado. No se verificó Antigravity.",
+        "local_note": "Los cálculos básicos se ejecutan en Python en tu equipo y no requieren un modelo de IA.",
+        "cost_note": "Código MIT y ejemplos públicos. Solo se necesita un equipo con Python para el ejercicio básico. No hay una compra obligatoria.",
+        "hardware_note": "Python 3.10 o posterior, Git para la instalación documentada y un entorno virtual. Los ejercicios básicos no requieren GPU.",
+        "checked_at": "2026-12-21",
+        "review": "documented",
+        "sources": [
+          "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/README.md",
+          "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/pyproject.toml",
+          "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/qtmath/mcp_server.py",
+          "https://github.com/51bodila/quant-trading-math/actions/runs/48605191913",
+          "https://github.com/51bodila/quant-trading-math/security/advisories",
+          "https://github.com/51bodila/quant-trading-math/blob/main/README.md"
+        ],
+        "mode": "software",
+        "source_blob_sha": "80d1624d91c0844ae8cd4c0e9a61ee9486fd75ea"
+      },
+      "routes": [
+        "no_api",
+        "claude",
+        "codex"
+      ],
+      "goals": [
+        "aprender",
+        "finanzas"
+      ],
+      "added_at": "2026-12-21",
+      "status": "",
+      "pick": false,
+      "stars": 4128,
+      "license": "MIT",
+      "homepage": "https://quant-trading-math.fullist.dev",
+      "combina_con": [
+        {
+          "id": "marimo",
+          "motivo": "Reúne en un cuaderno reproducible la serie ficticia, sus supuestos y el resultado numérico."
+        },
+        {
+          "id": "vectorbt",
+          "motivo": "Genera series de resultados de una simulación y revisa después sus estadísticas como un ejercicio independiente."
+        },
+        {
+          "id": "lightweight-charts",
+          "motivo": "Dibuja en el navegador una serie ficticia o un resultado que hayas exportado para explicar el ejercicio."
+        }
+      ],
+      "calidad": {
+        "puntuacion": 53.2,
+        "fecha": "2026-12-21"
+      },
+      "complejidad": {
+        "nivel": 3,
+        "nombre": "Avanzado",
+        "motivos": [
+          "preparación media",
+          "requiere programar con él",
+          "necesita GPU"
+        ],
+        "origen": "auto"
+      },
+      "que_es": "Material educativo con módulos de estadística aplicada, series de tiempo y evaluación de simulaciones.",
+      "que_hace": "Explica por qué una métrica puede cambiar al probar muchas variantes y permite reproducir ejemplos con funciones de Python.",
+      "como_lo_hace": "NumPy y SciPy ejecutan los cálculos. El repositorio incluye pruebas unitarias y un servidor MCP opcional que expone funciones a clientes compatibles.",
+      "descripcion_fuentes": [
+        "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/README.md",
+        "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/pyproject.toml",
+        "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/qtmath/mcp_server.py",
+        "https://github.com/51bodila/quant-trading-math/actions/runs/48605191913",
+        "https://github.com/51bodila/quant-trading-math/security/advisories"
+      ],
+      "descripcion_revision": {
+        "batch": "altas-drive-2026-12-21",
+        "checked_at": "2026-12-21",
+        "status": "source_reviewed",
+        "installation_tested": false
+      },
+      "descripcion_github": {
+        "name_with_owner": "51bodila/quant-trading-math",
+        "archived": false,
+        "pushed_at": "2026-12-10",
+        "license": "MIT",
+        "primary_language": "Python",
+        "checked_at": "2026-12-21"
+      },
+      "lead": "Curso y librería Python para practicar estadística, series de tiempo y evaluación de simulaciones de mercado con datos ficticios.",
+      "body": "Curso y librería Python para practicar estadística, series de tiempo y evaluación de simulaciones de mercado con datos ficticios.",
+      "install": {
+        "command": "pip install git+https://github.com/51bodila/quant-trading-math",
+        "confidence": "ok",
+        "note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación."
+      },
+      "alt_refs": [],
+      "combine_refs": [
+        {
+          "id": "marimo",
+          "label": "marimo"
+        },
+        {
+          "id": "vectorbt",
+          "label": "vectorbt"
+        },
+        {
+          "id": "lightweight-charts",
+          "label": "lightweight-charts"
+        }
+      ],
+      "areas": [
+        "trading"
+      ],
+      "topics": [
+        "trading-aprender"
+      ],
+      "discovery_text": " Trading, inversión y finanzas trading bolsa inversion finanzas mercados Aprendizaje y simulaciones"
     },
     {
       "id": "quantharness",
@@ -131507,7 +132022,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 50.6,
+        "puntuacion": 50.8,
         "fecha": "2026-12-11"
       },
       "complejidad": {
@@ -131724,7 +132239,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 60.4,
+        "puntuacion": 60.6,
         "fecha": "2026-12-11"
       },
       "complejidad": {
@@ -131949,7 +132464,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 72.2,
+        "puntuacion": 72.4,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -132165,7 +132680,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 55.6,
+        "puntuacion": 55.9,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -132188,14 +132703,14 @@
           {
             "id": "vectorbt",
             "posicion": 1,
-            "puntuacion": 55.6,
+            "puntuacion": 55.9,
             "papel": "recomendado",
             "cuando": "Si quieres comparar muchas combinaciones de parámetros o activos con cálculos vectorizados."
           },
           {
             "id": "backtesting-py",
             "posicion": 2,
-            "puntuacion": 51.2,
+            "puntuacion": 51.3,
             "papel": "alternativa",
             "cuando": "Si quieres un primer backtest legible sobre datos OHLC, con gráficos interactivos."
           }
@@ -132270,6 +132785,7 @@
         "lumibot",
         "machine-learning-for-trading",
         "openbb",
+        "quant-trading-math",
         "quantstats",
         "ta-lib-python",
         "vibe-trading",
@@ -132441,7 +132957,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 73.3,
+        "puntuacion": 73.4,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -132665,7 +133181,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 72.0,
+        "puntuacion": 72.1,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -231012,6 +231528,7 @@
         "odm",
         "panel",
         "qlib",
+        "quant-trading-math",
         "tensorflow",
         "vectorbt",
         "webodm"
@@ -234312,6 +234829,7 @@
         "godot",
         "meshoptimizer",
         "odm",
+        "op-studio",
         "openrv",
         "ozz-animation",
         "pencil",
@@ -238224,7 +238742,8 @@
         "react-three-rapier",
         "motion",
         "threejs-skills",
-        "webgl-noise"
+        "webgl-noise",
+        "op-studio"
       ],
       "alt": [],
       "stack": "React; Three.js; versiones compatibles; navegador",
@@ -238363,6 +238882,12 @@
           "motivo": "Combinación recíproca: webgl-noise lo enlaza como «Shaders personalizados en R3F. (combinación por arquitectura)».",
           "orden_instalacion": "Orden indicado desde webgl-noise: Usa un shaderMaterial con las funciones.",
           "reciproca_de": "webgl-noise"
+        },
+        {
+          "id": "op-studio",
+          "motivo": "Combinación recíproca: OP Studio (antes OpenPencil) lo enlaza como «Muestra la escena exportada dentro de un componente React que renderice el modelo GLB».",
+          "orden_instalacion": "Orden indicado desde OP Studio (antes OpenPencil): sin orden específico",
+          "reciproca_de": "op-studio"
         }
       ],
       "calidad": {
@@ -238428,6 +238953,10 @@
         {
           "id": "webgl-noise",
           "label": "webgl-noise"
+        },
+        {
+          "id": "op-studio",
+          "label": "op-studio"
         }
       ],
       "areas": [
@@ -239545,6 +240074,7 @@
         "mediapipe",
         "nicegui",
         "odm",
+        "op-studio",
         "openfilm",
         "planck-js",
         "react-three-rapier",
@@ -279082,7 +279612,7 @@
     },
     "9/diseno": {
       "file": "llm/categoria-9-diseno.md",
-      "tokens": 3787,
+      "tokens": 4143,
       "parts": []
     },
     "9/ia-ui": {
@@ -279092,7 +279622,7 @@
     },
     "9": {
       "file": "llm/categoria-9.md",
-      "tokens": 15479,
+      "tokens": 15838,
       "parts": []
     },
     "10/producto": {
@@ -279107,7 +279637,7 @@
     },
     "10/graficos": {
       "file": "llm/categoria-10-graficos.md",
-      "tokens": 3135,
+      "tokens": 3146,
       "parts": []
     },
     "10/recursos": {
@@ -279127,7 +279657,7 @@
     },
     "10": {
       "file": "llm/categoria-10.md",
-      "tokens": 16613,
+      "tokens": 16623,
       "parts": []
     },
     "11/interfaces": {
@@ -279207,12 +279737,12 @@
     },
     "14/aprender": {
       "file": "llm/categoria-14-aprender.md",
-      "tokens": 1249,
+      "tokens": 1638,
       "parts": []
     },
     "14": {
       "file": "llm/categoria-14.md",
-      "tokens": 12335,
+      "tokens": 12727,
       "parts": []
     },
     "15/notas": {
@@ -279516,7 +280046,7 @@
     },
     "26/animacion": {
       "file": "llm/categoria-26-animacion.md",
-      "tokens": 6565,
+      "tokens": 6571,
       "parts": []
     },
     "26/creacion-3d": {
@@ -279531,7 +280061,7 @@
     },
     "26": {
       "file": "llm/categoria-26.md",
-      "tokens": 14028,
+      "tokens": 14035,
       "parts": []
     },
     "27/skills": {

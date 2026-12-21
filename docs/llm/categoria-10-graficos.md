@@ -1,6 +1,6 @@
 # Alexandría para agentes · Librerías de gráficos
 
-Categoría 10 «Dashboards, analítica y mapas» › subcategoría `graficos`. 6 repos. Generado el 2026-12-20 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 10 «Dashboards, analítica y mapas» › subcategoría `graficos`. 6 repos. Generado el 2026-12-21 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=10&sub=graficos · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -37,7 +37,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; TypeScript, package.json; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://tradingview.github.io/lightweight-charts/docs
 - **Primera prueba propuesta (no ejecutada):** Abre el ejemplo de línea y pasa el cursor por tres fechas distintas. Éxito: El cursor muestra un valor diferente al recorrer los puntos del gráfico.
-- **Combina con:** `duckdb` [25/datos], `pandas` [25/datos], `playwright` [32/bibliotecas]
+- **Combina con:** `duckdb` [25/datos], `pandas` [25/datos], `playwright` [32/bibliotecas], `quant-trading-math` [14/aprender]
 
 ### D3.js (`d3`)
 

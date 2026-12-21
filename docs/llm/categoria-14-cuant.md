@@ -1,6 +1,6 @@
 # Alexandría para agentes · Modelos y backtesting cuantitativo
 
-Categoría 14 «Investigar finanzas y mercados» › subcategoría `cuant`. 11 repos. Generado el 2026-12-20 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 14 «Investigar finanzas y mercados» › subcategoría `cuant`. 11 repos. Generado el 2026-12-21 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=14&sub=cuant · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -22,7 +22,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `nautilus-trader` | Motor de trading y backtesting con arquitectura orientada a eventos para… | 2 Intermedio | 72 | LGPL-3.0 (OSI copyleft) | sin grupo |
 | `yfinance` | Biblioteca Python no oficial para descargar datos de mercado y fundamentales de… | 2 Intermedio | 72 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `qlib` | Plataforma de Microsoft para investigación cuantitativa con datos, modelos y… | 3 Avanzado | 64 | MIT (OSI permisiva) | sin grupo |
-| `ta-lib-python` | Calcula indicadores como medias móviles y RSI a partir de series numéricas… | 2 Intermedio | 60 | BSD-2-Clause (OSI permisiva) | sin grupo |
+| `ta-lib-python` | Calcula indicadores como medias móviles y RSI a partir de series numéricas… | 2 Intermedio | 61 | BSD-2-Clause (OSI permisiva) | sin grupo |
 | `finrl` | Biblioteca y ejemplos para investigar estrategias de trading mediante… | 3 Avanzado | 56 | MIT (OSI permisiva) | sin grupo |
 | `lumibot` | Framework de Python para desarrollar estrategias, realizar backtesting y… | 2 Intermedio | 56 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `vectorbt` | Biblioteca de análisis cuantitativo para explorar señales y comparar… | 2 Intermedio | 56 | Apache-2.0 + Commons Clause (source-available) | recomendado |
@@ -80,7 +80,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### TA-Lib para Python (`ta-lib-python`)
 
-- **Repo:** https://github.com/TA-Lib/ta-lib-python · BSD-2-Clause · nivel 2 · 60/100
+- **Repo:** https://github.com/TA-Lib/ta-lib-python · BSD-2-Clause · nivel 2 · 61/100
 - **Qué es:** Una librería de Python que expone las funciones de análisis técnico de TA-Lib.
 - **Cuándo elegirlo:** Casos: Comprobar a mano una media móvil antes de usarla en un cuaderno.; Comparar qué sucede con el periodo sin datos al cambiar el tamaño de la ventana.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Cython, Dockerfile, Makefile, pyproject.toml, requirements.txt, setup.py; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..

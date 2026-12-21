@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-20",
+ "fecha": "2026-12-21",
  "max_tokens": 25000,
  "estimacion": "caracteres / 3.5",
  "archivos": [
@@ -322,10 +322,10 @@
    "cat": 9,
    "sub": "diseno",
    "titulo": "Diseño visual, canvas y builders",
-   "repos": 6,
+   "repos": 7,
    "archivo": "categoria-9-diseno.md",
-   "caracteres": 13254,
-   "tokens_estimados": 3787
+   "caracteres": 14500,
+   "tokens_estimados": 4143
   },
   {
    "cat": 9,
@@ -340,10 +340,10 @@
    "cat": 9,
    "sub": null,
    "titulo": "Diseñar y construir interfaces web",
-   "repos": 33,
+   "repos": 34,
    "archivo": "categoria-9.md",
-   "caracteres": 54176,
-   "tokens_estimados": 15479
+   "caracteres": 55431,
+   "tokens_estimados": 15838
   },
   {
    "cat": 10,
@@ -369,8 +369,8 @@
    "titulo": "Librerías de gráficos",
    "repos": 6,
    "archivo": "categoria-10-graficos.md",
-   "caracteres": 10972,
-   "tokens_estimados": 3135
+   "caracteres": 11008,
+   "tokens_estimados": 3146
   },
   {
    "cat": 10,
@@ -405,8 +405,8 @@
    "titulo": "Dashboards, analítica y mapas",
    "repos": 36,
    "archivo": "categoria-10.md",
-   "caracteres": 58143,
-   "tokens_estimados": 16613
+   "caracteres": 58179,
+   "tokens_estimados": 16623
   },
   {
    "cat": 11,
@@ -547,19 +547,19 @@
    "cat": 14,
    "sub": "aprender",
    "titulo": "Ejemplos y aprendizaje",
-   "repos": 1,
+   "repos": 2,
    "archivo": "categoria-14-aprender.md",
-   "caracteres": 4369,
-   "tokens_estimados": 1249
+   "caracteres": 5731,
+   "tokens_estimados": 1638
   },
   {
    "cat": 14,
    "sub": null,
    "titulo": "Investigar finanzas y mercados",
-   "repos": 26,
+   "repos": 27,
    "archivo": "categoria-14.md",
-   "caracteres": 43170,
-   "tokens_estimados": 12335
+   "caracteres": 44543,
+   "tokens_estimados": 12727
   },
   {
    "cat": 15,
@@ -1133,8 +1133,8 @@
    "titulo": "Animación y 3D",
    "repos": 14,
    "archivo": "categoria-26-animacion.md",
-   "caracteres": 22974,
-   "tokens_estimados": 6565
+   "caracteres": 22998,
+   "tokens_estimados": 6571
   },
   {
    "cat": 26,
@@ -1160,8 +1160,8 @@
    "titulo": "Animación, gráficos y creación 3D",
    "repos": 33,
    "archivo": "categoria-26.md",
-   "caracteres": 49097,
-   "tokens_estimados": 14028
+   "caracteres": 49121,
+   "tokens_estimados": 14035
   },
   {
    "cat": 27,

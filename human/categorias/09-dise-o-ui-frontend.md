@@ -4,7 +4,7 @@
 
 Componentes, estilos, editores visuales y herramientas de UI con IA. Elige la base de tu interfaz y consulta animación o skills especializadas en sus salas.
 
-33 repos · 4 secciones
+34 repos · 4 secciones
 
 ## Puntos de partida
 
@@ -21,7 +21,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 
 - [Componentes, iconos y sistemas de diseño](#componentes-iconos-y-sistemas-de-diseño) — 15 repos
 - [CSS y estilos](#css-y-estilos) — 4 repos
-- [Diseño visual, canvas y builders](#diseño-visual-canvas-y-builders) — 6 repos
+- [Diseño visual, canvas y builders](#diseño-visual-canvas-y-builders) — 7 repos
 - [UI generada con IA y frontends para agentes](#ui-generada-con-ia-y-frontends-para-agentes) — 8 repos
 
 ## Componentes, iconos y sistemas de diseño
@@ -62,6 +62,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [penpot](../fichas/penpot.md) | Plataforma open-source de diseño y prototipado colaborativo, pensada para equipos de producto y diseño que quieren soberanía sobre sus archivos. | Tu objetivo encaja con estos ejemplos: Diseñar una interfaz antes de programarla; Colaborar en un sistema de diseño | Sin clave propia de API de IA en la ruta básica |
 | [tldraw](../fichas/tldraw.md) | SDK para construir apps de lienzo infinito en React, como pizarras y herramientas de diagramas. | Tu objetivo encaja con estos ejemplos: Construir una pizarra de colaboración; Crear un editor de diagramas propio | Sin clave propia de API de IA en la ruta básica |
 | [Onlook](../fichas/onlook.md) | Aplicación de escritorio para diseñar sobre tu app real en un lienzo visual mientras tu agente de código (Claude Code o Codex) escribe los cambios. | Tu objetivo encaja con estos ejemplos: Ajustar una interfaz React de forma visual; Prototipar un rediseño sobre código | Sin clave propia de API de IA en la ruta básica |
+| [OP Studio (antes OpenPencil)](../fichas/op-studio.md) | Editor visual de escritorio para diseñar pantallas y prototipos vectoriales, crear escenas 3D editables y exportarlas como archivos GLB. | Tu objetivo encaja con estos ejemplos: Diseñar la maqueta de una página con dos variantes y guardar sus capas editables.; Crear una escena con una figura de prueba y exportarla para revisarla en Blender. | API de IA opcional |
 | [plasmic](../fichas/plasmic.md) | Builder visual para apps y sitios conectado a tu propia base de código, que permite diseñar y publicar sin perder el control del código real. | Tu objetivo encaja con estos ejemplos: Permitir editar contenido visual de una web; Prototipar una página conectada a React | Sin clave propia de API de IA en la ruta básica |
 
 ## UI generada con IA y frontends para agentes

@@ -6,12 +6,12 @@ Estas rutas se pueden combinar con un objetivo o categoría. Revisa la ficha: ca
 
 | Ruta | Repos | Abrir |
 |---|---:|---|
-| Sin clave de API de IA | 891 | [Explorar](../docs/index.html#/explorar?route=no_api) |
-| Con Claude Code | 260 | [Explorar](../docs/index.html#/explorar?route=claude) |
-| Con Codex | 230 | [Explorar](../docs/index.html#/explorar?route=codex) |
+| Sin clave de API de IA | 893 | [Explorar](../docs/index.html#/explorar?route=no_api) |
+| Con Claude Code | 262 | [Explorar](../docs/index.html#/explorar?route=claude) |
+| Con Codex | 232 | [Explorar](../docs/index.html#/explorar?route=codex) |
 | Con Antigravity | 169 | [Explorar](../docs/index.html#/explorar?route=antigravity) |
 | Con modelos locales | 272 | [Explorar](../docs/index.html#/explorar?route=local_model) |
-| Con API de IA | 300 | [Explorar](../docs/index.html#/explorar?route=api) |
+| Con API de IA | 301 | [Explorar](../docs/index.html#/explorar?route=api) |
 | Leer y aprender | 64 | [Explorar](../docs/index.html#/explorar?route=reference) |
 | Requisitos por confirmar | 1 | [Explorar](../docs/index.html#/explorar?route=review) |
 

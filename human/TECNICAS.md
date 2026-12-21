@@ -60,6 +60,7 @@ Las reglas escritas para corregir modelos anteriores pueden contradecirse o fren
 4. Pide solo recomendaciones primero, en modo plan, y aplica tú los cambios mínimos.
 5. Si tu organización usa Gemini CLI, revisa el contexto efectivo antes de cambiar tus instrucciones: en un proyecto de prueba, añade una regla visible a GEMINI.md y confirma con /memory show que aparece en la sesión. Desde el 18 de junio de 2026, Gemini CLI queda para licencias de Gemini Code Assist Standard o Enterprise; el acceso gratuito individual y los planes Google AI Pro y Ultra pasaron a Antigravity CLI, que lee los mismos GEMINI.md y AGENTS.md.
 6. Escoge una tarea pequeña que ya tenga prueba y crea una copia del archivo de instrucciones. Prueba la misma tarea con y sin una sola regla repetida. Conserva la regla si evita un fallo que puedas reproducir y registra la diferencia observada.
+7. En Codex, abre una sesión desde la subcarpeta que vas a editar. Pide una lista de los archivos de instrucciones que cargó y comprueba si un AGENTS.override.md cambió las reglas de ese ámbito. Compara con una sesión iniciada en la raíz antes de quitar una regla.
 
 **Por qué ayuda:** Si dos instrucciones se contradicen, el modelo puede elegir una al azar o detenerse antes de terminar.
 
@@ -97,7 +98,7 @@ Inicia Claude Code en modo plan, en el que propone cambios sin editar archivos h
 
 Muestra las instrucciones que cargó de sus archivos de contexto. La comprobación sirve para detectar reglas ausentes o repetidas.
 
-Fuentes: [Claude Code: auditar los archivos de instrucciones con /doctor prompt-audit](https://code.claude.com/docs/en/memory#audit-your-instruction-files) · [Guía oficial de prompting para Fable 5.2](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2) · [Publicación en X sobre /doctor prompt-audit (equipo de Claude Code)](https://x.com/lydiahallie/status/2121011733699633613) · [Gemini CLI: archivos de contexto GEMINI.md](https://geminicli.com/docs/cli/gemini-md/) · [Gemini CLI: estado del producto y cuentas admitidas](https://github.com/google-gemini/gemini-cli) · [Antigravity CLI: migrar desde Gemini CLI](https://antigravity.google/docs/cli/gcli-migration/)
+Fuentes: [Claude Code: auditar los archivos de instrucciones con /doctor prompt-audit](https://code.claude.com/docs/en/memory#audit-your-instruction-files) · [Guía oficial de prompting para Fable 5.2](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2) · [Publicación en X sobre /doctor prompt-audit (equipo de Claude Code)](https://x.com/lydiahallie/status/2121011733699633613) · [Gemini CLI: archivos de contexto GEMINI.md](https://geminicli.com/docs/cli/gemini-md/) · [Gemini CLI: estado del producto y cuentas admitidas](https://github.com/google-gemini/gemini-cli) · [Antigravity CLI: migrar desde Gemini CLI](https://antigravity.google/docs/cli/gcli-migration/) · [OpenAI, orden de carga de AGENTS.md y AGENTS.override.md](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
 
 ### Pasar las reglas críticas de CLAUDE.md a hooks, permisos y lint
 
@@ -805,12 +806,13 @@ Prueba con documentos ficticios si tu buscador encuentra el fragmento correcto y
 4. Comprueba qué hora entrega la respuesta y abre su cita. Si la fuente aparece en la búsqueda pero la hora o la cita son incorrectas, revisa cómo el sistema entrega los fragmentos al modelo y cómo pide citar.
 5. Pregunta cuánto cuesta reservar la sala Olmo. El resultado esperado es que el sistema avise que ese dato falta. Guarda ambos casos y repítelos cuando cambies el índice, el modelo o las instrucciones.
 6. Si vas a cambiar de buscador, repite una consulta con el nombre exacto «Sala Olmo» y otra que use una descripción equivalente. Mantén los mismos documentos y cuenta en cuántos casos aparece el fragmento correcto antes de cambiar el modelo que redacta.
+7. Prueba dos formas de cortar un mismo documento ficticio. Coloca el título de la sala justo antes de un límite y su horario justo después. Compara el corte fijo frente al corte por sección y registra si la búsqueda devuelve ambos datos juntos, manteniendo iguales la pregunta y el modelo.
 
 **Por qué ayuda:** Permite localizar si hay que mejorar la búsqueda de documentos o el uso que hace el modelo de los fragmentos.
 
 **Antes de usarla:** Puedes revisar los resultados a mano con dos documentos de ejemplo. Si usas una API de IA o un evaluador alojado, revisa su tarifa por separado.
 
-Fuentes: [Microsoft: evaluar qué documentos recupera la búsqueda](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-information-retrieval) · [Microsoft: evaluar la respuesta usando su contexto](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-llm-evaluation-phase) · [Microsoft Learn, diseño de las fases de un sistema RAG](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-solution-design-and-evaluation-guide) · [Microsoft Learn, búsqueda por texto, por significado y combinada](https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview)
+Fuentes: [Microsoft: evaluar qué documentos recupera la búsqueda](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-information-retrieval) · [Microsoft: evaluar la respuesta usando su contexto](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-llm-evaluation-phase) · [Microsoft Learn, diseño de las fases de un sistema RAG](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-solution-design-and-evaluation-guide) · [Microsoft Learn, búsqueda por texto, por significado y combinada](https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview) · [Microsoft Learn, separar documentos por tamaño o por estructura](https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-chunk-documents)
 
 
 ## 🎨 Diseño e interfaces
@@ -896,12 +898,13 @@ No hace falta saber diseñar movimiento, pero sí nombrarlo: fundido cruzado, el
 3. Indica el estilo y la duración de forma específica.
 4. Corrige una escena a la vez en lugar de regenerarlo todo.
 5. Activa la preferencia de movimiento reducido de tu sistema y repite el recorrido en el navegador. Comprueba que el texto, los enlaces y los botones sigan disponibles cuando desaparece la animación al desplazar la página.
+6. Prueba una sola interacción, como abrir el detalle de una tarjeta. Haz que el foco y el título indiquen cuál se abrió. Repite con movimiento reducido y comprueba que, aunque quites el zoom, esos indicadores permitan terminar el recorrido.
 
 **Por qué ayuda:** Un nombre preciso evita interpretaciones vagas y movimientos genéricos.
 
 **Antes de usarla:** Demasiadas animaciones distraen y pueden afectar el rendimiento; respeta la preferencia de movimiento reducido de cada usuario.
 
-Fuentes: [Skills oficiales de GSAP para agentes](https://github.com/greensock/gsap-skills) · [Skill de motion design de LottieFiles](https://github.com/LottieFiles/motion-design-skill) · [Repositorio de skills que incluye Animate](https://github.com/emilkowalski/skills) · [MDN, preferencias de accesibilidad en CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries/Using_for_accessibility)
+Fuentes: [Skills oficiales de GSAP para agentes](https://github.com/greensock/gsap-skills) · [Skill de motion design de LottieFiles](https://github.com/LottieFiles/motion-design-skill) · [Repositorio de skills que incluye Animate](https://github.com/emilkowalski/skills) · [MDN, preferencias de accesibilidad en CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries/Using_for_accessibility) · [W3C, animación que se activa al interactuar](https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html)
 
 ### Detalles que delatan una app hecha con IA y cómo corregirlos
 
@@ -1557,6 +1560,22 @@ Reúne muestras de un clip corto en un PNG para revisar encuadres, márgenes y l
 
 Fuentes: [Filtros de FFmpeg](https://ffmpeg.org/ffmpeg-filters.html#tile)
 
+### Probar un movimiento de cámara en Google Flow
+
+*Técnica · nivel inicial*
+
+Cambia solo el movimiento de cámara en un clip breve para descubrir qué parte del prompt cambia el encuadre.
+
+1. Abre Google Flow en un navegador de escritorio. Revisa si tu cuenta y región tienen acceso y mira cuántos créditos requiere el modelo antes de generar.
+2. Empieza con un objeto inventado y sin marcas. Escribe «Una taza azul sobre una mesa blanca, luz suave, cámara fija». Configura un solo resultado con la menor duración disponible en ese modelo.
+3. Si el saldo permite una segunda generación, conserva la escena y cambia únicamente «cámara fija» por «la cámara se acerca lentamente». Reproduce los clips y observa si cambió el encuadre y si el objeto conservó su forma.
+
+**Por qué ayuda:** Cambiar una sola instrucción ayuda a detectar si el encuadre se entiende antes de gastar más créditos en escenas largas.
+
+**Antes de usarla:** A la fecha de consulta, Google documenta 50 créditos diarios de Flow sin suscripción para cuentas aptas. Se exige una cuenta con edad verificada y una región admitida. Comprueba el coste del modelo en pantalla y empieza con un objeto ficticio. No hace falta una API ni se genera video en tu equipo.
+
+Fuentes: [Google, primeros pasos, cuentas admitidas y créditos de prueba](https://support.google.com/flow/answer/16353333?hl=en-PT) · [Google, generar clips y describir el movimiento](https://support.google.com/flow/answer/16353334?hl=en)
+
 
 ## 📣 Marketing, SEO y ventas
 
@@ -1647,12 +1666,13 @@ Antes de culpar al algoritmo, revisa lo básico: medición, perfil de empresa, i
 4. Comprueba que robots.txt no bloquee todo el sitio y que el dominio no tenga errores de DNS.
 5. Si las visitas cambian coincidiendo con una actualización de Google, consulta su panel de estado para confirmar cuándo terminó. Luego compara periodos equivalentes en el informe de rendimiento de Search Console y separa los resultados por página y consulta.
 6. Antes de publicar como invitado, revisa que el tema sirva al público habitual del sitio y tenga valor por sí mismo. Consulta la política de abuso de reputación de Google si el motivo principal de alojarlo allí es aprovechar la posición del sitio anfitrión.
+7. Si buscas aparecer en las funciones de IA de la Búsqueda de Google, empieza por una página útil que se pueda indexar. Comprueba que la respuesta clave aparezca como texto visible y que un enlace interno lleve a ella. Evita crear un marcado especial solo para ese objetivo.
 
 **Por qué ayuda:** Muchos sitios invisibles fallan en uno de estos pasos sencillos.
 
 **Antes de usarla:** La inspección en directo comprueba el acceso de Google. Una coincidencia de fechas tampoco demuestra qué causó el cambio de tráfico. Evita cambiar todo el sitio por variaciones pequeñas.
 
-Fuentes: [Inspección de URLs en Google Search Console](https://support.google.com/webmasters/answer/9012289/) · [Cómo interpretar una actualización principal de Google](https://developers.google.com/search/docs/ranking/core-updates?hl=es) · [Registro oficial de la actualización de diciembre de 2026](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X) · [Google Search Central: política de abuso de reputación de sitios](https://developers.google.com/search/docs/essentials/spam-policies?hl=es#site-reputation-abuse)
+Fuentes: [Inspección de URLs en Google Search Console](https://support.google.com/webmasters/answer/9012289/) · [Cómo interpretar una actualización principal de Google](https://developers.google.com/search/docs/ranking/core-updates?hl=es) · [Registro oficial de la actualización de diciembre de 2026](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X) · [Google Search Central: política de abuso de reputación de sitios](https://developers.google.com/search/docs/essentials/spam-policies?hl=es#site-reputation-abuse) · [Google Search Central, optimización para funciones de IA en la Búsqueda](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=es)
 
 ### Mejorar primero las páginas que casi llegan a la primera página
 

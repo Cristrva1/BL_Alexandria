@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-20",
+ "fecha": "2026-12-21",
  "nota": "Generado desde curation/grupos.yaml y data/metricas/puntuaciones.json. No editar a mano.",
  "grupos": [
   {
@@ -709,7 +709,7 @@
     {
      "id": "ant-design",
      "posicion": 1,
-     "puntuacion": 76.7,
+     "puntuacion": 76.6,
      "papel": "recomendado",
      "cuando": "Si construyes paneles empresariales densos en datos.",
      "cuando_origen": "curado",
@@ -718,7 +718,7 @@
     {
      "id": "ui",
      "posicion": 2,
-     "puntuacion": 74.8,
+     "puntuacion": 74.7,
      "papel": "alternativa",
      "cuando": "Si quieres copiar componentes Tailwind+Radix a tu proyecto y adaptarlos (shadcn/ui).",
      "cuando_origen": "curado",
@@ -727,7 +727,7 @@
     {
      "id": "mui",
      "posicion": 3,
-     "puntuacion": 71.2,
+     "puntuacion": 71.0,
      "papel": "alternativa",
      "cuando": "Si quieres componentes React que sigan Material Design de Google.",
      "cuando_origen": "curado",
@@ -736,7 +736,7 @@
     {
      "id": "chakra-ui",
      "posicion": 4,
-     "puntuacion": 64.1,
+     "puntuacion": 64.0,
      "papel": "alternativa",
      "cuando": "Si priorizas accesibilidad y estilos por props.",
      "cuando_origen": "curado",
@@ -745,7 +745,7 @@
     {
      "id": "heroui",
      "posicion": 5,
-     "puntuacion": 59.3,
+     "puntuacion": 59.2,
      "papel": "alternativa",
      "cuando": "Si quieres componentes bonitos sobre Tailwind (antes NextUI).",
      "cuando_origen": "curado",
@@ -754,7 +754,7 @@
     {
      "id": "mantine",
      "posicion": 6,
-     "puntuacion": 58.4,
+     "puntuacion": 58.3,
      "papel": "alternativa",
      "cuando": "Si quieres componentes y hooks completos con buena documentación y poca configuración.",
      "cuando_origen": "curado",
@@ -3826,7 +3826,7 @@
     {
      "id": "copilotkit",
      "posicion": 1,
-     "puntuacion": 69.9,
+     "puntuacion": 70.0,
      "papel": "recomendado",
      "cuando": "Si tu agente debe generar partes de la interfaz o actuar dentro de la app con el protocolo AG-UI, no solo chatear.",
      "cuando_origen": "curado",
@@ -3835,7 +3835,7 @@
     {
      "id": "assistant-ui",
      "posicion": 2,
-     "puntuacion": 63.5,
+     "puntuacion": 63.6,
      "papel": "alternativa",
      "cuando": "Si lo que necesitas es una ventana de chat React completa y personalizable conectada a tu backend de IA.",
      "cuando_origen": "curado",
@@ -3894,7 +3894,7 @@
     {
      "id": "vectorbt",
      "posicion": 1,
-     "puntuacion": 55.6,
+     "puntuacion": 55.9,
      "papel": "recomendado",
      "cuando": "Si quieres comparar muchas combinaciones de parámetros o activos con cálculos vectorizados.",
      "cuando_origen": "curado",
@@ -3903,7 +3903,7 @@
     {
      "id": "backtesting-py",
      "posicion": 2,
-     "puntuacion": 51.2,
+     "puntuacion": 51.3,
      "papel": "alternativa",
      "cuando": "Si quieres un primer backtest legible sobre datos OHLC, con gráficos interactivos.",
      "cuando_origen": "curado",
@@ -4379,7 +4379,7 @@
     {
      "id": "tldraw",
      "posicion": 2,
-     "puntuacion": 54.0,
+     "puntuacion": 53.8,
      "papel": "alternativa",
      "cuando": "Si vas a programar tu propia pizarra o lienzo infinito dentro de una app React; revisa su licencia antes de usarlo en producción.",
      "cuando_origen": "curado",
@@ -5093,7 +5093,7 @@
     {
      "id": "magicui",
      "posicion": 2,
-     "puntuacion": 54.6,
+     "puntuacion": 54.5,
      "papel": "alternativa",
      "cuando": "Si necesitas secciones de página animadas, como una cuadrícula Bento o un bloque de video, sobre shadcn y Tailwind con licencia MIT.",
      "cuando_origen": "curado",
@@ -5390,7 +5390,7 @@
     {
      "id": "open-design",
      "posicion": 1,
-     "puntuacion": 75.9,
+     "puntuacion": 75.8,
      "papel": "recomendado",
      "cuando": "Si quieres generar y maquetar pantallas o prototipos desde un encargo en lenguaje natural, en un espacio colaborativo.",
      "cuando_origen": "curado",
@@ -5399,7 +5399,7 @@
     {
      "id": "onlook",
      "posicion": 2,
-     "puntuacion": 59.3,
+     "puntuacion": 59.4,
      "papel": "alternativa",
      "cuando": "Si ya tienes una app React con Tailwind y quieres editar su interfaz visualmente sobre el código real.",
      "cuando_origen": "curado",
@@ -5637,7 +5637,7 @@
     {
      "id": "stitch-sdk",
      "posicion": 2,
-     "puntuacion": 50.2,
+     "puntuacion": 50.1,
      "papel": "alternativa",
      "cuando": "Si quieres generar pantallas nuevas desde una descripción con el servicio Stitch de Google y obtener su HTML por código.",
      "cuando_origen": "curado",
