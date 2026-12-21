@@ -1,6 +1,6 @@
 # Alexandría para agentes · UI generada con IA y frontends para agentes
 
-Categoría 9 «Diseñar y construir interfaces web» › subcategoría `ia-ui`. 8 repos. Generado el 2026-12-20 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 9 «Diseñar y construir interfaces web» › subcategoría `ia-ui`. 8 repos. Generado el 2026-12-21 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=9&sub=ia-ui · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -24,7 +24,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=9
 | `assistant-ui` | Librería React y TypeScript para interfaces de chat con IA de calidad… | 2 Intermedio | 64 | MIT (OSI permisiva) | alternativa |
 | `openui` | Estándar abierto de Thesys para UI generativa: el LLM responde con interfaces… | 2 Intermedio | 62 | MIT (OSI permisiva) | sin grupo |
 | `screenshot-to-code` | Convierte capturas, mockups o diseños de Figma en código limpio HTML, Tailwind… | 2 Intermedio | 61 | MIT (OSI permisiva) | recomendado |
-| `json-render` | Framework para generar interfaces desde una representación JSON y un catálogo… | 2 Intermedio | 55 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `json-render` | Framework para generar interfaces desde una representación JSON y un catálogo… | 2 Intermedio | 56 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `stitch-sdk` | SDK de Google Labs para generar pantallas de UI desde texto y extraer su HTML y… | 2 Intermedio | 50 | Apache-2.0 (OSI permisiva) | alternativa |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -102,7 +102,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### json-render (`json-render`)
 
-- **Repo:** https://github.com/vercel-labs/json-render · Apache-2.0 · nivel 2 · 55/100
+- **Repo:** https://github.com/vercel-labs/json-render · Apache-2.0 · nivel 2 · 56/100
 - **Qué es:** Framework de UI generativa (Apache-2.0) de Vercel Labs: la IA genera interfaces desde prompts, restringidas a un catálogo de componentes definido por ti. Sigue en versión 0.x.
 - **Cuándo elegirlo:** Casos: Crear interfaces dinámicas desde datos; Acotar la UI que puede proponer un modelo.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node; renderer del framework; catálogo y esquema; modelo solo para generación; hardware prerequisites; API de IA: opcional; Node; renderer del framework; catálogo y esquema; modelo solo para generación.

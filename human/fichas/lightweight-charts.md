@@ -33,6 +33,7 @@ Recibe tu serie ordenada cronológicamente y vincula las coordenadas de Canvas c
 | [DuckDB](duckdb.md) | Prepara datos resumidos en SQL para alimentar el gráfico. | — |
 | [pandas](pandas.md) | Construye y valida la serie cronológica en Python. | — |
 | [playwright](playwright.md) | Comprueba en el navegador si el gráfico responde al cursor. | — |
+| [Quant Trading Math](quant-trading-math.md) | Combinación recíproca: Quant Trading Math lo enlaza como «Dibuja en el navegador una serie ficticia o un resultado que hayas exportado para explicar el ejercicio». | Orden indicado desde Quant Trading Math: sin orden específico |
 
 Estado en GitHub: activo · último push 2026-12-11 · última versión publicada v5.4.0 (2026-12-09) · licencia declarada Apache-2.0 (consultado el 2026-12-11).
 

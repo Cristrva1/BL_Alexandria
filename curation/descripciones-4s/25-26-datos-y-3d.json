@@ -408,6 +408,12 @@
      "motivo": "Combinación recíproca: webgl-noise lo enlaza como «Shaders personalizados en R3F. (combinación por arquitectura)».",
      "orden_instalacion": "Orden indicado desde webgl-noise: Usa un shaderMaterial con las funciones.",
      "reciproca_de": "webgl-noise"
+    },
+    {
+     "id": "op-studio",
+     "motivo": "Combinación recíproca: OP Studio (antes OpenPencil) lo enlaza como «Muestra la escena exportada dentro de un componente React que renderice el modelo GLB».",
+     "orden_instalacion": "Orden indicado desde OP Studio (antes OpenPencil): sin orden específico",
+     "reciproca_de": "op-studio"
     }
    ],
    "notas": "Sin alternativas declaradas.",

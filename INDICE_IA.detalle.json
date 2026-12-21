@@ -54159,10 +54159,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 74.8,
+    "puntuacion": 74.7,
     "ejes": {
      "adopcion": 22.6,
-     "mantenimiento": 11.7,
+     "mantenimiento": 11.6,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -54202,42 +54202,42 @@
      {
       "id": "ant-design",
       "posicion": 1,
-      "puntuacion": 76.7,
+      "puntuacion": 76.6,
       "papel": "recomendado",
       "cuando": "Si construyes paneles empresariales densos en datos."
      },
      {
       "id": "ui",
       "posicion": 2,
-      "puntuacion": 74.8,
+      "puntuacion": 74.7,
       "papel": "alternativa",
       "cuando": "Si quieres copiar componentes Tailwind+Radix a tu proyecto y adaptarlos (shadcn/ui)."
      },
      {
       "id": "mui",
       "posicion": 3,
-      "puntuacion": 71.2,
+      "puntuacion": 71.0,
       "papel": "alternativa",
       "cuando": "Si quieres componentes React que sigan Material Design de Google."
      },
      {
       "id": "chakra-ui",
       "posicion": 4,
-      "puntuacion": 64.1,
+      "puntuacion": 64.0,
       "papel": "alternativa",
       "cuando": "Si priorizas accesibilidad y estilos por props."
      },
      {
       "id": "heroui",
       "posicion": 5,
-      "puntuacion": 59.3,
+      "puntuacion": 59.2,
       "papel": "alternativa",
       "cuando": "Si quieres componentes bonitos sobre Tailwind (antes NextUI)."
      },
      {
       "id": "mantine",
       "posicion": 6,
-      "puntuacion": 58.4,
+      "puntuacion": 58.3,
       "papel": "alternativa",
       "cuando": "Si quieres componentes y hooks completos con buena documentación y poca configuración."
      }
@@ -54402,9 +54402,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 76.7,
+    "puntuacion": 76.6,
     "ejes": {
-     "adopcion": 17.8,
+     "adopcion": 17.7,
      "mantenimiento": 17.0,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -54437,42 +54437,42 @@
      {
       "id": "ant-design",
       "posicion": 1,
-      "puntuacion": 76.7,
+      "puntuacion": 76.6,
       "papel": "recomendado",
       "cuando": "Si construyes paneles empresariales densos en datos."
      },
      {
       "id": "ui",
       "posicion": 2,
-      "puntuacion": 74.8,
+      "puntuacion": 74.7,
       "papel": "alternativa",
       "cuando": "Si quieres copiar componentes Tailwind+Radix a tu proyecto y adaptarlos (shadcn/ui)."
      },
      {
       "id": "mui",
       "posicion": 3,
-      "puntuacion": 71.2,
+      "puntuacion": 71.0,
       "papel": "alternativa",
       "cuando": "Si quieres componentes React que sigan Material Design de Google."
      },
      {
       "id": "chakra-ui",
       "posicion": 4,
-      "puntuacion": 64.1,
+      "puntuacion": 64.0,
       "papel": "alternativa",
       "cuando": "Si priorizas accesibilidad y estilos por props."
      },
      {
       "id": "heroui",
       "posicion": 5,
-      "puntuacion": 59.3,
+      "puntuacion": 59.2,
       "papel": "alternativa",
       "cuando": "Si quieres componentes bonitos sobre Tailwind (antes NextUI)."
      },
      {
       "id": "mantine",
       "posicion": 6,
-      "puntuacion": 58.4,
+      "puntuacion": 58.3,
       "papel": "alternativa",
       "cuando": "Si quieres componentes y hooks completos con buena documentación y poca configuración."
      }
@@ -54644,10 +54644,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 71.2,
+    "puntuacion": 71.0,
     "ejes": {
-     "adopcion": 14.9,
-     "mantenimiento": 14.4,
+     "adopcion": 14.8,
+     "mantenimiento": 14.3,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -54686,42 +54686,42 @@
      {
       "id": "ant-design",
       "posicion": 1,
-      "puntuacion": 76.7,
+      "puntuacion": 76.6,
       "papel": "recomendado",
       "cuando": "Si construyes paneles empresariales densos en datos."
      },
      {
       "id": "ui",
       "posicion": 2,
-      "puntuacion": 74.8,
+      "puntuacion": 74.7,
       "papel": "alternativa",
       "cuando": "Si quieres copiar componentes Tailwind+Radix a tu proyecto y adaptarlos (shadcn/ui)."
      },
      {
       "id": "mui",
       "posicion": 3,
-      "puntuacion": 71.2,
+      "puntuacion": 71.0,
       "papel": "alternativa",
       "cuando": "Si quieres componentes React que sigan Material Design de Google."
      },
      {
       "id": "chakra-ui",
       "posicion": 4,
-      "puntuacion": 64.1,
+      "puntuacion": 64.0,
       "papel": "alternativa",
       "cuando": "Si priorizas accesibilidad y estilos por props."
      },
      {
       "id": "heroui",
       "posicion": 5,
-      "puntuacion": 59.3,
+      "puntuacion": 59.2,
       "papel": "alternativa",
       "cuando": "Si quieres componentes bonitos sobre Tailwind (antes NextUI)."
      },
      {
       "id": "mantine",
       "posicion": 6,
-      "puntuacion": 58.4,
+      "puntuacion": 58.3,
       "papel": "alternativa",
       "cuando": "Si quieres componentes y hooks completos con buena documentación y poca configuración."
      }
@@ -54890,8 +54890,8 @@
    "calidad": {
     "puntuacion": 57.2,
     "ejes": {
-     "adopcion": 19.1,
-     "mantenimiento": 13.0,
+     "adopcion": 19.2,
+     "mantenimiento": 12.9,
      "madurez": 7.6,
      "licencia": 5.0,
      "respaldo": 5.0,
@@ -54941,7 +54941,7 @@
      {
       "id": "magicui",
       "posicion": 2,
-      "puntuacion": 54.6,
+      "puntuacion": 54.5,
       "papel": "alternativa",
       "cuando": "Si necesitas secciones de página animadas, como una cuadrícula Bento o un bloque de video, sobre shadcn y Tailwind con licencia MIT."
      }
@@ -55355,10 +55355,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 59.3,
+    "puntuacion": 59.2,
     "ejes": {
      "adopcion": 6.7,
-     "mantenimiento": 12.1,
+     "mantenimiento": 12.0,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -55393,42 +55393,42 @@
      {
       "id": "ant-design",
       "posicion": 1,
-      "puntuacion": 76.7,
+      "puntuacion": 76.6,
       "papel": "recomendado",
       "cuando": "Si construyes paneles empresariales densos en datos."
      },
      {
       "id": "ui",
       "posicion": 2,
-      "puntuacion": 74.8,
+      "puntuacion": 74.7,
       "papel": "alternativa",
       "cuando": "Si quieres copiar componentes Tailwind+Radix a tu proyecto y adaptarlos (shadcn/ui)."
      },
      {
       "id": "mui",
       "posicion": 3,
-      "puntuacion": 71.2,
+      "puntuacion": 71.0,
       "papel": "alternativa",
       "cuando": "Si quieres componentes React que sigan Material Design de Google."
      },
      {
       "id": "chakra-ui",
       "posicion": 4,
-      "puntuacion": 64.1,
+      "puntuacion": 64.0,
       "papel": "alternativa",
       "cuando": "Si priorizas accesibilidad y estilos por props."
      },
      {
       "id": "heroui",
       "posicion": 5,
-      "puntuacion": 59.3,
+      "puntuacion": 59.2,
       "papel": "alternativa",
       "cuando": "Si quieres componentes bonitos sobre Tailwind (antes NextUI)."
      },
      {
       "id": "mantine",
       "posicion": 6,
-      "puntuacion": 58.4,
+      "puntuacion": 58.3,
       "papel": "alternativa",
       "cuando": "Si quieres componentes y hooks completos con buena documentación y poca configuración."
      }
@@ -55610,10 +55610,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 65.1,
+    "puntuacion": 65.0,
     "ejes": {
      "adopcion": 9.2,
-     "mantenimiento": 14.8,
+     "mantenimiento": 14.7,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -55823,10 +55823,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 54.6,
+    "puntuacion": 54.5,
     "ejes": {
      "adopcion": 7.8,
-     "mantenimiento": 10.8,
+     "mantenimiento": 10.7,
      "madurez": 8.5,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -55882,7 +55882,7 @@
      {
       "id": "magicui",
       "posicion": 2,
-      "puntuacion": 54.6,
+      "puntuacion": 54.5,
       "papel": "alternativa",
       "cuando": "Si necesitas secciones de página animadas, como una cuadrícula Bento o un bloque de video, sobre shadcn y Tailwind con licencia MIT."
      }
@@ -56433,10 +56433,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 77.9,
+    "puntuacion": 77.8,
     "ejes": {
-     "adopcion": 20.4,
-     "mantenimiento": 16.1,
+     "adopcion": 20.5,
+     "mantenimiento": 16.0,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -57364,7 +57364,8 @@
     "react-three-rapier",
     "motion",
     "threejs-skills",
-    "webgl-noise"
+    "webgl-noise",
+    "op-studio"
    ],
    "alternatives": [],
    "repo": "https://github.com/pmndrs/react-three-fiber",
@@ -57490,6 +57491,12 @@
      "motivo": "Combinación recíproca: webgl-noise lo enlaza como «Shaders personalizados en R3F. (combinación por arquitectura)».",
      "orden_instalacion": "Orden indicado desde webgl-noise: Usa un shaderMaterial con las funciones.",
      "reciproca_de": "webgl-noise"
+    },
+    {
+     "id": "op-studio",
+     "motivo": "Combinación recíproca: OP Studio (antes OpenPencil) lo enlaza como «Muestra la escena exportada dentro de un componente React que renderice el modelo GLB».",
+     "orden_instalacion": "Orden indicado desde OP Studio (antes OpenPencil): sin orden específico",
+     "reciproca_de": "op-studio"
     }
    ],
    "descripcion_notas": "Sin alternativas declaradas.",
@@ -57920,7 +57927,7 @@
     "puntuacion": 69.2,
     "ejes": {
      "adopcion": 18.3,
-     "mantenimiento": 9.2,
+     "mantenimiento": 9.1,
      "madurez": 8.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -57973,7 +57980,7 @@
      {
       "id": "tldraw",
       "posicion": 2,
-      "puntuacion": 54.0,
+      "puntuacion": 53.8,
       "papel": "alternativa",
       "cuando": "Si vas a programar tu propia pizarra o lienzo infinito dentro de una app React; revisa su licencia antes de usarlo en producción."
      }
@@ -58145,10 +58152,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 75.9,
+    "puntuacion": 75.8,
     "ejes": {
      "adopcion": 21.5,
-     "mantenimiento": 16.1,
+     "mantenimiento": 16.0,
      "madurez": 4.8,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -58183,14 +58190,14 @@
      {
       "id": "open-design",
       "posicion": 1,
-      "puntuacion": 75.9,
+      "puntuacion": 75.8,
       "papel": "recomendado",
       "cuando": "Si quieres generar y maquetar pantallas o prototipos desde un encargo en lenguaje natural, en un espacio colaborativo."
      },
      {
       "id": "onlook",
       "posicion": 2,
-      "puntuacion": 59.3,
+      "puntuacion": 59.4,
       "papel": "alternativa",
       "cuando": "Si ya tienes una app React con Tailwind y quieres editar su interfaz visualmente sobre el código real."
      }
@@ -58357,10 +58364,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 67.2,
+    "puntuacion": 64.9,
     "ejes": {
-     "adopcion": 15.4,
-     "mantenimiento": 13.7,
+     "adopcion": 13.5,
+     "mantenimiento": 13.4,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -58554,9 +58561,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 54.0,
+    "puntuacion": 53.8,
     "ejes": {
-     "adopcion": 9.4,
+     "adopcion": 9.3,
      "mantenimiento": 14.1,
      "madurez": 10.0,
      "licencia": 5.0,
@@ -58615,7 +58622,7 @@
      {
       "id": "tldraw",
       "posicion": 2,
-      "puntuacion": 54.0,
+      "puntuacion": 53.8,
       "papel": "alternativa",
       "cuando": "Si vas a programar tu propia pizarra o lienzo infinito dentro de una app React; revisa su licencia antes de usarlo en producción."
      }
@@ -58787,10 +58794,10 @@
     "checked_at": "2026-12-05"
    },
    "calidad": {
-    "puntuacion": 59.3,
+    "puntuacion": 59.4,
     "ejes": {
-     "adopcion": 10.4,
-     "mantenimiento": 9.1,
+     "adopcion": 10.6,
+     "mantenimiento": 9.0,
      "madurez": 9.3,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -58830,14 +58837,14 @@
      {
       "id": "open-design",
       "posicion": 1,
-      "puntuacion": 75.9,
+      "puntuacion": 75.8,
       "papel": "recomendado",
       "cuando": "Si quieres generar y maquetar pantallas o prototipos desde un encargo en lenguaje natural, en un espacio colaborativo."
      },
      {
       "id": "onlook",
       "posicion": 2,
-      "puntuacion": 59.3,
+      "puntuacion": 59.4,
       "papel": "alternativa",
       "cuando": "Si ya tienes una app React con Tailwind y quieres editar su interfaz visualmente sobre el código real."
      }
@@ -58999,10 +59006,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 53.1,
+    "puntuacion": 51.2,
     "ejes": {
-     "adopcion": 3.5,
-     "mantenimiento": 11.0,
+     "adopcion": 2.5,
+     "mantenimiento": 10.3,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -59202,9 +59209,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 69.9,
+    "puntuacion": 70.0,
     "ejes": {
-     "adopcion": 15.3,
+     "adopcion": 15.4,
      "mantenimiento": 16.1,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -59239,14 +59246,14 @@
      {
       "id": "copilotkit",
       "posicion": 1,
-      "puntuacion": 69.9,
+      "puntuacion": 70.0,
       "papel": "recomendado",
       "cuando": "Si tu agente debe generar partes de la interfaz o actuar dentro de la app con el protocolo AG-UI, no solo chatear."
      },
      {
       "id": "assistant-ui",
       "posicion": 2,
-      "puntuacion": 63.5,
+      "puntuacion": 63.6,
       "papel": "alternativa",
       "cuando": "Si lo que necesitas es una ventana de chat React completa y personalizable conectada a tu backend de IA."
      }
@@ -59463,7 +59470,7 @@
      {
       "id": "stitch-sdk",
       "posicion": 2,
-      "puntuacion": 50.2,
+      "puntuacion": 50.1,
       "papel": "alternativa",
       "cuando": "Si quieres generar pantallas nuevas desde una descripción con el servicio Stitch de Google y obtener su HTML por código."
      }
@@ -59627,10 +59634,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 61.9,
+    "puntuacion": 62.0,
     "ejes": {
-     "adopcion": 10.6,
-     "mantenimiento": 15.6,
+     "adopcion": 10.8,
+     "mantenimiento": 15.5,
      "madurez": 7.2,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -59814,7 +59821,7 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 63.5,
+    "puntuacion": 63.6,
     "ejes": {
      "adopcion": 5.0,
      "mantenimiento": 16.1,
@@ -59851,14 +59858,14 @@
      {
       "id": "copilotkit",
       "posicion": 1,
-      "puntuacion": 69.9,
+      "puntuacion": 70.0,
       "papel": "recomendado",
       "cuando": "Si tu agente debe generar partes de la interfaz o actuar dentro de la app con el protocolo AG-UI, no solo chatear."
      },
      {
       "id": "assistant-ui",
       "posicion": 2,
-      "puntuacion": 63.5,
+      "puntuacion": 63.6,
       "papel": "alternativa",
       "cuando": "Si lo que necesitas es una ventana de chat React completa y personalizable conectada a tu backend de IA."
      }
@@ -60025,10 +60032,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 50.2,
+    "puntuacion": 50.1,
     "ejes": {
      "adopcion": 3.7,
-     "mantenimiento": 12.6,
+     "mantenimiento": 12.5,
      "madurez": 5.4,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -60070,7 +60077,7 @@
      {
       "id": "stitch-sdk",
       "posicion": 2,
-      "puntuacion": 50.2,
+      "puntuacion": 50.1,
       "papel": "alternativa",
       "cuando": "Si quieres generar pantallas nuevas desde una descripción con el servicio Stitch de Google y obtener su HTML por código."
      }
@@ -65283,10 +65290,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 78.8,
+    "puntuacion": 78.9,
     "ejes": {
      "adopcion": 21.0,
-     "mantenimiento": 20.1,
+     "mantenimiento": 20.2,
      "madurez": 7.2,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -90143,10 +90150,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 48.7,
+    "puntuacion": 49.0,
     "ejes": {
-     "adopcion": 17.2,
-     "mantenimiento": 9.5,
+     "adopcion": 17.3,
+     "mantenimiento": 9.7,
      "madurez": 4.6,
      "licencia": 5.0,
      "respaldo": 5.0,
@@ -90952,7 +90959,7 @@
     "puntuacion": 44.9,
     "ejes": {
      "adopcion": 6.8,
-     "mantenimiento": 2.4,
+     "mantenimiento": 2.5,
      "madurez": 7.2,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -91148,8 +91155,8 @@
    "calidad": {
     "puntuacion": 63.8,
     "ejes": {
-     "adopcion": 16.6,
-     "mantenimiento": 13.6,
+     "adopcion": 16.3,
+     "mantenimiento": 13.9,
      "madurez": 9.1,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -91753,10 +91760,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 64.1,
+    "puntuacion": 64.2,
     "ejes": {
-     "adopcion": 16.7,
-     "mantenimiento": 7.2,
+     "adopcion": 16.5,
+     "mantenimiento": 7.4,
      "madurez": 8.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -91941,8 +91948,8 @@
    "calidad": {
     "puntuacion": 43.8,
     "ejes": {
-     "adopcion": 6.1,
-     "mantenimiento": 8.8,
+     "adopcion": 5.9,
+     "mantenimiento": 9.0,
      "madurez": 3.4,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -93392,10 +93399,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 62.5,
+    "puntuacion": 64.3,
     "ejes": {
-     "adopcion": 11.2,
-     "mantenimiento": 14.2,
+     "adopcion": 10.5,
+     "mantenimiento": 16.7,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -94021,10 +94028,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 43.2,
+    "puntuacion": 43.4,
     "ejes": {
      "adopcion": 2.5,
-     "mantenimiento": 5.1,
+     "mantenimiento": 5.3,
      "madurez": 4.1,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -94428,10 +94435,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 72.2,
+    "puntuacion": 72.4,
     "ejes": {
      "adopcion": 18.0,
-     "mantenimiento": 15.1,
+     "mantenimiento": 15.3,
      "madurez": 8.6,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -97579,10 +97586,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 55.7,
+    "puntuacion": 55.8,
     "ejes": {
-     "adopcion": 9.0,
-     "mantenimiento": 9.2,
+     "adopcion": 8.9,
+     "mantenimiento": 9.4,
      "madurez": 8.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -100703,9 +100710,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 80.6,
+    "puntuacion": 80.5,
     "ejes": {
-     "adopcion": 18.9,
+     "adopcion": 18.8,
      "mantenimiento": 21.2,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -105101,10 +105108,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 79.2,
+    "puntuacion": 79.1,
     "ejes": {
-     "adopcion": 17.6,
-     "mantenimiento": 17.9,
+     "adopcion": 17.4,
+     "mantenimiento": 18.0,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -108360,10 +108367,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 73.3,
+    "puntuacion": 73.4,
     "ejes": {
      "adopcion": 17.4,
-     "mantenimiento": 20.4,
+     "mantenimiento": 20.5,
      "madurez": 4.9,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -108770,10 +108777,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 66.6,
+    "puntuacion": 66.7,
     "ejes": {
-     "adopcion": 10.0,
-     "mantenimiento": 13.1,
+     "adopcion": 9.9,
+     "mantenimiento": 13.3,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -110220,8 +110227,8 @@
    "calidad": {
     "puntuacion": 64.4,
     "ejes": {
-     "adopcion": 21.4,
-     "mantenimiento": 7.5,
+     "adopcion": 21.5,
+     "mantenimiento": 7.4,
      "madurez": 5.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -111637,7 +111644,7 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 45.7,
+    "puntuacion": 45.6,
     "ejes": {
      "adopcion": 2.1,
      "mantenimiento": 9.0,
@@ -112467,10 +112474,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 57.0,
+    "puntuacion": 56.9,
     "ejes": {
-     "adopcion": 6.3,
-     "mantenimiento": 10.5,
+     "adopcion": 6.4,
+     "mantenimiento": 10.4,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -114060,10 +114067,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 55.9,
+    "puntuacion": 56.0,
     "ejes": {
      "adopcion": 4.1,
-     "mantenimiento": 14.2,
+     "mantenimiento": 14.3,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -117162,8 +117169,8 @@
    "calidad": {
     "puntuacion": 72.3,
     "ejes": {
-     "adopcion": 18.1,
-     "mantenimiento": 17.9,
+     "adopcion": 18.0,
+     "mantenimiento": 18.0,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -121449,10 +121456,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 55.6,
+    "puntuacion": 55.9,
     "ejes": {
      "adopcion": 11.6,
-     "mantenimiento": 13.8,
+     "mantenimiento": 14.0,
      "madurez": 10.0,
      "licencia": 5.0,
      "respaldo": 5.0,
@@ -121492,14 +121499,14 @@
      {
       "id": "vectorbt",
       "posicion": 1,
-      "puntuacion": 55.6,
+      "puntuacion": 55.9,
       "papel": "recomendado",
       "cuando": "Si quieres comparar muchas combinaciones de parámetros o activos con cálculos vectorizados."
      },
      {
       "id": "backtesting-py",
       "posicion": 2,
-      "puntuacion": 51.2,
+      "puntuacion": 51.3,
       "papel": "alternativa",
       "cuando": "Si quieres un primer backtest legible sobre datos OHLC, con gráficos interactivos."
      }
@@ -121668,10 +121675,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 54.5,
+    "puntuacion": 54.7,
     "ejes": {
      "adopcion": 8.0,
-     "mantenimiento": 14.2,
+     "mantenimiento": 14.4,
      "madurez": 1.8,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -125354,9 +125361,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 55.4,
+    "puntuacion": 55.5,
     "ejes": {
-     "adopcion": 12.3,
+     "adopcion": 12.5,
      "mantenimiento": 9.3,
      "madurez": 5.2,
      "licencia": 15.0,
@@ -125544,9 +125551,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 65.0,
+    "puntuacion": 65.1,
     "ejes": {
-     "adopcion": 14.3,
+     "adopcion": 14.4,
      "mantenimiento": 15.5,
      "madurez": 4.7,
      "licencia": 15.0,
@@ -140743,8 +140750,8 @@
    "calidad": {
     "puntuacion": 80.4,
     "ejes": {
-     "adopcion": 18.5,
-     "mantenimiento": 20.3,
+     "adopcion": 18.4,
+     "mantenimiento": 20.4,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -142366,10 +142373,10 @@
     "latest_release": "@chakra-ui/panda-preset@3.38.0 (2026-11-03)"
    },
    "calidad": {
-    "puntuacion": 64.1,
+    "puntuacion": 64.0,
     "ejes": {
      "adopcion": 10.2,
-     "mantenimiento": 12.7,
+     "mantenimiento": 12.6,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -142411,42 +142418,42 @@
      {
       "id": "ant-design",
       "posicion": 1,
-      "puntuacion": 76.7,
+      "puntuacion": 76.6,
       "papel": "recomendado",
       "cuando": "Si construyes paneles empresariales densos en datos."
      },
      {
       "id": "ui",
       "posicion": 2,
-      "puntuacion": 74.8,
+      "puntuacion": 74.7,
       "papel": "alternativa",
       "cuando": "Si quieres copiar componentes Tailwind+Radix a tu proyecto y adaptarlos (shadcn/ui)."
      },
      {
       "id": "mui",
       "posicion": 3,
-      "puntuacion": 71.2,
+      "puntuacion": 71.0,
       "papel": "alternativa",
       "cuando": "Si quieres componentes React que sigan Material Design de Google."
      },
      {
       "id": "chakra-ui",
       "posicion": 4,
-      "puntuacion": 64.1,
+      "puntuacion": 64.0,
       "papel": "alternativa",
       "cuando": "Si priorizas accesibilidad y estilos por props."
      },
      {
       "id": "heroui",
       "posicion": 5,
-      "puntuacion": 59.3,
+      "puntuacion": 59.2,
       "papel": "alternativa",
       "cuando": "Si quieres componentes bonitos sobre Tailwind (antes NextUI)."
      },
      {
       "id": "mantine",
       "posicion": 6,
-      "puntuacion": 58.4,
+      "puntuacion": 58.3,
       "papel": "alternativa",
       "cuando": "Si quieres componentes y hooks completos con buena documentación y poca configuración."
      }
@@ -142615,10 +142622,10 @@
     "latest_release": "9.8.1 (2026-11-15)"
    },
    "calidad": {
-    "puntuacion": 58.4,
+    "puntuacion": 58.3,
     "ejes": {
      "adopcion": 5.7,
-     "mantenimiento": 11.3,
+     "mantenimiento": 11.2,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -142657,42 +142664,42 @@
      {
       "id": "ant-design",
       "posicion": 1,
-      "puntuacion": 76.7,
+      "puntuacion": 76.6,
       "papel": "recomendado",
       "cuando": "Si construyes paneles empresariales densos en datos."
      },
      {
       "id": "ui",
       "posicion": 2,
-      "puntuacion": 74.8,
+      "puntuacion": 74.7,
       "papel": "alternativa",
       "cuando": "Si quieres copiar componentes Tailwind+Radix a tu proyecto y adaptarlos (shadcn/ui)."
      },
      {
       "id": "mui",
       "posicion": 3,
-      "puntuacion": 71.2,
+      "puntuacion": 71.0,
       "papel": "alternativa",
       "cuando": "Si quieres componentes React que sigan Material Design de Google."
      },
      {
       "id": "chakra-ui",
       "posicion": 4,
-      "puntuacion": 64.1,
+      "puntuacion": 64.0,
       "papel": "alternativa",
       "cuando": "Si priorizas accesibilidad y estilos por props."
      },
      {
       "id": "heroui",
       "posicion": 5,
-      "puntuacion": 59.3,
+      "puntuacion": 59.2,
       "papel": "alternativa",
       "cuando": "Si quieres componentes bonitos sobre Tailwind (antes NextUI)."
      },
      {
       "id": "mantine",
       "posicion": 6,
-      "puntuacion": 58.4,
+      "puntuacion": 58.3,
       "papel": "alternativa",
       "cuando": "Si quieres componentes y hooks completos con buena documentación y poca configuración."
      }
@@ -145421,8 +145428,8 @@
    "calidad": {
     "puntuacion": 73.4,
     "ejes": {
-     "adopcion": 19.0,
-     "mantenimiento": 13.9,
+     "adopcion": 18.8,
+     "mantenimiento": 14.1,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -146643,10 +146650,10 @@
     "latest_release": "v1.0.0 (2026-04-08)"
    },
    "calidad": {
-    "puntuacion": 56.1,
+    "puntuacion": 56.2,
     "ejes": {
-     "adopcion": 10.2,
-     "mantenimiento": 8.4,
+     "adopcion": 10.1,
+     "mantenimiento": 8.7,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -146836,10 +146843,10 @@
     "latest_release": "1.8.0 (2026-11-03)"
    },
    "calidad": {
-    "puntuacion": 72.0,
+    "puntuacion": 72.1,
     "ejes": {
-     "adopcion": 17.2,
-     "mantenimiento": 17.0,
+     "adopcion": 17.1,
+     "mantenimiento": 17.2,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -147041,10 +147048,10 @@
     "checked_at": "2026-11-16"
    },
    "calidad": {
-    "puntuacion": 51.2,
+    "puntuacion": 51.3,
     "ejes": {
      "adopcion": 11.3,
-     "mantenimiento": 8.1,
+     "mantenimiento": 8.2,
      "madurez": 8.0,
      "licencia": 12.0,
      "respaldo": 5.0,
@@ -147076,14 +147083,14 @@
      {
       "id": "vectorbt",
       "posicion": 1,
-      "puntuacion": 55.6,
+      "puntuacion": 55.9,
       "papel": "recomendado",
       "cuando": "Si quieres comparar muchas combinaciones de parámetros o activos con cálculos vectorizados."
      },
      {
       "id": "backtesting-py",
       "posicion": 2,
-      "puntuacion": 51.2,
+      "puntuacion": 51.3,
       "papel": "alternativa",
       "cuando": "Si quieres un primer backtest legible sobre datos OHLC, con gráficos interactivos."
      }
@@ -195865,8 +195872,8 @@
    "calidad": {
     "puntuacion": 33.0,
     "ejes": {
-     "adopcion": 7.0,
-     "mantenimiento": 6.0,
+     "adopcion": 6.9,
+     "mantenimiento": 6.1,
      "madurez": 2.5,
      "licencia": 5.0,
      "respaldo": 5.0,
@@ -197444,9 +197451,9 @@
     "latest_release": "v0.7.17 (2026-11-20)"
    },
    "calidad": {
-    "puntuacion": 72.0,
+    "puntuacion": 72.2,
     "ejes": {
-     "adopcion": 20.4,
+     "adopcion": 20.5,
      "mantenimiento": 16.0,
      "madurez": 5.2,
      "licencia": 15.0,
@@ -199474,10 +199481,10 @@
     "checked_at": "2026-11-22"
    },
    "calidad": {
-    "puntuacion": 43.6,
+    "puntuacion": 43.7,
     "ejes": {
-     "adopcion": 2.1,
-     "mantenimiento": 9.9,
+     "adopcion": 2.0,
+     "mantenimiento": 10.1,
      "madurez": 7.1,
      "licencia": 12.0,
      "respaldo": 5.0,
@@ -206074,7 +206081,8 @@
    "combines_with": [
     "duckdb",
     "pandas",
-    "playwright"
+    "playwright",
+    "quant-trading-math"
    ],
    "alternatives": [],
    "repo": "https://github.com/tradingview/lightweight-charts",
@@ -206194,6 +206202,12 @@
     {
      "id": "playwright",
      "motivo": "Comprueba en el navegador si el gráfico responde al cursor."
+    },
+    {
+     "id": "quant-trading-math",
+     "motivo": "Combinación recíproca: Quant Trading Math lo enlaza como «Dibuja en el navegador una serie ficticia o un resultado que hayas exportado para explicar el ejercicio».",
+     "orden_instalacion": "Orden indicado desde Quant Trading Math: sin orden específico",
+     "reciproca_de": "quant-trading-math"
     }
    ],
    "descripcion_fuentes": [
@@ -206409,10 +206423,10 @@
     "latest_release": "v0.8.4 (2026-12-05)"
    },
    "calidad": {
-    "puntuacion": 60.4,
+    "puntuacion": 60.6,
     "ejes": {
-     "adopcion": 10.0,
-     "mantenimiento": 14.8,
+     "adopcion": 10.1,
+     "mantenimiento": 15.0,
      "madurez": 8.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -206599,10 +206613,10 @@
     "latest_release": "v0.0.86 (2026-09-27)"
    },
    "calidad": {
-    "puntuacion": 50.6,
+    "puntuacion": 50.8,
     "ejes": {
      "adopcion": 9.0,
-     "mantenimiento": 9.6,
+     "mantenimiento": 9.9,
      "madurez": 5.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -208605,6 +208619,392 @@
     ],
     "origen": "auto",
     "auto": 1
+   }
+  },
+  "op-studio": {
+   "name": "OP Studio (antes OpenPencil)",
+   "cat": 9,
+   "sub": "diseno",
+   "desc": "Editor visual de escritorio para diseñar pantallas y prototipos vectoriales, crear escenas 3D editables y exportarlas como archivos GLB.",
+   "how": "El editor guarda capas y escenas en archivos .op. Puedes trabajar manualmente y añadir un asistente por separado con el servidor MCP incluido.",
+   "install": "Sigue la instalación y el ejemplo mínimo en https://github.com/ZSeven-W/op-studio/blob/main/README.md",
+   "cases": [
+    "Diseñar la maqueta de una página con dos variantes y guardar sus capas editables.",
+    "Crear una escena con una figura de prueba y exportarla para revisarla en Blender."
+   ],
+   "stack": "Rust, Cargo.toml",
+   "choose_if": "Tu objetivo encaja con estos ejemplos: Diseñar la maqueta de una página con dos variantes y guardar sus capas editables.; Crear una escena con una figura de prueba y exportarla para revisarla en Blender.",
+   "avoid_if": "necesitas una instalación sin cuentas ni dependencias adicionales",
+   "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. El mantenedor documenta alertas del antivirus en algunos instaladores de Windows. Conserva activas tus protecciones y omite el binario si persiste el aviso. Con MCP, usa una copia de prueba sin notas privadas.",
+   "combines_with": [
+    "blender",
+    "three.js",
+    "react-three-fiber"
+   ],
+   "alternatives": [],
+   "repo": "https://github.com/ZSeven-W/op-studio",
+   "homepage": "https://op.zseven.tech",
+   "license": "MIT",
+   "lang": "Rust",
+   "updated": "2026-12-21",
+   "doc": "human/fichas/op-studio.md",
+   "access": {
+    "api": "optional",
+    "local_model": "not_applicable",
+    "claude_code": "connector",
+    "codex": "connector",
+    "antigravity": "not_documented",
+    "cost": "choice",
+    "hardware": "prerequisites",
+    "scope": "Diseño manual de escritorio, guardado de un .op y exportación GLB.",
+    "api_note": "La edición manual y la exportación del ejemplo no requieren una clave de API de IA. Los perfiles de IA tienen sus propios requisitos.",
+    "subscription_note": "El repositorio documenta el servidor MCP para Claude Code y Codex. La sesión y el acceso del cliente se configuran por separado. No se verificó una configuración para Antigravity.",
+    "local_note": "El editor y el archivo de prueba se usan en el equipo sin cargar modelos. La ficha no acredita inferencia local en los perfiles de IA.",
+    "cost_note": "La descarga de escritorio con licencia MIT y la prueba manual son gratuitas. El uso de un modelo alojado o de un agente se rige por el acceso que elijas.",
+    "hardware_note": "Elige un binario de escritorio para tu arquitectura. En Windows, comprueba el requisito de Visual C++. La documentación consultada no fija un mínimo de memoria o GPU para la escena.",
+    "checked_at": "2026-12-21",
+    "review": "documented",
+    "sources": [
+     "https://github.com/ZSeven-W/op-studio/releases/tag/v0.10.0",
+     "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/README.md",
+     "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/docs/3d-stage.md",
+     "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/docs/security/antivirus-false-positives.md",
+     "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/Cargo.lock",
+     "https://github.com/ZSeven-W/op-studio/security/advisories",
+     "https://github.com/ZSeven-W/op-studio/actions/runs/50814042265",
+     "https://github.com/ZSeven-W/op-studio/blob/main/README.md"
+    ],
+    "mode": "software",
+    "source_blob_sha": "09001f4fece0f243e736c30e4c146c4354a1eea3"
+   },
+   "getting_started": {
+    "kind": "source",
+    "audience": "ready_app",
+    "prerequisites": [
+     "Un sistema compatible y una copia de datos o archivos para la primera prueba."
+    ],
+    "steps": [
+     "Abre GitHub Releases y elige el archivo de escritorio de la versión v0.10.0 para tu sistema y arquitectura. En macOS hay DMG para Apple Silicon e Intel. En Linux, elige AppImage o DEB según tu distribución.",
+     "En Windows puedes elegir el ZIP de escritorio y extraerlo a una carpeta de prueba. El proyecto indica que el ZIP requiere el Visual C++ Redistributable de Microsoft. Compara la huella SHA-256 del archivo con la que publica el mantenedor y detente si tu sistema lo bloquea.",
+     "Abre el editor y crea un documento vacío. En la barra, pulsa el icono de cubo para abrir 3D Stage. Añade una figura básica, muévela y guarda el documento .op.",
+     "Vuelve a abrir el .op y comprueba que la figura sigue siendo editable. Usa Export GLB si quieres llevar una copia del modelo a otra herramienta."
+    ],
+    "command": "",
+    "command_status": "readme",
+    "entry_url": "https://github.com/ZSeven-W/op-studio/releases/tag/v0.10.0",
+    "source": "https://github.com/ZSeven-W/op-studio/blob/main/README.md",
+    "checked_at": "2026-12-21",
+    "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+   },
+   "first_step": "Abre GitHub Releases y elige el archivo de escritorio de la versión v0.10.0 para tu sistema y arquitectura. En macOS hay DMG para Apple Silicon e Intel. En Linux, elige AppImage o DEB según tu distribución.",
+   "sources": {
+    "readme_blob_sha": "09001f4fece0f243e736c30e4c146c4354a1eea3",
+    "root_tree_sha": "a6bd5b192ea76e1341f0bc3518278f323e80a133",
+    "readme_url": "https://github.com/ZSeven-W/op-studio/blob/main/README.md",
+    "github_checked": "2026-12-21",
+    "collection": "altas-drive-2026-12-21"
+   },
+   "why": "Usos propuestos: Diseñar la maqueta de una página con dos variantes y guardar sus capas editables.; Crear una escena con una figura de prueba y exportarla para revisarla en Blender..",
+   "models": "La edición manual y la exportación del ejemplo no requieren una clave de API de IA. Los perfiles de IA tienen sus propios requisitos.",
+   "source_archived": false,
+   "practical_examples": [
+    {
+     "scenario": "Diseñar la maqueta de una página con dos variantes y guardar sus capas editables.",
+     "status": "illustrative"
+    },
+    {
+     "scenario": "Crear una escena con una figura de prueba y exportarla para revisarla en Blender.",
+     "status": "illustrative"
+    }
+   ],
+   "first_try": {
+    "action": "Crea una escena ficticia con un cubo, guarda el .op y usa Export GLB.",
+    "success": "Puedes reabrir la escena editable y localizar el archivo .glb exportado.",
+    "execution": "proposed_not_executed"
+   },
+   "editorial_review": {
+    "status": "source_reviewed",
+    "checked_at": "2026-12-21",
+    "source": "https://github.com/ZSeven-W/op-studio/blob/main/README.md",
+    "source_blob_sha": "09001f4fece0f243e736c30e4c146c4354a1eea3",
+    "previous_category": [
+     9,
+     "diseno"
+    ],
+    "category_verdict": "confirmed",
+    "note": "Se verificaron los archivos de la versión v0.10.0, el manifiesto de dependencias, los avisos públicos y la guía del editor. Se consultó también una ejecución pública de CI posterior a la versión.",
+    "checks": [
+     "identity",
+     "category",
+     "examples",
+     "installation_source",
+     "api_costs",
+     "claude_code",
+     "codex",
+     "antigravity",
+     "local_model"
+    ],
+    "installation_tested": false
+   },
+   "que_es": "Aplicación de diseño vectorial y prototipado con editor nativo y un espacio de trabajo tridimensional.",
+   "que_hace": "Permite diseñar pantallas, editar figuras tridimensionales y sacar un modelo a formato GLB para continuar en otra aplicación.",
+   "como_lo_hace": "Combina un lienzo de capas con el editor 3D Stage. El documento .op conserva la edición y la exportación GLB genera una copia del modelo.",
+   "combina_con": [
+    {
+     "id": "blender",
+     "motivo": "Importa el GLB de prueba para inspeccionar el modelo y continuar su edición en una aplicación 3D."
+    },
+    {
+     "id": "three.js",
+     "motivo": "Carga el GLB exportado con el cargador glTF para mostrar el modelo en una página."
+    },
+    {
+     "id": "react-three-fiber",
+     "motivo": "Muestra la escena exportada dentro de un componente React que renderice el modelo GLB."
+    }
+   ],
+   "descripcion_fuentes": [
+    "https://github.com/ZSeven-W/op-studio/releases/tag/v0.10.0",
+    "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/README.md",
+    "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/docs/3d-stage.md",
+    "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/docs/security/antivirus-false-positives.md",
+    "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/Cargo.lock",
+    "https://github.com/ZSeven-W/op-studio/security/advisories",
+    "https://github.com/ZSeven-W/op-studio/actions/runs/50814042265"
+   ],
+   "descripcion_revision": {
+    "batch": "altas-drive-2026-12-21",
+    "checked_at": "2026-12-21",
+    "status": "source_reviewed",
+    "installation_tested": false
+   },
+   "descripcion_github": {
+    "name_with_owner": "ZSeven-W/op-studio",
+    "archived": false,
+    "pushed_at": "2026-12-21",
+    "license": "MIT",
+    "primary_language": "Rust",
+    "checked_at": "2026-12-21",
+    "latest_release": "v0.10.0 (2026-12-20)"
+   },
+   "calidad": {
+    "puntuacion": 61.2,
+    "ejes": {
+     "adopcion": 14.9,
+     "mantenimiento": 15.7,
+     "madurez": 5.1,
+     "licencia": 15.0,
+     "respaldo": 8.0,
+     "seguridad": 2.5,
+     "encaje": 0.0
+    },
+    "licencia": "osi_permisiva",
+    "notas": [
+     "Adopción: sin dato de descargas_mes (se reparte el peso)",
+     "Sin OpenSSF Scorecard publicado: seguridad neutral"
+    ],
+    "fecha": "2026-12-21"
+   },
+   "complejidad_detalle": {
+    "nivel": 2,
+    "nombre": "Intermedio",
+    "motivos": [
+     "preparación media",
+     "app o instalador listo para usar"
+    ],
+    "origen": "auto",
+    "auto": 2
+   }
+  },
+  "quant-trading-math": {
+   "name": "Quant Trading Math",
+   "cat": 14,
+   "sub": "aprender",
+   "desc": "Curso y librería Python para practicar estadística, series de tiempo y evaluación de simulaciones de mercado con datos ficticios.",
+   "how": "El material une explicaciones con funciones de Python y pruebas. La librería opera sobre los datos que le entregas y permite repetir ejemplos numéricos sin usar una cuenta de inversión.",
+   "install": "Sigue la instalación y el ejemplo mínimo en https://github.com/51bodila/quant-trading-math/blob/main/README.md",
+   "cases": [
+    "Repetir un ejercicio de falsos positivos con un conjunto ficticio de simulaciones.",
+    "Comparar la volatilidad de dos series inventadas para practicar el concepto sin usar cotizaciones reales."
+   ],
+   "stack": "Python, pyproject.toml",
+   "choose_if": "Tu objetivo encaja con estos ejemplos: Repetir un ejercicio de falsos positivos con un conjunto ficticio de simulaciones.; Comparar la volatilidad de dos series inventadas para practicar el concepto sin usar cotizaciones reales.",
+   "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
+   "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Material de aprendizaje. Las cifras cambian con los datos y supuestos. La prueba propuesta trabaja con datos inventados y no acredita resultados de inversión.",
+   "combines_with": [
+    "marimo",
+    "vectorbt",
+    "lightweight-charts"
+   ],
+   "alternatives": [],
+   "repo": "https://github.com/51bodila/quant-trading-math",
+   "homepage": "https://quant-trading-math.fullist.dev",
+   "license": "MIT",
+   "lang": "Python",
+   "updated": "2026-12-21",
+   "doc": "human/fichas/quant-trading-math.md",
+   "access": {
+    "api": "not_required",
+    "local_model": "not_applicable",
+    "claude_code": "connector",
+    "codex": "connector",
+    "antigravity": "not_documented",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "scope": "Lectura y ejercicios locales de Python con datos sintéticos. Primera prueba sin API ni cuenta de inversión.",
+    "api_note": "Las funciones y la lectura son gratuitas y no requieren claves. PyPI y GitHub pueden servir archivos durante la instalación.",
+    "subscription_note": "El README documenta Claude Code y Codex CLI como clientes MCP. El coste del agente se determina por separado. No se verificó Antigravity.",
+    "local_note": "Los cálculos básicos se ejecutan en Python en tu equipo y no requieren un modelo de IA.",
+    "cost_note": "Código MIT y ejemplos públicos. Solo se necesita un equipo con Python para el ejercicio básico. No hay una compra obligatoria.",
+    "hardware_note": "Python 3.10 o posterior, Git para la instalación documentada y un entorno virtual. Los ejercicios básicos no requieren GPU.",
+    "checked_at": "2026-12-21",
+    "review": "documented",
+    "sources": [
+     "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/README.md",
+     "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/pyproject.toml",
+     "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/qtmath/mcp_server.py",
+     "https://github.com/51bodila/quant-trading-math/actions/runs/48605191913",
+     "https://github.com/51bodila/quant-trading-math/security/advisories",
+     "https://github.com/51bodila/quant-trading-math/blob/main/README.md"
+    ],
+    "mode": "software",
+    "source_blob_sha": "80d1624d91c0844ae8cd4c0e9a61ee9486fd75ea"
+   },
+   "getting_started": {
+    "kind": "source",
+    "audience": "developer",
+    "prerequisites": [
+     "Un entorno de desarrollo compatible con el lenguaje y los requisitos del README."
+    ],
+    "steps": [
+     "Empieza por el nivel Statistics del README. Lee el ejemplo sobre comparar muchas pruebas y anota por qué aparece un resultado por azar cuando repites el experimento.",
+     "Si quieres calcularlo en tu equipo, prepara Python 3.10 o posterior y Git. Crea y activa un entorno virtual Python en una carpeta de práctica.",
+     "Con el entorno activo, ejecuta el comando de instalación del README. Abre Python en esa terminal y prueba import qtmath as qm. Las dependencias declaradas son NumPy y SciPy.",
+     "Ejecuta qm.prob_at_least_one_false_win(20) con los valores del ejemplo. El resultado esperado ronda 0,64 bajo ese supuesto. Si vas a usar MCP, empieza con datos sintéticos y revisa la configuración del cliente antes de conectarlo."
+    ],
+    "command": "pip install git+https://github.com/51bodila/quant-trading-math",
+    "command_status": "documented",
+    "entry_url": "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/README.md",
+    "source": "https://github.com/51bodila/quant-trading-math/blob/main/README.md",
+    "checked_at": "2026-12-21",
+    "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+   },
+   "first_step": "Empieza por el nivel Statistics del README. Lee el ejemplo sobre comparar muchas pruebas y anota por qué aparece un resultado por azar cuando repites el experimento.",
+   "sources": {
+    "readme_blob_sha": "80d1624d91c0844ae8cd4c0e9a61ee9486fd75ea",
+    "root_tree_sha": "19e52378e8ac499bd833d51c35bb6efbadf4315c",
+    "readme_url": "https://github.com/51bodila/quant-trading-math/blob/main/README.md",
+    "github_checked": "2026-12-21",
+    "collection": "altas-drive-2026-12-21"
+   },
+   "why": "Usos propuestos: Repetir un ejercicio de falsos positivos con un conjunto ficticio de simulaciones.; Comparar la volatilidad de dos series inventadas para practicar el concepto sin usar cotizaciones reales..",
+   "models": "Las funciones y la lectura son gratuitas y no requieren claves. PyPI y GitHub pueden servir archivos durante la instalación.",
+   "source_archived": false,
+   "practical_examples": [
+    {
+     "scenario": "Repetir un ejercicio de falsos positivos con un conjunto ficticio de simulaciones.",
+     "status": "illustrative"
+    },
+    {
+     "scenario": "Comparar la volatilidad de dos series inventadas para practicar el concepto sin usar cotizaciones reales.",
+     "status": "illustrative"
+    }
+   ],
+   "first_try": {
+    "action": "Abre Statistics y, tras instalar, reproduce qm.prob_at_least_one_false_win(20) con el ejemplo del README.",
+    "success": "El cálculo devuelve aproximadamente 0,64 para los supuestos del ejercicio.",
+    "execution": "proposed_not_executed"
+   },
+   "editorial_review": {
+    "status": "source_reviewed",
+    "checked_at": "2026-12-21",
+    "source": "https://github.com/51bodila/quant-trading-math/blob/main/README.md",
+    "source_blob_sha": "80d1624d91c0844ae8cd4c0e9a61ee9486fd75ea",
+    "previous_category": [
+     14,
+     "aprender"
+    ],
+    "category_verdict": "confirmed",
+    "note": "Se contrastaron el código de instalación y el ejemplo contra el README del commit con pruebas públicas satisfactorias. No se instaló el paquete.",
+    "checks": [
+     "identity",
+     "category",
+     "examples",
+     "installation_source",
+     "api_costs",
+     "claude_code",
+     "codex",
+     "antigravity",
+     "local_model"
+    ],
+    "installation_tested": false
+   },
+   "que_es": "Material educativo con módulos de estadística aplicada, series de tiempo y evaluación de simulaciones.",
+   "que_hace": "Explica por qué una métrica puede cambiar al probar muchas variantes y permite reproducir ejemplos con funciones de Python.",
+   "como_lo_hace": "NumPy y SciPy ejecutan los cálculos. El repositorio incluye pruebas unitarias y un servidor MCP opcional que expone funciones a clientes compatibles.",
+   "combina_con": [
+    {
+     "id": "marimo",
+     "motivo": "Reúne en un cuaderno reproducible la serie ficticia, sus supuestos y el resultado numérico."
+    },
+    {
+     "id": "vectorbt",
+     "motivo": "Genera series de resultados de una simulación y revisa después sus estadísticas como un ejercicio independiente."
+    },
+    {
+     "id": "lightweight-charts",
+     "motivo": "Dibuja en el navegador una serie ficticia o un resultado que hayas exportado para explicar el ejercicio."
+    }
+   ],
+   "descripcion_fuentes": [
+    "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/README.md",
+    "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/pyproject.toml",
+    "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/qtmath/mcp_server.py",
+    "https://github.com/51bodila/quant-trading-math/actions/runs/48605191913",
+    "https://github.com/51bodila/quant-trading-math/security/advisories"
+   ],
+   "descripcion_revision": {
+    "batch": "altas-drive-2026-12-21",
+    "checked_at": "2026-12-21",
+    "status": "source_reviewed",
+    "installation_tested": false
+   },
+   "descripcion_github": {
+    "name_with_owner": "51bodila/quant-trading-math",
+    "archived": false,
+    "pushed_at": "2026-12-10",
+    "license": "MIT",
+    "primary_language": "Python",
+    "checked_at": "2026-12-21"
+   },
+   "calidad": {
+    "puntuacion": 53.2,
+    "ejes": {
+     "adopcion": 15.8,
+     "mantenimiento": 5.4,
+     "madurez": 4.5,
+     "licencia": 15.0,
+     "respaldo": 5.0,
+     "seguridad": 2.5,
+     "encaje": 5.0
+    },
+    "licencia": "osi_permisiva",
+    "notas": [
+     "Adopción: sin dato de descargas_mes (se reparte el peso)",
+     "Sin OpenSSF Scorecard publicado: seguridad neutral"
+    ],
+    "fecha": "2026-12-21"
+   },
+   "complejidad_detalle": {
+    "nivel": 3,
+    "nombre": "Avanzado",
+    "motivos": [
+     "preparación media",
+     "requiere programar con él",
+     "necesita GPU"
+    ],
+    "origen": "auto",
+    "auto": 3
    }
   }
  },

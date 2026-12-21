@@ -697,7 +697,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Primera prueba propuesta:** Monta una escena con un cubo y cambia una propiedad mediante estado de React
 **Qué comprobar:** Puedes observar la actualización declarativa del objeto
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `three.js`, `react-three-rapier`, `motion`, `threejs-skills`, `webgl-noise`
+**Combina con:** `three.js`, `react-three-rapier`, `motion`, `threejs-skills`, `webgl-noise`, `op-studio`
 
 ## `react-three-rapier`
 role=library · exec=local · setup=medium · mcp=False · prov=— · tags=animacion,library,typescript

@@ -49,7 +49,7 @@ Grupo **Componentes animados para React**: React Bits ocupa la posición 1 de 2 
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | **React Bits** (esta ficha) ⭐ recomendado | 57 | Si buscas efectos puntuales (texto animado, fondos, cursores) para un proyecto React y aceptas su licencia MIT con Commons Clause. |
-| 2 | [magicui](magicui.md) | 55 | Si necesitas secciones de página animadas, como una cuadrícula Bento o un bloque de video, sobre shadcn y Tailwind con licencia MIT. |
+| 2 | [magicui](magicui.md) | 54 | Si necesitas secciones de página animadas, como una cuadrícula Bento o un bloque de video, sobre shadcn y Tailwind con licencia MIT. |
 
 ## Acceso, coste y equipo
 

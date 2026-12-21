@@ -1,7 +1,7 @@
 {
  "$schema_version": "1.2",
  "meta": {
-  "title": "Índice IA — 993 repos curados de IA, automatización y herramientas",
+  "title": "Índice IA — 995 repos curados de IA, automatización y herramientas",
   "purpose": "Que una persona o un agente elija repos útiles con bajo gasto de tokens. Empieza por AGENTS.md.",
   "how_to_use": [
    "1. Lee solo este JSON. Filtra por cat/sub/tags/role/exec/setup/prov y la frase one.",
@@ -171,7 +171,7 @@
     ]
    }
   ],
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "local_inventory": {
    "checked_at": "2026-11-14",
    "status": "library_deleted_by_user",
@@ -495,7 +495,7 @@
    "title": "Diseñar y construir interfaces web",
    "desc": "Componentes, estilos, editores visuales y herramientas de UI con IA. Elige la base de tu interfaz y consulta animación o skills especializadas en sus salas.",
    "file": "human/categorias/09-dise-o-ui-frontend.md",
-   "count": 33,
+   "count": 34,
    "subs": [
     {
      "key": "componentes",
@@ -644,7 +644,7 @@
      "title": "Ejemplos y aprendizaje"
     }
    ],
-   "count": 26,
+   "count": 27,
    "question": "¿Quieres investigar mercados, probar una estrategia o conectar un exchange?"
   },
   {
@@ -12777,7 +12777,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 55,
+   "puntuacion": 54,
    "complejidad": 2,
    "grupo": "g-componentes-animados-para-react"
   },
@@ -13237,7 +13237,7 @@
     "antigravity"
    ],
    "source_archived": false,
-   "puntuacion": 67,
+   "puntuacion": 65,
    "complejidad": 3
   },
   {
@@ -13354,7 +13354,7 @@
     "no_api"
    ],
    "source_archived": false,
-   "puntuacion": 53,
+   "puntuacion": 51,
    "complejidad": 2
   },
   {
@@ -19907,7 +19907,7 @@
     "api"
    ],
    "source_archived": false,
-   "puntuacion": 62,
+   "puntuacion": 64,
    "complejidad": 1
   },
   {
@@ -21418,7 +21418,7 @@
     "finanzas"
    ],
    "source_archived": false,
-   "puntuacion": 81,
+   "puntuacion": 80,
    "complejidad": 2
   },
   {
@@ -25372,7 +25372,7 @@
     "finanzas"
    ],
    "source_archived": false,
-   "puntuacion": 54,
+   "puntuacion": 55,
    "complejidad": 2
   },
   {
@@ -26074,7 +26074,7 @@
     "web"
    ],
    "source_archived": false,
-   "puntuacion": 55,
+   "puntuacion": 56,
    "complejidad": 2
   },
   {
@@ -41664,7 +41664,7 @@
    "routes": [
     "no_api"
    ],
-   "puntuacion": 60,
+   "puntuacion": 61,
    "complejidad": 2
   },
   {
@@ -42106,6 +42106,91 @@
    ],
    "puntuacion": 56,
    "complejidad": 1
+  },
+  {
+   "id": "op-studio",
+   "name": "OP Studio (antes OpenPencil)",
+   "cat": 9,
+   "sub": "diseno",
+   "role": "app",
+   "exec": "hybrid",
+   "setup": "medium",
+   "mcp": true,
+   "prov": [],
+   "tags": [
+    "diseño de interfaz",
+    "prototipo",
+    "vectorial",
+    "escenas 3D",
+    "GLB"
+   ],
+   "stars": 7793,
+   "gh": "ZSeven-W/op-studio",
+   "lib": false,
+   "pick": false,
+   "one": "Editor visual de escritorio para diseñar pantallas y prototipos vectoriales, crear escenas 3D editables y exportarlas como archivos GLB.",
+   "alt": [],
+   "doc": "human/fichas/op-studio.md",
+   "github_id": 1159938129,
+   "lang": "Rust",
+   "license": "MIT",
+   "added_at": "2026-12-21",
+   "github_checked": "2026-12-21",
+   "goals": [
+    "web",
+    "3d"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api",
+    "claude",
+    "codex",
+    "api"
+   ],
+   "puntuacion": 61,
+   "complejidad": 2
+  },
+  {
+   "id": "quant-trading-math",
+   "name": "Quant Trading Math",
+   "cat": 14,
+   "sub": "aprender",
+   "role": "library",
+   "exec": "local",
+   "setup": "medium",
+   "mcp": true,
+   "prov": [],
+   "tags": [
+    "estadística",
+    "simulación",
+    "educación financiera",
+    "python",
+    "MCP"
+   ],
+   "stars": 4128,
+   "gh": "51bodila/quant-trading-math",
+   "lib": false,
+   "pick": false,
+   "one": "Curso y librería Python para practicar estadística, series de tiempo y evaluación de simulaciones de mercado con datos ficticios.",
+   "alt": [],
+   "doc": "human/fichas/quant-trading-math.md",
+   "github_id": 1490501084,
+   "lang": "Python",
+   "license": "MIT",
+   "added_at": "2026-12-21",
+   "github_checked": "2026-12-21",
+   "goals": [
+    "aprender",
+    "finanzas"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api",
+    "claude",
+    "codex"
+   ],
+   "puntuacion": 53,
+   "complejidad": 3
   }
  ],
  "discovery": {
@@ -42954,6 +43039,7 @@
     ],
     "categories": [
      5,
+     9,
      24,
      26,
      27

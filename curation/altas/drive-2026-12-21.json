@@ -1,0 +1,141 @@
+{
+ "lote": "drive-2026-12-21",
+ "fecha": "2026-12-21",
+ "metodo": "Identidad canónica, documentación original, dependencias declaradas, avisos públicos y evidencia de versión o pruebas del mantenedor.",
+ "repos": [
+  {
+   "gh": "ZSeven-W/op-studio",
+   "id": "op-studio",
+   "cat": 9,
+   "sub": "diseno",
+   "kind": "app",
+   "name": "OP Studio (antes OpenPencil)",
+   "license": "MIT",
+   "ready": true,
+   "mcp": true,
+   "setup": "medium",
+   "one": "Editor visual de escritorio para diseñar pantallas y prototipos vectoriales, crear escenas 3D editables y exportarlas como archivos GLB.",
+   "how": "El editor guarda capas y escenas en archivos .op. Puedes trabajar manualmente y añadir un asistente por separado con el servidor MCP incluido.",
+   "tags": [
+    "diseño de interfaz",
+    "prototipo",
+    "vectorial",
+    "escenas 3D",
+    "GLB"
+   ],
+   "url": "https://github.com/ZSeven-W/op-studio/releases/tag/v0.10.0",
+   "steps": [
+    "Abre GitHub Releases y elige el archivo de escritorio de la versión v0.10.0 para tu sistema y arquitectura. En macOS hay DMG para Apple Silicon e Intel. En Linux, elige AppImage o DEB según tu distribución.",
+    "En Windows puedes elegir el ZIP de escritorio y extraerlo a una carpeta de prueba. El proyecto indica que el ZIP requiere el Visual C++ Redistributable de Microsoft. Compara la huella SHA-256 del archivo con la que publica el mantenedor y detente si tu sistema lo bloquea.",
+    "Abre el editor y crea un documento vacío. En la barra, pulsa el icono de cubo para abrir 3D Stage. Añade una figura básica, muévela y guarda el documento .op.",
+    "Vuelve a abrir el .op y comprueba que la figura sigue siendo editable. Usa Export GLB si quieres llevar una copia del modelo a otra herramienta."
+   ],
+   "examples": [
+    "Diseñar la maqueta de una página con dos variantes y guardar sus capas editables.",
+    "Crear una escena con una figura de prueba y exportarla para revisarla en Blender."
+   ],
+   "try": [
+    "Crea una escena ficticia con un cubo, guarda el .op y usa Export GLB.",
+    "Puedes reabrir la escena editable y localizar el archivo .glb exportado."
+   ],
+   "access": {
+    "api": "optional",
+    "claude_code": "connector",
+    "codex": "connector",
+    "antigravity": "not_documented",
+    "local_model": "not_applicable",
+    "cost": "choice",
+    "hardware": "prerequisites",
+    "scope": "Diseño manual de escritorio, guardado de un .op y exportación GLB.",
+    "api_note": "La edición manual y la exportación del ejemplo no requieren una clave de API de IA. Los perfiles de IA tienen sus propios requisitos.",
+    "subscription_note": "El repositorio documenta el servidor MCP para Claude Code y Codex. La sesión y el acceso del cliente se configuran por separado. No se verificó una configuración para Antigravity.",
+    "local_note": "El editor y el archivo de prueba se usan en el equipo sin cargar modelos. La ficha no acredita inferencia local en los perfiles de IA.",
+    "cost_note": "La descarga de escritorio con licencia MIT y la prueba manual son gratuitas. El uso de un modelo alojado o de un agente se rige por el acceso que elijas.",
+    "hardware_note": "Elige un binario de escritorio para tu arquitectura. En Windows, comprueba el requisito de Visual C++. La documentación consultada no fija un mínimo de memoria o GPU para la escena.",
+    "sources": [
+     "https://github.com/ZSeven-W/op-studio/releases/tag/v0.10.0",
+     "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/README.md",
+     "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/docs/3d-stage.md",
+     "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/docs/security/antivirus-false-positives.md",
+     "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/Cargo.lock",
+     "https://github.com/ZSeven-W/op-studio/security/advisories",
+     "https://github.com/ZSeven-W/op-studio/actions/runs/50814042265",
+     "https://github.com/ZSeven-W/op-studio/blob/main/README.md"
+    ]
+   },
+   "note": "Se verificaron los archivos de la versión v0.10.0, el manifiesto de dependencias, los avisos públicos y la guía del editor. Se consultó también una ejecución pública de CI posterior a la versión.",
+   "caveat": "El mantenedor documenta alertas del antivirus en algunos instaladores de Windows. Conserva activas tus protecciones y omite el binario si persiste el aviso. Con MCP, usa una copia de prueba sin notas privadas.",
+   "alt": [],
+   "goals": [
+    "web",
+    "3d"
+   ]
+  },
+  {
+   "gh": "51bodila/quant-trading-math",
+   "id": "quant-trading-math",
+   "cat": 14,
+   "sub": "aprender",
+   "kind": "library",
+   "name": "Quant Trading Math",
+   "license": "MIT",
+   "mcp": true,
+   "setup": "medium",
+   "one": "Curso y librería Python para practicar estadística, series de tiempo y evaluación de simulaciones de mercado con datos ficticios.",
+   "how": "El material une explicaciones con funciones de Python y pruebas. La librería opera sobre los datos que le entregas y permite repetir ejemplos numéricos sin usar una cuenta de inversión.",
+   "tags": [
+    "estadística",
+    "simulación",
+    "educación financiera",
+    "python",
+    "MCP"
+   ],
+   "url": "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/README.md",
+   "steps": [
+    "Empieza por el nivel Statistics del README. Lee el ejemplo sobre comparar muchas pruebas y anota por qué aparece un resultado por azar cuando repites el experimento.",
+    "Si quieres calcularlo en tu equipo, prepara Python 3.10 o posterior y Git. Crea y activa un entorno virtual Python en una carpeta de práctica.",
+    "Con el entorno activo, ejecuta el comando de instalación del README. Abre Python en esa terminal y prueba import qtmath as qm. Las dependencias declaradas son NumPy y SciPy.",
+    "Ejecuta qm.prob_at_least_one_false_win(20) con los valores del ejemplo. El resultado esperado ronda 0,64 bajo ese supuesto. Si vas a usar MCP, empieza con datos sintéticos y revisa la configuración del cliente antes de conectarlo."
+   ],
+   "cmd": "pip install git+https://github.com/51bodila/quant-trading-math",
+   "examples": [
+    "Repetir un ejercicio de falsos positivos con un conjunto ficticio de simulaciones.",
+    "Comparar la volatilidad de dos series inventadas para practicar el concepto sin usar cotizaciones reales."
+   ],
+   "try": [
+    "Abre Statistics y, tras instalar, reproduce qm.prob_at_least_one_false_win(20) con el ejemplo del README.",
+    "El cálculo devuelve aproximadamente 0,64 para los supuestos del ejercicio."
+   ],
+   "access": {
+    "api": "not_required",
+    "claude_code": "connector",
+    "codex": "connector",
+    "antigravity": "not_documented",
+    "local_model": "not_applicable",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "scope": "Lectura y ejercicios locales de Python con datos sintéticos. Primera prueba sin API ni cuenta de inversión.",
+    "api_note": "Las funciones y la lectura son gratuitas y no requieren claves. PyPI y GitHub pueden servir archivos durante la instalación.",
+    "subscription_note": "El README documenta Claude Code y Codex CLI como clientes MCP. El coste del agente se determina por separado. No se verificó Antigravity.",
+    "local_note": "Los cálculos básicos se ejecutan en Python en tu equipo y no requieren un modelo de IA.",
+    "cost_note": "Código MIT y ejemplos públicos. Solo se necesita un equipo con Python para el ejercicio básico. No hay una compra obligatoria.",
+    "hardware_note": "Python 3.10 o posterior, Git para la instalación documentada y un entorno virtual. Los ejercicios básicos no requieren GPU.",
+    "sources": [
+     "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/README.md",
+     "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/pyproject.toml",
+     "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/qtmath/mcp_server.py",
+     "https://github.com/51bodila/quant-trading-math/actions/runs/48605191913",
+     "https://github.com/51bodila/quant-trading-math/security/advisories",
+     "https://github.com/51bodila/quant-trading-math/blob/main/README.md"
+    ]
+   },
+   "note": "Se contrastaron el código de instalación y el ejemplo contra el README del commit con pruebas públicas satisfactorias. No se instaló el paquete.",
+   "caveat": "Material de aprendizaje. Las cifras cambian con los datos y supuestos. La prueba propuesta trabaja con datos inventados y no acredita resultados de inversión.",
+   "alt": [],
+   "goals": [
+    "aprender",
+    "finanzas"
+   ]
+  }
+ ]
+}

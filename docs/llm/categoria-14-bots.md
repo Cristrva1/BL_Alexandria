@@ -1,6 +1,6 @@
 # Alexandría para agentes · Bots y conexiones a exchanges
 
-Categoría 14 «Investigar finanzas y mercados» › subcategoría `bots`. 5 repos. Generado el 2026-12-20 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 14 «Investigar finanzas y mercados» › subcategoría `bots`. 5 repos. Generado el 2026-12-21 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=14&sub=bots · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -18,10 +18,10 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `ccxt` | Biblioteca que unifica APIs de exchanges para consultar mercados y desarrollar… | 2 Intermedio | 81 | MIT (OSI permisiva) | sin grupo |
+| `ccxt` | Biblioteca que unifica APIs de exchanges para consultar mercados y desarrollar… | 2 Intermedio | 80 | MIT (OSI permisiva) | sin grupo |
 | `freqtrade` | Bot de trading de criptomonedas con herramientas para preparar estrategias… | 2 Intermedio | 79 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `hummingbot` | Software para desarrollar y ejecutar bots de trading de criptomonedas mediante… | 2 Intermedio | 67 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `py-sdk` | SDK Python de Polymarket para integrar funciones de su plataforma mediante las… | 2 Intermedio | 54 | MIT (OSI permisiva) | sin grupo |
+| `py-sdk` | SDK Python de Polymarket para integrar funciones de su plataforma mediante las… | 2 Intermedio | 55 | MIT (OSI permisiva) | sin grupo |
 | `open-sol-bot` | Bot abierto de Solana que reúne seguimiento de operaciones y funciones de… | 3 Avanzado | 43 | Apache-2.0 (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -30,7 +30,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### ccxt (`ccxt`)
 
-- **Repo:** https://github.com/ccxt/ccxt · MIT · nivel 2 · 81/100
+- **Repo:** https://github.com/ccxt/ccxt · MIT · nivel 2 · 80/100
 - **Qué es:** CCXT, librería que, según el proyecto, unifica las APIs de más de 100 exchanges de criptomonedas y mercados de predicción. Licencia MIT.
 - **Cuándo elegirlo:** Casos: Unificar consultas de varios mercados; Construir una integración de datos de exchange.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node o paquete de tu lenguaje; exchange elegido; credenciales solo para funciones privadas; hardware prerequisites; API de IA: no; Node o paquete de tu lenguaje; exchange elegido; credenciales solo para funciones privadas.
@@ -76,7 +76,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### py-sdk (`py-sdk`)
 
-- **Repo:** https://github.com/Polymarket/py-sdk · MIT · nivel 2 · 54/100
+- **Repo:** https://github.com/Polymarket/py-sdk · MIT · nivel 2 · 55/100
 - **Qué es:** SDK oficial de Polymarket para Python (`polymarket-client`). Licencia MIT.
 - **Cuándo elegirlo:** Casos: Estudiar la API pública de Polymarket; Preparar una migración desde el cliente antiguo.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python y uv o pip; API y permisos según función; consulta de datos públicos; hardware prerequisites; API de IA: no; Python y uv o pip; API y permisos según función; consulta de datos públicos.

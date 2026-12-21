@@ -4,7 +4,7 @@
 
 Investiga mercados, compara estrategias y conecta herramientas financieras. Las demos y el backtesting se distinguen de la operación real.
 
-28 repos únicos · 4 subcategorías. [Ver en el explorador](../../docs/index.html#/area/trading).
+29 repos únicos · 4 subcategorías. [Ver en el explorador](../../docs/index.html#/area/trading).
 
 ## Opciones para empezar
 
@@ -72,10 +72,11 @@ Código y SDKs para conectar plataformas y automatizar operaciones.
 
 Referencias y demostraciones para entender los sistemas de inversión.
 
-[Explorar 1 repos](../../docs/index.html#/explorar?area=trading&topic=trading-aprender)
+[Explorar 2 repos](../../docs/index.html#/explorar?area=trading&topic=trading-aprender)
 
 | Repositorio | Para qué sirve | API de IA |
 |---|---|---|
 | [machine-learning-for-trading](../fichas/machine-learning-for-trading.md) | Material y código de Machine Learning for Trading para estudiar datos, modelos y evaluación de estrategias. | API de IA opcional |
+| [Quant Trading Math](../fichas/quant-trading-math.md) | Curso y librería Python para practicar estadística, series de tiempo y evaluación de simulaciones de mercado con datos ficticios. | Sin clave propia de API de IA en la ruta básica |
 
 La revisión de documentación no equivale a una instalación probada. Consulta cada ficha para acceso, coste, equipo y pasos de arranque.

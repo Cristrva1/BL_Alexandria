@@ -554,6 +554,36 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `claude-code`, `codex`, `tailwindcss`, `ui`
 **Alternativas (elige una):** `open-design`
 
+## `op-studio`
+role=app · exec=hybrid · setup=medium · mcp=True · prov=— · tags=diseño de interfaz,prototipo,vectorial,escenas 3D,GLB
+
+**Qué es:** Editor visual de escritorio para diseñar pantallas y prototipos vectoriales, crear escenas 3D editables y exportarlas como archivos GLB.
+**Stack:** Rust, Cargo.toml
+**Acceso y costes:**
+- API de IA: API de IA opcional. La edición manual y la exportación del ejemplo no requieren una clave de API de IA. Los perfiles de IA tienen sus propios requisitos.
+- Claude Code: Herramienta MCP para el agente
+- Codex: Herramienta MCP para el agente
+- Antigravity: Integración no documentada
+- Modelos locales: La función básica no necesita un modelo. El editor y el archivo de prueba se usan en el equipo sin cargar modelos. La ficha no acredita inferencia local en los perfiles de IA.
+- Coste: El coste depende del proveedor o la ruta. La descarga de escritorio con licencia MIT y la prueba manual son gratuitas. El uso de un modelo alojado o de un agente se rige por el acceso que elijas.
+- Equipo: Preparación según la ruta elegida. Elige un binario de escritorio para tu arquitectura. En Windows, comprueba el requisito de Visual C++. La documentación consultada no fija un mínimo de memoria o GPU para la escena.
+**Repo:** https://github.com/ZSeven-W/op-studio
+
+**Instalación** [?]:
+
+```
+Seguir la instalación original: https://github.com/ZSeven-W/op-studio/blob/main/README.md
+```
+
+_No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Diseñar la maqueta de una página con dos variantes y guardar sus capas editables.; Crear una escena con una figura de prueba y exportarla para revisarla en Blender.
+**Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales
+**Primera prueba propuesta:** Crea una escena ficticia con un cubo, guarda el .op y usa Export GLB.
+**Qué comprobar:** Puedes reabrir la escena editable y localizar el archivo .glb exportado.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `blender`, `three.js`, `react-three-fiber`
+
 ## `open-design`
 role=app · exec=hybrid · setup=medium · mcp=True · prov=— · tags=agents,design,typescript
 

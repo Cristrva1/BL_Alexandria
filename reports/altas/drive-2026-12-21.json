@@ -1,0 +1,80 @@
+{
+  "lote": "drive-2026-12-21",
+  "checked_at": "2026-12-21",
+  "added": [
+    {
+      "id": "op-studio",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "ZSeven-W/op-studio",
+      "github_id": 1159938129,
+      "stars": 7793,
+      "license": "MIT",
+      "pushed_at": "2026-12-21",
+      "archived": false,
+      "topics": [
+        "agent",
+        "agent-team",
+        "ai",
+        "claude",
+        "claude-code",
+        "codex",
+        "dsh-plugin",
+        "fimga",
+        "flutter",
+        "mcp",
+        "opencode",
+        "openpencil",
+        "pencil",
+        "react",
+        "react-native",
+        "rust",
+        "skill",
+        "ui",
+        "vibecoding",
+        "vibedesign"
+      ],
+      "homepage": "https://op.zseven.tech",
+      "default_branch": "main",
+      "language": "Rust",
+      "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export."
+    },
+    {
+      "id": "quant-trading-math",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "51bodila/quant-trading-math",
+      "github_id": 1490501084,
+      "stars": 4128,
+      "license": "MIT",
+      "pushed_at": "2026-12-10",
+      "archived": false,
+      "topics": [
+        "algorithmic-trading",
+        "black-scholes",
+        "python",
+        "quant",
+        "quant-interview",
+        "quantitative-finance"
+      ],
+      "homepage": "https://quant-trading-math.fullist.dev",
+      "default_branch": "main",
+      "language": "Python",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included."
+    }
+  ],
+  "skipped": [],
+  "warnings": [],
+  "reciprocal": {
+    "react-three-fiber": [
+      "op-studio"
+    ],
+    "lightweight-charts": [
+      "quant-trading-math"
+    ]
+  },
+  "new_subs": [],
+  "notes": [
+    "Identidades consultadas en GitHub. Las pruebas de instalación se registran por separado."
+  ]
+}

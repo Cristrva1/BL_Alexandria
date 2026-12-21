@@ -461,7 +461,7 @@ _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 **Primera prueba propuesta:** Abre el ejemplo de línea y pasa el cursor por tres fechas distintas.
 **Qué comprobar:** El cursor muestra un valor diferente al recorrer los puntos del gráfico.
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `duckdb`, `pandas`, `playwright`
+**Combina con:** `duckdb`, `pandas`, `playwright`, `quant-trading-math`
 
 ## `maigret`
 role=app · exec=local · setup=easy · mcp=False · prov=— · tags=osint,python,cli,security

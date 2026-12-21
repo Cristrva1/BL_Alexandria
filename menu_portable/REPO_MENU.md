@@ -2,7 +2,7 @@
 
 [Explorar por áreas prácticas y configuración de asistentes](REPO_AREAS.md).
 
-> Revisión del índice: 2026-12-20 · 993 repos curados · Documento 100% para IA.
+> Revisión del índice: 2026-12-21 · 995 repos curados · Documento 100% para IA.
 > COPIA esta carpeta (`menu_portable/`) a la raíz de tu proyecto y
 > referencia este archivo desde tu AGENTS.md / system prompt.
 
@@ -11,7 +11,7 @@
 ## INSTRUCCIONES PARA EL AGENTE (léeme entero, soy corto)
 
 Eres un agente que debe elegir qué repositorios instalar/usar para un
-proyecto concreto. Tienes un menú curado de **993 repos** de IA y
+proyecto concreto. Tienes un menú curado de **995 repos** de IA y
 automatización. Objeto: gastar MÍNIMOS tokens y NO visitar la web.
 
 PROTOCOLO (en orden):
@@ -484,7 +484,7 @@ Detalle: `REPO_MENU_cats/08-chats-modelos-locales-y-espacios-privados.md`
 - `textgen` [A|loc|M|+] — App open source para LLM locales con texto, visión, herramientas y API compatible con OpenAI y Anthropic. — tags: chatbot,local,inference,python — prov: local — alt: jan,open-webui
 - `transformers.js` [L|loc|M|+] — Biblioteca de Hugging Face que ejecuta modelos Transformers de texto, visión y audio en JavaScript. — tags: motores,browser,javascript,transformers,webml
 
-### 9. Diseñar y construir interfaces web (33)
+### 9. Diseñar y construir interfaces web (34)
 Detalle: `REPO_MENU_cats/09-dise-ar-y-construir-interfaces-web.md`
 
 - `ai-website-cloner-template` [L|loc|M|+] — Plantilla para que un agente de código estudie una web de referencia y prepare una implementación de su interf — tags: ia-ui,template,typescript
@@ -505,6 +505,7 @@ Detalle: `REPO_MENU_cats/09-dise-ar-y-construir-interfaces-web.md`
 - `mui` [L|loc|E|?] — Librería de componentes React completa que implementa Material Design de Google. — tags: ui,react,javascript — alt: ant-design,ui,heroui,chakra-ui,mantine
 - `normalize.css` [L|loc|E|+] — Hoja de estilos que normaliza los defaults entre navegadores para partir de una base de rendering uniforme. — tags: ui,design
 - `onlook` [A|loc|E|?] — Aplicación de escritorio para diseñar sobre tu app real en un lienzo visual mientras tu agente de código (Clau — tags: design,ui,coding-agent,typescript — prov: anthropic — alt: open-design
+- `op-studio` [A|hyb|M|?] — Editor visual de escritorio para diseñar pantallas y prototipos vectoriales, crear escenas 3D editables y expo — tags: diseño de interfaz,prototipo,vectorial,escenas 3D,GLB
 - `open-design` [A|hyb|M|+] — Espacio de diseño colaborativo con IA que genera, maqueta y anima interfaces desde lenguaje natural. — tags: agents,design,typescript — alt: onlook
 - `openui` [L|hyb|E|+] — Estándar abierto de Thesys para UI generativa: el LLM responde con interfaces, no solo texto. — tags: ui,agents,typescript
 - `penpot` [A|loc|H|?] — Plataforma open-source de diseño y prototipado colaborativo, pensada para equipos de producto y diseño que qui — tags: design,docker
@@ -633,7 +634,7 @@ Detalle: `REPO_MENU_cats/13-pdf-ocr-y-procesamiento-de-documentos.md`
 - `unstructured` [L|hyb|M|+] — ETL open source que transforma documentos complejos en datos estructurados para LLM. — tags: docs,data,python — alt: docling,xberg,tika
 - `xberg` [L|hyb|E|+] — Motor de extracción de documentos en Rust: texto, tablas y metadatos de más de 100 formatos, con OCR, transcri — tags: docs,rust,pdf,mcp — alt: tika,unstructured
 
-### 14. Investigar finanzas y mercados (26)
+### 14. Investigar finanzas y mercados (27)
 Detalle: `REPO_MENU_cats/14-investigar-finanzas-y-mercados.md`
 
 - `autohedge` [R|cld|H|+] — Experimento de agentes coordinados para análisis de mercado, riesgo y flujos de trading automatizado. — tags: finanzas,ai,blackrock,finance,goldmansachs,hedgefund,jpmorgan,ml
@@ -655,6 +656,7 @@ Detalle: `REPO_MENU_cats/14-investigar-finanzas-y-mercados.md`
 - `prediction-market-backtesting` [L|loc|M|?] — Añade ejemplos y componentes de backtesting para analizar mercados de predicción con datos y estrategias histó
 - `py-sdk` [L|loc|M|+] — SDK Python de Polymarket para integrar funciones de su plataforma mediante las APIs y credenciales correspondi — tags: bots,library,python
 - `qlib` [P|loc|H|+] — Plataforma de Microsoft para investigación cuantitativa con datos, modelos y evaluación de estrategias. — tags: finanzas,algorithmic-trading,auto-quant,deep-learning,finance,fintech,investment,machine-learning
+- `quant-trading-math` [L|loc|M|+] — Curso y librería Python para practicar estadística, series de tiempo y evaluación de simulaciones de mercado c — tags: estadística,simulación,educación financiera,python,MCP
 - `quantharness` [R|cld|M|+] — Sistema experimental de agentes LLM que combina indicadores técnicos, patrones y tendencias para análisis de t — tags: finanzas,agentic-ai,large-language-models,html
 - `quantstats` [L|loc|M|+] — Convierte una serie de rendimientos en un informe con gráficos de rentabilidad acumulada, caídas y comparación — tags: rendimientos,informes,python
 - `ta-lib-python` [L|loc|M|+] — Calcula indicadores como medias móviles y RSI a partir de series numéricas, para análisis y ejercicios financi — tags: indicadores,python,series temporales

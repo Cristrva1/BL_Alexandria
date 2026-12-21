@@ -1,0 +1,78 @@
+{
+ "batch": "altas-drive-2026-12-21",
+ "checked_at": "2026-12-21",
+ "method": "Identidad canónica, documentación original, dependencias declaradas, avisos públicos y evidencia de versión o pruebas del mantenedor.",
+ "repos": {
+  "op-studio": {
+   "que_es": "Aplicación de diseño vectorial y prototipado con editor nativo y un espacio de trabajo tridimensional.",
+   "que_hace": "Permite diseñar pantallas, editar figuras tridimensionales y sacar un modelo a formato GLB para continuar en otra aplicación.",
+   "como_lo_hace": "Combina un lienzo de capas con el editor 3D Stage. El documento .op conserva la edición y la exportación GLB genera una copia del modelo.",
+   "combina_con": [
+    {
+     "id": "blender",
+     "motivo": "Importa el GLB de prueba para inspeccionar el modelo y continuar su edición en una aplicación 3D."
+    },
+    {
+     "id": "three.js",
+     "motivo": "Carga el GLB exportado con el cargador glTF para mostrar el modelo en una página."
+    },
+    {
+     "id": "react-three-fiber",
+     "motivo": "Muestra la escena exportada dentro de un componente React que renderice el modelo GLB."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/ZSeven-W/op-studio/releases/tag/v0.10.0",
+    "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/README.md",
+    "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/docs/3d-stage.md",
+    "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/docs/security/antivirus-false-positives.md",
+    "https://github.com/ZSeven-W/op-studio/blob/v0.10.0/Cargo.lock",
+    "https://github.com/ZSeven-W/op-studio/security/advisories",
+    "https://github.com/ZSeven-W/op-studio/actions/runs/50814042265"
+   ],
+   "github": {
+    "name_with_owner": "ZSeven-W/op-studio",
+    "archived": false,
+    "pushed_at": "2026-12-21",
+    "license": "MIT",
+    "primary_language": "Rust",
+    "checked_at": "2026-12-21",
+    "latest_release": "v0.10.0 (2026-12-20)"
+   }
+  },
+  "quant-trading-math": {
+   "que_es": "Material educativo con módulos de estadística aplicada, series de tiempo y evaluación de simulaciones.",
+   "que_hace": "Explica por qué una métrica puede cambiar al probar muchas variantes y permite reproducir ejemplos con funciones de Python.",
+   "como_lo_hace": "NumPy y SciPy ejecutan los cálculos. El repositorio incluye pruebas unitarias y un servidor MCP opcional que expone funciones a clientes compatibles.",
+   "combina_con": [
+    {
+     "id": "marimo",
+     "motivo": "Reúne en un cuaderno reproducible la serie ficticia, sus supuestos y el resultado numérico."
+    },
+    {
+     "id": "vectorbt",
+     "motivo": "Genera series de resultados de una simulación y revisa después sus estadísticas como un ejercicio independiente."
+    },
+    {
+     "id": "lightweight-charts",
+     "motivo": "Dibuja en el navegador una serie ficticia o un resultado que hayas exportado para explicar el ejercicio."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/README.md",
+    "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/pyproject.toml",
+    "https://github.com/51bodila/quant-trading-math/blob/19e52378e8ac499bd833d51c35bb6efbadf4315c/qtmath/mcp_server.py",
+    "https://github.com/51bodila/quant-trading-math/actions/runs/48605191913",
+    "https://github.com/51bodila/quant-trading-math/security/advisories"
+   ],
+   "github": {
+    "name_with_owner": "51bodila/quant-trading-math",
+    "archived": false,
+    "pushed_at": "2026-12-10",
+    "license": "MIT",
+    "primary_language": "Python",
+    "checked_at": "2026-12-21"
+   }
+  }
+ }
+}

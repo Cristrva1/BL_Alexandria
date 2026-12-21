@@ -4,7 +4,7 @@
 
 Diseña una página, construye su interfaz y prepara su publicación. Empieza por el tipo de herramienta que necesitas.
 
-76 repos únicos · 10 subcategorías. [Ver en el explorador](../../docs/index.html#/area/frontend).
+77 repos únicos · 10 subcategorías. [Ver en el explorador](../../docs/index.html#/area/frontend).
 
 ## Qué usar para tu web
 
@@ -16,12 +16,13 @@ Diseña una página, construye su interfaz y prepara su publicación. Empieza po
 
 Diseñar y construir pantallas desde una interfaz visual.
 
-[Explorar 5 repos](../../docs/index.html#/explorar?area=frontend&topic=web-editores)
+[Explorar 6 repos](../../docs/index.html#/explorar?area=frontend&topic=web-editores)
 
 | Repositorio | Para qué sirve | API de IA |
 |---|---|---|
 | [Excalidraw](../fichas/excalidraw.md) | Pizarra virtual open source para diagramas con estilo dibujado a mano, colaborativa. | Sin clave propia de API de IA en la ruta básica |
 | [Onlook](../fichas/onlook.md) | Aplicación de escritorio para diseñar sobre tu app real en un lienzo visual mientras tu agente de código (Claude Code o Codex) escribe los cambios. | Sin clave propia de API de IA en la ruta básica |
+| [OP Studio (antes OpenPencil)](../fichas/op-studio.md) | Editor visual de escritorio para diseñar pantallas y prototipos vectoriales, crear escenas 3D editables y exportarlas como archivos GLB. | API de IA opcional |
 | [open-design](../fichas/open-design.md) | Espacio de diseño colaborativo con IA que genera, maqueta y anima interfaces desde lenguaje natural. | API de IA opcional |
 | [penpot](../fichas/penpot.md) | Plataforma open-source de diseño y prototipado colaborativo, pensada para equipos de producto y diseño que quieren soberanía sobre sus archivos. | Sin clave propia de API de IA en la ruta básica |
 | [plasmic](../fichas/plasmic.md) | Builder visual para apps y sitios conectado a tu propia base de código, que permite diseñar y publicar sin perder el control del código real. | Sin clave propia de API de IA en la ruta básica |

@@ -19,6 +19,12 @@
     {
      "id": "playwright",
      "motivo": "Comprueba en el navegador si el gráfico responde al cursor."
+    },
+    {
+     "id": "quant-trading-math",
+     "motivo": "Combinación recíproca: Quant Trading Math lo enlaza como «Dibuja en el navegador una serie ficticia o un resultado que hayas exportado para explicar el ejercicio».",
+     "orden_instalacion": "Orden indicado desde Quant Trading Math: sin orden específico",
+     "reciproca_de": "quant-trading-math"
     }
    ],
    "fuentes": [
