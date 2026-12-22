@@ -1,0 +1,56 @@
+{
+  "lote": "drive-2026-12-22",
+  "checked_at": "2026-12-22",
+  "added": [
+    {
+      "id": "spannercg",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "cloudspannerecosystem/spannercg",
+      "github_id": 1478274710,
+      "stars": 1928,
+      "license": "MIT",
+      "pushed_at": "2026-12-22",
+      "archived": false,
+      "topics": [
+        "code-graph",
+        "code-graphs",
+        "spanner-graph"
+      ],
+      "homepage": "https://docs.cloud.google.com/spanner/docs/graph/overview",
+      "default_branch": "main",
+      "language": "TypeScript",
+      "description": "Spanner Code Graph empowers coding agents with enterprise codebase context."
+    },
+    {
+      "id": "diffusers-js",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "huggingface/diffusers.js",
+      "github_id": 644390701,
+      "stars": 320,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-22",
+      "archived": false,
+      "topics": [],
+      "homepage": null,
+      "default_branch": "main",
+      "language": "TypeScript",
+      "description": "Diffusers.js: image, video and music generation in your browser"
+    }
+  ],
+  "skipped": [],
+  "warnings": [],
+  "reciprocal": {
+    "repomix": [
+      "spannercg"
+    ],
+    "transformers.js": [
+      "diffusers-js"
+    ]
+  },
+  "new_subs": [],
+  "notes": [
+    "Identidades consultadas en GitHub. Las pruebas de instalación se registran por separado."
+  ]
+}

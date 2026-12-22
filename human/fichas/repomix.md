@@ -35,6 +35,7 @@ Se ejecuta con `npx repomix@latest`, `npm install -g repomix` o `brew install re
 | [markitdown](markitdown.md) | Convertir documentos del repo a Markdown antes de empaquetar. (combinación por arquitectura) | Convierte PDF/DOCX con MarkItDown y empaqueta después. |
 | [tools](tools.md) | Combinación recíproca: tools lo enlaza como «Envoltorio `repomix_runner.py`». | Orden indicado desde tools: Instala repomix (npm). |
 | [codebase-memory-mcp](codebase-memory-mcp.md) | Combinación recíproca: codebase-memory-mcp lo enlaza como «Empaquetar módulos concretos tras localizarlos en el grafo. (combinación por arquitectura)». | Orden indicado desde codebase-memory-mcp: Localiza con el grafo y empaqueta con Repomix. |
+| [Spanner Code Graph](spannercg.md) | Combinación recíproca: Spanner Code Graph lo enlaza como «Genera una selección textual de archivos ficticios y contrástala con las relaciones del grafo». | Orden indicado desde Spanner Code Graph: sin orden específico |
 
 **Notas:** Empaqueta archivos y contexto del repositorio para enviarlos al agente.
 

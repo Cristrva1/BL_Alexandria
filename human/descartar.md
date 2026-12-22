@@ -95,10 +95,11 @@ Nada se borra: cuando dos repos cumplen la misma función se marcan como alterna
 | [Weaviate](fichas/weaviate.md) | [Qdrant](fichas/qdrant.md), [Milvus](fichas/milvus.md) |
 | [ast-grep](fichas/ast-grep.md) | [Semgrep](fichas/semgrep.md) |
 | [codebase-memory-mcp](fichas/codebase-memory-mcp.md) | [codegraph](fichas/codegraph.md), [Serena](fichas/serena.md), [graphify](fichas/graphify.md) |
-| [codegraph](fichas/codegraph.md) | [codebase-memory-mcp](fichas/codebase-memory-mcp.md), [Serena](fichas/serena.md), [graphify](fichas/graphify.md) |
+| [codegraph](fichas/codegraph.md) | [codebase-memory-mcp](fichas/codebase-memory-mcp.md), [Serena](fichas/serena.md), [graphify](fichas/graphify.md), [Spanner Code Graph](fichas/spannercg.md) |
 | [Gitleaks](fichas/gitleaks.md) | [TruffleHog](fichas/trufflehog.md) |
 | [graphify](fichas/graphify.md) | [codegraph](fichas/codegraph.md), [Serena](fichas/serena.md), [codebase-memory-mcp](fichas/codebase-memory-mcp.md) |
 | [SonarQube Community Build](fichas/sonarqube.md) | [Semgrep](fichas/semgrep.md) |
+| [Spanner Code Graph](fichas/spannercg.md) | [codegraph](fichas/codegraph.md) |
 | [TruffleHog](fichas/trufflehog.md) | [Gitleaks](fichas/gitleaks.md) |
 | [AnythingLLM](fichas/anything-llm.md) | [Open WebUI](fichas/open-webui.md), [Khoj](fichas/khoj.md), [PrivateGPT](fichas/private-gpt.md), [onyx](fichas/onyx.md) |
 | [chatbox](fichas/chatbox.md) | [Jan](fichas/jan.md), [NextChat](fichas/nextchat.md), [LobeHub](fichas/lobehub.md) |
@@ -156,6 +157,8 @@ Nada se borra: cuando dos repos cumplen la misma función se marcan como alterna
 | [Umami](fichas/umami.md) | [Plausible Analytics](fichas/plausible.md), [Matomo](fichas/matomo.md) |
 | [WrenAI](fichas/wrenai.md) | [NVIDIA Auto Ontology](fichas/auto-ontology.md) |
 | [ComfyUI](fichas/comfyui.md) | [WanGP](fichas/wan2gp.md) |
+| [diffusers](fichas/diffusers.md) | [Diffusers.js](fichas/diffusers-js.md) |
+| [Diffusers.js](fichas/diffusers-js.md) | [diffusers](fichas/diffusers.md) |
 | [ImageMagick](fichas/imagemagick.md) | [Pillow](fichas/pillow.md) |
 | [InvokeAI](fichas/invokeai.md) | [Krita AI Diffusion](fichas/krita-ai-diffusion.md) |
 | [Krita AI Diffusion](fichas/krita-ai-diffusion.md) | [InvokeAI](fichas/invokeai.md) |

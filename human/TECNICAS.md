@@ -579,12 +579,13 @@ No todas las tareas necesitan el modelo superior. Manda el trabajo de fondo a mo
 2. Define reglas: consultas rápidas con Haiku, el modo opusplan por defecto y el modelo superior solo cuando lo justifique.
 3. Si quieres combinar proveedores, prueba un enrutador local como claude-code-router.
 4. Repite la misma tarea, compara y quédate solo con lo que la hizo más rápida o barata.
+5. Si pagas una API, compara una muestra ficticia con y sin una sola optimización. Para caché de prefijos, conserva el tramo común al inicio y revisa fichas de uso y coste por escritura y lectura. Si la tarea puede esperar, contrasta también su procesamiento por lotes. Mantén el mismo criterio para aceptar la salida.
 
 **Por qué ayuda:** Medir antes y después evita instalar herramientas que suenan bien pero no ahorran nada.
 
 **Antes de usarla:** Cada plugin instalado ocupa contexto, y las cifras de ahorro de las listas citadas son de sus autores, sin verificar.
 
-Fuentes: [Claude Code: gestionar costes y elegir modelo](https://code.claude.com/docs/en/costs#reduce-token-usage) · [Repositorio de ccusage](https://github.com/ryoppippi/ccusage) · [Monitor de uso de Claude Code](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor) · [Repositorio de claude-code-router](https://github.com/musistudio/claude-code-router)
+Fuentes: [Claude Code: gestionar costes y elegir modelo](https://code.claude.com/docs/en/costs#reduce-token-usage) · [Repositorio de ccusage](https://github.com/ryoppippi/ccusage) · [Monitor de uso de Claude Code](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor) · [Repositorio de claude-code-router](https://github.com/musistudio/claude-code-router) · [Anthropic, lectura y escritura de la caché de prefijos](https://platform.claude.com/docs/en/build-with-claude/prompt-caching) · [Anthropic, cuándo agrupar solicitudes asíncronas](https://platform.claude.com/docs/en/build-with-claude/batch-processing)
 
 ### Un AGENTS.md corto que sirva de índice y ahorre tokens
 
@@ -1382,6 +1383,7 @@ Antes de producir video con un agente, decide si basta con animación hecha en c
 3. Para una escena 3D o generativa, revisa los requisitos de cada motor y mide una muestra en tu equipo antes de renderizar el video completo.
 4. Guarda los datos de marca (logos, textos aprobados) aparte del código y revísalos antes de cada render.
 5. Antes de instalar una biblioteca de estilos, mira una muestra de Lemo-Opuscar y elige un solo plano que quieras reproducir con tus propios materiales. Si necesitas combinar un objeto 3D con títulos en Remotion, consulta ThreeCanvas. Si necesitas dirigir cámara y luces en una escena completa, prueba ese plano en Blender.
+6. Para un plano con voz en HyperFrames, empieza con una grabación de prueba. Anota en segundos el inicio de dos frases y alinea un cambio visual con cada una. Recorre esos instantes en la vista previa antes de renderizar toda la pieza.
 
 **Por qué ayuda:** Evita comprar o alquilar hardware que el proyecto no necesita y hace que los renders sean repetibles.
 
@@ -1403,7 +1405,7 @@ npx skills add remotion-dev/skills
 
 Descarga desde GitHub las skills oficiales de Remotion y las añade a la configuración del agente.
 
-Fuentes: [Repositorio de HyperFrames](https://github.com/heygen-com/hyperframes) · [Skills oficiales de Remotion](https://github.com/remotion-dev/skills) · [Licencia de Remotion](https://www.remotion.dev/pricing) · [Publicación sobre skills de video y motion](https://x.com/Y0urDumble/status/2119023461267833047) · [Publicación sobre proyectos de motion design](https://x.com/e1genqq/status/2118440874883391727) · [Galería oficial de estilos de Lemo-Opuscar](https://lemomo-ai.github.io/lemo-opuscar/) · [Integrar escenas 3D con ThreeCanvas en Remotion](https://www.remotion.dev/docs/three-canvas) · [Iluminación en el manual de Blender](https://docs.blender.org/manual/en/latest/render/workbench/lighting.html)
+Fuentes: [Repositorio de HyperFrames](https://github.com/heygen-com/hyperframes) · [Skills oficiales de Remotion](https://github.com/remotion-dev/skills) · [Licencia de Remotion](https://www.remotion.dev/pricing) · [Publicación sobre skills de video y motion](https://x.com/Y0urDumble/status/2119023461267833047) · [Publicación sobre proyectos de motion design](https://x.com/e1genqq/status/2118440874883391727) · [Galería oficial de estilos de Lemo-Opuscar](https://lemomo-ai.github.io/lemo-opuscar/) · [Integrar escenas 3D con ThreeCanvas en Remotion](https://www.remotion.dev/docs/three-canvas) · [Iluminación en el manual de Blender](https://docs.blender.org/manual/en/latest/render/workbench/lighting.html) · [HyperFrames, guía para ajustar animaciones al ritmo](https://hyperframes.heygen.com/lessons/timing)
 
 ### Planear un corto animado toma por toma con un agente
 

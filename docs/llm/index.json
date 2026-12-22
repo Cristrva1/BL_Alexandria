@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-21",
+ "fecha": "2026-12-22",
  "max_tokens": 25000,
  "estimacion": "caracteres / 3.5",
  "archivos": [
@@ -223,10 +223,10 @@
    "cat": 7,
    "sub": "codigo",
    "titulo": "Entender y empaquetar código para agentes",
-   "repos": 7,
+   "repos": 8,
    "archivo": "categoria-7-codigo.md",
-   "caracteres": 14276,
-   "tokens_estimados": 4079
+   "caracteres": 15646,
+   "tokens_estimados": 4471
   },
   {
    "cat": 7,
@@ -250,10 +250,10 @@
    "cat": 7,
    "sub": null,
    "titulo": "Entender código y comprobar su calidad",
-   "repos": 32,
+   "repos": 33,
    "archivo": "categoria-7.md",
-   "caracteres": 48020,
-   "tokens_estimados": 13721
+   "caracteres": 49399,
+   "tokens_estimados": 14115
   },
   {
    "cat": 8,
@@ -261,8 +261,8 @@
    "titulo": "Motores para correr modelos en local",
    "repos": 14,
    "archivo": "categoria-8-motores.md",
-   "caracteres": 24581,
-   "tokens_estimados": 7024
+   "caracteres": 24610,
+   "tokens_estimados": 7032
   },
   {
    "cat": 8,
@@ -297,8 +297,8 @@
    "titulo": "Chats, modelos locales y espacios privados",
    "repos": 33,
    "archivo": "categoria-8.md",
-   "caracteres": 57823,
-   "tokens_estimados": 16521
+   "caracteres": 57852,
+   "tokens_estimados": 16530
   },
   {
    "cat": 9,
@@ -421,10 +421,10 @@
    "cat": 11,
    "sub": "modelos",
    "titulo": "Modelos, librerías y control",
-   "repos": 2,
+   "repos": 3,
    "archivo": "categoria-11-modelos.md",
-   "caracteres": 6305,
-   "tokens_estimados": 1802
+   "caracteres": 7685,
+   "tokens_estimados": 2196
   },
   {
    "cat": 11,
@@ -439,10 +439,10 @@
    "cat": 11,
    "sub": null,
    "titulo": "Generar y editar imágenes con IA",
-   "repos": 12,
+   "repos": 13,
    "archivo": "categoria-11.md",
-   "caracteres": 21206,
-   "tokens_estimados": 6059
+   "caracteres": 22596,
+   "tokens_estimados": 6457
   },
   {
    "cat": 12,

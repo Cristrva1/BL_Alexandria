@@ -265,6 +265,7 @@ Trabaja sobre un proyecto desde CLI, editor o escritorio; las superficies y perm
 - Si SVG & 3D Design aparece en Plugins en tu cliente de escritorio, crea un icono sencillo en una carpeta de prueba. Solicita un SVG con formas editables y pide un cambio de color. Vuelve a abrir el archivo para comprobar el cambio.
 - Si prefieres no instalar nada en tu equipo, prueba Codex Cloud: en una tarea nueva elige Work in > Cloud. Si aparece Default environment en el selector, puedes empezar sin elegir repositorio. Para un proyecto propio, crea un entorno con Create environment, revisa el informe de configuración y pulsa Publish.
 - Si Skydive aparece en la barra lateral de ChatGPT para Windows o Mac, abre antes un documento ficticio y pide que señale un botón sin pulsarlo. Revisa los permisos de pantalla y control de aplicaciones antes de solicitar cambios.
+- Si mantienes un proyecto de código abierto, consulta los criterios de Codex for Open Source. Verifica si el proyecto cumple los requisitos y solicita el beneficio desde la página oficial. La elegibilidad y la aprobación determinan el acceso.
 
 ### Límites
 
@@ -310,6 +311,8 @@ Fichas del catálogo: [codex](fichas/codex.md)
 - [OpenAI, despliegue de GPT-6.3 Astra por superficie](https://learn.chatgpt.com/docs/whats-new/gpt-63-astra) · 2026-12-14
 - [OpenAI, llegada de Skydive a Windows el 18 de diciembre](https://openai.com/index/meet-skydive/) · 2026-12-21
 - [OpenAI, uso de Skydive en Mac y Windows, permisos y prueba temporal](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows) · 2026-12-21
+- [OpenAI, beneficios y criterios de Codex for Open Source](https://learn.chatgpt.com/community/codex-for-oss) · 2026-12-22
+- [OpenAI, condiciones del programa Codex for Open Source](https://learn.chatgpt.com/docs/codex-for-oss-terms) · 2026-12-22
 
 <a id="claude-code"></a>
 
@@ -436,20 +439,23 @@ Organiza trabajo con agentes en las superficies App, CLI o IDE de Google Antigra
 
 **Qué comprobar:** Puedes localizar el cambio y repetir su verificación sin depender de la conversación.
 
-**Cuenta y compatibilidad:** Inicia sesión con una cuenta personal de Google (planes Free, Pro y Ultra) o con una cuenta de empresa de Gemini Enterprise o Google Cloud. Una API de Gemini u otro proveedor para tu aplicación es otra configuración.
+**Cuenta y compatibilidad:** Inicia sesión con una cuenta de Google admitida. Remote Agents está disponible en Free, Google AI Plus, Pro y Ultra con cuentas personales. En organizaciones admitidas de Gemini Team o Workspace con pago por uso, el administrador debe habilitar Hosted remote agents. La API de una aplicación propia se configura aparte.
 
-**Costes:** Los planes de cuentas personales (Free, Google AI Plus, Pro y Ultra) tienen cuotas y límites semanales distintos; Pro y Ultra pueden usar créditos de IA comprados al agotar la cuota. Los planes de Google Workspace no incluyen planes de Antigravity. En la CLI, /usage muestra el consumo y la cuota. Los servicios externos del proyecto se pagan aparte.
+**Costes:** Las cuotas de las cuentas personales dependen del plan. En la CLI, /usage muestra el consumo. Un Remote Agent de una cuenta personal Free usa las condiciones y los límites del plan. Los créditos, servicios externos y el acceso de una organización pueden tener su propia facturación.
 
 ### Mejoras después de la primera prueba
 
 - Añade reglas del espacio de trabajo con contexto breve.
 - Convierte una rutina útil en una skill antes de instalar colecciones completas.
 - Define qué evidencia debe entregar un agente al finalizar.
+- Con Antigravity CLI 1.6.0 o posterior, abre Agent View y prueba Needs you en un proyecto ficticio. Revisa qué pide cada sesión antes de responder o aprobar una acción.
+- Para probar Remote Agents en la web, abre una conversación breve sin proyecto y usa texto ficticio. Revisa el plan y los permisos antes de conectar repositorios o archivos.
 
 ### Límites
 
 - No intercambies configuraciones entre App, CLI e IDE sin comprobar que la documentación las comparte.
 - Si usabas Gemini CLI con una cuenta gratuita o Google AI Pro o Ultra, ese acceso pasó a Antigravity CLI (agy) el 18 de junio de 2026, según el README de Gemini CLI. Al abrir agy por primera vez ofrece importar skills, reglas (GEMINI.md y AGENTS.md) y servidores MCP; algunos temas visuales no se trasladan.
+- Agent View puede usar un servidor de sesiones local compartido. Remote Agents ejecuta tareas en la nube de Google. Verifica cuál de los dos entornos ve el proyecto antes de adjuntar archivos.
 
 ### Comando: Comprobar la instalación de la CLI
 
@@ -463,6 +469,18 @@ Muestra la versión instalada; no abre una sesión.
 
 [Fuente del comando](https://antigravity.google/docs/getting-started)
 
+### Comando: Ver solo las sesiones que requieren atención
+
+Dónde: Terminal con Antigravity CLI 1.6.0 o posterior
+
+```text
+agy agentview --needs-you
+```
+
+Abre Agent View filtrado a conversaciones que esperan una aprobación, una decisión o una respuesta. Revisa la acción antes de aprobarla.
+
+[Fuente del comando](https://antigravity.google/docs/cli/agent-view/)
+
 Fichas del catálogo: [antigravity-cli](fichas/antigravity-cli.md) · [antigravity-awesome-skills](fichas/antigravity-awesome-skills.md)
 
 ### Fuentes
@@ -471,6 +489,8 @@ Fichas del catálogo: [antigravity-cli](fichas/antigravity-cli.md) · [antigravi
 - [Planes de Google Antigravity](https://antigravity.google/docs/plans) · 2026-12-05
 - [Migración de Gemini CLI a Antigravity CLI](https://antigravity.google/docs/cli/gcli-migration) · 2026-12-05
 - [Aviso de Gemini CLI sobre el paso a Antigravity CLI](https://github.com/google-gemini/gemini-cli) · 2026-12-05
+- [Google, Agent View y filtros de Antigravity CLI](https://antigravity.google/docs/cli/agent-view/) · 2026-12-22
+- [Google, planes compatibles y alcance de Remote Agents](https://antigravity.google/docs/remote-agents/) · 2026-12-22
 
 <a id="deepseek-harness"></a>
 
@@ -4121,6 +4141,7 @@ Temario universitario con materiales sobre herramientas, memoria, recuperación 
 ### Mejoras después de la primera prueba
 
 - Cuando ya puedas identificar los componentes, compara tu esquema con las clases sobre herramientas y evaluación del programa.
+- Abre Building an Agent Harness y busca Deterministic tests. Escribe a mano dos respuestas de modelo que tu agente podría recibir y el resultado que esperarías para cada una. Ese ensayo permite entender la prueba sin API. Si implementas la tarea del curso, los tests iniciales fallan hasta que completes el código y las pruebas Live llaman al proveedor.
 
 ### Límites
 
@@ -4129,6 +4150,8 @@ Temario universitario con materiales sobre herramientas, memoria, recuperación 
 ### Fuentes
 
 - [Temario y materiales oficiales de Stanford](https://cs329z.stanford.edu/) · 2026-12-18
+- [Repositorio oficial de la primera práctica, pruebas deterministas y con modelo real](https://github.com/cs329z/assignment1-harness) · 2026-12-22
+- [Repositorio oficial de la práctica de evaluación, requisitos y enunciado](https://github.com/cs329z/assignment2-evals) · 2026-12-22
 
 <a id="muse-glimmer-1-5"></a>
 
@@ -4646,7 +4669,7 @@ Cuando quieres entender de verdad un tema y no solo leer un resumen.
 Quiero entender [tema] para [objetivo]. Hoy sé esto: [nivel actual]. Antes de explicar, dime qué supones sobre mi punto de partida y ajústalo con una o dos preguntas.
 Construye la explicación desde las ideas básicas, con una analogía cotidiana por concepto y señalando dónde deja de servir cada analogía.
 Incluye cómo evolucionó la idea, los errores típicos de principiante y tres preguntas que se haría alguien experto.
-Cada pocos pasos, hazme una pregunta para comprobar si lo entendí y no sigas hasta que responda.
+Haz una pregunta por turno y espera mi respuesta. Lleva una lista breve de lo que ya pude explicar y de los puntos donde necesité pistas. Vuelve a preguntar por uno de esos puntos más adelante con un ejemplo distinto.
 Marca qué es consenso, qué está en debate y qué no sabes con seguridad; sugiere dos o tres lecturas de referencia que yo pueda verificar. Si quieres crear archivos o tarjetas de estudio, pregúntame antes.
 Al final, pídeme que explique el tema con mis palabras y señala qué me falta.
 ```
@@ -4654,6 +4677,8 @@ Al final, pídeme que explique el tema con mis palabras y señala qué me falta.
 **Resultado esperado:** Una explicación por capas con preguntas de control y una comprobación final de lo que realmente entendiste.
 
 Idea de partida: [Prompts para aprender en profundidad](https://www.instagram.com/p/DeSdMhBicI8/). Texto reescrito por Alexandría.
+
+Referencia oficial: [Jane Street, instrucciones originales de Socratic Tutor](https://github.com/janestreet/agent_skills/blob/45a7e47ad18b692e0df94df5619bc38b482f3d51/socratic-tutor/SKILL.md) · 2026-12-22.
 
 ### Probar tu app con cinco usuarios simulados
 
@@ -5191,7 +5216,7 @@ Cuando una parte de un proyecto funciona pero cuesta entenderla o mantenerla.
 ```text
 Revisa [ruta o fragmento]. Tengo que conservar [comportamiento visible]. Usa [dato ficticio] para comprobarlo.
 Antes de editar, ejecuta una prueba pequeña y muestra el resultado. Si el caso ya falla, descríbelo y deja pendiente la simplificación.
-Identifica una sola parte redundante. Simplifícala sin cambiar los datos de entrada, los mensajes que ve la persona o los permisos.
+Si sospechas que el mismo arreglo se repite, señala dos casos concretos en el historial o en el código. Pide que los confirme y dibuja un esquema corto del flujo actual y del flujo propuesto. Identifica una sola parte redundante. Simplifícala sin cambiar los datos de entrada, los mensajes que ve la persona o los permisos.
 Ejecuta la misma prueba y compara los resultados. Devuelve el cambio, la evidencia y cualquier comportamiento que quedó fuera de la prueba.
 ```
 

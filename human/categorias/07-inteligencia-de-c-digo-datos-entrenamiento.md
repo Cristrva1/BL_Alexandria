@@ -4,7 +4,7 @@
 
 Índices de código, análisis, calidad, benchmarks y herramientas de desarrollo. Empieza por comprender el proyecto y después elige qué comprobaciones necesitas.
 
-32 repos · 3 secciones
+33 repos · 3 secciones
 
 ## Puntos de partida
 
@@ -18,7 +18,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 
 ## Secciones
 
-- [Entender y empaquetar código para agentes](#entender-y-empaquetar-código-para-agentes) — 7 repos
+- [Entender y empaquetar código para agentes](#entender-y-empaquetar-código-para-agentes) — 8 repos
 - [Calidad, seguridad y benchmarks de código](#calidad-seguridad-y-benchmarks-de-código) — 14 repos
 - [CLIs y SDKs de desarrollo](#clis-y-sdks-de-desarrollo) — 11 repos
 
@@ -33,6 +33,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [GitNexus](../fichas/gitnexus.md) | Explora flujos de ejecución y previsualiza renombrados semánticos con el índice de GitNexus. El visor web se conecta al servidor del CLI. | Necesitas seguir un flujo de ejecución en el visor y revisar un renombrado semántico sobre el mismo índice. | Sin clave propia de API de IA en la ruta básica |
 | [tree-sitter](../fichas/tree-sitter.md) | Sistema de parsing incremental para herramientas de programación, base de editores y agentes de código. | Tu objetivo encaja con estos ejemplos: Construir un analizador de código; Extraer símbolos para una herramienta de edición | Sin clave propia de API de IA en la ruta básica |
 | [floorplan](../fichas/floorplan.md) | Herramienta para que Claude o Codex genere un mapa interactivo y explicado de las partes y relaciones de un proyecto. | Tu objetivo encaja con estos ejemplos: Explicar la arquitectura a alguien nuevo; Encontrar dónde se inicia una petición de la interfaz | Sin clave propia de API de IA en la ruta básica |
+| [Spanner Code Graph](../fichas/spannercg.md) | Crea un grafo de funciones y referencias del código que varios agentes pueden consultar. Tiene una ruta de pruebas local con Spanner Omni. | Tu objetivo encaja con estos ejemplos: Indexar un proyecto ficticio de dos archivos y localizar qué función llama a otra.; Evaluar si dos agentes de un equipo podrían consultar las relaciones del mismo código sin reconstruir un índice por persona. | Sin clave propia de API de IA en la ruta básica |
 
 ## Calidad, seguridad y benchmarks de código
 

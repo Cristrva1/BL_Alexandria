@@ -202,7 +202,7 @@ Construir conversaciones por audio con procesamiento y respuesta en directo.
 
 Generar imágenes, ampliar, recortar o restaurar fotografías.
 
-`chainner`, `codeformer`, `comfyui`, `creative-architect`, `diffusers`, `flux2`, `imagemagick`, `invokeai`, `krita-ai-diffusion`, `logo-design-skill`, `pillow`, `real-esrgan`, `rembg`, `upscayl`
+`chainner`, `codeformer`, `comfyui`, `creative-architect`, `diffusers`, `diffusers-js`, `flux2`, `imagemagick`, `invokeai`, `krita-ai-diffusion`, `logo-design-skill`, `pillow`, `real-esrgan`, `rembg`, `upscayl`
 
 ### Avatares, rostros y personajes
 
@@ -664,7 +664,7 @@ Herramientas de terminal, IDE y sesiones de desarrollo.
 
 Índices y análisis para orientarte dentro de repositorios.
 
-`apscheduler`, `ast-grep`, `biome`, `cli`, `codebase-memory-mcp`, `codegraph`, `dependency-cruiser`, `floorplan`, `fzf`, `gitleaks`, `gitnexus`, `graphify`, `hishel`, `knip`, `lazygit`, `lighthouse`, `npkill`, `open-code-review`, `openai-python`, `pake`, `pre-commit`, `pybreaker`, `repomix`, `requests-cache`, `ripgrep`, `ruff`, `sonarqube`, `swe-bench`, `tla-ts`, `tree-sitter`, `trufflehog`, `vitest`
+`apscheduler`, `ast-grep`, `biome`, `cli`, `codebase-memory-mcp`, `codegraph`, `dependency-cruiser`, `floorplan`, `fzf`, `gitleaks`, `gitnexus`, `graphify`, `hishel`, `knip`, `lazygit`, `lighthouse`, `npkill`, `open-code-review`, `openai-python`, `pake`, `pre-commit`, `pybreaker`, `repomix`, `requests-cache`, `ripgrep`, `ruff`, `sonarqube`, `spannercg`, `swe-bench`, `tla-ts`, `tree-sitter`, `trufflehog`, `vitest`
 
 ### Backend, alojamiento y despliegue
 

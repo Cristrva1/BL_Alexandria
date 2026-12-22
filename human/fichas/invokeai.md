@@ -47,7 +47,7 @@ Grupo **Interfaces de creación de imágenes**: InvokeAI ocupa la posición 1 de
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | **InvokeAI** (esta ficha) ⭐ recomendado | 73 | Si quieres una aplicación completa para generar y editar imágenes con lienzo por capas y gestor de modelos, sin montar grafos de nodos. |
-| 2 | [Krita AI Diffusion](krita-ai-diffusion.md) | 57 | Si ya ilustras en Krita y quieres generar, rellenar o ampliar zonas de la imagen sin salir del programa. |
+| 2 | [Krita AI Diffusion](krita-ai-diffusion.md) | 58 | Si ya ilustras en Krita y quieres generar, rellenar o ampliar zonas de la imagen sin salir del programa. |
 
 ## Acceso, coste y equipo
 

@@ -1,6 +1,6 @@
 # Alexandría para agentes · Motores para correr modelos en local
 
-Categoría 8 «Chats, modelos locales y espacios privados» › subcategoría `motores`. 14 repos. Generado el 2026-12-21 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 8 «Chats, modelos locales y espacios privados» › subcategoría `motores`. 14 repos. Generado el 2026-12-22 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=8&sub=motores · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -114,7 +114,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Node o navegador compatible; modelo ONNX admitido; RAM y descarga inicial; hardware prerequisites; API de IA: no; Node o navegador compatible; modelo ONNX admitido; RAM y descarga inicial.
 - **Instalación (documentada en la fuente; no ejecutada):** `npm i @huggingface/transformers` — fuente: https://github.com/huggingface/transformers.js/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Ejecuta un pipeline de clasificación de texto sobre dos frases de prueba Éxito: El modelo devuelve etiquetas que puedes comparar con las frases
-- **Combina con:** `qdrant` [6/vectores], `supabase` [22/infraestructura], `whisper` [29/stt]
+- **Combina con:** `qdrant` [6/vectores], `supabase` [22/infraestructura], `whisper` [29/stt], `diffusers-js` [11/modelos]
 - **Riesgos y avisos:** Se retiró la combinación antigua con swr por no tener relación con la inferencia. No todos los Transformers se ejecutan sin conversión; confirma compatibilidad y backend WebGPU o WASM del modelo elegido.
 
 ### FreeToken (`freetoken`)

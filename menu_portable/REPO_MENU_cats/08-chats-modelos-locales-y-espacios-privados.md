@@ -1012,4 +1012,4 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Primera prueba propuesta:** Ejecuta un pipeline de clasificación de texto sobre dos frases de prueba
 **Qué comprobar:** El modelo devuelve etiquetas que puedes comparar con las frases
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `qdrant`, `supabase`, `whisper`
+**Combina con:** `qdrant`, `supabase`, `whisper`, `diffusers-js`

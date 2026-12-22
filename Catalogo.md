@@ -1,6 +1,6 @@
 # 📚 Catálogo de BL_Alexandria
 
-**995 repos** de IA y automatización en **32 categorías**, con una línea por repo. Estrellas de GitHub al 2026-11-14.
+**997 repos** de IA y automatización en **32 categorías**, con una línea por repo. Estrellas de GitHub al 2026-11-14.
 
 [🗺️ Guía humana](human/README.md) · [🔎 Explorador interactivo](docs/index.html) · [🧪 Recetas](human/playbooks/README.md) · [🆕 Novedades](human/novedades.md) · [🤖 Para agentes](AGENTS.md)
 
@@ -14,11 +14,11 @@
 4. [🕷️ Buscar, extraer y monitorear información web](#️-4-buscar-extraer-y-monitorear-información-web) — 28
 5. [🔌 Conectar herramientas con MCP](#-5-conectar-herramientas-con-mcp) — 27
 6. [🧬 Memoria, RAG y búsqueda de conocimiento](#-6-memoria-rag-y-búsqueda-de-conocimiento) — 31
-7. [🧑‍💻 Entender código y comprobar su calidad](#-7-entender-código-y-comprobar-su-calidad) — 32
+7. [🧑‍💻 Entender código y comprobar su calidad](#-7-entender-código-y-comprobar-su-calidad) — 33
 8. [🏠 Chats, modelos locales y espacios privados](#-8-chats-modelos-locales-y-espacios-privados) — 33
 9. [🎨 Diseñar y construir interfaces web](#-9-diseñar-y-construir-interfaces-web) — 34
 10. [📊 Dashboards, analítica y mapas](#-10-dashboards-analítica-y-mapas) — 36
-11. [🖼️ Generar y editar imágenes con IA](#️-11-generar-y-editar-imágenes-con-ia) — 12
+11. [🖼️ Generar y editar imágenes con IA](#️-11-generar-y-editar-imágenes-con-ia) — 13
 12. [🎬 Editar, grabar y generar video](#-12-editar-grabar-y-generar-video) — 24
 13. [📄 PDF, OCR y procesamiento de documentos](#-13-pdf-ocr-y-procesamiento-de-documentos) — 24
 14. [📈 Investigar finanzas y mercados](#-14-investigar-finanzas-y-mercados) — 27
@@ -345,6 +345,7 @@ _Índices de código, análisis, calidad, benchmarks y herramientas de desarroll
 | [GitNexus](human/fichas/gitnexus.md) | Explora flujos de ejecución y previsualiza renombrados semánticos con el índice de GitNexus. El visor web se conecta al servidor del CLI. | Sin clave propia de API de IA en la ruta básica | 🖥️ app | 🟢 fácil |
 | [tree-sitter](human/fichas/tree-sitter.md) | Sistema de parsing incremental para herramientas de programación, base de editores y agentes de código. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🟡 medio |
 | [floorplan](human/fichas/floorplan.md) | Herramienta para que Claude o Codex genere un mapa interactivo y explicado de las partes y relaciones de un proyecto. | Sin clave propia de API de IA en la ruta básica | 🎨 skill/prompt | 🟡 medio |
+| [Spanner Code Graph](human/fichas/spannercg.md) | Crea un grafo de funciones y referencias del código que varios agentes pueden consultar. Tiene una ruta de pruebas local con Spanner Omni. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🔴 pesado |
 
 ### Calidad, seguridad y benchmarks de código
 
@@ -584,6 +585,7 @@ _Interfaces y modelos de generación, recorte, restauración y ampliación. Dist
 |---|---|---|---|---|
 | ⭐ [FLUX.2](human/fichas/flux2.md) | Código oficial de inferencia de los modelos abiertos FLUX.2 de Black Forest Labs para generar y editar imágenes, con variantes rápidas para GPU domésticas. | API de IA opcional | 🧩 motor/runtime | 🔴 pesado |
 | [diffusers](human/fichas/diffusers.md) | Librería de Hugging Face para ejecutar y entrenar modelos de difusión de imagen, video y audio desde código. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🔴 pesado |
+| [Diffusers.js](human/fichas/diffusers-js.md) | Librería JavaScript para generar imágenes, video o música con modelos de difusión que se ejecutan en un navegador con WebGPU. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🟡 medio |
 
 ### Restauración, upscaling y edición
 

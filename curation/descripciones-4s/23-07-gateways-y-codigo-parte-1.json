@@ -151,6 +151,12 @@
      "motivo": "Combinación recíproca: codebase-memory-mcp lo enlaza como «Empaquetar módulos concretos tras localizarlos en el grafo. (combinación por arquitectura)».",
      "orden_instalacion": "Orden indicado desde codebase-memory-mcp: Localiza con el grafo y empaqueta con Repomix.",
      "reciproca_de": "codebase-memory-mcp"
+    },
+    {
+     "id": "spannercg",
+     "motivo": "Combinación recíproca: Spanner Code Graph lo enlaza como «Genera una selección textual de archivos ficticios y contrástala con las relaciones del grafo».",
+     "orden_instalacion": "Orden indicado desde Spanner Code Graph: sin orden específico",
+     "reciproca_de": "spannercg"
     }
    ],
    "notas": "Empaqueta archivos y contexto del repositorio para enviarlos al agente.",

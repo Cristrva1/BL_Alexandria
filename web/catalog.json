@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21",
-  "title": "Índice IA — 995 repos curados de IA, automatización y herramientas",
+  "generated_at": "2026-12-22",
+  "title": "Índice IA — 997 repos curados de IA, automatización y herramientas",
   "counts": {
-    "repos": 995,
+    "repos": 997,
     "categories": 32,
     "areas": 17,
     "work_areas": 14,
@@ -10,8 +10,8 @@
     "topics": 134,
     "technical_subs": 118,
     "recipes": 14,
-    "mcp": 143,
-    "labs": 396
+    "mcp": 144,
+    "labs": 398
   },
   "labels": {
     "role": {
@@ -4975,7 +4975,8 @@
           "Aplica ajustes del proyecto en .codex/config.toml cuando esa superficie los admita y conserva una copia anterior.",
           "Si SVG & 3D Design aparece en Plugins en tu cliente de escritorio, crea un icono sencillo en una carpeta de prueba. Solicita un SVG con formas editables y pide un cambio de color. Vuelve a abrir el archivo para comprobar el cambio.",
           "Si prefieres no instalar nada en tu equipo, prueba Codex Cloud: en una tarea nueva elige Work in > Cloud. Si aparece Default environment en el selector, puedes empezar sin elegir repositorio. Para un proyecto propio, crea un entorno con Create environment, revisa el informe de configuración y pulsa Publish.",
-          "Si Skydive aparece en la barra lateral de ChatGPT para Windows o Mac, abre antes un documento ficticio y pide que señale un botón sin pulsarlo. Revisa los permisos de pantalla y control de aplicaciones antes de solicitar cambios."
+          "Si Skydive aparece en la barra lateral de ChatGPT para Windows o Mac, abre antes un documento ficticio y pide que señale un botón sin pulsarlo. Revisa los permisos de pantalla y control de aplicaciones antes de solicitar cambios.",
+          "Si mantienes un proyecto de código abierto, consulta los criterios de Codex for Open Source. Verifica si el proyecto cumple los requisitos y solicita el beneficio desde la página oficial. La elegibilidad y la aprobación determinan el acceso."
         ],
         "limits": [
           "Una configuración local no habilita por sí misma funciones cloud, conectores o permisos de una organización.",
@@ -5028,6 +5029,16 @@
             "title": "OpenAI, uso de Skydive en Mac y Windows, permisos y prueba temporal",
             "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows",
             "checked_at": "2026-12-21"
+          },
+          {
+            "title": "OpenAI, beneficios y criterios de Codex for Open Source",
+            "url": "https://learn.chatgpt.com/community/codex-for-oss",
+            "checked_at": "2026-12-22"
+          },
+          {
+            "title": "OpenAI, condiciones del programa Codex for Open Source",
+            "url": "https://learn.chatgpt.com/docs/codex-for-oss-terms",
+            "checked_at": "2026-12-22"
           }
         ],
         "repo_ids": [
@@ -5187,16 +5198,19 @@
           "Pide una mejora acotada y comprueba el archivo y el resultado desde la propia aplicación."
         ],
         "verify": "Puedes localizar el cambio y repetir su verificación sin depender de la conversación.",
-        "access": "Inicia sesión con una cuenta personal de Google (planes Free, Pro y Ultra) o con una cuenta de empresa de Gemini Enterprise o Google Cloud. Una API de Gemini u otro proveedor para tu aplicación es otra configuración.",
-        "cost": "Los planes de cuentas personales (Free, Google AI Plus, Pro y Ultra) tienen cuotas y límites semanales distintos; Pro y Ultra pueden usar créditos de IA comprados al agotar la cuota. Los planes de Google Workspace no incluyen planes de Antigravity. En la CLI, /usage muestra el consumo y la cuota. Los servicios externos del proyecto se pagan aparte.",
+        "access": "Inicia sesión con una cuenta de Google admitida. Remote Agents está disponible en Free, Google AI Plus, Pro y Ultra con cuentas personales. En organizaciones admitidas de Gemini Team o Workspace con pago por uso, el administrador debe habilitar Hosted remote agents. La API de una aplicación propia se configura aparte.",
+        "cost": "Las cuotas de las cuentas personales dependen del plan. En la CLI, /usage muestra el consumo. Un Remote Agent de una cuenta personal Free usa las condiciones y los límites del plan. Los créditos, servicios externos y el acceso de una organización pueden tener su propia facturación.",
         "improve": [
           "Añade reglas del espacio de trabajo con contexto breve.",
           "Convierte una rutina útil en una skill antes de instalar colecciones completas.",
-          "Define qué evidencia debe entregar un agente al finalizar."
+          "Define qué evidencia debe entregar un agente al finalizar.",
+          "Con Antigravity CLI 1.6.0 o posterior, abre Agent View y prueba Needs you en un proyecto ficticio. Revisa qué pide cada sesión antes de responder o aprobar una acción.",
+          "Para probar Remote Agents en la web, abre una conversación breve sin proyecto y usa texto ficticio. Revisa el plan y los permisos antes de conectar repositorios o archivos."
         ],
         "limits": [
           "No intercambies configuraciones entre App, CLI e IDE sin comprobar que la documentación las comparte.",
-          "Si usabas Gemini CLI con una cuenta gratuita o Google AI Pro o Ultra, ese acceso pasó a Antigravity CLI (agy) el 18 de junio de 2026, según el README de Gemini CLI. Al abrir agy por primera vez ofrece importar skills, reglas (GEMINI.md y AGENTS.md) y servidores MCP; algunos temas visuales no se trasladan."
+          "Si usabas Gemini CLI con una cuenta gratuita o Google AI Pro o Ultra, ese acceso pasó a Antigravity CLI (agy) el 18 de junio de 2026, según el README de Gemini CLI. Al abrir agy por primera vez ofrece importar skills, reglas (GEMINI.md y AGENTS.md) y servidores MCP; algunos temas visuales no se trasladan.",
+          "Agent View puede usar un servidor de sesiones local compartido. Remote Agents ejecuta tareas en la nube de Google. Verifica cuál de los dos entornos ve el proyecto antes de adjuntar archivos."
         ],
         "sources": [
           {
@@ -5218,6 +5232,16 @@
             "title": "Aviso de Gemini CLI sobre el paso a Antigravity CLI",
             "url": "https://github.com/google-gemini/gemini-cli",
             "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Google, Agent View y filtros de Antigravity CLI",
+            "url": "https://antigravity.google/docs/cli/agent-view/",
+            "checked_at": "2026-12-22"
+          },
+          {
+            "title": "Google, planes compatibles y alcance de Remote Agents",
+            "url": "https://antigravity.google/docs/remote-agents/",
+            "checked_at": "2026-12-22"
           }
         ],
         "repo_ids": [
@@ -5232,6 +5256,13 @@
             "where": "Terminal, después de instalar Antigravity CLI",
             "effect": "Muestra la versión instalada; no abre una sesión.",
             "source": "https://antigravity.google/docs/getting-started"
+          },
+          {
+            "title": "Ver solo las sesiones que requieren atención",
+            "text": "agy agentview --needs-you",
+            "where": "Terminal con Antigravity CLI 1.6.0 o posterior",
+            "effect": "Abre Agent View filtrado a conversaciones que esperan una aprobación, una decisión o una respuesta. Revisa la acción antes de aprobarla.",
+            "source": "https://antigravity.google/docs/cli/agent-view/"
           }
         ]
       },
@@ -9171,7 +9202,8 @@
         "access": "Temario y materiales marcados como públicos en el calendario. El ejercicio inicial se hace a mano y sin iniciar sesión.",
         "cost": "La consulta de los recursos abiertos y el primer ejercicio son gratuitos. Algunas prácticas de programación pueden usar cómputo o APIs con sus propias condiciones.",
         "improve": [
-          "Cuando ya puedas identificar los componentes, compara tu esquema con las clases sobre herramientas y evaluación del programa."
+          "Cuando ya puedas identificar los componentes, compara tu esquema con las clases sobre herramientas y evaluación del programa.",
+          "Abre Building an Agent Harness y busca Deterministic tests. Escribe a mano dos respuestas de modelo que tu agente podría recibir y el resultado que esperarías para cada una. Ese ensayo permite entender la prueba sin API. Si implementas la tarea del curso, los tests iniciales fallan hasta que completes el código y las pruebas Live llaman al proveedor."
         ],
         "limits": [
           "Material principalmente en inglés. La actividad inicial es una práctica de Alexandría. El acceso público a los materiales no concede inscripción ni crédito universitario."
@@ -9181,6 +9213,16 @@
             "title": "Temario y materiales oficiales de Stanford",
             "url": "https://cs329z.stanford.edu/",
             "checked_at": "2026-12-18"
+          },
+          {
+            "title": "Repositorio oficial de la primera práctica, pruebas deterministas y con modelo real",
+            "url": "https://github.com/cs329z/assignment1-harness",
+            "checked_at": "2026-12-22"
+          },
+          {
+            "title": "Repositorio oficial de la práctica de evaluación, requisitos y enunciado",
+            "url": "https://github.com/cs329z/assignment2-evals",
+            "checked_at": "2026-12-22"
           }
         ],
         "repo_ids": [],
@@ -9907,7 +9949,7 @@
           "Lo que ya sabes",
           "Para qué lo necesitas"
         ],
-        "body": "Quiero entender [tema] para [objetivo]. Hoy sé esto: [nivel actual]. Antes de explicar, dime qué supones sobre mi punto de partida y ajústalo con una o dos preguntas.\nConstruye la explicación desde las ideas básicas, con una analogía cotidiana por concepto y señalando dónde deja de servir cada analogía.\nIncluye cómo evolucionó la idea, los errores típicos de principiante y tres preguntas que se haría alguien experto.\nCada pocos pasos, hazme una pregunta para comprobar si lo entendí y no sigas hasta que responda.\nMarca qué es consenso, qué está en debate y qué no sabes con seguridad; sugiere dos o tres lecturas de referencia que yo pueda verificar. Si quieres crear archivos o tarjetas de estudio, pregúntame antes.\nAl final, pídeme que explique el tema con mis palabras y señala qué me falta.",
+        "body": "Quiero entender [tema] para [objetivo]. Hoy sé esto: [nivel actual]. Antes de explicar, dime qué supones sobre mi punto de partida y ajústalo con una o dos preguntas.\nConstruye la explicación desde las ideas básicas, con una analogía cotidiana por concepto y señalando dónde deja de servir cada analogía.\nIncluye cómo evolucionó la idea, los errores típicos de principiante y tres preguntas que se haría alguien experto.\nHaz una pregunta por turno y espera mi respuesta. Lleva una lista breve de lo que ya pude explicar y de los puntos donde necesité pistas. Vuelve a preguntar por uno de esos puntos más adelante con un ejemplo distinto.\nMarca qué es consenso, qué está en debate y qué no sabes con seguridad; sugiere dos o tres lecturas de referencia que yo pueda verificar. Si quieres crear archivos o tarjetas de estudio, pregúntame antes.\nAl final, pídeme que explique el tema con mis palabras y señala qué me falta.",
         "expect": "Una explicación por capas con preguntas de control y una comprobación final de lo que realmente entendiste.",
         "works_with": [
           "Claude",
@@ -9919,8 +9961,13 @@
           "url": "https://www.instagram.com/p/DeSdMhBicI8/"
         },
         "authorship": "Plantilla original de Alexandría",
-        "checked_at": "2026-11-15",
-        "featured": true
+        "checked_at": "2026-12-22",
+        "featured": true,
+        "reference": {
+          "title": "Jane Street, instrucciones originales de Socratic Tutor",
+          "url": "https://github.com/janestreet/agent_skills/blob/45a7e47ad18b692e0df94df5619bc38b482f3d51/socratic-tutor/SKILL.md",
+          "checked_at": "2026-12-22"
+        }
       },
       {
         "id": "simular-usuarios",
@@ -10742,7 +10789,7 @@
           "Comportamiento visible que debe conservarse",
           "Dato ficticio para la prueba"
         ],
-        "body": "Revisa [ruta o fragmento]. Tengo que conservar [comportamiento visible]. Usa [dato ficticio] para comprobarlo.\nAntes de editar, ejecuta una prueba pequeña y muestra el resultado. Si el caso ya falla, descríbelo y deja pendiente la simplificación.\nIdentifica una sola parte redundante. Simplifícala sin cambiar los datos de entrada, los mensajes que ve la persona o los permisos.\nEjecuta la misma prueba y compara los resultados. Devuelve el cambio, la evidencia y cualquier comportamiento que quedó fuera de la prueba.",
+        "body": "Revisa [ruta o fragmento]. Tengo que conservar [comportamiento visible]. Usa [dato ficticio] para comprobarlo.\nAntes de editar, ejecuta una prueba pequeña y muestra el resultado. Si el caso ya falla, descríbelo y deja pendiente la simplificación.\nSi sospechas que el mismo arreglo se repite, señala dos casos concretos en el historial o en el código. Pide que los confirme y dibuja un esquema corto del flujo actual y del flujo propuesto. Identifica una sola parte redundante. Simplifícala sin cambiar los datos de entrada, los mensajes que ve la persona o los permisos.\nEjecuta la misma prueba y compara los resultados. Devuelve el cambio, la evidencia y cualquier comportamiento que quedó fuera de la prueba.",
         "expect": "Una modificación pequeña con una comparación reproducible de lo que hace el código antes y después.",
         "works_with": [
           "Claude Code",
@@ -10754,7 +10801,7 @@
           "url": "https://refactoring.com/"
         },
         "authorship": "Plantilla original de Alexandría",
-        "checked_at": "2026-12-11"
+        "checked_at": "2026-12-22"
       },
       {
         "id": "preguntas-para-validar-idea-de-negocio",
@@ -12107,7 +12154,8 @@
           "Instala un medidor de consumo como ccusage o Claude-Code-Usage-Monitor y mide una tarea real.",
           "Define reglas: consultas rápidas con Haiku, el modo opusplan por defecto y el modelo superior solo cuando lo justifique.",
           "Si quieres combinar proveedores, prueba un enrutador local como claude-code-router.",
-          "Repite la misma tarea, compara y quédate solo con lo que la hizo más rápida o barata."
+          "Repite la misma tarea, compara y quédate solo con lo que la hizo más rápida o barata.",
+          "Si pagas una API, compara una muestra ficticia con y sin una sola optimización. Para caché de prefijos, conserva el tramo común al inicio y revisa fichas de uso y coste por escritura y lectura. Si la tarea puede esperar, contrasta también su procesamiento por lotes. Mantén el mismo criterio para aceptar la salida."
         ],
         "why": "Medir antes y después evita instalar herramientas que suenan bien pero no ahorran nada.",
         "caution": "Cada plugin instalado ocupa contexto, y las cifras de ahorro de las listas citadas son de sus autores, sin verificar.",
@@ -12139,6 +12187,14 @@
           {
             "title": "Repositorio de claude-code-router",
             "url": "https://github.com/musistudio/claude-code-router"
+          },
+          {
+            "title": "Anthropic, lectura y escritura de la caché de prefijos",
+            "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching"
+          },
+          {
+            "title": "Anthropic, cuándo agrupar solicitudes asíncronas",
+            "url": "https://platform.claude.com/docs/en/build-with-claude/batch-processing"
           }
         ],
         "commands": [],
@@ -13302,7 +13358,8 @@
           "Si todo es gráfico o tipográfico, describe el video como una página web y renderízalo con HyperFrames o Remotion.",
           "Para una escena 3D o generativa, revisa los requisitos de cada motor y mide una muestra en tu equipo antes de renderizar el video completo.",
           "Guarda los datos de marca (logos, textos aprobados) aparte del código y revísalos antes de cada render.",
-          "Antes de instalar una biblioteca de estilos, mira una muestra de Lemo-Opuscar y elige un solo plano que quieras reproducir con tus propios materiales. Si necesitas combinar un objeto 3D con títulos en Remotion, consulta ThreeCanvas. Si necesitas dirigir cámara y luces en una escena completa, prueba ese plano en Blender."
+          "Antes de instalar una biblioteca de estilos, mira una muestra de Lemo-Opuscar y elige un solo plano que quieras reproducir con tus propios materiales. Si necesitas combinar un objeto 3D con títulos en Remotion, consulta ThreeCanvas. Si necesitas dirigir cámara y luces en una escena completa, prueba ese plano en Blender.",
+          "Para un plano con voz en HyperFrames, empieza con una grabación de prueba. Anota en segundos el inicio de dos frases y alinea un cambio visual con cada una. Recorre esos instantes en la vista previa antes de renderizar toda la pieza."
         ],
         "why": "Evita comprar o alquilar hardware que el proyecto no necesita y hace que los renders sean repetibles.",
         "caution": "Revisa la licencia de cada herramienta (la gratuita de Remotion cubre a personas y equipos de hasta tres) y lee el código de una skill antes de instalarla.",
@@ -13356,6 +13413,10 @@
           {
             "title": "Iluminación en el manual de Blender",
             "url": "https://docs.blender.org/manual/en/latest/render/workbench/lighting.html"
+          },
+          {
+            "title": "HyperFrames, guía para ajustar animaciones al ritmo",
+            "url": "https://hyperframes.heygen.com/lessons/timing"
           }
         ],
         "commands": [
@@ -15915,6 +15976,7 @@
         ],
         "categories": [
           4,
+          11,
           12,
           26,
           27,
@@ -16575,6 +16637,7 @@
           "yue"
         ],
         "categories": [
+          11,
           29
         ],
         "keywords": [
@@ -18106,6 +18169,7 @@
               "comfyui",
               "creative-architect",
               "diffusers",
+              "diffusers-js",
               "flux2",
               "imagemagick",
               "invokeai",
@@ -18116,7 +18180,7 @@
               "rembg",
               "upscayl"
             ],
-            "count": 14
+            "count": 15
           },
           {
             "id": "av-personajes",
@@ -18320,6 +18384,7 @@
           "deepface",
           "demucs",
           "diffusers",
+          "diffusers-js",
           "dograh",
           "earshot",
           "edge-tts",
@@ -18422,7 +18487,7 @@
           "whisperx",
           "yue"
         ],
-        "count": 127
+        "count": 128
       },
       {
         "id": "trading",
@@ -21214,13 +21279,14 @@
               "ripgrep",
               "ruff",
               "sonarqube",
+              "spannercg",
               "swe-bench",
               "tla-ts",
               "tree-sitter",
               "trufflehog",
               "vitest"
             ],
-            "count": 32
+            "count": 33
           },
           {
             "id": "dev-infra",
@@ -21499,6 +21565,7 @@
           "sglang",
           "shepherd",
           "sonarqube",
+          "spannercg",
           "supabase",
           "swe-bench",
           "t3code",
@@ -21516,7 +21583,7 @@
           "xinference",
           "zed"
         ],
-        "count": 118
+        "count": 119
       },
       {
         "id": "vision",
@@ -29339,7 +29406,7 @@
           "title": "CLIs y SDKs de desarrollo"
         }
       ],
-      "count": 32,
+      "count": 33,
       "starters": [
         "codebase-memory-mcp",
         "codegraph",
@@ -29467,7 +29534,7 @@
           "title": "Restauración, upscaling y edición"
         }
       ],
-      "count": 12,
+      "count": 13,
       "starters": [
         "imagemagick",
         "upscayl",
@@ -31517,6 +31584,10 @@
       "b": "serena"
     },
     {
+      "a": "codegraph",
+      "b": "spannercg"
+    },
+    {
       "a": "codeql",
       "b": "semgrep"
     },
@@ -31663,6 +31734,10 @@
     {
       "a": "delta-lake",
       "b": "hudi"
+    },
+    {
+      "a": "diffusers",
+      "b": "diffusers-js"
     },
     {
       "a": "dify",
@@ -78462,7 +78537,7 @@
       "homepage": "https://apscheduler.readthedocs.io/",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 56.4,
+        "puntuacion": 56.5,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -78889,7 +78964,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 73.7,
+        "puntuacion": 73.9,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -79122,7 +79197,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 61.6,
+        "puntuacion": 61.9,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -79144,28 +79219,28 @@
           {
             "id": "graphify",
             "posicion": 1,
-            "puntuacion": 73.2,
+            "puntuacion": 73.4,
             "papel": "recomendado",
             "cuando": "Si quieres convertir carpetas de código y documentos en un grafo navegable."
           },
           {
             "id": "codegraph",
             "posicion": 2,
-            "puntuacion": 64.2,
+            "puntuacion": 64.5,
             "papel": "alternativa",
             "cuando": "Si quieres un grafo de código local para que el agente navegue símbolos y dependencias."
           },
           {
             "id": "codebase-memory-mcp",
             "posicion": 3,
-            "puntuacion": 61.6,
+            "puntuacion": 61.9,
             "papel": "alternativa",
             "cuando": "Si quieres un índice persistente del código servido por MCP con poco consumo de tokens."
           },
           {
             "id": "repomix",
             "posicion": 4,
-            "puntuacion": 53.5,
+            "puntuacion": 53.9,
             "papel": "alternativa",
             "cuando": "Si quieres empaquetar un repo entero en un archivo para pegarlo en un modelo."
           }
@@ -79275,7 +79350,8 @@
       "alt": [
         "codebase-memory-mcp",
         "serena",
-        "graphify"
+        "graphify",
+        "spannercg"
       ],
       "stack": "Instalador oficial o Node y npm; repositorio de prueba",
       "repo_url": "https://github.com/colbymchenry/codegraph",
@@ -79414,7 +79490,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 64.2,
+        "puntuacion": 64.5,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -79436,28 +79512,28 @@
           {
             "id": "graphify",
             "posicion": 1,
-            "puntuacion": 73.2,
+            "puntuacion": 73.4,
             "papel": "recomendado",
             "cuando": "Si quieres convertir carpetas de código y documentos en un grafo navegable."
           },
           {
             "id": "codegraph",
             "posicion": 2,
-            "puntuacion": 64.2,
+            "puntuacion": 64.5,
             "papel": "alternativa",
             "cuando": "Si quieres un grafo de código local para que el agente navegue símbolos y dependencias."
           },
           {
             "id": "codebase-memory-mcp",
             "posicion": 3,
-            "puntuacion": 61.6,
+            "puntuacion": 61.9,
             "papel": "alternativa",
             "cuando": "Si quieres un índice persistente del código servido por MCP con poco consumo de tokens."
           },
           {
             "id": "repomix",
             "posicion": 4,
-            "puntuacion": 53.5,
+            "puntuacion": 53.9,
             "papel": "alternativa",
             "cuando": "Si quieres empaquetar un repo entero en un archivo para pegarlo en un modelo."
           }
@@ -79510,6 +79586,10 @@
         {
           "id": "graphify",
           "label": "graphify"
+        },
+        {
+          "id": "spannercg",
+          "label": "spannercg"
         }
       ],
       "combine_refs": [
@@ -79700,7 +79780,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 55.7,
+        "puntuacion": 56.0,
         "fecha": "2026-12-10"
       },
       "complejidad": {
@@ -79919,7 +79999,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 51.8,
+        "puntuacion": 55.8,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -80584,7 +80664,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 62.3,
+        "puntuacion": 62.2,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -80606,14 +80686,14 @@
           {
             "id": "trufflehog",
             "posicion": 1,
-            "puntuacion": 62.7,
+            "puntuacion": 63.1,
             "papel": "recomendado",
             "cuando": "Si necesitas buscar credenciales filtradas también fuera de Git (chats, wikis, logs, almacenes) y comprobar si siguen activas."
           },
           {
             "id": "gitleaks",
             "posicion": 2,
-            "puntuacion": 62.3,
+            "puntuacion": 62.2,
             "papel": "alternativa",
             "cuando": "Si quieres frenar secretos antes del commit (hook) o en la integración continua de tus repos Git."
           }
@@ -80837,7 +80917,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 55.1,
+        "puntuacion": 58.3,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -81095,7 +81175,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 73.2,
+        "puntuacion": 73.4,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -81117,28 +81197,28 @@
           {
             "id": "graphify",
             "posicion": 1,
-            "puntuacion": 73.2,
+            "puntuacion": 73.4,
             "papel": "recomendado",
             "cuando": "Si quieres convertir carpetas de código y documentos en un grafo navegable."
           },
           {
             "id": "codegraph",
             "posicion": 2,
-            "puntuacion": 64.2,
+            "puntuacion": 64.5,
             "papel": "alternativa",
             "cuando": "Si quieres un grafo de código local para que el agente navegue símbolos y dependencias."
           },
           {
             "id": "codebase-memory-mcp",
             "posicion": 3,
-            "puntuacion": 61.6,
+            "puntuacion": 61.9,
             "papel": "alternativa",
             "cuando": "Si quieres un índice persistente del código servido por MCP con poco consumo de tokens."
           },
           {
             "id": "repomix",
             "posicion": 4,
-            "puntuacion": 53.5,
+            "puntuacion": 53.9,
             "papel": "alternativa",
             "cuando": "Si quieres empaquetar un repo entero en un archivo para pegarlo en un modelo."
           }
@@ -81352,7 +81432,7 @@
       "homepage": "https://hishel.com",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 51.8,
+        "puntuacion": 51.9,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -81558,7 +81638,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 71.0,
+        "puntuacion": 71.1,
         "fecha": "2026-12-10"
       },
       "complejidad": {
@@ -81771,7 +81851,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 72.0,
+        "puntuacion": 72.2,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -81988,7 +82068,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 64.8,
+        "puntuacion": 64.9,
         "fecha": "2026-12-08"
       },
       "complejidad": {
@@ -82181,7 +82261,7 @@
       "homepage": "https://npkill.js.org",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 56.1,
+        "puntuacion": 56.2,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -82367,7 +82447,7 @@
       "homepage": "https://open-codereview.ai",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 73.3,
+        "puntuacion": 73.4,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -82591,7 +82671,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 75.2,
+        "puntuacion": 75.1,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -82830,7 +82910,7 @@
       ],
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 60.5,
+        "puntuacion": 60.8,
         "fecha": "2026-11-28"
       },
       "complejidad": {
@@ -83074,7 +83154,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 62.4,
+        "puntuacion": 62.5,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -83278,7 +83358,7 @@
       "homepage": "",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 43.1,
+        "puntuacion": 43.3,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -83351,7 +83431,8 @@
         "claude-code",
         "tree-sitter",
         "markitdown",
-        "codebase-memory-mcp"
+        "codebase-memory-mcp",
+        "spannercg"
       ],
       "alt": [],
       "stack": "Node.js; repositorio de prueba; filtros de inclusión",
@@ -83487,10 +83568,16 @@
           "motivo": "Combinación recíproca: codebase-memory-mcp lo enlaza como «Empaquetar módulos concretos tras localizarlos en el grafo. (combinación por arquitectura)».",
           "orden_instalacion": "Orden indicado desde codebase-memory-mcp: Localiza con el grafo y empaqueta con Repomix.",
           "reciproca_de": "codebase-memory-mcp"
+        },
+        {
+          "id": "spannercg",
+          "motivo": "Combinación recíproca: Spanner Code Graph lo enlaza como «Genera una selección textual de archivos ficticios y contrástala con las relaciones del grafo».",
+          "orden_instalacion": "Orden indicado desde Spanner Code Graph: sin orden específico",
+          "reciproca_de": "spannercg"
         }
       ],
       "calidad": {
-        "puntuacion": 53.5,
+        "puntuacion": 53.9,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -83512,28 +83599,28 @@
           {
             "id": "graphify",
             "posicion": 1,
-            "puntuacion": 73.2,
+            "puntuacion": 73.4,
             "papel": "recomendado",
             "cuando": "Si quieres convertir carpetas de código y documentos en un grafo navegable."
           },
           {
             "id": "codegraph",
             "posicion": 2,
-            "puntuacion": 64.2,
+            "puntuacion": 64.5,
             "papel": "alternativa",
             "cuando": "Si quieres un grafo de código local para que el agente navegue símbolos y dependencias."
           },
           {
             "id": "codebase-memory-mcp",
             "posicion": 3,
-            "puntuacion": 61.6,
+            "puntuacion": 61.9,
             "papel": "alternativa",
             "cuando": "Si quieres un índice persistente del código servido por MCP con poco consumo de tokens."
           },
           {
             "id": "repomix",
             "posicion": 4,
-            "puntuacion": 53.5,
+            "puntuacion": 53.9,
             "papel": "alternativa",
             "cuando": "Si quieres empaquetar un repo entero en un archivo para pegarlo en un modelo."
           }
@@ -83591,6 +83678,10 @@
         {
           "id": "codebase-memory-mcp",
           "label": "codebase-memory-mcp"
+        },
+        {
+          "id": "spannercg",
+          "label": "spannercg"
         }
       ],
       "areas": [
@@ -83931,7 +84022,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 54.7,
+        "puntuacion": 54.8,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -84143,7 +84234,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 76.2,
+        "puntuacion": 76.3,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -84365,7 +84456,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 56.0,
+        "puntuacion": 56.2,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -84429,6 +84520,238 @@
         {
           "id": "vitest",
           "label": "vitest"
+        }
+      ],
+      "areas": [
+        "desarrollo"
+      ],
+      "topics": [
+        "dev-comprender"
+      ],
+      "discovery_text": " Programación, backend y despliegue programacion backend devops despliegue desarrollo de software Comprender y revisar código"
+    },
+    {
+      "id": "spannercg",
+      "name": "Spanner Code Graph",
+      "cat": 7,
+      "role": "library",
+      "exec": "local",
+      "setup": "heavy",
+      "mcp": true,
+      "prov": [],
+      "tags": [
+        "grafo de código",
+        "indexación",
+        "Spanner Omni",
+        "MCP"
+      ],
+      "one": "Crea un grafo de funciones y referencias del código que varios agentes pueden consultar. Tiene una ruta de pruebas local con Spanner Omni.",
+      "desc": "Crea un grafo de funciones y referencias del código que varios agentes pueden consultar. Tiene una ruta de pruebas local con Spanner Omni.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Indexar un proyecto ficticio de dos archivos y localizar qué función llama a otra.; Evaluar si dos agentes de un equipo podrían consultar las relaciones del mismo código sin reconstruir un índice por persona.",
+      "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
+      "combines_with": [
+        "repomix",
+        "claude-code",
+        "codex"
+      ],
+      "alt": [
+        "codegraph"
+      ],
+      "stack": "TypeScript, package.json",
+      "repo_url": "https://github.com/cloudspannerecosystem/spannercg",
+      "doc": "human/fichas/spannercg.md",
+      "agent_tools": [],
+      "sub": "codigo",
+      "how": "Una CLI indexa repositorios y guarda sus relaciones en Spanner. Un servidor MCP y un panel permiten explorar el índice creado.",
+      "why": "Usos propuestos: Indexar un proyecto ficticio de dos archivos y localizar qué función llama a otra.; Evaluar si dos agentes de un equipo podrían consultar las relaciones del mismo código sin reconstruir un índice por persona..",
+      "cases": [
+        "Indexar un proyecto ficticio de dos archivos y localizar qué función llama a otra.",
+        "Evaluar si dos agentes de un equipo podrían consultar las relaciones del mismo código sin reconstruir un índice por persona."
+      ],
+      "gh": "cloudspannerecosystem/spannercg",
+      "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Usa un proyecto ficticio. Revisa qué archivos se indexan, quién puede ver el índice y si se van a guardar fragmentos de código. Usa CodeGraph si buscas un índice local de un solo equipo con menos infraestructura.",
+      "getting_started": {
+        "kind": "source",
+        "audience": "developer",
+        "prerequisites": [
+          "Un entorno de desarrollo compatible con el lenguaje y los requisitos del README."
+        ],
+        "steps": [
+          "Para tu primera prueba, usa Linux x86_64, Docker y Node.js 22.16 o una versión admitida por el paquete. Prepara un repositorio de prueba con dos funciones, una que llame a la otra y ningún dato privado.",
+          "Abre la sección Run locally with Spanner Omni del README v0.1.19. Instala la CLI desde npm y comprueba que spannercg --version responde. Usa el contenedor oficial indicado en la guía, en un entorno de prueba separado.",
+          "En esa máquina, ejecuta spannercg setup --backend omni. La herramienta comprueba que el servicio local responde. Puedes omitir la instalación del conector de IA durante la primera prueba.",
+          "En el repositorio ficticio, ejecuta spannercg census y spannercg index siguiendo el README. Comprueba con spannercg repos que el índice aparece. Abre el panel de estado si quieres buscar los dos nombres."
+        ],
+        "command": "npm i -g @google-cloud/spannercg",
+        "command_status": "documented",
+        "entry_url": "https://github.com/cloudspannerecosystem/spannercg/blob/v0.1.19/README.md#run-locally-with-spanner-omni-instead-of-cloud-spanner",
+        "source": "https://github.com/cloudspannerecosystem/spannercg/blob/main/README.md",
+        "checked_at": "2026-12-22",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Indexa un repositorio ficticio de dos archivos en una instancia local de Spanner Omni Developer.",
+        "success": "La CLI lista el repositorio y el panel permite buscar los nombres que añadiste.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Indexar un proyecto ficticio de dos archivos y localizar qué función llama a otra.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Evaluar si dos agentes de un equipo podrían consultar las relaciones del mismo código sin reconstruir un índice por persona.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-22",
+        "source": "https://github.com/cloudspannerecosystem/spannercg/blob/main/README.md",
+        "source_blob_sha": "dadf7967e2a7ec520507c5fa0f7979b2fc867844",
+        "previous_category": [
+          7,
+          "codigo"
+        ],
+        "category_verdict": "confirmed",
+        "note": "La versión v0.1.19 coincide con el trabajo de publicación de npm y tiene CI con pruebas unitarias y dos integraciones con Spanner Omni. No se ejecutó el contenedor de terceros durante la curaduría.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "connector",
+        "codex": "connector",
+        "antigravity": "connector",
+        "cost": "choice",
+        "hardware": "prerequisites",
+        "scope": "Indexación y consulta inicial en una instancia de desarrollo local, con datos sintéticos.",
+        "api_note": "La prueba por CLI con Spanner Omni local no necesita proyecto Cloud, clave de API de IA ni credenciales de Google Cloud.",
+        "subscription_note": "El proyecto documenta plugins para Claude Code, Codex y Antigravity. Usa la cuenta y la cuota del cliente que elijas. La CLI puede hacerse funcionar sin ellos.",
+        "local_note": "La base y el índice pueden quedarse en tu máquina. La consulta inicial de CLI no ejecuta un modelo. Un agente conectado puede usar un proveedor aparte.",
+        "cost_note": "SpannerCG es MIT. Google ofrece Spanner Omni Developer sin coste para experimentos no comerciales y fuera de producción. Spanner en la nube y Omni comercial tienen condiciones y costes propios.",
+        "hardware_note": "La guía local usa Docker y Node.js 22.16 o posterior. El ejemplo utiliza cuatro núcleos virtuales y Google recomienda unos 16 GB de RAM para esa configuración. Comprueba los requisitos de tu sistema.",
+        "checked_at": "2026-12-22",
+        "review": "documented",
+        "sources": [
+          "https://github.com/cloudspannerecosystem/spannercg/blob/main/README.md",
+          "https://github.com/cloudspannerecosystem/spannercg/blob/v0.1.19/README.md#run-locally-with-spanner-omni-instead-of-cloud-spanner",
+          "https://docs.cloud.google.com/spanner-omni/editions-overview",
+          "https://docs.cloud.google.com/spanner-omni/setup",
+          "https://github.com/cloudspannerecosystem/spannercg/blob/v0.1.19/package-lock.json",
+          "https://github.com/cloudspannerecosystem/spannercg/security/advisories",
+          "https://github.com/cloudspannerecosystem/spannercg/actions/runs/49907409901",
+          "https://github.com/cloudspannerecosystem/spannercg/actions/runs/49907501074"
+        ],
+        "mode": "software",
+        "source_blob_sha": "dadf7967e2a7ec520507c5fa0f7979b2fc867844"
+      },
+      "routes": [
+        "no_api",
+        "claude",
+        "codex",
+        "antigravity"
+      ],
+      "goals": [
+        "programar",
+        "mcp"
+      ],
+      "added_at": "2026-12-22",
+      "status": "",
+      "pick": false,
+      "stars": 1928,
+      "license": "MIT",
+      "homepage": "https://docs.cloud.google.com/spanner/docs/graph/overview",
+      "combina_con": [
+        {
+          "id": "repomix",
+          "motivo": "Genera una selección textual de archivos ficticios y contrástala con las relaciones del grafo."
+        },
+        {
+          "id": "claude-code",
+          "motivo": "Usa el plugin documentado para consultar el índice desde Claude Code tras revisar el acceso."
+        },
+        {
+          "id": "codex",
+          "motivo": "Usa el plugin documentado para consultar el índice desde Codex después de revisar la ruta del servidor MCP."
+        }
+      ],
+      "calidad": {
+        "puntuacion": 49.7,
+        "fecha": "2026-12-22"
+      },
+      "complejidad": {
+        "nivel": 3,
+        "nombre": "Avanzado",
+        "motivos": [
+          "preparación pesada",
+          "requiere programar con él"
+        ],
+        "origen": "auto"
+      },
+      "que_es": "Herramienta para indexar repositorios de código y consultar la relación entre sus símbolos.",
+      "que_hace": "Permite explorar funciones, archivos y referencias con un panel o desde asistentes con MCP.",
+      "como_lo_hace": "Extrae símbolos y relaciones, escribe el grafo a una base Spanner y permite consultarlo sin volver a recorrer todo el repositorio.",
+      "descripcion_fuentes": [
+        "https://github.com/cloudspannerecosystem/spannercg/blob/main/README.md",
+        "https://github.com/cloudspannerecosystem/spannercg/blob/v0.1.19/README.md#run-locally-with-spanner-omni-instead-of-cloud-spanner",
+        "https://docs.cloud.google.com/spanner-omni/editions-overview",
+        "https://docs.cloud.google.com/spanner-omni/setup",
+        "https://github.com/cloudspannerecosystem/spannercg/blob/v0.1.19/package-lock.json",
+        "https://github.com/cloudspannerecosystem/spannercg/security/advisories",
+        "https://github.com/cloudspannerecosystem/spannercg/actions/runs/49907409901",
+        "https://github.com/cloudspannerecosystem/spannercg/actions/runs/49907501074"
+      ],
+      "descripcion_revision": {
+        "batch": "altas-drive-2026-12-22",
+        "checked_at": "2026-12-22",
+        "status": "source_reviewed",
+        "installation_tested": false
+      },
+      "descripcion_github": {
+        "name_with_owner": "cloudspannerecosystem/spannercg",
+        "archived": false,
+        "pushed_at": "2026-12-22",
+        "license": "MIT",
+        "primary_language": "TypeScript",
+        "checked_at": "2026-12-22"
+      },
+      "lead": "Crea un grafo de funciones y referencias del código que varios agentes pueden consultar. Tiene una ruta de pruebas local con Spanner Omni.",
+      "body": "Crea un grafo de funciones y referencias del código que varios agentes pueden consultar. Tiene una ruta de pruebas local con Spanner Omni.",
+      "install": {
+        "command": "npm i -g @google-cloud/spannercg",
+        "confidence": "ok",
+        "note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación."
+      },
+      "alt_refs": [
+        {
+          "id": "codegraph",
+          "label": "codegraph"
+        }
+      ],
+      "combine_refs": [
+        {
+          "id": "repomix",
+          "label": "repomix"
+        },
+        {
+          "id": "claude-code",
+          "label": "claude-code"
+        },
+        {
+          "id": "codex",
+          "label": "codex"
         }
       ],
       "areas": [
@@ -84809,7 +85132,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 49.6,
+        "puntuacion": 49.7,
         "fecha": "2026-12-19"
       },
       "complejidad": {
@@ -85033,7 +85356,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 58.6,
+        "puntuacion": 59.6,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -85252,7 +85575,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 62.7,
+        "puntuacion": 63.1,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -85274,14 +85597,14 @@
           {
             "id": "trufflehog",
             "posicion": 1,
-            "puntuacion": 62.7,
+            "puntuacion": 63.1,
             "papel": "recomendado",
             "cuando": "Si necesitas buscar credenciales filtradas también fuera de Git (chats, wikis, logs, almacenes) y comprobar si siguen activas."
           },
           {
             "id": "gitleaks",
             "posicion": 2,
-            "puntuacion": 62.3,
+            "puntuacion": 62.2,
             "papel": "alternativa",
             "cuando": "Si quieres frenar secretos antes del commit (hook) o en la integración continua de tus repos Git."
           }
@@ -85526,7 +85849,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 69.8,
+        "puntuacion": 69.9,
         "fecha": "2026-12-08"
       },
       "complejidad": {
@@ -94321,7 +94644,8 @@
       "combines_with": [
         "qdrant",
         "supabase",
-        "whisper"
+        "whisper",
+        "diffusers-js"
       ],
       "alt": [],
       "stack": "Node o navegador compatible; modelo ONNX admitido; RAM y descarga inicial",
@@ -94449,6 +94773,12 @@
           "id": "whisper",
           "motivo": "Ejecutar modelos Whisper convertidos a ONNX para transcribir en el navegador (combinación por arquitectura).",
           "orden_instalacion": "Usa las variantes ONNX publicadas en Hugging Face; las grandes requieren WebGPU."
+        },
+        {
+          "id": "diffusers-js",
+          "motivo": "Combinación recíproca: Diffusers.js lo enlaza como «Integra en una web un paso local de texto o visión con Transformers y conserva la generación de imagen como etapa separada».",
+          "orden_instalacion": "Orden indicado desde Diffusers.js: sin orden específico",
+          "reciproca_de": "diffusers-js"
         }
       ],
       "calidad": {
@@ -94507,6 +94837,10 @@
         {
           "id": "whisper",
           "label": "whisper"
+        },
+        {
+          "id": "diffusers-js",
+          "label": "diffusers-js"
         }
       ],
       "areas": [
@@ -112346,7 +112680,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 51.4,
+        "puntuacion": 52.8,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -112586,7 +112920,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 40.3,
+        "puntuacion": 41.0,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -112849,7 +113183,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 80.2,
+        "puntuacion": 81.0,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -112958,7 +113292,9 @@
         "transformers",
         "cosmos"
       ],
-      "alt": [],
+      "alt": [
+        "diffusers-js"
+      ],
       "stack": "Python y PyTorch; modelo y pipeline compatibles; GPU o memoria suficientes",
       "repo_url": "https://github.com/huggingface/diffusers",
       "doc": "human/fichas/diffusers.md",
@@ -113092,7 +113428,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 77.2,
+        "puntuacion": 79.4,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -113136,7 +113472,12 @@
         "confidence": "ok",
         "note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación."
       },
-      "alt_refs": [],
+      "alt_refs": [
+        {
+          "id": "diffusers-js",
+          "label": "diffusers-js"
+        }
+      ],
       "combine_refs": [
         {
           "id": "flux2",
@@ -113160,6 +113501,238 @@
         "invokeai",
         "pytorch",
         "wan2-2"
+      ],
+      "areas": [
+        "audiovisual"
+      ],
+      "topics": [
+        "av-imagen"
+      ],
+      "discovery_text": " Producción audiovisual produccion audiovisual multimedia contenido audiovisual Imagen: generación y edición"
+    },
+    {
+      "id": "diffusers-js",
+      "name": "Diffusers.js",
+      "cat": 11,
+      "role": "library",
+      "exec": "local",
+      "setup": "medium",
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "WebGPU",
+        "difusión",
+        "JavaScript",
+        "generación local",
+        "navegador"
+      ],
+      "one": "Librería JavaScript para generar imágenes, video o música con modelos de difusión que se ejecutan en un navegador con WebGPU.",
+      "desc": "Librería JavaScript para generar imágenes, video o música con modelos de difusión que se ejecutan en un navegador con WebGPU.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Generar en el navegador una imagen de un objeto ficticio para una maqueta.; Probar si un prototipo web puede generar localmente sin un servidor de inferencia propio.",
+      "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
+      "combines_with": [
+        "transformers.js",
+        "three.js",
+        "ffmpeg"
+      ],
+      "alt": [
+        "diffusers"
+      ],
+      "stack": "TypeScript, package.json",
+      "repo_url": "https://github.com/huggingface/diffusers.js",
+      "doc": "human/fichas/diffusers-js.md",
+      "agent_tools": [],
+      "sub": "modelos",
+      "how": "Descarga pesos compatibles de Hugging Face y usa WebGPU para ejecutar la generación en el dispositivo.",
+      "why": "Usos propuestos: Generar en el navegador una imagen de un objeto ficticio para una maqueta.; Probar si un prototipo web puede generar localmente sin un servidor de inferencia propio..",
+      "cases": [
+        "Generar en el navegador una imagen de un objeto ficticio para una maqueta.",
+        "Probar si un prototipo web puede generar localmente sin un servidor de inferencia propio."
+      ],
+      "gh": "huggingface/diffusers.js",
+      "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Es una versión preliminar. Comprueba la disponibilidad y la licencia del modelo antes de descargar pesos. Elige Diffusers en Python si necesitas integrar su catálogo de modelos o un entorno de entrenamiento en Python.",
+      "getting_started": {
+        "kind": "source",
+        "audience": "developer",
+        "prerequisites": [
+          "Un entorno de desarrollo compatible con el lenguaje y los requisitos del README."
+        ],
+        "steps": [
+          "Abre la demo oficial en un navegador con WebGPU habilitado de forma normal. Si el dispositivo no es compatible, detente antes de descargar pesos.",
+          "Elige un modelo de imagen pública que tu equipo pueda cargar. Revisa su tamaño y licencia en la tabla de Hugging Face. Prueba con un objeto ficticio, por ejemplo una lámpara amarilla sobre un fondo liso.",
+          "Comprueba que la pestaña muestra el resultado. La primera visita puede descargar varios gigabytes y las siguientes pueden reutilizar la caché local.",
+          "Para integrarlo en una web, prepara un proyecto JavaScript de prueba, ejecuta el comando documentado en su carpeta y compara el ejemplo con el README. Sirve la app en localhost o HTTPS y revisa qué pesos va a descargar."
+        ],
+        "command": "npm install --save-exact @huggingface/diffusers@preview",
+        "command_status": "documented",
+        "entry_url": "https://huggingface.co/spaces/webgpu-kernels/diffusers.js",
+        "source": "https://github.com/huggingface/diffusers.js/blob/main/README.md",
+        "checked_at": "2026-12-22",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Usa el modo de imagen de la demo con un modelo público apto para tu equipo.",
+        "success": "Al terminar, aparece una imagen de prueba en la pestaña sin contratar una API de generación.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Generar en el navegador una imagen de un objeto ficticio para una maqueta.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Probar si un prototipo web puede generar localmente sin un servidor de inferencia propio.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-22",
+        "source": "https://github.com/huggingface/diffusers.js/blob/main/README.md",
+        "source_blob_sha": "5d0dec78af5dc000ab2a68a97d5f28f1627d3438",
+        "previous_category": [
+          11,
+          "modelos"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Se comprobó la demo pública, el paquete preview y el manifiesto. Hugging Face describe pruebas comparativas de generación con versiones de Python y JavaScript para los modelos que incluye.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "access": {
+        "api": "not_required",
+        "local_model": "supported",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "gpu",
+        "scope": "Demo e integración en navegador con pesos públicos y WebGPU.",
+        "api_note": "Descarga inicial de pesos por internet. En la ruta de prueba con un modelo público la inferencia ocurre en el navegador sin clave de API de IA.",
+        "subscription_note": "Las herramientas de código pueden ayudar con la integración. El proyecto no documenta una conexión de ejecución a una suscripción de Claude Code, Codex o Antigravity.",
+        "local_note": "Modelos compatibles de la lista oficial ejecutados en la GPU mediante WebGPU. Aunque parte de los pesos pueda alojarse temporalmente en CPU, la generación sigue necesitando WebGPU.",
+        "cost_note": "Librería Apache-2.0 y demo pública. Cada modelo tiene licencia y condiciones de acceso propias. Revisa su tarjeta y el tamaño de la descarga.",
+        "hardware_note": "Navegador con WebGPU, GPU compatible y espacio para los pesos. El soporte y la memoria exigida dependen de cada modelo.",
+        "checked_at": "2026-12-22",
+        "review": "documented",
+        "sources": [
+          "https://github.com/huggingface/diffusers.js/blob/main/README.md",
+          "https://github.com/huggingface/diffusers.js/blob/61b861ee2e8a2ac50a94518cad012afaef0ae3cf/README.md",
+          "https://github.com/huggingface/diffusers.js/blob/61b861ee2e8a2ac50a94518cad012afaef0ae3cf/package.json",
+          "https://huggingface.co/blog/diffusersjs",
+          "https://huggingface.co/spaces/webgpu-kernels/diffusers.js",
+          "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-mlx-2bit",
+          "https://github.com/huggingface/diffusers.js/security/advisories"
+        ],
+        "mode": "software",
+        "source_blob_sha": "5d0dec78af5dc000ab2a68a97d5f28f1627d3438"
+      },
+      "routes": [
+        "no_api",
+        "local_model"
+      ],
+      "goals": [
+        "imagenes",
+        "local",
+        "video",
+        "musica"
+      ],
+      "added_at": "2026-12-22",
+      "status": "",
+      "pick": false,
+      "stars": 320,
+      "license": "Apache-2.0",
+      "homepage": "",
+      "combina_con": [
+        {
+          "id": "transformers.js",
+          "motivo": "Integra en una web un paso local de texto o visión con Transformers y conserva la generación de imagen como etapa separada."
+        },
+        {
+          "id": "three.js",
+          "motivo": "Usa una imagen generada y exportada como textura de una escena ficticia en el navegador."
+        },
+        {
+          "id": "ffmpeg",
+          "motivo": "Convierte un clip exportado o ajusta su formato y tamaño en una etapa de edición posterior."
+        }
+      ],
+      "calidad": {
+        "puntuacion": 49.0,
+        "fecha": "2026-12-22"
+      },
+      "complejidad": {
+        "nivel": 3,
+        "nombre": "Avanzado",
+        "motivos": [
+          "preparación media",
+          "requiere programar con él",
+          "necesita GPU"
+        ],
+        "origen": "auto"
+      },
+      "que_es": "Librería de Hugging Face para integrar modelos de difusión en aplicaciones JavaScript.",
+      "que_hace": "Permite generar imágenes, pequeños clips o audio con un conjunto publicado de modelos compatibles.",
+      "como_lo_hace": "Carga los pesos y ejecuta en WebGPU las etapas de cada modelo. El navegador puede guardar archivos en caché para volver a usarlos.",
+      "descripcion_fuentes": [
+        "https://github.com/huggingface/diffusers.js/blob/main/README.md",
+        "https://github.com/huggingface/diffusers.js/blob/61b861ee2e8a2ac50a94518cad012afaef0ae3cf/README.md",
+        "https://github.com/huggingface/diffusers.js/blob/61b861ee2e8a2ac50a94518cad012afaef0ae3cf/package.json",
+        "https://huggingface.co/blog/diffusersjs",
+        "https://huggingface.co/spaces/webgpu-kernels/diffusers.js",
+        "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-mlx-2bit",
+        "https://github.com/huggingface/diffusers.js/security/advisories"
+      ],
+      "descripcion_revision": {
+        "batch": "altas-drive-2026-12-22",
+        "checked_at": "2026-12-22",
+        "status": "source_reviewed",
+        "installation_tested": false
+      },
+      "descripcion_github": {
+        "name_with_owner": "huggingface/diffusers.js",
+        "archived": false,
+        "pushed_at": "2026-12-22",
+        "license": "Apache-2.0",
+        "primary_language": "TypeScript",
+        "checked_at": "2026-12-22"
+      },
+      "lead": "Librería JavaScript para generar imágenes, video o música con modelos de difusión que se ejecutan en un navegador con WebGPU.",
+      "body": "Librería JavaScript para generar imágenes, video o música con modelos de difusión que se ejecutan en un navegador con WebGPU.",
+      "install": {
+        "command": "npm install --save-exact @huggingface/diffusers@preview",
+        "confidence": "ok",
+        "note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación."
+      },
+      "alt_refs": [
+        {
+          "id": "diffusers",
+          "label": "diffusers"
+        }
+      ],
+      "combine_refs": [
+        {
+          "id": "transformers.js",
+          "label": "transformers.js"
+        },
+        {
+          "id": "three.js",
+          "label": "three.js"
+        },
+        {
+          "id": "ffmpeg",
+          "label": "ffmpeg"
+        }
       ],
       "areas": [
         "audiovisual"
@@ -113334,7 +113907,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 47.1,
+        "puntuacion": 51.7,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -113546,7 +114119,7 @@
       "homepage": "https://imagemagick.org",
       "nivel": "ligero",
       "calidad": {
-        "puntuacion": 55.5,
+        "puntuacion": 56.5,
         "fecha": "2026-11-26"
       },
       "complejidad": {
@@ -113759,7 +114332,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 72.7,
+        "puntuacion": 73.2,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -113781,14 +114354,14 @@
           {
             "id": "invokeai",
             "posicion": 1,
-            "puntuacion": 72.7,
+            "puntuacion": 73.2,
             "papel": "recomendado",
             "cuando": "Si quieres una aplicación completa para generar y editar imágenes con lienzo por capas y gestor de modelos, sin montar grafos de nodos."
           },
           {
             "id": "krita-ai-diffusion",
             "posicion": 2,
-            "puntuacion": 56.6,
+            "puntuacion": 57.6,
             "papel": "alternativa",
             "cuando": "Si ya ilustras en Krita y quieres generar, rellenar o ampliar zonas de la imagen sin salir del programa."
           }
@@ -114014,7 +114587,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 56.6,
+        "puntuacion": 57.6,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -114036,14 +114609,14 @@
           {
             "id": "invokeai",
             "posicion": 1,
-            "puntuacion": 72.7,
+            "puntuacion": 73.2,
             "papel": "recomendado",
             "cuando": "Si quieres una aplicación completa para generar y editar imágenes con lienzo por capas y gestor de modelos, sin montar grafos de nodos."
           },
           {
             "id": "krita-ai-diffusion",
             "posicion": 2,
-            "puntuacion": 56.6,
+            "puntuacion": 57.6,
             "papel": "alternativa",
             "cuando": "Si ya ilustras en Krita y quieres generar, rellenar o ampliar zonas de la imagen sin salir del programa."
           }
@@ -114276,7 +114849,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 70.9,
+        "puntuacion": 71.7,
         "fecha": "2026-12-10"
       },
       "complejidad": {
@@ -114504,7 +115077,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 56.7,
+        "puntuacion": 57.2,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -114745,7 +115318,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 68.7,
+        "puntuacion": 69.3,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -114960,7 +115533,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 68.0,
+        "puntuacion": 68.2,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -116428,6 +117001,7 @@
         "cypress",
         "davinci-resolve-mcp",
         "demucs",
+        "diffusers-js",
         "earshot",
         "edge-tts",
         "f5-tts",
@@ -195640,7 +196214,7 @@
         }
       ],
       "calidad": {
-        "puntuacion": 48.7,
+        "puntuacion": 48.8,
         "fecha": "2026-12-15"
       },
       "complejidad": {
@@ -195704,7 +196278,7 @@
           {
             "id": "aider",
             "posicion": 7,
-            "puntuacion": 48.7,
+            "puntuacion": 48.8,
             "papel": "alternativa",
             "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
           },
@@ -196033,7 +196607,7 @@
           {
             "id": "aider",
             "posicion": 7,
-            "puntuacion": 48.7,
+            "puntuacion": 48.8,
             "papel": "alternativa",
             "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
           },
@@ -196368,7 +196942,7 @@
           {
             "id": "aider",
             "posicion": 7,
-            "puntuacion": 48.7,
+            "puntuacion": 48.8,
             "papel": "alternativa",
             "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
           },
@@ -196712,6 +197286,7 @@
         "slidev",
         "social-media-research-skills",
         "sonarqube",
+        "spannercg",
         "spec-kit",
         "stagehand",
         "stitch-skills",
@@ -197281,7 +197856,7 @@
           {
             "id": "aider",
             "posicion": 7,
-            "puntuacion": 48.7,
+            "puntuacion": 48.8,
             "papel": "alternativa",
             "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
           },
@@ -197449,6 +198024,7 @@
         "skills",
         "vercel-skills",
         "social-media-research-skills",
+        "spannercg",
         "stitch-skills",
         "superpowers",
         "swe-bench",
@@ -197946,7 +198522,7 @@
           {
             "id": "aider",
             "posicion": 7,
-            "puntuacion": 48.7,
+            "puntuacion": 48.8,
             "papel": "alternativa",
             "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
           },
@@ -198303,7 +198879,7 @@
           {
             "id": "aider",
             "posicion": 7,
-            "puntuacion": 48.7,
+            "puntuacion": 48.8,
             "papel": "alternativa",
             "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
           },
@@ -198866,7 +199442,7 @@
           {
             "id": "aider",
             "posicion": 7,
-            "puntuacion": 48.7,
+            "puntuacion": 48.8,
             "papel": "alternativa",
             "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
           },
@@ -199934,7 +200510,7 @@
           {
             "id": "aider",
             "posicion": 7,
-            "puntuacion": 48.7,
+            "puntuacion": 48.8,
             "papel": "alternativa",
             "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
           },
@@ -201297,7 +201873,7 @@
           {
             "id": "aider",
             "posicion": 7,
-            "puntuacion": 48.7,
+            "puntuacion": 48.8,
             "papel": "alternativa",
             "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
           },
@@ -240068,6 +240644,7 @@
         "awesome-cad",
         "blender",
         "claude-animated-shorts",
+        "diffusers-js",
         "genjutsu",
         "globalbuildingatlas",
         "lemo-opuscar",
@@ -279557,7 +280134,7 @@
     },
     "7/codigo": {
       "file": "llm/categoria-7-codigo.md",
-      "tokens": 4079,
+      "tokens": 4471,
       "parts": []
     },
     "7/calidad": {
@@ -279572,12 +280149,12 @@
     },
     "7": {
       "file": "llm/categoria-7.md",
-      "tokens": 13721,
+      "tokens": 14115,
       "parts": []
     },
     "8/motores": {
       "file": "llm/categoria-8-motores.md",
-      "tokens": 7024,
+      "tokens": 7032,
       "parts": []
     },
     "8/chats": {
@@ -279597,7 +280174,7 @@
     },
     "8": {
       "file": "llm/categoria-8.md",
-      "tokens": 16521,
+      "tokens": 16530,
       "parts": []
     },
     "9/componentes": {
@@ -279667,7 +280244,7 @@
     },
     "11/modelos": {
       "file": "llm/categoria-11-modelos.md",
-      "tokens": 1802,
+      "tokens": 2196,
       "parts": []
     },
     "11/edicion": {
@@ -279677,7 +280254,7 @@
     },
     "11": {
       "file": "llm/categoria-11.md",
-      "tokens": 6059,
+      "tokens": 6457,
       "parts": []
     },
     "12/edicion": {

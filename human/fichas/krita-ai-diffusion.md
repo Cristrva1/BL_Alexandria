@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 57/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 58/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 
@@ -47,7 +47,7 @@ Grupo **Interfaces de creación de imágenes**: Krita AI Diffusion ocupa la posi
 | # | Repo | Puntuación | Cuándo elegirlo |
 |---:|---|---:|---|
 | 1 | [InvokeAI](invokeai.md) ⭐ recomendado | 73 | Si quieres una aplicación completa para generar y editar imágenes con lienzo por capas y gestor de modelos, sin montar grafos de nodos. |
-| 2 | **Krita AI Diffusion** (esta ficha) | 57 | Si ya ilustras en Krita y quieres generar, rellenar o ampliar zonas de la imagen sin salir del programa. |
+| 2 | **Krita AI Diffusion** (esta ficha) | 58 | Si ya ilustras en Krita y quieres generar, rellenar o ampliar zonas de la imagen sin salir del programa. |
 
 ## Acceso, coste y equipo
 

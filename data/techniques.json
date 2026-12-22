@@ -1108,7 +1108,8 @@
         "Instala un medidor de consumo como ccusage o Claude-Code-Usage-Monitor y mide una tarea real.",
         "Define reglas: consultas rápidas con Haiku, el modo opusplan por defecto y el modelo superior solo cuando lo justifique.",
         "Si quieres combinar proveedores, prueba un enrutador local como claude-code-router.",
-        "Repite la misma tarea, compara y quédate solo con lo que la hizo más rápida o barata."
+        "Repite la misma tarea, compara y quédate solo con lo que la hizo más rápida o barata.",
+        "Si pagas una API, compara una muestra ficticia con y sin una sola optimización. Para caché de prefijos, conserva el tramo común al inicio y revisa fichas de uso y coste por escritura y lectura. Si la tarea puede esperar, contrasta también su procesamiento por lotes. Mantén el mismo criterio para aceptar la salida."
       ],
       "why": "Medir antes y después evita instalar herramientas que suenan bien pero no ahorran nada.",
       "caution": "Cada plugin instalado ocupa contexto, y las cifras de ahorro de las listas citadas son de sus autores, sin verificar.",
@@ -1140,6 +1141,14 @@
         {
           "title": "Repositorio de claude-code-router",
           "url": "https://github.com/musistudio/claude-code-router"
+        },
+        {
+          "title": "Anthropic, lectura y escritura de la caché de prefijos",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching"
+        },
+        {
+          "title": "Anthropic, cuándo agrupar solicitudes asíncronas",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/batch-processing"
         }
       ],
       "commands": []
@@ -2241,7 +2250,8 @@
         "Si todo es gráfico o tipográfico, describe el video como una página web y renderízalo con HyperFrames o Remotion.",
         "Para una escena 3D o generativa, revisa los requisitos de cada motor y mide una muestra en tu equipo antes de renderizar el video completo.",
         "Guarda los datos de marca (logos, textos aprobados) aparte del código y revísalos antes de cada render.",
-        "Antes de instalar una biblioteca de estilos, mira una muestra de Lemo-Opuscar y elige un solo plano que quieras reproducir con tus propios materiales. Si necesitas combinar un objeto 3D con títulos en Remotion, consulta ThreeCanvas. Si necesitas dirigir cámara y luces en una escena completa, prueba ese plano en Blender."
+        "Antes de instalar una biblioteca de estilos, mira una muestra de Lemo-Opuscar y elige un solo plano que quieras reproducir con tus propios materiales. Si necesitas combinar un objeto 3D con títulos en Remotion, consulta ThreeCanvas. Si necesitas dirigir cámara y luces en una escena completa, prueba ese plano en Blender.",
+        "Para un plano con voz en HyperFrames, empieza con una grabación de prueba. Anota en segundos el inicio de dos frases y alinea un cambio visual con cada una. Recorre esos instantes en la vista previa antes de renderizar toda la pieza."
       ],
       "why": "Evita comprar o alquilar hardware que el proyecto no necesita y hace que los renders sean repetibles.",
       "caution": "Revisa la licencia de cada herramienta (la gratuita de Remotion cubre a personas y equipos de hasta tres) y lee el código de una skill antes de instalarla.",
@@ -2295,6 +2305,10 @@
         {
           "title": "Iluminación en el manual de Blender",
           "url": "https://docs.blender.org/manual/en/latest/render/workbench/lighting.html"
+        },
+        {
+          "title": "HyperFrames, guía para ajustar animaciones al ritmo",
+          "url": "https://hyperframes.heygen.com/lessons/timing"
         }
       ],
       "commands": [

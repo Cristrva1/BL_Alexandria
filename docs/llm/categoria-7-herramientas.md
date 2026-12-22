@@ -1,6 +1,6 @@
 # Alexandría para agentes · CLIs y SDKs de desarrollo
 
-Categoría 7 «Entender código y comprobar su calidad» › subcategoría `herramientas`. 11 repos. Generado el 2026-12-21 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 7 «Entender código y comprobar su calidad» › subcategoría `herramientas`. 11 repos. Generado el 2026-12-22 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=7&sub=herramientas · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -22,7 +22,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=7
 | `openai-python` | SDK oficial de OpenAI para Python, tipado, con chat, embeddings, imágenes… | 2 Intermedio | 75 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `lazygit` | Interfaz de terminal sencilla para git: preparar fragmentos o líneas, rebase… | 1 Básico | 72 | MIT (OSI permisiva) | sin grupo |
 | `fzf` | Buscador difuso de línea de comandos y kit de interfaces de terminal para… | 1 Básico | 67 | MIT (OSI permisiva) | sin grupo |
-| `pake` | Convierte una página web o una carpeta con tu web estática en una app de… | 2 Intermedio | 60 | GPL-3.0 (open-core) | sin grupo |
+| `pake` | Convierte una página web o una carpeta con tu web estática en una app de… | 2 Intermedio | 61 | GPL-3.0 (open-core) | sin grupo |
 | `requests-cache` | Guarda respuestas de solicitudes Python para reutilizarlas cuando sean válidas… | 2 Intermedio | 57 | BSD-2-Clause (OSI permisiva) | sin grupo |
 | `apscheduler` | Programa funciones Python para un horario, un intervalo o una fecha concreta… | 2 Intermedio | 56 | MIT (OSI permisiva) | sin grupo |
 | `npkill` | Muestra cuánto espacio ocupan carpetas generadas por herramientas de desarrollo… | 1 Básico | 56 | MIT (OSI permisiva) | sin grupo |
@@ -85,7 +85,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Pake (`pake`)
 
-- **Repo:** https://github.com/tw93/Pake · GPL-3.0 · nivel 2 · 60/100
+- **Repo:** https://github.com/tw93/Pake · GPL-3.0 · nivel 2 · 61/100
 - **Qué es:** Herramienta de línea de comandos que empaqueta páginas web como apps de escritorio.
 - **Cuándo elegirlo:** Casos: Convertir una página de inicio propia en una app con icono y ventana propios; Empaquetar la carpeta dist de una presentación o herramienta web estática para usarla sin abrir el navegador. Evítalo si no quieres instalar Node.js, Rust y herramientas de compilación, o necesitas que la app acceda a funciones del sistema más allá de mostrar la web.
 - **Requisitos:** nivel 2: preparación media; Rust, Dockerfile, package.json; hardware prerequisites; API de IA: no.

@@ -4,7 +4,7 @@
 
 Interfaces y modelos de generación, recorte, restauración y ampliación. Distingue la aplicación, sus modelos y el coste o equipo para generar cada imagen.
 
-12 repos · 3 secciones
+13 repos · 3 secciones
 
 ## Puntos de partida
 
@@ -19,7 +19,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 ## Secciones
 
 - [Interfaces para generar imágenes](#interfaces-para-generar-imágenes) — 3 repos
-- [Modelos, librerías y control](#modelos-librerías-y-control) — 2 repos
+- [Modelos, librerías y control](#modelos-librerías-y-control) — 3 repos
 - [Restauración, upscaling y edición](#restauración-upscaling-y-edición) — 7 repos
 
 ## Interfaces para generar imágenes
@@ -36,6 +36,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 |---|---|---|---|
 | [FLUX.2](../fichas/flux2.md) | Código oficial de inferencia de los modelos abiertos FLUX.2 de Black Forest Labs para generar y editar imágenes, con variantes rápidas para GPU domésticas. | Tu objetivo encaja con estos ejemplos: Generar imágenes de producto en tu propia GPU; Editar una foto combinando varias imágenes de referencia | API de IA opcional |
 | [diffusers](../fichas/diffusers.md) | Librería de Hugging Face para ejecutar y entrenar modelos de difusión de imagen, video y audio desde código. | Tu objetivo encaja con estos ejemplos: Integrar generación de imágenes en Python; Experimentar con modelos de video o audio compatibles | Sin clave propia de API de IA en la ruta básica |
+| [Diffusers.js](../fichas/diffusers-js.md) | Librería JavaScript para generar imágenes, video o música con modelos de difusión que se ejecutan en un navegador con WebGPU. | Tu objetivo encaja con estos ejemplos: Generar en el navegador una imagen de un objeto ficticio para una maqueta.; Probar si un prototipo web puede generar localmente sin un servidor de inferencia propio. | Sin clave propia de API de IA en la ruta básica |
 
 ## Restauración, upscaling y edición
 

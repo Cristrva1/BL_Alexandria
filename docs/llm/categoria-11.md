@@ -1,6 +1,6 @@
 # Alexandría para agentes · Generar y editar imágenes con IA
 
-Categoría 11 completa (12 repos, 3 subcategorías). Generado el 2026-12-21 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 11 completa (13 repos, 3 subcategorías). Generado el 2026-12-22 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=11 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -18,18 +18,19 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Sub | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---|---:|---|---|
-| `comfyui` | interfaces | Motor local para crear pipelines de generación de imagen y video con IA… | 3 Avanzado | 80 | GPL-3.0 (OSI copyleft) | sin grupo |
+| `comfyui` | interfaces | Motor local para crear pipelines de generación de imagen y video con IA… | 3 Avanzado | 81 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `invokeai` | interfaces | Suite profesional y unificada para Stable Diffusion que combina una UI web… | 3 Avanzado | 73 | Apache-2.0 (OSI permisiva) | recomendado |
-| `krita-ai-diffusion` | interfaces | Plugin para generar y editar imágenes con IA dentro de Krita, con inpainting y… | 2 Intermedio | 57 | GPL-3.0 (OSI copyleft) | alternativa |
-| `diffusers` | modelos | Librería de Hugging Face para ejecutar y entrenar modelos de difusión de… | 3 Avanzado | 77 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `flux2` | modelos | Código oficial de inferencia de los modelos abiertos FLUX.2 de Black Forest… | 3 Avanzado | 47 | Apache-2.0 (OSI permisiva) | sin grupo |
-| `pillow` | edicion | Redimensiona, recorta y convierte imágenes desde Python. | 2 Intermedio | 71 | MIT-CMU (OSI permisiva) | sin grupo |
+| `krita-ai-diffusion` | interfaces | Plugin para generar y editar imágenes con IA dentro de Krita, con inpainting y… | 2 Intermedio | 58 | GPL-3.0 (OSI copyleft) | alternativa |
+| `diffusers` | modelos | Librería de Hugging Face para ejecutar y entrenar modelos de difusión de… | 3 Avanzado | 79 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `flux2` | modelos | Código oficial de inferencia de los modelos abiertos FLUX.2 de Black Forest… | 3 Avanzado | 52 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `diffusers-js` | modelos | Librería JavaScript para generar imágenes, video o música con modelos de… | 3 Avanzado | 49 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `pillow` | edicion | Redimensiona, recorta y convierte imágenes desde Python. | 2 Intermedio | 72 | MIT-CMU (OSI permisiva) | sin grupo |
 | `rembg` | edicion | Herramienta para quitar el fondo de imágenes en local, por CLI, librería o… | 2 Intermedio | 69 | MIT (OSI permisiva) | sin grupo |
 | `upscayl` | edicion | Aplicación de escritorio libre para ampliar y mejorar imágenes con IA… | 1 Básico | 68 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `real-esrgan` | edicion | Modelo y herramientas de superresolución para ampliar y mejorar visualmente… | 2 Intermedio | 57 | BSD-3-Clause (OSI permisiva) | sin grupo |
 | `imagemagick` | edicion | Convierte, redimensiona y prepara imágenes desde la terminal. | 1 Básico | 56 | ImageMagick (sin licencia detectada) | sin grupo |
-| `chainner` | edicion | Interfaz por nodos para encadenar procesamiento de imágenes con IA y clásico… | 2 Intermedio | 51 | GPL-3.0 (OSI copyleft) | sin grupo |
-| `codeformer` | edicion | Modelo para restaurar rostros en fotos antiguas, borrosas o dañadas. | 2 Intermedio | 40 | S-Lab License 1.0 (no comercial) (source-available) | sin grupo |
+| `chainner` | edicion | Interfaz por nodos para encadenar procesamiento de imágenes con IA y clásico… | 2 Intermedio | 53 | GPL-3.0 (OSI copyleft) | sin grupo |
+| `codeformer` | edicion | Modelo para restaurar rostros en fotos antiguas, borrosas o dañadas. | 2 Intermedio | 41 | S-Lab License 1.0 (no comercial) (source-available) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -37,7 +38,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### ComfyUI (`comfyui`)
 
-- **Repo:** https://github.com/Comfy-Org/ComfyUI · GPL-3.0 · nivel 3 · 80/100
+- **Repo:** https://github.com/Comfy-Org/ComfyUI · GPL-3.0 · nivel 3 · 81/100
 - **Qué es:** ComfyUI, motor modular de creación con IA basado en grafos de nodos, mantenido por Comfy Org. Licencia GPL-3.0.
 - **Cuándo elegirlo:** Casos: Crear un pipeline reproducible de imagen; Comparar dos ajustes del mismo modelo.
 - **Requisitos:** nivel 3: preparación pesada; Python o distribución elegida; modelo; RAM y GPU según workflow; hardware prerequisites; API de IA: opcional; Python o distribución elegida; modelo; RAM y GPU según workflow.
@@ -66,7 +67,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Krita AI Diffusion (`krita-ai-diffusion`)
 
-- **Repo:** https://github.com/Acly/krita-ai-diffusion · GPL-3.0 · nivel 2 · 57/100 · alternativa en «Interfaces de creación de imágenes»
+- **Repo:** https://github.com/Acly/krita-ai-diffusion · GPL-3.0 · nivel 2 · 58/100 · alternativa en «Interfaces de creación de imágenes»
 - **Qué es:** Generative AI for Krita, plugin para usar IA generativa dentro de Krita, de @Acly (Interstice). Licencia GPL-3.0.
 - **Cuándo elegirlo:** Casos: Completar un fondo en una ilustración; Usar un boceto para guiar una imagen.
 - **Requisitos:** nivel 2: preparación media; Krita compatible; plugin; servidor local o Cloud; GPU recomendada para local; hardware prerequisites; API de IA: opcional; Krita compatible; plugin; servidor local o Cloud; GPU recomendada para local.
@@ -78,18 +79,19 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### diffusers (`diffusers`)
 
-- **Repo:** https://github.com/huggingface/diffusers · Apache-2.0 · nivel 3 · 77/100
+- **Repo:** https://github.com/huggingface/diffusers · Apache-2.0 · nivel 3 · 79/100
 - **Qué es:** Diffusers, la librería de Hugging Face para modelos de difusión preentrenados. Licencia Apache-2.0.
 - **Cuándo elegirlo:** Casos: Integrar generación de imágenes en Python; Experimentar con modelos de video o audio compatibles.
 - **Requisitos:** nivel 3: preparación pesada, requiere programar con él, necesita GPU; Python y PyTorch; modelo y pipeline compatibles; GPU o memoria suficientes; hardware prerequisites; API de IA: no; Python y PyTorch; modelo y pipeline compatibles; GPU o memoria suficientes.
 - **Instalación (documentada en la fuente; no ejecutada):** `pip install --upgrade diffusers[torch]` — fuente: https://github.com/huggingface/diffusers/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Carga un pipeline sencillo y fija semilla y tamaño para producir una imagen de prueba Éxito: Puedes guardar imagen y configuración del pipeline
 - **Combina con:** `flux2`, `peft` [24/entrenamiento], `transformers` [24/entrenamiento], `cosmos` [24/modelos]
+- **Alternativas:** `diffusers-js`
 - **Riesgos y avisos:** Sin alternativas declaradas. Instalar Diffusers no descarga todos los modelos; elige el pipeline y comprueba su licencia y hardware.
 
 ### FLUX.2 (`flux2`)
 
-- **Repo:** https://github.com/black-forest-labs/flux2 · Apache-2.0 · nivel 3 · 47/100
+- **Repo:** https://github.com/black-forest-labs/flux2 · Apache-2.0 · nivel 3 · 52/100
 - **Qué es:** Código oficial de inferencia de los modelos FLUX.2 de Black Forest Labs. El código es Apache-2.0, pero los pesos tienen licencias distintas: los modelos 4B [klein] son Apache-2.0 y los 9B y FLUX.2 [dev] (32B) usan la FLUX Non-Commercial…
 - **Cuándo elegirlo:** Casos: Generar imágenes de producto en tu propia GPU; Editar una foto combinando varias imágenes de referencia. Evítalo si Necesitas uso comercial con las variantes 9B o [dev] sin licencia, o no tienes GPU; revisa los límites antes de elegirlo.
 - **Requisitos:** nivel 3: preparación pesada, necesita GPU; Python 3.12; GPU NVIDIA con CUDA; unos 8 GB de VRAM para klein 4B y bastante más para FLUX.2 [dev]; pesos desde Hugging Face; hardware gpu; API de IA: opcional; Python 3.12; GPU NVIDIA con CUDA; memoria de vídeo según la variante; pesos desde Hugging Face.
@@ -104,9 +106,20 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `comfyui` [11/interfaces], `diffusers`, `real-esrgan` [11/edicion], `invokeai` [11/interfaces], `krita-ai-diffusion` [11/interfaces]
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Sin alternativas declaradas. Revisa la licencia de cada peso: varios no permiten uso comercial. La licencia del código no cubre todos los pesos: revisa la de cada variante antes de un uso comercial.
 
+### Diffusers.js (`diffusers-js`)
+
+- **Repo:** https://github.com/huggingface/diffusers.js · Apache-2.0 · nivel 3 · 49/100
+- **Qué es:** Librería de Hugging Face para integrar modelos de difusión en aplicaciones JavaScript.
+- **Cuándo elegirlo:** Casos: Generar en el navegador una imagen de un objeto ficticio para una maqueta.; Probar si un prototipo web puede generar localmente sin un servidor de inferencia propio.
+- **Requisitos:** nivel 3: preparación media, requiere programar con él, necesita GPU; TypeScript, package.json; hardware gpu; API de IA: no; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
+- **Instalación (documentada en la fuente; no ejecutada):** `npm install --save-exact @huggingface/diffusers@preview` — fuente: https://github.com/huggingface/diffusers.js/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Usa el modo de imagen de la demo con un modelo público apto para tu equipo. Éxito: Al terminar, aparece una imagen de prueba en la pestaña sin contratar una API de generación.
+- **Combina con:** `transformers.js` [8/motores], `three.js` [26/animacion], `ffmpeg` [12/edicion]
+- **Alternativas:** `diffusers`
+
 ### Pillow (`pillow`)
 
-- **Repo:** https://github.com/python-pillow/Pillow · MIT-CMU · nivel 2 · 71/100
+- **Repo:** https://github.com/python-pillow/Pillow · MIT-CMU · nivel 2 · 72/100
 - **Qué es:** Biblioteca gratuita de Python para abrir, transformar, componer y guardar imágenes.
 - **Cuándo elegirlo:** Casos: Crear miniaturas de ancho uniforme para una galería web.; Añadir a un script Python una etapa que convierta las imágenes PNG de una carpeta a JPEG y guarde copias en otra carpeta. Evítalo si Para convertir una imagen desde la terminal sin escribir un script Python, elige ImageMagick.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python, Makefile, pyproject.toml, setup.py; API de IA: no; Python 3.11 o posterior y pip en un entorno virtual..
@@ -174,7 +187,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### chaiNNer (`chainner`)
 
-- **Repo:** https://github.com/chaiNNer-org/chaiNNer · GPL-3.0 · nivel 2 · 51/100
+- **Repo:** https://github.com/chaiNNer-org/chaiNNer · GPL-3.0 · nivel 2 · 53/100
 - **Qué es:** Aplicación de código abierto (GPL-3.0) de la organización chaiNNer, nacida como herramienta de escalado con IA. Activa y multiplataforma.
 - **Cuándo elegirlo:** Casos: escalar y restaurar lotes de imágenes con varios modelos en cadena; crear flujos repetibles de conversión y retoque de imágenes.
 - **Requisitos:** nivel 2: preparación media, app o instalador listo para usar; Python, package.json, pyproject.toml, requirements.txt; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
@@ -185,7 +198,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### CodeFormer (`codeformer`)
 
-- **Repo:** https://github.com/sczhou/CodeFormer · S-Lab License 1.0 (no comercial) · nivel 2 · 40/100
+- **Repo:** https://github.com/sczhou/CodeFormer · S-Lab License 1.0 (no comercial) · nivel 2 · 41/100
 - **Qué es:** CodeFormer, modelo de restauración ciega de rostros (NeurIPS 2022) de S-Lab, Nanyang Technological University. Licencia NTU S-Lab License 1.0, solo uso no comercial (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Experimentar con restauración de una fotografía; Comparar restauradores sobre material propio.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python y entorno indicado; PyTorch; pesos; imagen propia de prueba; hardware prerequisites; API de IA: no; Python y entorno indicado; PyTorch; pesos; imagen propia de prueba.
