@@ -12,7 +12,7 @@
 
 **Nivel:** 3 Avanzado — preparación pesada; necesita GPU
 
-**Puntuación de calidad** 47/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 52/100 · métricas del 2026-12-15 · [cómo se calcula](../calidad.md)
 
 ## ¿Qué es?
 

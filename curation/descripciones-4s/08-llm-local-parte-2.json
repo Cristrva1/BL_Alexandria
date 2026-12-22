@@ -301,6 +301,12 @@
      "id": "whisper",
      "motivo": "Ejecutar modelos Whisper convertidos a ONNX para transcribir en el navegador (combinación por arquitectura).",
      "orden_instalacion": "Usa las variantes ONNX publicadas en Hugging Face; las grandes requieren WebGPU."
+    },
+    {
+     "id": "diffusers-js",
+     "motivo": "Combinación recíproca: Diffusers.js lo enlaza como «Integra en una web un paso local de texto o visión con Transformers y conserva la generación de imagen como etapa separada».",
+     "orden_instalacion": "Orden indicado desde Diffusers.js: sin orden específico",
+     "reciproca_de": "diffusers-js"
     }
    ],
    "notas": "Se retiró la combinación antigua con swr por no tener relación con la inferencia.",

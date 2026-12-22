@@ -4,7 +4,7 @@
 
 Herramientas valiosas pero pesadas (GPU, varios servicios o mucha configuración): instálalas solo cuando sean finalistas claros.
 
-**135 repos.**
+**136 repos.**
 
 ## ⏳ Diferir
 
@@ -21,6 +21,7 @@ _Pesado: solo si llega a finalista._
 | [Milvus](fichas/milvus.md) | 🧬 Memoria, RAG y búsqueda de conocimiento | Base de datos vectorial nativa de la nube para búsqueda a escala de miles de millones de vectores. |
 | [OpenViking](fichas/openviking.md) | 🧬 Memoria, RAG y búsqueda de conocimiento | Base de contexto para agentes que organiza memoria, documentos y skills y permite consultar esa información. |
 | [SWE-bench](fichas/swe-bench.md) | 🧑‍💻 Entender código y comprobar su calidad | Benchmark para evaluar si los modelos resuelven issues reales de GitHub. |
+| [Spanner Code Graph](fichas/spannercg.md) | 🧑‍💻 Entender código y comprobar su calidad | Crea un grafo de funciones y referencias del código que varios agentes pueden consultar. Tiene una ruta de pruebas local con Spanner Omni. |
 | [odysseus](fichas/odysseus.md) | 🏠 Chats, modelos locales y espacios privados | Workspace auto-hospedado que unifica chats, research, documentos, correo, calendario y tareas operados por agentes locales, a modo de centro administrativo personal privado. |
 | [airllm](fichas/airllm.md) | 🏠 Chats, modelos locales y espacios privados | Biblioteca para ejecutar modelos de lenguaje en hardware limitado mediante carga y procesamiento de sus componentes. |
 | [MLC LLM](fichas/mlc-llm.md) | 🏠 Chats, modelos locales y espacios privados | Motor universal de despliegue de LLM con compilación de ML: ejecuta modelos en GPU de escritorio, móviles y navegador con API compatible con OpenAI. |

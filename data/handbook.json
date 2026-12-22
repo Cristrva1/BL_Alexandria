@@ -95,7 +95,8 @@
         "Aplica ajustes del proyecto en .codex/config.toml cuando esa superficie los admita y conserva una copia anterior.",
         "Si SVG & 3D Design aparece en Plugins en tu cliente de escritorio, crea un icono sencillo en una carpeta de prueba. Solicita un SVG con formas editables y pide un cambio de color. Vuelve a abrir el archivo para comprobar el cambio.",
         "Si prefieres no instalar nada en tu equipo, prueba Codex Cloud: en una tarea nueva elige Work in > Cloud. Si aparece Default environment en el selector, puedes empezar sin elegir repositorio. Para un proyecto propio, crea un entorno con Create environment, revisa el informe de configuración y pulsa Publish.",
-        "Si Skydive aparece en la barra lateral de ChatGPT para Windows o Mac, abre antes un documento ficticio y pide que señale un botón sin pulsarlo. Revisa los permisos de pantalla y control de aplicaciones antes de solicitar cambios."
+        "Si Skydive aparece en la barra lateral de ChatGPT para Windows o Mac, abre antes un documento ficticio y pide que señale un botón sin pulsarlo. Revisa los permisos de pantalla y control de aplicaciones antes de solicitar cambios.",
+        "Si mantienes un proyecto de código abierto, consulta los criterios de Codex for Open Source. Verifica si el proyecto cumple los requisitos y solicita el beneficio desde la página oficial. La elegibilidad y la aprobación determinan el acceso."
       ],
       "limits": [
         "Una configuración local no habilita por sí misma funciones cloud, conectores o permisos de una organización.",
@@ -148,6 +149,16 @@
           "title": "OpenAI, uso de Skydive en Mac y Windows, permisos y prueba temporal",
           "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows",
           "checked_at": "2026-12-21"
+        },
+        {
+          "title": "OpenAI, beneficios y criterios de Codex for Open Source",
+          "url": "https://learn.chatgpt.com/community/codex-for-oss",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "title": "OpenAI, condiciones del programa Codex for Open Source",
+          "url": "https://learn.chatgpt.com/docs/codex-for-oss-terms",
+          "checked_at": "2026-12-22"
         }
       ],
       "repo_ids": [
@@ -307,16 +318,19 @@
         "Pide una mejora acotada y comprueba el archivo y el resultado desde la propia aplicación."
       ],
       "verify": "Puedes localizar el cambio y repetir su verificación sin depender de la conversación.",
-      "access": "Inicia sesión con una cuenta personal de Google (planes Free, Pro y Ultra) o con una cuenta de empresa de Gemini Enterprise o Google Cloud. Una API de Gemini u otro proveedor para tu aplicación es otra configuración.",
-      "cost": "Los planes de cuentas personales (Free, Google AI Plus, Pro y Ultra) tienen cuotas y límites semanales distintos; Pro y Ultra pueden usar créditos de IA comprados al agotar la cuota. Los planes de Google Workspace no incluyen planes de Antigravity. En la CLI, /usage muestra el consumo y la cuota. Los servicios externos del proyecto se pagan aparte.",
+      "access": "Inicia sesión con una cuenta de Google admitida. Remote Agents está disponible en Free, Google AI Plus, Pro y Ultra con cuentas personales. En organizaciones admitidas de Gemini Team o Workspace con pago por uso, el administrador debe habilitar Hosted remote agents. La API de una aplicación propia se configura aparte.",
+      "cost": "Las cuotas de las cuentas personales dependen del plan. En la CLI, /usage muestra el consumo. Un Remote Agent de una cuenta personal Free usa las condiciones y los límites del plan. Los créditos, servicios externos y el acceso de una organización pueden tener su propia facturación.",
       "improve": [
         "Añade reglas del espacio de trabajo con contexto breve.",
         "Convierte una rutina útil en una skill antes de instalar colecciones completas.",
-        "Define qué evidencia debe entregar un agente al finalizar."
+        "Define qué evidencia debe entregar un agente al finalizar.",
+        "Con Antigravity CLI 1.6.0 o posterior, abre Agent View y prueba Needs you en un proyecto ficticio. Revisa qué pide cada sesión antes de responder o aprobar una acción.",
+        "Para probar Remote Agents en la web, abre una conversación breve sin proyecto y usa texto ficticio. Revisa el plan y los permisos antes de conectar repositorios o archivos."
       ],
       "limits": [
         "No intercambies configuraciones entre App, CLI e IDE sin comprobar que la documentación las comparte.",
-        "Si usabas Gemini CLI con una cuenta gratuita o Google AI Pro o Ultra, ese acceso pasó a Antigravity CLI (agy) el 18 de junio de 2026, según el README de Gemini CLI. Al abrir agy por primera vez ofrece importar skills, reglas (GEMINI.md y AGENTS.md) y servidores MCP; algunos temas visuales no se trasladan."
+        "Si usabas Gemini CLI con una cuenta gratuita o Google AI Pro o Ultra, ese acceso pasó a Antigravity CLI (agy) el 18 de junio de 2026, según el README de Gemini CLI. Al abrir agy por primera vez ofrece importar skills, reglas (GEMINI.md y AGENTS.md) y servidores MCP; algunos temas visuales no se trasladan.",
+        "Agent View puede usar un servidor de sesiones local compartido. Remote Agents ejecuta tareas en la nube de Google. Verifica cuál de los dos entornos ve el proyecto antes de adjuntar archivos."
       ],
       "sources": [
         {
@@ -338,6 +352,16 @@
           "title": "Aviso de Gemini CLI sobre el paso a Antigravity CLI",
           "url": "https://github.com/google-gemini/gemini-cli",
           "checked_at": "2026-12-05"
+        },
+        {
+          "title": "Google, Agent View y filtros de Antigravity CLI",
+          "url": "https://antigravity.google/docs/cli/agent-view/",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "title": "Google, planes compatibles y alcance de Remote Agents",
+          "url": "https://antigravity.google/docs/remote-agents/",
+          "checked_at": "2026-12-22"
         }
       ],
       "repo_ids": [
@@ -352,6 +376,13 @@
           "where": "Terminal, después de instalar Antigravity CLI",
           "effect": "Muestra la versión instalada; no abre una sesión.",
           "source": "https://antigravity.google/docs/getting-started"
+        },
+        {
+          "title": "Ver solo las sesiones que requieren atención",
+          "text": "agy agentview --needs-you",
+          "where": "Terminal con Antigravity CLI 1.6.0 o posterior",
+          "effect": "Abre Agent View filtrado a conversaciones que esperan una aprobación, una decisión o una respuesta. Revisa la acción antes de aprobarla.",
+          "source": "https://antigravity.google/docs/cli/agent-view/"
         }
       ]
     },
@@ -4291,7 +4322,8 @@
       "access": "Temario y materiales marcados como públicos en el calendario. El ejercicio inicial se hace a mano y sin iniciar sesión.",
       "cost": "La consulta de los recursos abiertos y el primer ejercicio son gratuitos. Algunas prácticas de programación pueden usar cómputo o APIs con sus propias condiciones.",
       "improve": [
-        "Cuando ya puedas identificar los componentes, compara tu esquema con las clases sobre herramientas y evaluación del programa."
+        "Cuando ya puedas identificar los componentes, compara tu esquema con las clases sobre herramientas y evaluación del programa.",
+        "Abre Building an Agent Harness y busca Deterministic tests. Escribe a mano dos respuestas de modelo que tu agente podría recibir y el resultado que esperarías para cada una. Ese ensayo permite entender la prueba sin API. Si implementas la tarea del curso, los tests iniciales fallan hasta que completes el código y las pruebas Live llaman al proveedor."
       ],
       "limits": [
         "Material principalmente en inglés. La actividad inicial es una práctica de Alexandría. El acceso público a los materiales no concede inscripción ni crédito universitario."
@@ -4301,6 +4333,16 @@
           "title": "Temario y materiales oficiales de Stanford",
           "url": "https://cs329z.stanford.edu/",
           "checked_at": "2026-12-18"
+        },
+        {
+          "title": "Repositorio oficial de la primera práctica, pruebas deterministas y con modelo real",
+          "url": "https://github.com/cs329z/assignment1-harness",
+          "checked_at": "2026-12-22"
+        },
+        {
+          "title": "Repositorio oficial de la práctica de evaluación, requisitos y enunciado",
+          "url": "https://github.com/cs329z/assignment2-evals",
+          "checked_at": "2026-12-22"
         }
       ],
       "repo_ids": [],
@@ -5027,7 +5069,7 @@
         "Lo que ya sabes",
         "Para qué lo necesitas"
       ],
-      "body": "Quiero entender [tema] para [objetivo]. Hoy sé esto: [nivel actual]. Antes de explicar, dime qué supones sobre mi punto de partida y ajústalo con una o dos preguntas.\nConstruye la explicación desde las ideas básicas, con una analogía cotidiana por concepto y señalando dónde deja de servir cada analogía.\nIncluye cómo evolucionó la idea, los errores típicos de principiante y tres preguntas que se haría alguien experto.\nCada pocos pasos, hazme una pregunta para comprobar si lo entendí y no sigas hasta que responda.\nMarca qué es consenso, qué está en debate y qué no sabes con seguridad; sugiere dos o tres lecturas de referencia que yo pueda verificar. Si quieres crear archivos o tarjetas de estudio, pregúntame antes.\nAl final, pídeme que explique el tema con mis palabras y señala qué me falta.",
+      "body": "Quiero entender [tema] para [objetivo]. Hoy sé esto: [nivel actual]. Antes de explicar, dime qué supones sobre mi punto de partida y ajústalo con una o dos preguntas.\nConstruye la explicación desde las ideas básicas, con una analogía cotidiana por concepto y señalando dónde deja de servir cada analogía.\nIncluye cómo evolucionó la idea, los errores típicos de principiante y tres preguntas que se haría alguien experto.\nHaz una pregunta por turno y espera mi respuesta. Lleva una lista breve de lo que ya pude explicar y de los puntos donde necesité pistas. Vuelve a preguntar por uno de esos puntos más adelante con un ejemplo distinto.\nMarca qué es consenso, qué está en debate y qué no sabes con seguridad; sugiere dos o tres lecturas de referencia que yo pueda verificar. Si quieres crear archivos o tarjetas de estudio, pregúntame antes.\nAl final, pídeme que explique el tema con mis palabras y señala qué me falta.",
       "expect": "Una explicación por capas con preguntas de control y una comprobación final de lo que realmente entendiste.",
       "works_with": [
         "Claude",
@@ -5039,8 +5081,13 @@
         "url": "https://www.instagram.com/p/DeSdMhBicI8/"
       },
       "authorship": "Plantilla original de Alexandría",
-      "checked_at": "2026-11-15",
-      "featured": true
+      "checked_at": "2026-12-22",
+      "featured": true,
+      "reference": {
+        "title": "Jane Street, instrucciones originales de Socratic Tutor",
+        "url": "https://github.com/janestreet/agent_skills/blob/45a7e47ad18b692e0df94df5619bc38b482f3d51/socratic-tutor/SKILL.md",
+        "checked_at": "2026-12-22"
+      }
     },
     {
       "id": "simular-usuarios",
@@ -5862,7 +5909,7 @@
         "Comportamiento visible que debe conservarse",
         "Dato ficticio para la prueba"
       ],
-      "body": "Revisa [ruta o fragmento]. Tengo que conservar [comportamiento visible]. Usa [dato ficticio] para comprobarlo.\nAntes de editar, ejecuta una prueba pequeña y muestra el resultado. Si el caso ya falla, descríbelo y deja pendiente la simplificación.\nIdentifica una sola parte redundante. Simplifícala sin cambiar los datos de entrada, los mensajes que ve la persona o los permisos.\nEjecuta la misma prueba y compara los resultados. Devuelve el cambio, la evidencia y cualquier comportamiento que quedó fuera de la prueba.",
+      "body": "Revisa [ruta o fragmento]. Tengo que conservar [comportamiento visible]. Usa [dato ficticio] para comprobarlo.\nAntes de editar, ejecuta una prueba pequeña y muestra el resultado. Si el caso ya falla, descríbelo y deja pendiente la simplificación.\nSi sospechas que el mismo arreglo se repite, señala dos casos concretos en el historial o en el código. Pide que los confirme y dibuja un esquema corto del flujo actual y del flujo propuesto. Identifica una sola parte redundante. Simplifícala sin cambiar los datos de entrada, los mensajes que ve la persona o los permisos.\nEjecuta la misma prueba y compara los resultados. Devuelve el cambio, la evidencia y cualquier comportamiento que quedó fuera de la prueba.",
       "expect": "Una modificación pequeña con una comparación reproducible de lo que hace el código antes y después.",
       "works_with": [
         "Claude Code",
@@ -5874,7 +5921,7 @@
         "url": "https://refactoring.com/"
       },
       "authorship": "Plantilla original de Alexandría",
-      "checked_at": "2026-12-11"
+      "checked_at": "2026-12-22"
     },
     {
       "id": "preguntas-para-validar-idea-de-negocio",

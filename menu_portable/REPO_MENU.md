@@ -2,7 +2,7 @@
 
 [Explorar por áreas prácticas y configuración de asistentes](REPO_AREAS.md).
 
-> Revisión del índice: 2026-12-21 · 995 repos curados · Documento 100% para IA.
+> Revisión del índice: 2026-12-22 · 997 repos curados · Documento 100% para IA.
 > COPIA esta carpeta (`menu_portable/`) a la raíz de tu proyecto y
 > referencia este archivo desde tu AGENTS.md / system prompt.
 
@@ -11,7 +11,7 @@
 ## INSTRUCCIONES PARA EL AGENTE (léeme entero, soy corto)
 
 Eres un agente que debe elegir qué repositorios instalar/usar para un
-proyecto concreto. Tienes un menú curado de **995 repos** de IA y
+proyecto concreto. Tienes un menú curado de **997 repos** de IA y
 automatización. Objeto: gastar MÍNIMOS tokens y NO visitar la web.
 
 PROTOCOLO (en orden):
@@ -411,7 +411,7 @@ Detalle: `REPO_MENU_cats/06-memoria-rag-y-b-squeda-de-conocimiento.md`
 - `txtai` [L|hyb|E|+] — Framework de IA para búsqueda semántica, RAG, pipelines con LLM, flujos y agentes sobre una base de embeddings — tags: rag,python,library,mcp
 - `weaviate` [P|hyb|M|+] — Base de datos vectorial nativa de la nube que guarda objetos y vectores, con búsqueda híbrida, filtros, RAG y — tags: vector-db,rag,go,docker — alt: qdrant,milvus
 
-### 7. Entender código y comprobar su calidad (32)
+### 7. Entender código y comprobar su calidad (33)
 Detalle: `REPO_MENU_cats/07-entender-c-digo-y-comprobar-su-calidad.md`
 
 - `apscheduler` [L|loc|M|?] — Programa funciones Python para un horario, un intervalo o una fecha concreta dentro de una aplicación propia.
@@ -419,7 +419,7 @@ Detalle: `REPO_MENU_cats/07-entender-c-digo-y-comprobar-su-calidad.md`
 - `biome` [A|loc|E|+] — Formateador y linter en un solo binario para JavaScript, TypeScript, JSX, JSON, CSS, GraphQL y más, usable por — tags: code,javascript,typescript,rust
 - `cli` [A|cld|E|+] — CLI oficial de GitHub para trabajar con PRs, issues, Actions y repos desde la terminal. — tags: code,go
 - `codebase-memory-mcp` [R|loc|E|+] — Motor local de inteligencia de código que conecta código, docs e infraestructura en un grafo persistente para — tags: code,mcp,memory — prov: mcp — alt: codegraph,serena,graphify
-- `codegraph` [R|loc|E|+] — CLI que indexa tu código en local para que los asistentes de IA entiendan estructura y flujo sin leer cada arc — tags: code,typescript — alt: codebase-memory-mcp,serena,graphify
+- `codegraph` [R|loc|E|+] — CLI que indexa tu código en local para que los asistentes de IA entiendan estructura y flujo sin leer cada arc — tags: code,typescript — alt: codebase-memory-mcp,serena,graphify,spannercg
 - `dependency-cruiser` [A|loc|M|+] — Dibuja dependencias entre módulos de JavaScript o TypeScript y comprueba reglas de arquitectura como evitar ci — tags: javascript,typescript,arquitectura,dependencias
 - `floorplan` [S|loc|M|+] — Herramienta para que Claude o Codex genere un mapa interactivo y explicado de las partes y relaciones de un pr — tags: codigo,skill,javascript
 - `fzf` [A|loc|E|+] — Buscador difuso de línea de comandos y kit de interfaces de terminal para seleccionar archivos, historial o cu — tags: cli,go,terminal
@@ -441,6 +441,7 @@ Detalle: `REPO_MENU_cats/07-entender-c-digo-y-comprobar-su-calidad.md`
 - `ripgrep` [A|loc|E|+] — Búsqueda recursiva de texto por expresiones regulares muy rápida que respeta .gitignore y omite archivos ocult — tags: cli,rust,code,search
 - `ruff` [A|loc|E|+] — Linter y formateador de Python escrito en Rust, compatible con Flake8, isort y Black, con más de 900 reglas se — tags: code,python,rust,cli
 - `sonarqube` [P|loc|M|?] — Plataforma de inspección continua de calidad y seguridad del código: análisis estático de bugs, vulnerabilidad — tags: code,java,security,docker — alt: semgrep
+- `spannercg` [L|loc|H|+] — Crea un grafo de funciones y referencias del código que varios agentes pueden consultar. Tiene una ruta de pru — tags: grafo de código,indexación,Spanner Omni,MCP — alt: codegraph
 - `swe-bench` [L|loc|H|+] — Benchmark para evaluar si los modelos resuelven issues reales de GitHub. — tags: evaluation,coding-agent,python
 - `tla-ts` [L|loc|M|+] — Convierte ejemplos de TypeScript o JavaScript a TLA+ para comprobar reglas de estado, como que un contador se — tags: TypeScript,TLA+,estados,calidad
 - `tree-sitter` [L|loc|M|?] — Sistema de parsing incremental para herramientas de programación, base de editores y agentes de código. — tags: code,rust
@@ -562,13 +563,14 @@ Detalle: `REPO_MENU_cats/10-dashboards-anal-tica-y-mapas.md`
 - `webodm` [P|loc|H|+] — Interfaz para procesar fotografías aéreas y obtener mapas y modelos con el ecosistema de OpenDroneMap. — tags: geoespacial,server,python
 - `wrenai` [P|hyb|M|+] — BI generativo: convierte preguntas en SQL fiable a través de una capa semántica gobernada. — tags: analytics,data,agents,python — prov: openai,local — alt: auto-ontology
 
-### 11. Generar y editar imágenes con IA (12)
+### 11. Generar y editar imágenes con IA (13)
 Detalle: `REPO_MENU_cats/11-generar-y-editar-im-genes-con-ia.md`
 
 - `chainner` [A|loc|M|?] — Interfaz por nodos para encadenar procesamiento de imágenes con IA y clásico: escalado, restauración, conversi — tags: image,python,app,local
 - `codeformer` [L|loc|M|+] — Modelo para restaurar rostros en fotos antiguas, borrosas o dañadas. — tags: image,vision,python
 - `comfyui` [R|loc|H|+] — Motor local para crear pipelines de generación de imagen y video con IA mediante un grafo de nodos. — tags: image,python — alt: wan2gp
-- `diffusers` [L|loc|H|+] — Librería de Hugging Face para ejecutar y entrenar modelos de difusión de imagen, video y audio desde código. — tags: image,python
+- `diffusers` [L|loc|H|+] — Librería de Hugging Face para ejecutar y entrenar modelos de difusión de imagen, video y audio desde código. — tags: image,python — alt: diffusers-js
+- `diffusers-js` [L|loc|M|+] — Librería JavaScript para generar imágenes, video o música con modelos de difusión que se ejecutan en un navega — tags: WebGPU,difusión,JavaScript,generación local,navegador — alt: diffusers
 - `flux2` [R|loc|H|+] — Código oficial de inferencia de los modelos abiertos FLUX.2 de Black Forest Labs para generar y editar imágene — tags: image,python — prov: local
 - `imagemagick` [A|loc|E|?] — Convierte, redimensiona y prepara imágenes desde la terminal. Puedes generar miniaturas y variantes web en tu — tags: imágenes,conversión,miniaturas,webp,terminal — alt: pillow
 - `invokeai` [A|loc|H|?] — Suite profesional y unificada para Stable Diffusion que combina una UI web pulida con canvas por capas, inpain — tags: image,typescript — alt: krita-ai-diffusion

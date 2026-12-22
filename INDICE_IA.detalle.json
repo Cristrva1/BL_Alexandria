@@ -13746,7 +13746,7 @@
      {
       "id": "aider",
       "posicion": 7,
-      "puntuacion": 48.7,
+      "puntuacion": 48.8,
       "papel": "alternativa",
       "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
      },
@@ -14017,7 +14017,7 @@
      {
       "id": "aider",
       "posicion": 7,
-      "puntuacion": 48.7,
+      "puntuacion": 48.8,
       "papel": "alternativa",
       "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
      },
@@ -14283,7 +14283,7 @@
      {
       "id": "aider",
       "posicion": 7,
-      "puntuacion": 48.7,
+      "puntuacion": 48.8,
       "papel": "alternativa",
       "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
      },
@@ -14554,7 +14554,7 @@
      {
       "id": "aider",
       "posicion": 7,
-      "puntuacion": 48.7,
+      "puntuacion": 48.8,
       "papel": "alternativa",
       "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
      },
@@ -15470,7 +15470,7 @@
      {
       "id": "aider",
       "posicion": 7,
-      "puntuacion": 48.7,
+      "puntuacion": 48.8,
       "papel": "alternativa",
       "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
      },
@@ -15899,7 +15899,7 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 48.7,
+    "puntuacion": 48.8,
     "ejes": {
      "adopcion": 6.0,
      "mantenimiento": 4.2,
@@ -15977,7 +15977,7 @@
      {
       "id": "aider",
       "posicion": 7,
-      "puntuacion": 48.7,
+      "puntuacion": 48.8,
       "papel": "alternativa",
       "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
      },
@@ -42733,7 +42733,8 @@
     "tree-sitter",
     "markitdown",
     "tools",
-    "codebase-memory-mcp"
+    "codebase-memory-mcp",
+    "spannercg"
    ],
    "alternatives": [],
    "repo": "https://github.com/yamadashy/repomix",
@@ -42859,6 +42860,12 @@
      "motivo": "Combinación recíproca: codebase-memory-mcp lo enlaza como «Empaquetar módulos concretos tras localizarlos en el grafo. (combinación por arquitectura)».",
      "orden_instalacion": "Orden indicado desde codebase-memory-mcp: Localiza con el grafo y empaqueta con Repomix.",
      "reciproca_de": "codebase-memory-mcp"
+    },
+    {
+     "id": "spannercg",
+     "motivo": "Combinación recíproca: Spanner Code Graph lo enlaza como «Genera una selección textual de archivos ficticios y contrástala con las relaciones del grafo».",
+     "orden_instalacion": "Orden indicado desde Spanner Code Graph: sin orden específico",
+     "reciproca_de": "spannercg"
     }
    ],
    "descripcion_notas": "Empaqueta archivos y contexto del repositorio para enviarlos al agente.",
@@ -42882,10 +42889,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 53.5,
+    "puntuacion": 53.9,
     "ejes": {
-     "adopcion": 10.7,
-     "mantenimiento": 6.1,
+     "adopcion": 10.9,
+     "mantenimiento": 6.2,
      "madurez": 9.2,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -42918,28 +42925,28 @@
      {
       "id": "graphify",
       "posicion": 1,
-      "puntuacion": 73.2,
+      "puntuacion": 73.4,
       "papel": "recomendado",
       "cuando": "Si quieres convertir carpetas de código y documentos en un grafo navegable."
      },
      {
       "id": "codegraph",
       "posicion": 2,
-      "puntuacion": 64.2,
+      "puntuacion": 64.5,
       "papel": "alternativa",
       "cuando": "Si quieres un grafo de código local para que el agente navegue símbolos y dependencias."
      },
      {
       "id": "codebase-memory-mcp",
       "posicion": 3,
-      "puntuacion": 61.6,
+      "puntuacion": 61.9,
       "papel": "alternativa",
       "cuando": "Si quieres un índice persistente del código servido por MCP con poco consumo de tokens."
      },
      {
       "id": "repomix",
       "posicion": 4,
-      "puntuacion": 53.5,
+      "puntuacion": 53.9,
       "papel": "alternativa",
       "cuando": "Si quieres empaquetar un repo entero en un archivo para pegarlo en un modelo."
      }
@@ -43120,10 +43127,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 73.2,
+    "puntuacion": 73.4,
     "ejes": {
-     "adopcion": 20.9,
-     "mantenimiento": 16.8,
+     "adopcion": 21.0,
+     "mantenimiento": 16.9,
      "madurez": 4.9,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -43156,28 +43163,28 @@
      {
       "id": "graphify",
       "posicion": 1,
-      "puntuacion": 73.2,
+      "puntuacion": 73.4,
       "papel": "recomendado",
       "cuando": "Si quieres convertir carpetas de código y documentos en un grafo navegable."
      },
      {
       "id": "codegraph",
       "posicion": 2,
-      "puntuacion": 64.2,
+      "puntuacion": 64.5,
       "papel": "alternativa",
       "cuando": "Si quieres un grafo de código local para que el agente navegue símbolos y dependencias."
      },
      {
       "id": "codebase-memory-mcp",
       "posicion": 3,
-      "puntuacion": 61.6,
+      "puntuacion": 61.9,
       "papel": "alternativa",
       "cuando": "Si quieres un índice persistente del código servido por MCP con poco consumo de tokens."
      },
      {
       "id": "repomix",
       "posicion": 4,
-      "puntuacion": 53.5,
+      "puntuacion": 53.9,
       "papel": "alternativa",
       "cuando": "Si quieres empaquetar un repo entero en un archivo para pegarlo en un modelo."
      }
@@ -43210,7 +43217,8 @@
    "alternatives": [
     "codebase-memory-mcp",
     "serena",
-    "graphify"
+    "graphify",
+    "spannercg"
    ],
    "repo": "https://github.com/colbymchenry/codegraph",
    "homepage": "https://colbymchenry.github.io/codegraph/",
@@ -43351,10 +43359,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 64.2,
+    "puntuacion": 64.5,
     "ejes": {
-     "adopcion": 15.6,
-     "mantenimiento": 11.9,
+     "adopcion": 15.8,
+     "mantenimiento": 12.0,
      "madurez": 7.2,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -43387,28 +43395,28 @@
      {
       "id": "graphify",
       "posicion": 1,
-      "puntuacion": 73.2,
+      "puntuacion": 73.4,
       "papel": "recomendado",
       "cuando": "Si quieres convertir carpetas de código y documentos en un grafo navegable."
      },
      {
       "id": "codegraph",
       "posicion": 2,
-      "puntuacion": 64.2,
+      "puntuacion": 64.5,
       "papel": "alternativa",
       "cuando": "Si quieres un grafo de código local para que el agente navegue símbolos y dependencias."
      },
      {
       "id": "codebase-memory-mcp",
       "posicion": 3,
-      "puntuacion": 61.6,
+      "puntuacion": 61.9,
       "papel": "alternativa",
       "cuando": "Si quieres un índice persistente del código servido por MCP con poco consumo de tokens."
      },
      {
       "id": "repomix",
       "posicion": 4,
-      "puntuacion": 53.5,
+      "puntuacion": 53.9,
       "papel": "alternativa",
       "cuando": "Si quieres empaquetar un repo entero en un archivo para pegarlo en un modelo."
      }
@@ -43575,9 +43583,9 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 61.6,
+    "puntuacion": 61.9,
     "ejes": {
-     "adopcion": 11.2,
+     "adopcion": 11.4,
      "mantenimiento": 16.8,
      "madurez": 5.1,
      "licencia": 15.0,
@@ -43617,28 +43625,28 @@
      {
       "id": "graphify",
       "posicion": 1,
-      "puntuacion": 73.2,
+      "puntuacion": 73.4,
       "papel": "recomendado",
       "cuando": "Si quieres convertir carpetas de código y documentos en un grafo navegable."
      },
      {
       "id": "codegraph",
       "posicion": 2,
-      "puntuacion": 64.2,
+      "puntuacion": 64.5,
       "papel": "alternativa",
       "cuando": "Si quieres un grafo de código local para que el agente navegue símbolos y dependencias."
      },
      {
       "id": "codebase-memory-mcp",
       "posicion": 3,
-      "puntuacion": 61.6,
+      "puntuacion": 61.9,
       "papel": "alternativa",
       "cuando": "Si quieres un índice persistente del código servido por MCP con poco consumo de tokens."
      },
      {
       "id": "repomix",
       "posicion": 4,
-      "puntuacion": 53.5,
+      "puntuacion": 53.9,
       "papel": "alternativa",
       "cuando": "Si quieres empaquetar un repo entero en un archivo para pegarlo en un modelo."
      }
@@ -43808,10 +43816,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 55.1,
+    "puntuacion": 58.3,
     "ejes": {
-     "adopcion": 15.3,
-     "mantenimiento": 17.2,
+     "adopcion": 18.2,
+     "mantenimiento": 17.6,
      "madurez": 6.3,
      "licencia": 5.0,
      "respaldo": 5.0,
@@ -44008,10 +44016,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 58.6,
+    "puntuacion": 59.6,
     "ejes": {
-     "adopcion": 7.7,
-     "mantenimiento": 14.0,
+     "adopcion": 7.8,
+     "mantenimiento": 14.8,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -44406,7 +44414,7 @@
     "puntuacion": 62.8,
     "ejes": {
      "adopcion": 14.2,
-     "mantenimiento": 11.0,
+     "mantenimiento": 11.2,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -47917,8 +47925,8 @@
    "calidad": {
     "puntuacion": 75.7,
     "ejes": {
-     "adopcion": 17.1,
-     "mantenimiento": 18.9,
+     "adopcion": 17.0,
+     "mantenimiento": 19.0,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -48122,10 +48130,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 75.2,
+    "puntuacion": 75.1,
     "ejes": {
-     "adopcion": 16.4,
-     "mantenimiento": 18.8,
+     "adopcion": 16.3,
+     "mantenimiento": 18.9,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -65683,10 +65691,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 80.2,
+    "puntuacion": 81.0,
     "ejes": {
      "adopcion": 24.0,
-     "mantenimiento": 16.8,
+     "mantenimiento": 17.4,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -65868,10 +65876,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 72.7,
+    "puntuacion": 73.2,
     "ejes": {
-     "adopcion": 13.5,
-     "mantenimiento": 16.7,
+     "adopcion": 13.8,
+     "mantenimiento": 16.9,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -65909,14 +65917,14 @@
      {
       "id": "invokeai",
       "posicion": 1,
-      "puntuacion": 72.7,
+      "puntuacion": 73.2,
       "papel": "recomendado",
       "cuando": "Si quieres una aplicación completa para generar y editar imágenes con lienzo por capas y gestor de modelos, sin montar grafos de nodos."
      },
      {
       "id": "krita-ai-diffusion",
       "posicion": 2,
-      "puntuacion": 56.6,
+      "puntuacion": 57.6,
       "papel": "alternativa",
       "cuando": "Si ya ilustras en Krita y quieres generar, rellenar o ampliar zonas de la imagen sin salir del programa."
      }
@@ -66082,10 +66090,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 56.6,
+    "puntuacion": 57.6,
     "ejes": {
-     "adopcion": 7.2,
-     "mantenimiento": 12.9,
+     "adopcion": 7.8,
+     "mantenimiento": 13.2,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 5.0,
@@ -66124,14 +66132,14 @@
      {
       "id": "invokeai",
       "posicion": 1,
-      "puntuacion": 72.7,
+      "puntuacion": 73.2,
       "papel": "recomendado",
       "cuando": "Si quieres una aplicación completa para generar y editar imágenes con lienzo por capas y gestor de modelos, sin montar grafos de nodos."
      },
      {
       "id": "krita-ai-diffusion",
       "posicion": 2,
-      "puntuacion": 56.6,
+      "puntuacion": 57.6,
       "papel": "alternativa",
       "cuando": "Si ya ilustras en Krita y quieres generar, rellenar o ampliar zonas de la imagen sin salir del programa."
      }
@@ -66161,7 +66169,9 @@
     "transformers",
     "cosmos"
    ],
-   "alternatives": [],
+   "alternatives": [
+    "diffusers-js"
+   ],
    "repo": "https://github.com/huggingface/diffusers",
    "homepage": "https://huggingface.co/docs/diffusers",
    "license": "Apache-2.0",
@@ -66302,10 +66312,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 77.2,
+    "puntuacion": 79.4,
     "ejes": {
-     "adopcion": 19.0,
-     "mantenimiento": 17.1,
+     "adopcion": 19.8,
+     "mantenimiento": 18.6,
      "madurez": 8.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -66491,10 +66501,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 68.7,
+    "puntuacion": 69.3,
     "ejes": {
-     "adopcion": 14.1,
-     "mantenimiento": 15.4,
+     "adopcion": 14.4,
+     "mantenimiento": 15.6,
      "madurez": 7.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -66677,10 +66687,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 56.7,
+    "puntuacion": 57.2,
     "ejes": {
-     "adopcion": 19.0,
-     "mantenimiento": 4.4,
+     "adopcion": 19.2,
+     "mantenimiento": 4.6,
      "madurez": 5.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -66889,10 +66899,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 40.3,
+    "puntuacion": 41.0,
     "ejes": {
-     "adopcion": 12.0,
-     "mantenimiento": 3.8,
+     "adopcion": 12.5,
+     "mantenimiento": 4.0,
      "madurez": 5.0,
      "licencia": 5.0,
      "respaldo": 5.0,
@@ -87071,7 +87081,8 @@
    "combines_with": [
     "qdrant",
     "supabase",
-    "whisper"
+    "whisper",
+    "diffusers-js"
    ],
    "alternatives": [],
    "repo": "https://github.com/huggingface/transformers.js",
@@ -87191,6 +87202,12 @@
      "id": "whisper",
      "motivo": "Ejecutar modelos Whisper convertidos a ONNX para transcribir en el navegador (combinación por arquitectura).",
      "orden_instalacion": "Usa las variantes ONNX publicadas en Hugging Face; las grandes requieren WebGPU."
+    },
+    {
+     "id": "diffusers-js",
+     "motivo": "Combinación recíproca: Diffusers.js lo enlaza como «Integra en una web un paso local de texto o visión con Transformers y conserva la generación de imagen como etapa separada».",
+     "orden_instalacion": "Orden indicado desde Diffusers.js: sin orden específico",
+     "reciproca_de": "diffusers-js"
     }
    ],
    "descripcion_notas": "Se retiró la combinación antigua con swr por no tener relación con la inferencia.",
@@ -89144,7 +89161,7 @@
      {
       "id": "aider",
       "posicion": 7,
-      "puntuacion": 48.7,
+      "puntuacion": 48.8,
       "papel": "alternativa",
       "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
      },
@@ -108175,10 +108192,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 51.8,
+    "puntuacion": 55.8,
     "ejes": {
-     "adopcion": 13.2,
-     "mantenimiento": 6.9,
+     "adopcion": 15.2,
+     "mantenimiento": 8.9,
      "madurez": 4.2,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -129395,10 +129412,10 @@
     "checked_at": "2026-11-15"
    },
    "calidad": {
-    "puntuacion": 47.1,
+    "puntuacion": 51.7,
     "ejes": {
-     "adopcion": 5.9,
-     "mantenimiento": 5.8,
+     "adopcion": 9.7,
+     "mantenimiento": 6.5,
      "madurez": 2.9,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -130527,7 +130544,7 @@
      {
       "id": "aider",
       "posicion": 7,
-      "puntuacion": 48.7,
+      "puntuacion": 48.8,
       "papel": "alternativa",
       "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
      },
@@ -137890,9 +137907,9 @@
     "latest_release": "0.17.5 (2026-11-12)"
    },
    "calidad": {
-    "puntuacion": 76.2,
+    "puntuacion": 76.3,
     "ejes": {
-     "adopcion": 20.7,
+     "adopcion": 20.8,
      "mantenimiento": 18.0,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -138076,9 +138093,9 @@
     "latest_release": "v8.30.1 (2026-03-21)"
    },
    "calidad": {
-    "puntuacion": 62.3,
+    "puntuacion": 62.2,
     "ejes": {
-     "adopcion": 15.6,
+     "adopcion": 15.5,
      "mantenimiento": 6.2,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -138113,14 +138130,14 @@
      {
       "id": "trufflehog",
       "posicion": 1,
-      "puntuacion": 62.7,
+      "puntuacion": 63.1,
       "papel": "recomendado",
       "cuando": "Si necesitas buscar credenciales filtradas también fuera de Git (chats, wikis, logs, almacenes) y comprobar si siguen activas."
      },
      {
       "id": "gitleaks",
       "posicion": 2,
-      "puntuacion": 62.3,
+      "puntuacion": 62.2,
       "papel": "alternativa",
       "cuando": "Si quieres frenar secretos antes del commit (hook) o en la integración continua de tus repos Git."
      }
@@ -138286,10 +138303,10 @@
     "latest_release": "v3.99.9 (2026-11-12)"
    },
    "calidad": {
-    "puntuacion": 62.7,
+    "puntuacion": 63.1,
     "ejes": {
-     "adopcion": 6.6,
-     "mantenimiento": 14.2,
+     "adopcion": 6.9,
+     "mantenimiento": 14.3,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -138320,14 +138337,14 @@
      {
       "id": "trufflehog",
       "posicion": 1,
-      "puntuacion": 62.7,
+      "puntuacion": 63.1,
       "papel": "recomendado",
       "cuando": "Si necesitas buscar credenciales filtradas también fuera de Git (chats, wikis, logs, almacenes) y comprobar si siguen activas."
      },
      {
       "id": "gitleaks",
       "posicion": 2,
-      "puntuacion": 62.3,
+      "puntuacion": 62.2,
       "papel": "alternativa",
       "cuando": "Si quieres frenar secretos antes del commit (hook) o en la integración continua de tus repos Git."
      }
@@ -138501,10 +138518,10 @@
     "latest_release": "@biomejs/biome@2.6.8 (2026-11-15)"
    },
    "calidad": {
-    "puntuacion": 73.7,
+    "puntuacion": 73.9,
     "ejes": {
-     "adopcion": 16.4,
-     "mantenimiento": 19.8,
+     "adopcion": 16.5,
+     "mantenimiento": 19.9,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -138704,7 +138721,7 @@
     "latest_release": "v4.7.0 (2026-10-13)"
    },
    "calidad": {
-    "puntuacion": 62.4,
+    "puntuacion": 62.5,
     "ejes": {
      "adopcion": 10.6,
      "mantenimiento": 11.6,
@@ -138901,10 +138918,10 @@
     "latest_release": "26.11.0.134175 (2026-11-04)"
    },
    "calidad": {
-    "puntuacion": 56.0,
+    "puntuacion": 56.2,
     "ejes": {
      "adopcion": 3.5,
-     "mantenimiento": 15.1,
+     "mantenimiento": 15.2,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -139093,8 +139110,8 @@
    "calidad": {
     "puntuacion": 66.9,
     "ejes": {
-     "adopcion": 17.3,
-     "mantenimiento": 11.4,
+     "adopcion": 17.2,
+     "mantenimiento": 11.5,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -139274,10 +139291,10 @@
     "latest_release": "v0.66.3 (2026-11-07)"
    },
    "calidad": {
-    "puntuacion": 72.0,
+    "puntuacion": 72.2,
     "ejes": {
-     "adopcion": 20.4,
-     "mantenimiento": 17.2,
+     "adopcion": 20.5,
+     "mantenimiento": 17.3,
      "madurez": 7.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -139459,10 +139476,10 @@
     "latest_release": "15.2.0 (2026-07-15)"
    },
    "calidad": {
-    "puntuacion": 54.7,
+    "puntuacion": 54.8,
     "ejes": {
-     "adopcion": 13.5,
-     "mantenimiento": 9.4,
+     "adopcion": 13.6,
+     "mantenimiento": 9.5,
      "madurez": 7.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -141595,10 +141612,10 @@
     "latest_release": "v2.15.0 (2024-12-25)"
    },
    "calidad": {
-    "puntuacion": 68.0,
+    "puntuacion": 68.2,
     "ejes": {
-     "adopcion": 22.5,
-     "mantenimiento": 8.0,
+     "adopcion": 22.7,
+     "mantenimiento": 8.1,
      "madurez": 10.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -144266,10 +144283,10 @@
     "latest_release": "v0.26.1 (2026-10-27)"
    },
    "calidad": {
-    "puntuacion": 51.4,
+    "puntuacion": 52.8,
     "ejes": {
-     "adopcion": 3.7,
-     "mantenimiento": 12.2,
+     "adopcion": 4.6,
+     "mantenimiento": 12.8,
      "madurez": 8.0,
      "licencia": 12.0,
      "respaldo": 8.0,
@@ -154513,7 +154530,7 @@
      {
       "id": "aider",
       "posicion": 7,
-      "puntuacion": 48.7,
+      "puntuacion": 48.8,
       "papel": "alternativa",
       "cuando": "Si prefieres pair programming por git: cambios pequeños, commits automáticos y cualquier modelo."
      },
@@ -194159,9 +194176,9 @@
     "latest_release": "3.11.3 (2026-06-28)"
    },
    "calidad": {
-    "puntuacion": 56.4,
+    "puntuacion": 56.5,
     "ejes": {
-     "adopcion": 10.0,
+     "adopcion": 10.1,
      "mantenimiento": 8.5,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -195355,10 +195372,10 @@
     "latest_release": "v1.4.1 (2025-09-21)"
    },
    "calidad": {
-    "puntuacion": 43.1,
+    "puntuacion": 43.3,
     "ejes": {
-     "adopcion": 5.6,
-     "mantenimiento": 3.5,
+     "adopcion": 5.7,
+     "mantenimiento": 3.6,
      "madurez": 7.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -197282,9 +197299,9 @@
     "latest_release": "2.0.0 (2026-11-05)"
    },
    "calidad": {
-    "puntuacion": 51.8,
+    "puntuacion": 51.9,
     "ejes": {
-     "adopcion": 5.2,
+     "adopcion": 5.3,
      "mantenimiento": 9.1,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -198469,7 +198486,7 @@
    "calidad": {
     "puntuacion": 57.1,
     "ejes": {
-     "adopcion": 5.9,
+     "adopcion": 6.0,
      "mantenimiento": 10.6,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -199999,10 +200016,10 @@
     "latest_release": "v1.0.0 (2026-11-12)"
    },
    "calidad": {
-    "puntuacion": 56.1,
+    "puntuacion": 56.2,
     "ejes": {
      "adopcion": 8.2,
-     "mantenimiento": 7.6,
+     "mantenimiento": 7.7,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -200358,10 +200375,10 @@
    },
    "description_security_scope": "reviewed_public_evidence",
    "calidad": {
-    "puntuacion": 73.3,
+    "puntuacion": 73.4,
     "ejes": {
-     "adopcion": 23.3,
-     "mantenimiento": 12.8,
+     "adopcion": 23.4,
+     "mantenimiento": 12.9,
      "madurez": 6.7,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -201488,7 +201505,7 @@
    "calidad": {
     "puntuacion": 50.5,
     "ejes": {
-     "adopcion": 5.8,
+     "adopcion": 5.9,
      "mantenimiento": 6.8,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -201837,10 +201854,10 @@
     "latest_release": "7.1.2-36 (2026-11-16)"
    },
    "calidad": {
-    "puntuacion": 55.5,
+    "puntuacion": 56.5,
     "ejes": {
-     "adopcion": 7.7,
-     "mantenimiento": 18.4,
+     "adopcion": 8.4,
+     "mantenimiento": 18.7,
      "madurez": 10.0,
      "licencia": 5.0,
      "respaldo": 8.0,
@@ -202877,10 +202894,10 @@
     "latest_release": "V3.21.0 (2026-11-23)"
    },
    "calidad": {
-    "puntuacion": 60.5,
+    "puntuacion": 60.8,
     "ejes": {
-     "adopcion": 14.7,
-     "mantenimiento": 16.3,
+     "adopcion": 14.9,
+     "mantenimiento": 16.4,
      "madurez": 10.0,
      "licencia": 10.0,
      "respaldo": 5.0,
@@ -204675,10 +204692,10 @@
     "latest_release": "13.0.0 (2026-10-16)"
    },
    "calidad": {
-    "puntuacion": 70.9,
+    "puntuacion": 71.7,
     "ejes": {
-     "adopcion": 8.9,
-     "mantenimiento": 20.6,
+     "adopcion": 9.5,
+     "mantenimiento": 20.8,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -204886,10 +204903,10 @@
     "latest_release": "v5.1.2 (2026-11-25)"
    },
    "calidad": {
-    "puntuacion": 69.8,
+    "puntuacion": 69.9,
     "ejes": {
-     "adopcion": 16.1,
-     "mantenimiento": 13.2,
+     "adopcion": 16.0,
+     "mantenimiento": 13.3,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -205081,10 +205098,10 @@
     "latest_release": "v13.7.0 (2026-12-02)"
    },
    "calidad": {
-    "puntuacion": 64.8,
+    "puntuacion": 64.9,
     "ejes": {
      "adopcion": 10.8,
-     "mantenimiento": 12.8,
+     "mantenimiento": 12.9,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 8.0,
@@ -205655,9 +205672,9 @@
     "latest_release": "knip@6.55.0 (2026-12-09)"
    },
    "calidad": {
-    "puntuacion": 71.0,
+    "puntuacion": 71.1,
     "ejes": {
-     "adopcion": 12.2,
+     "adopcion": 12.3,
      "mantenimiento": 18.3,
      "madurez": 10.0,
      "licencia": 15.0,
@@ -205848,10 +205865,10 @@
     "latest_release": "v18.9.1 (2026-12-08)"
    },
    "calidad": {
-    "puntuacion": 55.7,
+    "puntuacion": 56.0,
     "ejes": {
      "adopcion": 6.6,
-     "mantenimiento": 10.8,
+     "mantenimiento": 10.9,
      "madurez": 10.0,
      "licencia": 15.0,
      "respaldo": 5.0,
@@ -208402,9 +208419,9 @@
     "latest_release": "tla@0.0.22 (2026-12-18)"
    },
    "calidad": {
-    "puntuacion": 49.6,
+    "puntuacion": 49.7,
     "ejes": {
-     "adopcion": 8.6,
+     "adopcion": 8.7,
      "mantenimiento": 12.3,
      "madurez": 4.2,
      "licencia": 15.0,
@@ -208994,6 +209011,397 @@
      "Sin OpenSSF Scorecard publicado: seguridad neutral"
     ],
     "fecha": "2026-12-21"
+   },
+   "complejidad_detalle": {
+    "nivel": 3,
+    "nombre": "Avanzado",
+    "motivos": [
+     "preparación media",
+     "requiere programar con él",
+     "necesita GPU"
+    ],
+    "origen": "auto",
+    "auto": 3
+   }
+  },
+  "spannercg": {
+   "name": "Spanner Code Graph",
+   "cat": 7,
+   "sub": "codigo",
+   "desc": "Crea un grafo de funciones y referencias del código que varios agentes pueden consultar. Tiene una ruta de pruebas local con Spanner Omni.",
+   "how": "Una CLI indexa repositorios y guarda sus relaciones en Spanner. Un servidor MCP y un panel permiten explorar el índice creado.",
+   "install": "Sigue la instalación y el ejemplo mínimo en https://github.com/cloudspannerecosystem/spannercg/blob/main/README.md",
+   "cases": [
+    "Indexar un proyecto ficticio de dos archivos y localizar qué función llama a otra.",
+    "Evaluar si dos agentes de un equipo podrían consultar las relaciones del mismo código sin reconstruir un índice por persona."
+   ],
+   "stack": "TypeScript, package.json",
+   "choose_if": "Tu objetivo encaja con estos ejemplos: Indexar un proyecto ficticio de dos archivos y localizar qué función llama a otra.; Evaluar si dos agentes de un equipo podrían consultar las relaciones del mismo código sin reconstruir un índice por persona.",
+   "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
+   "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Usa un proyecto ficticio. Revisa qué archivos se indexan, quién puede ver el índice y si se van a guardar fragmentos de código. Usa CodeGraph si buscas un índice local de un solo equipo con menos infraestructura.",
+   "combines_with": [
+    "repomix",
+    "claude-code",
+    "codex"
+   ],
+   "alternatives": [
+    "codegraph"
+   ],
+   "repo": "https://github.com/cloudspannerecosystem/spannercg",
+   "homepage": "https://docs.cloud.google.com/spanner/docs/graph/overview",
+   "license": "MIT",
+   "lang": "TypeScript",
+   "updated": "2026-12-22",
+   "doc": "human/fichas/spannercg.md",
+   "access": {
+    "api": "not_required",
+    "local_model": "not_applicable",
+    "claude_code": "connector",
+    "codex": "connector",
+    "antigravity": "connector",
+    "cost": "choice",
+    "hardware": "prerequisites",
+    "scope": "Indexación y consulta inicial en una instancia de desarrollo local, con datos sintéticos.",
+    "api_note": "La prueba por CLI con Spanner Omni local no necesita proyecto Cloud, clave de API de IA ni credenciales de Google Cloud.",
+    "subscription_note": "El proyecto documenta plugins para Claude Code, Codex y Antigravity. Usa la cuenta y la cuota del cliente que elijas. La CLI puede hacerse funcionar sin ellos.",
+    "local_note": "La base y el índice pueden quedarse en tu máquina. La consulta inicial de CLI no ejecuta un modelo. Un agente conectado puede usar un proveedor aparte.",
+    "cost_note": "SpannerCG es MIT. Google ofrece Spanner Omni Developer sin coste para experimentos no comerciales y fuera de producción. Spanner en la nube y Omni comercial tienen condiciones y costes propios.",
+    "hardware_note": "La guía local usa Docker y Node.js 22.16 o posterior. El ejemplo utiliza cuatro núcleos virtuales y Google recomienda unos 16 GB de RAM para esa configuración. Comprueba los requisitos de tu sistema.",
+    "checked_at": "2026-12-22",
+    "review": "documented",
+    "sources": [
+     "https://github.com/cloudspannerecosystem/spannercg/blob/main/README.md",
+     "https://github.com/cloudspannerecosystem/spannercg/blob/v0.1.19/README.md#run-locally-with-spanner-omni-instead-of-cloud-spanner",
+     "https://docs.cloud.google.com/spanner-omni/editions-overview",
+     "https://docs.cloud.google.com/spanner-omni/setup",
+     "https://github.com/cloudspannerecosystem/spannercg/blob/v0.1.19/package-lock.json",
+     "https://github.com/cloudspannerecosystem/spannercg/security/advisories",
+     "https://github.com/cloudspannerecosystem/spannercg/actions/runs/49907409901",
+     "https://github.com/cloudspannerecosystem/spannercg/actions/runs/49907501074"
+    ],
+    "mode": "software",
+    "source_blob_sha": "dadf7967e2a7ec520507c5fa0f7979b2fc867844"
+   },
+   "getting_started": {
+    "kind": "source",
+    "audience": "developer",
+    "prerequisites": [
+     "Un entorno de desarrollo compatible con el lenguaje y los requisitos del README."
+    ],
+    "steps": [
+     "Para tu primera prueba, usa Linux x86_64, Docker y Node.js 22.16 o una versión admitida por el paquete. Prepara un repositorio de prueba con dos funciones, una que llame a la otra y ningún dato privado.",
+     "Abre la sección Run locally with Spanner Omni del README v0.1.19. Instala la CLI desde npm y comprueba que spannercg --version responde. Usa el contenedor oficial indicado en la guía, en un entorno de prueba separado.",
+     "En esa máquina, ejecuta spannercg setup --backend omni. La herramienta comprueba que el servicio local responde. Puedes omitir la instalación del conector de IA durante la primera prueba.",
+     "En el repositorio ficticio, ejecuta spannercg census y spannercg index siguiendo el README. Comprueba con spannercg repos que el índice aparece. Abre el panel de estado si quieres buscar los dos nombres."
+    ],
+    "command": "npm i -g @google-cloud/spannercg",
+    "command_status": "documented",
+    "entry_url": "https://github.com/cloudspannerecosystem/spannercg/blob/v0.1.19/README.md#run-locally-with-spanner-omni-instead-of-cloud-spanner",
+    "source": "https://github.com/cloudspannerecosystem/spannercg/blob/main/README.md",
+    "checked_at": "2026-12-22",
+    "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+   },
+   "first_step": "Para tu primera prueba, usa Linux x86_64, Docker y Node.js 22.16 o una versión admitida por el paquete. Prepara un repositorio de prueba con dos funciones, una que llame a la otra y ningún dato privado.",
+   "sources": {
+    "readme_blob_sha": "dadf7967e2a7ec520507c5fa0f7979b2fc867844",
+    "root_tree_sha": "0be8aa41994daa80a3f2262bed4c6ff12dc4494b",
+    "readme_url": "https://github.com/cloudspannerecosystem/spannercg/blob/main/README.md",
+    "github_checked": "2026-12-22",
+    "collection": "altas-drive-2026-12-22"
+   },
+   "why": "Usos propuestos: Indexar un proyecto ficticio de dos archivos y localizar qué función llama a otra.; Evaluar si dos agentes de un equipo podrían consultar las relaciones del mismo código sin reconstruir un índice por persona..",
+   "models": "La prueba por CLI con Spanner Omni local no necesita proyecto Cloud, clave de API de IA ni credenciales de Google Cloud.",
+   "source_archived": false,
+   "practical_examples": [
+    {
+     "scenario": "Indexar un proyecto ficticio de dos archivos y localizar qué función llama a otra.",
+     "status": "illustrative"
+    },
+    {
+     "scenario": "Evaluar si dos agentes de un equipo podrían consultar las relaciones del mismo código sin reconstruir un índice por persona.",
+     "status": "illustrative"
+    }
+   ],
+   "first_try": {
+    "action": "Indexa un repositorio ficticio de dos archivos en una instancia local de Spanner Omni Developer.",
+    "success": "La CLI lista el repositorio y el panel permite buscar los nombres que añadiste.",
+    "execution": "proposed_not_executed"
+   },
+   "editorial_review": {
+    "status": "source_reviewed",
+    "checked_at": "2026-12-22",
+    "source": "https://github.com/cloudspannerecosystem/spannercg/blob/main/README.md",
+    "source_blob_sha": "dadf7967e2a7ec520507c5fa0f7979b2fc867844",
+    "previous_category": [
+     7,
+     "codigo"
+    ],
+    "category_verdict": "confirmed",
+    "note": "La versión v0.1.19 coincide con el trabajo de publicación de npm y tiene CI con pruebas unitarias y dos integraciones con Spanner Omni. No se ejecutó el contenedor de terceros durante la curaduría.",
+    "checks": [
+     "identity",
+     "category",
+     "examples",
+     "installation_source",
+     "api_costs",
+     "claude_code",
+     "codex",
+     "antigravity",
+     "local_model"
+    ],
+    "installation_tested": false
+   },
+   "que_es": "Herramienta para indexar repositorios de código y consultar la relación entre sus símbolos.",
+   "que_hace": "Permite explorar funciones, archivos y referencias con un panel o desde asistentes con MCP.",
+   "como_lo_hace": "Extrae símbolos y relaciones, escribe el grafo a una base Spanner y permite consultarlo sin volver a recorrer todo el repositorio.",
+   "combina_con": [
+    {
+     "id": "repomix",
+     "motivo": "Genera una selección textual de archivos ficticios y contrástala con las relaciones del grafo."
+    },
+    {
+     "id": "claude-code",
+     "motivo": "Usa el plugin documentado para consultar el índice desde Claude Code tras revisar el acceso."
+    },
+    {
+     "id": "codex",
+     "motivo": "Usa el plugin documentado para consultar el índice desde Codex después de revisar la ruta del servidor MCP."
+    }
+   ],
+   "descripcion_fuentes": [
+    "https://github.com/cloudspannerecosystem/spannercg/blob/main/README.md",
+    "https://github.com/cloudspannerecosystem/spannercg/blob/v0.1.19/README.md#run-locally-with-spanner-omni-instead-of-cloud-spanner",
+    "https://docs.cloud.google.com/spanner-omni/editions-overview",
+    "https://docs.cloud.google.com/spanner-omni/setup",
+    "https://github.com/cloudspannerecosystem/spannercg/blob/v0.1.19/package-lock.json",
+    "https://github.com/cloudspannerecosystem/spannercg/security/advisories",
+    "https://github.com/cloudspannerecosystem/spannercg/actions/runs/49907409901",
+    "https://github.com/cloudspannerecosystem/spannercg/actions/runs/49907501074"
+   ],
+   "descripcion_revision": {
+    "batch": "altas-drive-2026-12-22",
+    "checked_at": "2026-12-22",
+    "status": "source_reviewed",
+    "installation_tested": false
+   },
+   "descripcion_github": {
+    "name_with_owner": "cloudspannerecosystem/spannercg",
+    "archived": false,
+    "pushed_at": "2026-12-22",
+    "license": "MIT",
+    "primary_language": "TypeScript",
+    "checked_at": "2026-12-22"
+   },
+   "calidad": {
+    "puntuacion": 49.7,
+    "ejes": {
+     "adopcion": 7.9,
+     "mantenimiento": 7.2,
+     "madurez": 4.1,
+     "licencia": 15.0,
+     "respaldo": 8.0,
+     "seguridad": 2.5,
+     "encaje": 5.0
+    },
+    "licencia": "osi_permisiva",
+    "notas": [
+     "Sin OpenSSF Scorecard publicado: seguridad neutral"
+    ],
+    "fecha": "2026-12-22"
+   },
+   "complejidad_detalle": {
+    "nivel": 3,
+    "nombre": "Avanzado",
+    "motivos": [
+     "preparación pesada",
+     "requiere programar con él"
+    ],
+    "origen": "auto",
+    "auto": 3
+   }
+  },
+  "diffusers-js": {
+   "name": "Diffusers.js",
+   "cat": 11,
+   "sub": "modelos",
+   "desc": "Librería JavaScript para generar imágenes, video o música con modelos de difusión que se ejecutan en un navegador con WebGPU.",
+   "how": "Descarga pesos compatibles de Hugging Face y usa WebGPU para ejecutar la generación en el dispositivo.",
+   "install": "Sigue la instalación y el ejemplo mínimo en https://github.com/huggingface/diffusers.js/blob/main/README.md",
+   "cases": [
+    "Generar en el navegador una imagen de un objeto ficticio para una maqueta.",
+    "Probar si un prototipo web puede generar localmente sin un servidor de inferencia propio."
+   ],
+   "stack": "TypeScript, package.json",
+   "choose_if": "Tu objetivo encaja con estos ejemplos: Generar en el navegador una imagen de un objeto ficticio para una maqueta.; Probar si un prototipo web puede generar localmente sin un servidor de inferencia propio.",
+   "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
+   "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Es una versión preliminar. Comprueba la disponibilidad y la licencia del modelo antes de descargar pesos. Elige Diffusers en Python si necesitas integrar su catálogo de modelos o un entorno de entrenamiento en Python.",
+   "combines_with": [
+    "transformers.js",
+    "three.js",
+    "ffmpeg"
+   ],
+   "alternatives": [
+    "diffusers"
+   ],
+   "repo": "https://github.com/huggingface/diffusers.js",
+   "homepage": null,
+   "license": "Apache-2.0",
+   "lang": "TypeScript",
+   "updated": "2026-12-22",
+   "doc": "human/fichas/diffusers-js.md",
+   "access": {
+    "api": "not_required",
+    "local_model": "supported",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "cost": "no_model_fee",
+    "hardware": "gpu",
+    "scope": "Demo e integración en navegador con pesos públicos y WebGPU.",
+    "api_note": "Descarga inicial de pesos por internet. En la ruta de prueba con un modelo público la inferencia ocurre en el navegador sin clave de API de IA.",
+    "subscription_note": "Las herramientas de código pueden ayudar con la integración. El proyecto no documenta una conexión de ejecución a una suscripción de Claude Code, Codex o Antigravity.",
+    "local_note": "Modelos compatibles de la lista oficial ejecutados en la GPU mediante WebGPU. Aunque parte de los pesos pueda alojarse temporalmente en CPU, la generación sigue necesitando WebGPU.",
+    "cost_note": "Librería Apache-2.0 y demo pública. Cada modelo tiene licencia y condiciones de acceso propias. Revisa su tarjeta y el tamaño de la descarga.",
+    "hardware_note": "Navegador con WebGPU, GPU compatible y espacio para los pesos. El soporte y la memoria exigida dependen de cada modelo.",
+    "checked_at": "2026-12-22",
+    "review": "documented",
+    "sources": [
+     "https://github.com/huggingface/diffusers.js/blob/main/README.md",
+     "https://github.com/huggingface/diffusers.js/blob/61b861ee2e8a2ac50a94518cad012afaef0ae3cf/README.md",
+     "https://github.com/huggingface/diffusers.js/blob/61b861ee2e8a2ac50a94518cad012afaef0ae3cf/package.json",
+     "https://huggingface.co/blog/diffusersjs",
+     "https://huggingface.co/spaces/webgpu-kernels/diffusers.js",
+     "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-mlx-2bit",
+     "https://github.com/huggingface/diffusers.js/security/advisories"
+    ],
+    "mode": "software",
+    "source_blob_sha": "5d0dec78af5dc000ab2a68a97d5f28f1627d3438"
+   },
+   "getting_started": {
+    "kind": "source",
+    "audience": "developer",
+    "prerequisites": [
+     "Un entorno de desarrollo compatible con el lenguaje y los requisitos del README."
+    ],
+    "steps": [
+     "Abre la demo oficial en un navegador con WebGPU habilitado de forma normal. Si el dispositivo no es compatible, detente antes de descargar pesos.",
+     "Elige un modelo de imagen pública que tu equipo pueda cargar. Revisa su tamaño y licencia en la tabla de Hugging Face. Prueba con un objeto ficticio, por ejemplo una lámpara amarilla sobre un fondo liso.",
+     "Comprueba que la pestaña muestra el resultado. La primera visita puede descargar varios gigabytes y las siguientes pueden reutilizar la caché local.",
+     "Para integrarlo en una web, prepara un proyecto JavaScript de prueba, ejecuta el comando documentado en su carpeta y compara el ejemplo con el README. Sirve la app en localhost o HTTPS y revisa qué pesos va a descargar."
+    ],
+    "command": "npm install --save-exact @huggingface/diffusers@preview",
+    "command_status": "documented",
+    "entry_url": "https://huggingface.co/spaces/webgpu-kernels/diffusers.js",
+    "source": "https://github.com/huggingface/diffusers.js/blob/main/README.md",
+    "checked_at": "2026-12-22",
+    "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+   },
+   "first_step": "Abre la demo oficial en un navegador con WebGPU habilitado de forma normal. Si el dispositivo no es compatible, detente antes de descargar pesos.",
+   "sources": {
+    "readme_blob_sha": "5d0dec78af5dc000ab2a68a97d5f28f1627d3438",
+    "root_tree_sha": "61b861ee2e8a2ac50a94518cad012afaef0ae3cf",
+    "readme_url": "https://github.com/huggingface/diffusers.js/blob/main/README.md",
+    "github_checked": "2026-12-22",
+    "collection": "altas-drive-2026-12-22"
+   },
+   "why": "Usos propuestos: Generar en el navegador una imagen de un objeto ficticio para una maqueta.; Probar si un prototipo web puede generar localmente sin un servidor de inferencia propio..",
+   "models": "Descarga inicial de pesos por internet. En la ruta de prueba con un modelo público la inferencia ocurre en el navegador sin clave de API de IA.",
+   "source_archived": false,
+   "practical_examples": [
+    {
+     "scenario": "Generar en el navegador una imagen de un objeto ficticio para una maqueta.",
+     "status": "illustrative"
+    },
+    {
+     "scenario": "Probar si un prototipo web puede generar localmente sin un servidor de inferencia propio.",
+     "status": "illustrative"
+    }
+   ],
+   "first_try": {
+    "action": "Usa el modo de imagen de la demo con un modelo público apto para tu equipo.",
+    "success": "Al terminar, aparece una imagen de prueba en la pestaña sin contratar una API de generación.",
+    "execution": "proposed_not_executed"
+   },
+   "editorial_review": {
+    "status": "source_reviewed",
+    "checked_at": "2026-12-22",
+    "source": "https://github.com/huggingface/diffusers.js/blob/main/README.md",
+    "source_blob_sha": "5d0dec78af5dc000ab2a68a97d5f28f1627d3438",
+    "previous_category": [
+     11,
+     "modelos"
+    ],
+    "category_verdict": "confirmed",
+    "note": "Se comprobó la demo pública, el paquete preview y el manifiesto. Hugging Face describe pruebas comparativas de generación con versiones de Python y JavaScript para los modelos que incluye.",
+    "checks": [
+     "identity",
+     "category",
+     "examples",
+     "installation_source",
+     "api_costs",
+     "claude_code",
+     "codex",
+     "antigravity",
+     "local_model"
+    ],
+    "installation_tested": false
+   },
+   "que_es": "Librería de Hugging Face para integrar modelos de difusión en aplicaciones JavaScript.",
+   "que_hace": "Permite generar imágenes, pequeños clips o audio con un conjunto publicado de modelos compatibles.",
+   "como_lo_hace": "Carga los pesos y ejecuta en WebGPU las etapas de cada modelo. El navegador puede guardar archivos en caché para volver a usarlos.",
+   "combina_con": [
+    {
+     "id": "transformers.js",
+     "motivo": "Integra en una web un paso local de texto o visión con Transformers y conserva la generación de imagen como etapa separada."
+    },
+    {
+     "id": "three.js",
+     "motivo": "Usa una imagen generada y exportada como textura de una escena ficticia en el navegador."
+    },
+    {
+     "id": "ffmpeg",
+     "motivo": "Convierte un clip exportado o ajusta su formato y tamaño en una etapa de edición posterior."
+    }
+   ],
+   "descripcion_fuentes": [
+    "https://github.com/huggingface/diffusers.js/blob/main/README.md",
+    "https://github.com/huggingface/diffusers.js/blob/61b861ee2e8a2ac50a94518cad012afaef0ae3cf/README.md",
+    "https://github.com/huggingface/diffusers.js/blob/61b861ee2e8a2ac50a94518cad012afaef0ae3cf/package.json",
+    "https://huggingface.co/blog/diffusersjs",
+    "https://huggingface.co/spaces/webgpu-kernels/diffusers.js",
+    "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-mlx-2bit",
+    "https://github.com/huggingface/diffusers.js/security/advisories"
+   ],
+   "descripcion_revision": {
+    "batch": "altas-drive-2026-12-22",
+    "checked_at": "2026-12-22",
+    "status": "source_reviewed",
+    "installation_tested": false
+   },
+   "descripcion_github": {
+    "name_with_owner": "huggingface/diffusers.js",
+    "archived": false,
+    "pushed_at": "2026-12-22",
+    "license": "Apache-2.0",
+    "primary_language": "TypeScript",
+    "checked_at": "2026-12-22"
+   },
+   "calidad": {
+    "puntuacion": 49.0,
+    "ejes": {
+     "adopcion": 3.2,
+     "mantenimiento": 7.7,
+     "madurez": 5.5,
+     "licencia": 15.0,
+     "respaldo": 8.0,
+     "seguridad": 2.5,
+     "encaje": 7.0
+    },
+    "licencia": "osi_permisiva",
+    "notas": [
+     "Sin OpenSSF Scorecard publicado: seguridad neutral"
+    ],
+    "fecha": "2026-12-22"
    },
    "complejidad_detalle": {
     "nivel": 3,

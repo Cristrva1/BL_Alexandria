@@ -12,7 +12,7 @@
 
 **Nivel:** 2 Intermedio — preparación media
 
-**Puntuación de calidad** 60/100 · métricas del 2026-11-28 · [cómo se calcula](../calidad.md)
+**Puntuación de calidad** 61/100 · métricas del 2026-11-28 · [cómo se calcula](../calidad.md)
 
 > ⚠️ **Licencia y costes:** Pake es GPL-3.0 con una excepción añadida: las apps que generas pueden distribuirse con la licencia que elijas, incluso privativa. Pake y sus versiones modificadas siguen bajo GPL-3.0, y la marca Pake no puede usarse en productos derivados.
 

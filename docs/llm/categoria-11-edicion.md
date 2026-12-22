@@ -1,6 +1,6 @@
 # Alexandría para agentes · Restauración, upscaling y edición
 
-Categoría 11 «Generar y editar imágenes con IA» › subcategoría `edicion`. 7 repos. Generado el 2026-12-21 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 11 «Generar y editar imágenes con IA» › subcategoría `edicion`. 7 repos. Generado el 2026-12-22 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=11&sub=edicion · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -18,13 +18,13 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 
 | Repo | Para qué | Nivel | Puntuación | Licencia | Papel |
 |---|---|---|---:|---|---|
-| `pillow` | Redimensiona, recorta y convierte imágenes desde Python. | 2 Intermedio | 71 | MIT-CMU (OSI permisiva) | sin grupo |
+| `pillow` | Redimensiona, recorta y convierte imágenes desde Python. | 2 Intermedio | 72 | MIT-CMU (OSI permisiva) | sin grupo |
 | `rembg` | Herramienta para quitar el fondo de imágenes en local, por CLI, librería o… | 2 Intermedio | 69 | MIT (OSI permisiva) | sin grupo |
 | `upscayl` | Aplicación de escritorio libre para ampliar y mejorar imágenes con IA… | 1 Básico | 68 | AGPL-3.0 (OSI copyleft) | sin grupo |
 | `real-esrgan` | Modelo y herramientas de superresolución para ampliar y mejorar visualmente… | 2 Intermedio | 57 | BSD-3-Clause (OSI permisiva) | sin grupo |
 | `imagemagick` | Convierte, redimensiona y prepara imágenes desde la terminal. | 1 Básico | 56 | ImageMagick (sin licencia detectada) | sin grupo |
-| `chainner` | Interfaz por nodos para encadenar procesamiento de imágenes con IA y clásico… | 2 Intermedio | 51 | GPL-3.0 (OSI copyleft) | sin grupo |
-| `codeformer` | Modelo para restaurar rostros en fotos antiguas, borrosas o dañadas. | 2 Intermedio | 40 | S-Lab License 1.0 (no comercial) (source-available) | sin grupo |
+| `chainner` | Interfaz por nodos para encadenar procesamiento de imágenes con IA y clásico… | 2 Intermedio | 53 | GPL-3.0 (OSI copyleft) | sin grupo |
+| `codeformer` | Modelo para restaurar rostros en fotos antiguas, borrosas o dañadas. | 2 Intermedio | 41 | S-Lab License 1.0 (no comercial) (source-available) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -32,7 +32,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### Pillow (`pillow`)
 
-- **Repo:** https://github.com/python-pillow/Pillow · MIT-CMU · nivel 2 · 71/100
+- **Repo:** https://github.com/python-pillow/Pillow · MIT-CMU · nivel 2 · 72/100
 - **Qué es:** Biblioteca gratuita de Python para abrir, transformar, componer y guardar imágenes.
 - **Cuándo elegirlo:** Casos: Crear miniaturas de ancho uniforme para una galería web.; Añadir a un script Python una etapa que convierta las imágenes PNG de una carpeta a JPEG y guarde copias en otra carpeta. Evítalo si Para convertir una imagen desde la terminal sin escribir un script Python, elige ImageMagick.
 - **Requisitos:** nivel 2: preparación sencilla, requiere programar con él; Python, Makefile, pyproject.toml, setup.py; API de IA: no; Python 3.11 o posterior y pip en un entorno virtual..
@@ -100,7 +100,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### chaiNNer (`chainner`)
 
-- **Repo:** https://github.com/chaiNNer-org/chaiNNer · GPL-3.0 · nivel 2 · 51/100
+- **Repo:** https://github.com/chaiNNer-org/chaiNNer · GPL-3.0 · nivel 2 · 53/100
 - **Qué es:** Aplicación de código abierto (GPL-3.0) de la organización chaiNNer, nacida como herramienta de escalado con IA. Activa y multiplataforma.
 - **Cuándo elegirlo:** Casos: escalar y restaurar lotes de imágenes con varios modelos en cadena; crear flujos repetibles de conversión y retoque de imágenes.
 - **Requisitos:** nivel 2: preparación media, app o instalador listo para usar; Python, package.json, pyproject.toml, requirements.txt; API de IA: no; Un sistema compatible y una copia de datos o archivos para la primera prueba..
@@ -111,7 +111,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 
 ### CodeFormer (`codeformer`)
 
-- **Repo:** https://github.com/sczhou/CodeFormer · S-Lab License 1.0 (no comercial) · nivel 2 · 40/100
+- **Repo:** https://github.com/sczhou/CodeFormer · S-Lab License 1.0 (no comercial) · nivel 2 · 41/100
 - **Qué es:** CodeFormer, modelo de restauración ciega de rostros (NeurIPS 2022) de S-Lab, Nanyang Technological University. Licencia NTU S-Lab License 1.0, solo uso no comercial (GitHub muestra NOASSERTION).
 - **Cuándo elegirlo:** Casos: Experimentar con restauración de una fotografía; Comparar restauradores sobre material propio.
 - **Requisitos:** nivel 2: preparación media, requiere programar con él; Python y entorno indicado; PyTorch; pesos; imagen propia de prueba; hardware prerequisites; API de IA: no; Python y entorno indicado; PyTorch; pesos; imagen propia de prueba.

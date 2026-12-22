@@ -1,0 +1,80 @@
+{
+ "batch": "altas-drive-2026-12-22",
+ "checked_at": "2026-12-22",
+ "method": "Identidad canónica, manifiestos y distribución de origen, avisos públicos y evidencia funcional publicada por los mantenedores.",
+ "repos": {
+  "spannercg": {
+   "que_es": "Herramienta para indexar repositorios de código y consultar la relación entre sus símbolos.",
+   "que_hace": "Permite explorar funciones, archivos y referencias con un panel o desde asistentes con MCP.",
+   "como_lo_hace": "Extrae símbolos y relaciones, escribe el grafo a una base Spanner y permite consultarlo sin volver a recorrer todo el repositorio.",
+   "combina_con": [
+    {
+     "id": "repomix",
+     "motivo": "Genera una selección textual de archivos ficticios y contrástala con las relaciones del grafo."
+    },
+    {
+     "id": "claude-code",
+     "motivo": "Usa el plugin documentado para consultar el índice desde Claude Code tras revisar el acceso."
+    },
+    {
+     "id": "codex",
+     "motivo": "Usa el plugin documentado para consultar el índice desde Codex después de revisar la ruta del servidor MCP."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/cloudspannerecosystem/spannercg/blob/main/README.md",
+    "https://github.com/cloudspannerecosystem/spannercg/blob/v0.1.19/README.md#run-locally-with-spanner-omni-instead-of-cloud-spanner",
+    "https://docs.cloud.google.com/spanner-omni/editions-overview",
+    "https://docs.cloud.google.com/spanner-omni/setup",
+    "https://github.com/cloudspannerecosystem/spannercg/blob/v0.1.19/package-lock.json",
+    "https://github.com/cloudspannerecosystem/spannercg/security/advisories",
+    "https://github.com/cloudspannerecosystem/spannercg/actions/runs/49907409901",
+    "https://github.com/cloudspannerecosystem/spannercg/actions/runs/49907501074"
+   ],
+   "github": {
+    "name_with_owner": "cloudspannerecosystem/spannercg",
+    "archived": false,
+    "pushed_at": "2026-12-22",
+    "license": "MIT",
+    "primary_language": "TypeScript",
+    "checked_at": "2026-12-22"
+   }
+  },
+  "diffusers-js": {
+   "que_es": "Librería de Hugging Face para integrar modelos de difusión en aplicaciones JavaScript.",
+   "que_hace": "Permite generar imágenes, pequeños clips o audio con un conjunto publicado de modelos compatibles.",
+   "como_lo_hace": "Carga los pesos y ejecuta en WebGPU las etapas de cada modelo. El navegador puede guardar archivos en caché para volver a usarlos.",
+   "combina_con": [
+    {
+     "id": "transformers.js",
+     "motivo": "Integra en una web un paso local de texto o visión con Transformers y conserva la generación de imagen como etapa separada."
+    },
+    {
+     "id": "three.js",
+     "motivo": "Usa una imagen generada y exportada como textura de una escena ficticia en el navegador."
+    },
+    {
+     "id": "ffmpeg",
+     "motivo": "Convierte un clip exportado o ajusta su formato y tamaño en una etapa de edición posterior."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/huggingface/diffusers.js/blob/main/README.md",
+    "https://github.com/huggingface/diffusers.js/blob/61b861ee2e8a2ac50a94518cad012afaef0ae3cf/README.md",
+    "https://github.com/huggingface/diffusers.js/blob/61b861ee2e8a2ac50a94518cad012afaef0ae3cf/package.json",
+    "https://huggingface.co/blog/diffusersjs",
+    "https://huggingface.co/spaces/webgpu-kernels/diffusers.js",
+    "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-mlx-2bit",
+    "https://github.com/huggingface/diffusers.js/security/advisories"
+   ],
+   "github": {
+    "name_with_owner": "huggingface/diffusers.js",
+    "archived": false,
+    "pushed_at": "2026-12-22",
+    "license": "Apache-2.0",
+    "primary_language": "TypeScript",
+    "checked_at": "2026-12-22"
+   }
+  }
+ }
+}

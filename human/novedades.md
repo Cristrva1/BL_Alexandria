@@ -6,6 +6,8 @@ La fecha es la primera aparición del repo en el historial de esta biblioteca. N
 
 | Añadido | Repo | Qué hace | Acceso básico |
 |---|---|---|---|
+| 2026-12-22 | [Spanner Code Graph](fichas/spannercg.md) | Crea un grafo de funciones y referencias del código que varios agentes pueden consultar. Tiene una ruta de pruebas local con Spanner Omni. | Sin clave propia de API de IA en la ruta básica |
+| 2026-12-22 | [Diffusers.js](fichas/diffusers-js.md) | Librería JavaScript para generar imágenes, video o música con modelos de difusión que se ejecutan en un navegador con WebGPU. | Sin clave propia de API de IA en la ruta básica |
 | 2026-12-21 | [Quant Trading Math](fichas/quant-trading-math.md) | Curso y librería Python para practicar estadística, series de tiempo y evaluación de simulaciones de mercado con datos ficticios. | Sin clave propia de API de IA en la ruta básica |
 | 2026-12-21 | [OP Studio (antes OpenPencil)](fichas/op-studio.md) | Editor visual de escritorio para diseñar pantallas y prototipos vectoriales, crear escenas 3D editables y exportarlas como archivos GLB. | API de IA opcional |
 | 2026-12-20 | [Clouds Against Humanity](fichas/clouds-against-humanity.md) | Guía práctica de seguridad en la nube que explica redes privadas, permisos y costes a partir de una infraestructura de ejemplo. | Sin clave propia de API de IA en la ruta básica |

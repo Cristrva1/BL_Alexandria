@@ -183,7 +183,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Qué comprobar:** Los resultados identifican definiciones y relaciones comprobables
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `claude-code`, `codex`, `headroom`, `floorplan`
-**Alternativas (elige una):** `codebase-memory-mcp`, `serena`, `graphify`
+**Alternativas (elige una):** `codebase-memory-mcp`, `serena`, `graphify`, `spannercg`
 
 ## `dependency-cruiser`
 role=app · exec=local · setup=medium · mcp=False · prov=— · tags=javascript,typescript,arquitectura,dependencias
@@ -698,7 +698,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Primera prueba propuesta:** Empaqueta una carpeta pequeña y abre el resultado antes de entregarlo a una IA
 **Qué comprobar:** Puedes comprobar archivos incluidos, tamaño y exclusiones
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `claude-code`, `tree-sitter`, `markitdown`, `codebase-memory-mcp`
+**Combina con:** `claude-code`, `tree-sitter`, `markitdown`, `codebase-memory-mcp`, `spannercg`
 
 ## `requests-cache`
 role=library · exec=local · setup=medium · mcp=False · prov=—
@@ -819,6 +819,37 @@ _No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `ruff`, `claude-code`, `coolify`, `vitest`
 **Alternativas (elige una):** `semgrep`
+
+## `spannercg`
+role=library · exec=local · setup=heavy · mcp=True · prov=— · tags=grafo de código,indexación,Spanner Omni,MCP
+
+**Qué es:** Crea un grafo de funciones y referencias del código que varios agentes pueden consultar. Tiene una ruta de pruebas local con Spanner Omni.
+**Stack:** TypeScript, package.json
+**Acceso y costes:**
+- API de IA: Sin clave propia de API de IA en la ruta básica. La prueba por CLI con Spanner Omni local no necesita proyecto Cloud, clave de API de IA ni credenciales de Google Cloud.
+- Claude Code: Herramienta MCP para el agente
+- Codex: Herramienta MCP para el agente
+- Antigravity: Herramienta MCP para el agente
+- Modelos locales: La función básica no necesita un modelo. La base y el índice pueden quedarse en tu máquina. La consulta inicial de CLI no ejecuta un modelo. Un agente conectado puede usar un proveedor aparte.
+- Coste: El coste depende del proveedor o la ruta. SpannerCG es MIT. Google ofrece Spanner Omni Developer sin coste para experimentos no comerciales y fuera de producción. Spanner en la nube y Omni comercial tienen condiciones y costes propios.
+- Equipo: Preparación según la ruta elegida. La guía local usa Docker y Node.js 22.16 o posterior. El ejemplo utiliza cuatro núcleos virtuales y Google recomienda unos 16 GB de RAM para esa configuración. Comprueba los requisitos de tu sistema.
+**Repo:** https://github.com/cloudspannerecosystem/spannercg
+
+**Instalación** [+]:
+
+```
+npm i -g @google-cloud/spannercg
+```
+
+_Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Indexar un proyecto ficticio de dos archivos y localizar qué función llama a otra.; Evaluar si dos agentes de un equipo podrían consultar las relaciones del mismo código sin reconstruir un índice por persona.
+**Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código
+**Primera prueba propuesta:** Indexa un repositorio ficticio de dos archivos en una instancia local de Spanner Omni Developer.
+**Qué comprobar:** La CLI lista el repositorio y el panel permite buscar los nombres que añadiste.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `repomix`, `claude-code`, `codex`
+**Alternativas (elige una):** `codegraph`
 
 ## `swe-bench`
 role=library · exec=local · setup=heavy · mcp=False · prov=— · tags=evaluation,coding-agent,python

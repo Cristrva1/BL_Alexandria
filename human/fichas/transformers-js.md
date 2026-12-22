@@ -33,6 +33,7 @@ Ejecuta los modelos con ONNX Runtime: por defecto en CPU vía WebAssembly y en G
 | [Qdrant](qdrant.md) | Generar embeddings en el cliente o en Node.js y guardarlos en una base vectorial (combinación por arquitectura). | Elige el modelo de embeddings primero; la dimensión de la colección de Qdrant debe coincidir. |
 | [supabase](supabase.md) | Generar embeddings y guardarlos en Postgres con pgvector en Supabase (combinación por arquitectura). | Activa pgvector en Supabase y crea la tabla con la dimensión del modelo. |
 | [whisper](whisper.md) | Ejecutar modelos Whisper convertidos a ONNX para transcribir en el navegador (combinación por arquitectura). | Usa las variantes ONNX publicadas en Hugging Face; las grandes requieren WebGPU. |
+| [Diffusers.js](diffusers-js.md) | Combinación recíproca: Diffusers.js lo enlaza como «Integra en una web un paso local de texto o visión con Transformers y conserva la generación de imagen como etapa separada». | Orden indicado desde Diffusers.js: sin orden específico |
 
 **Notas:** Se retiró la combinación antigua con swr por no tener relación con la inferencia.
 

@@ -124,6 +124,38 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Qué comprobar:** Puedes guardar imagen y configuración del pipeline
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `flux2`, `peft`, `transformers`, `cosmos`
+**Alternativas (elige una):** `diffusers-js`
+
+## `diffusers-js`
+role=library · exec=local · setup=medium · mcp=False · prov=— · tags=WebGPU,difusión,JavaScript,generación local,navegador
+
+**Qué es:** Librería JavaScript para generar imágenes, video o música con modelos de difusión que se ejecutan en un navegador con WebGPU.
+**Stack:** TypeScript, package.json
+**Acceso y costes:**
+- API de IA: Sin clave propia de API de IA en la ruta básica. Descarga inicial de pesos por internet. En la ruta de prueba con un modelo público la inferencia ocurre en el navegador sin clave de API de IA.
+- Claude Code: Integración no documentada
+- Codex: Integración no documentada
+- Antigravity: Integración no documentada
+- Modelos locales: Modelos locales documentados. Modelos compatibles de la lista oficial ejecutados en la GPU mediante WebGPU. Aunque parte de los pesos pueda alojarse temporalmente en CPU, la generación sigue necesitando WebGPU.
+- Coste: Sin pago a un modelo en la ruta básica. Librería Apache-2.0 y demo pública. Cada modelo tiene licencia y condiciones de acceso propias. Revisa su tarjeta y el tamaño de la descarga.
+- Equipo: GPU o infraestructura especializada. Navegador con WebGPU, GPU compatible y espacio para los pesos. El soporte y la memoria exigida dependen de cada modelo.
+**Repo:** https://github.com/huggingface/diffusers.js
+
+**Instalación** [+]:
+
+```
+npm install --save-exact @huggingface/diffusers@preview
+```
+
+_Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Generar en el navegador una imagen de un objeto ficticio para una maqueta.; Probar si un prototipo web puede generar localmente sin un servidor de inferencia propio.
+**Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código
+**Primera prueba propuesta:** Usa el modo de imagen de la demo con un modelo público apto para tu equipo.
+**Qué comprobar:** Al terminar, aparece una imagen de prueba en la pestaña sin contratar una API de generación.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `transformers.js`, `three.js`, `ffmpeg`
+**Alternativas (elige una):** `diffusers`
 
 ## `flux2`
 role=runtime · exec=local · setup=heavy · mcp=False · prov=local · tags=image,python

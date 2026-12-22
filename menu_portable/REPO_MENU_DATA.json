@@ -47,7 +47,7 @@
     {
       "num": 7,
       "title": "Entender código y comprobar su calidad",
-      "count": 32
+      "count": 33
     },
     {
       "num": 8,
@@ -67,7 +67,7 @@
     {
       "num": 11,
       "title": "Generar y editar imágenes con IA",
-      "count": 12
+      "count": 13
     },
     {
       "num": 12,
@@ -2837,6 +2837,7 @@
             "comfyui",
             "creative-architect",
             "diffusers",
+            "diffusers-js",
             "flux2",
             "imagemagick",
             "invokeai",
@@ -2847,7 +2848,7 @@
             "rembg",
             "upscayl"
           ],
-          "count": 14
+          "count": 15
         },
         {
           "id": "av-personajes",
@@ -3051,6 +3052,7 @@
         "deepface",
         "demucs",
         "diffusers",
+        "diffusers-js",
         "dograh",
         "earshot",
         "edge-tts",
@@ -3153,7 +3155,7 @@
         "whisperx",
         "yue"
       ],
-      "count": 127
+      "count": 128
     },
     {
       "id": "trading",
@@ -5945,13 +5947,14 @@
             "ripgrep",
             "ruff",
             "sonarqube",
+            "spannercg",
             "swe-bench",
             "tla-ts",
             "tree-sitter",
             "trufflehog",
             "vitest"
           ],
-          "count": 32
+          "count": 33
         },
         {
           "id": "dev-infra",
@@ -6230,6 +6233,7 @@
         "sglang",
         "shepherd",
         "sonarqube",
+        "spannercg",
         "supabase",
         "swe-bench",
         "t3code",
@@ -6247,7 +6251,7 @@
         "xinference",
         "zed"
       ],
-      "count": 118
+      "count": 119
     },
     {
       "id": "vision",
@@ -35949,7 +35953,8 @@
       "alt": [
         "codebase-memory-mcp",
         "serena",
-        "graphify"
+        "graphify",
+        "spannercg"
       ]
     },
     {
@@ -36082,7 +36087,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 52,
+      "puntuacion": 56,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -36436,7 +36441,7 @@
       "exec": "hybrid",
       "setup": "easy",
       "complejidad": 1,
-      "puntuacion": 55,
+      "puntuacion": 58,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -37503,7 +37508,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 60,
+      "puntuacion": 61,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -37974,7 +37979,8 @@
         "claude-code",
         "tree-sitter",
         "markitdown",
-        "codebase-memory-mcp"
+        "codebase-memory-mcp",
+        "spannercg"
       ],
       "alt": []
     },
@@ -38439,6 +38445,135 @@
       ]
     },
     {
+      "id": "spannercg",
+      "name": "Spanner Code Graph",
+      "cat": 7,
+      "role": "library",
+      "exec": "local",
+      "setup": "heavy",
+      "complejidad": 3,
+      "puntuacion": 50,
+      "grupo": null,
+      "mcp": true,
+      "prov": [],
+      "tags": [
+        "grafo de código",
+        "indexación",
+        "Spanner Omni",
+        "MCP"
+      ],
+      "routes": [
+        "no_api",
+        "claude",
+        "codex",
+        "antigravity"
+      ],
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "connector",
+        "codex": "connector",
+        "antigravity": "connector",
+        "cost": "choice",
+        "hardware": "prerequisites",
+        "scope": "Indexación y consulta inicial en una instancia de desarrollo local, con datos sintéticos.",
+        "api_note": "La prueba por CLI con Spanner Omni local no necesita proyecto Cloud, clave de API de IA ni credenciales de Google Cloud.",
+        "subscription_note": "El proyecto documenta plugins para Claude Code, Codex y Antigravity. Usa la cuenta y la cuota del cliente que elijas. La CLI puede hacerse funcionar sin ellos.",
+        "local_note": "La base y el índice pueden quedarse en tu máquina. La consulta inicial de CLI no ejecuta un modelo. Un agente conectado puede usar un proveedor aparte.",
+        "cost_note": "SpannerCG es MIT. Google ofrece Spanner Omni Developer sin coste para experimentos no comerciales y fuera de producción. Spanner en la nube y Omni comercial tienen condiciones y costes propios.",
+        "hardware_note": "La guía local usa Docker y Node.js 22.16 o posterior. El ejemplo utiliza cuatro núcleos virtuales y Google recomienda unos 16 GB de RAM para esa configuración. Comprueba los requisitos de tu sistema.",
+        "checked_at": "2026-12-22",
+        "review": "documented",
+        "sources": [
+          "https://github.com/cloudspannerecosystem/spannercg/blob/main/README.md",
+          "https://github.com/cloudspannerecosystem/spannercg/blob/v0.1.19/README.md#run-locally-with-spanner-omni-instead-of-cloud-spanner",
+          "https://docs.cloud.google.com/spanner-omni/editions-overview",
+          "https://docs.cloud.google.com/spanner-omni/setup",
+          "https://github.com/cloudspannerecosystem/spannercg/blob/v0.1.19/package-lock.json",
+          "https://github.com/cloudspannerecosystem/spannercg/security/advisories",
+          "https://github.com/cloudspannerecosystem/spannercg/actions/runs/49907409901",
+          "https://github.com/cloudspannerecosystem/spannercg/actions/runs/49907501074"
+        ],
+        "mode": "software",
+        "source_blob_sha": "dadf7967e2a7ec520507c5fa0f7979b2fc867844"
+      },
+      "getting_started": {
+        "kind": "source",
+        "audience": "developer",
+        "prerequisites": [
+          "Un entorno de desarrollo compatible con el lenguaje y los requisitos del README."
+        ],
+        "steps": [
+          "Para tu primera prueba, usa Linux x86_64, Docker y Node.js 22.16 o una versión admitida por el paquete. Prepara un repositorio de prueba con dos funciones, una que llame a la otra y ningún dato privado.",
+          "Abre la sección Run locally with Spanner Omni del README v0.1.19. Instala la CLI desde npm y comprueba que spannercg --version responde. Usa el contenedor oficial indicado en la guía, en un entorno de prueba separado.",
+          "En esa máquina, ejecuta spannercg setup --backend omni. La herramienta comprueba que el servicio local responde. Puedes omitir la instalación del conector de IA durante la primera prueba.",
+          "En el repositorio ficticio, ejecuta spannercg census y spannercg index siguiendo el README. Comprueba con spannercg repos que el índice aparece. Abre el panel de estado si quieres buscar los dos nombres."
+        ],
+        "command": "npm i -g @google-cloud/spannercg",
+        "command_status": "documented",
+        "entry_url": "https://github.com/cloudspannerecosystem/spannercg/blob/v0.1.19/README.md#run-locally-with-spanner-omni-instead-of-cloud-spanner",
+        "source": "https://github.com/cloudspannerecosystem/spannercg/blob/main/README.md",
+        "checked_at": "2026-12-22",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Indexa un repositorio ficticio de dos archivos en una instancia local de Spanner Omni Developer.",
+        "success": "La CLI lista el repositorio y el panel permite buscar los nombres que añadiste.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Indexar un proyecto ficticio de dos archivos y localizar qué función llama a otra.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Evaluar si dos agentes de un equipo podrían consultar las relaciones del mismo código sin reconstruir un índice por persona.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-22",
+        "source": "https://github.com/cloudspannerecosystem/spannercg/blob/main/README.md",
+        "source_blob_sha": "dadf7967e2a7ec520507c5fa0f7979b2fc867844",
+        "previous_category": [
+          7,
+          "codigo"
+        ],
+        "category_verdict": "confirmed",
+        "note": "La versión v0.1.19 coincide con el trabajo de publicación de npm y tiene CI con pruebas unitarias y dos integraciones con Spanner Omni. No se ejecutó el contenedor de terceros durante la curaduría.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Crea un grafo de funciones y referencias del código que varios agentes pueden consultar. Tiene una ruta de pruebas local con Spanner Omni.",
+      "desc": "Crea un grafo de funciones y referencias del código que varios agentes pueden consultar. Tiene una ruta de pruebas local con Spanner Omni.",
+      "stack": "TypeScript, package.json",
+      "repo": "https://github.com/cloudspannerecosystem/spannercg",
+      "install": "npm i -g @google-cloud/spannercg",
+      "install_conf": "ok",
+      "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Indexar un proyecto ficticio de dos archivos y localizar qué función llama a otra.; Evaluar si dos agentes de un equipo podrían consultar las relaciones del mismo código sin reconstruir un índice por persona.",
+      "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
+      "combines_with": [
+        "repomix",
+        "claude-code",
+        "codex"
+      ],
+      "alt": [
+        "codegraph"
+      ]
+    },
+    {
       "id": "swe-bench",
       "name": "SWE-bench",
       "cat": 7,
@@ -38692,7 +38827,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 59,
+      "puntuacion": 60,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -43190,7 +43325,8 @@
       "combines_with": [
         "qdrant",
         "supabase",
-        "whisper"
+        "whisper",
+        "diffusers-js"
       ],
       "alt": []
     },
@@ -51740,7 +51876,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 51,
+      "puntuacion": 53,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -51856,7 +51992,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 40,
+      "puntuacion": 41,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -51982,7 +52118,7 @@
       "exec": "local",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 80,
+      "puntuacion": 81,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -52115,7 +52251,7 @@
       "exec": "local",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 77,
+      "puntuacion": 79,
       "grupo": null,
       "mcp": false,
       "prov": [],
@@ -52226,7 +52362,136 @@
         "transformers",
         "cosmos"
       ],
-      "alt": []
+      "alt": [
+        "diffusers-js"
+      ]
+    },
+    {
+      "id": "diffusers-js",
+      "name": "Diffusers.js",
+      "cat": 11,
+      "role": "library",
+      "exec": "local",
+      "setup": "medium",
+      "complejidad": 3,
+      "puntuacion": 49,
+      "grupo": null,
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "WebGPU",
+        "difusión",
+        "JavaScript",
+        "generación local",
+        "navegador"
+      ],
+      "routes": [
+        "no_api",
+        "local_model"
+      ],
+      "access": {
+        "api": "not_required",
+        "local_model": "supported",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "gpu",
+        "scope": "Demo e integración en navegador con pesos públicos y WebGPU.",
+        "api_note": "Descarga inicial de pesos por internet. En la ruta de prueba con un modelo público la inferencia ocurre en el navegador sin clave de API de IA.",
+        "subscription_note": "Las herramientas de código pueden ayudar con la integración. El proyecto no documenta una conexión de ejecución a una suscripción de Claude Code, Codex o Antigravity.",
+        "local_note": "Modelos compatibles de la lista oficial ejecutados en la GPU mediante WebGPU. Aunque parte de los pesos pueda alojarse temporalmente en CPU, la generación sigue necesitando WebGPU.",
+        "cost_note": "Librería Apache-2.0 y demo pública. Cada modelo tiene licencia y condiciones de acceso propias. Revisa su tarjeta y el tamaño de la descarga.",
+        "hardware_note": "Navegador con WebGPU, GPU compatible y espacio para los pesos. El soporte y la memoria exigida dependen de cada modelo.",
+        "checked_at": "2026-12-22",
+        "review": "documented",
+        "sources": [
+          "https://github.com/huggingface/diffusers.js/blob/main/README.md",
+          "https://github.com/huggingface/diffusers.js/blob/61b861ee2e8a2ac50a94518cad012afaef0ae3cf/README.md",
+          "https://github.com/huggingface/diffusers.js/blob/61b861ee2e8a2ac50a94518cad012afaef0ae3cf/package.json",
+          "https://huggingface.co/blog/diffusersjs",
+          "https://huggingface.co/spaces/webgpu-kernels/diffusers.js",
+          "https://huggingface.co/prism-ml/bonsai-image-ternary-4B-mlx-2bit",
+          "https://github.com/huggingface/diffusers.js/security/advisories"
+        ],
+        "mode": "software",
+        "source_blob_sha": "5d0dec78af5dc000ab2a68a97d5f28f1627d3438"
+      },
+      "getting_started": {
+        "kind": "source",
+        "audience": "developer",
+        "prerequisites": [
+          "Un entorno de desarrollo compatible con el lenguaje y los requisitos del README."
+        ],
+        "steps": [
+          "Abre la demo oficial en un navegador con WebGPU habilitado de forma normal. Si el dispositivo no es compatible, detente antes de descargar pesos.",
+          "Elige un modelo de imagen pública que tu equipo pueda cargar. Revisa su tamaño y licencia en la tabla de Hugging Face. Prueba con un objeto ficticio, por ejemplo una lámpara amarilla sobre un fondo liso.",
+          "Comprueba que la pestaña muestra el resultado. La primera visita puede descargar varios gigabytes y las siguientes pueden reutilizar la caché local.",
+          "Para integrarlo en una web, prepara un proyecto JavaScript de prueba, ejecuta el comando documentado en su carpeta y compara el ejemplo con el README. Sirve la app en localhost o HTTPS y revisa qué pesos va a descargar."
+        ],
+        "command": "npm install --save-exact @huggingface/diffusers@preview",
+        "command_status": "documented",
+        "entry_url": "https://huggingface.co/spaces/webgpu-kernels/diffusers.js",
+        "source": "https://github.com/huggingface/diffusers.js/blob/main/README.md",
+        "checked_at": "2026-12-22",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Usa el modo de imagen de la demo con un modelo público apto para tu equipo.",
+        "success": "Al terminar, aparece una imagen de prueba en la pestaña sin contratar una API de generación.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Generar en el navegador una imagen de un objeto ficticio para una maqueta.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Probar si un prototipo web puede generar localmente sin un servidor de inferencia propio.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-22",
+        "source": "https://github.com/huggingface/diffusers.js/blob/main/README.md",
+        "source_blob_sha": "5d0dec78af5dc000ab2a68a97d5f28f1627d3438",
+        "previous_category": [
+          11,
+          "modelos"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Se comprobó la demo pública, el paquete preview y el manifiesto. Hugging Face describe pruebas comparativas de generación con versiones de Python y JavaScript para los modelos que incluye.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Librería JavaScript para generar imágenes, video o música con modelos de difusión que se ejecutan en un navegador con WebGPU.",
+      "desc": "Librería JavaScript para generar imágenes, video o música con modelos de difusión que se ejecutan en un navegador con WebGPU.",
+      "stack": "TypeScript, package.json",
+      "repo": "https://github.com/huggingface/diffusers.js",
+      "install": "npm install --save-exact @huggingface/diffusers@preview",
+      "install_conf": "ok",
+      "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Generar en el navegador una imagen de un objeto ficticio para una maqueta.; Probar si un prototipo web puede generar localmente sin un servidor de inferencia propio.",
+      "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
+      "combines_with": [
+        "transformers.js",
+        "three.js",
+        "ffmpeg"
+      ],
+      "alt": [
+        "diffusers"
+      ]
     },
     {
       "id": "flux2",
@@ -52236,7 +52501,7 @@
       "exec": "local",
       "setup": "heavy",
       "complejidad": 3,
-      "puntuacion": 47,
+      "puntuacion": 52,
       "grupo": null,
       "mcp": false,
       "prov": [
@@ -52603,7 +52868,7 @@
       "exec": "local",
       "setup": "medium",
       "complejidad": 2,
-      "puntuacion": 57,
+      "puntuacion": 58,
       "grupo": "g-interfaces-de-creacion-de-imagenes",
       "mcp": false,
       "prov": [
@@ -52729,7 +52994,7 @@
       "exec": "local",
       "setup": "easy",
       "complejidad": 2,
-      "puntuacion": 71,
+      "puntuacion": 72,
       "grupo": null,
       "mcp": false,
       "prov": [],
