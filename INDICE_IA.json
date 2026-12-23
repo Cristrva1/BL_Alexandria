@@ -1,7 +1,7 @@
 {
  "$schema_version": "1.2",
  "meta": {
-  "title": "Índice IA — 997 repos curados de IA, automatización y herramientas",
+  "title": "Índice IA — 999 repos curados de IA, automatización y herramientas",
   "purpose": "Que una persona o un agente elija repos útiles con bajo gasto de tokens. Empieza por AGENTS.md.",
   "how_to_use": [
    "1. Lee solo este JSON. Filtra por cat/sub/tags/role/exec/setup/prov y la frase one.",
@@ -171,7 +171,7 @@
     ]
    }
   ],
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "local_inventory": {
    "checked_at": "2026-11-14",
    "status": "library_deleted_by_user",
@@ -750,7 +750,7 @@
      "title": "Inteligencia de amenazas"
     }
    ],
-   "count": 145,
+   "count": 146,
    "question": "¿Necesitas inspeccionar software o comprobar su seguridad?"
   },
   {
@@ -920,7 +920,7 @@
      "title": "Observabilidad, evaluación y guardrails"
     }
    ],
-   "count": 31
+   "count": 32
   },
   {
    "num": 24,
@@ -2403,8 +2403,8 @@
    ],
    "source_archived": false,
    "puntuacion": 58,
-   "complejidad": 2,
-   "grupo": "g-automatizacion-por-eventos-auto-hospedada"
+   "grupo": "g-automatizacion-por-eventos-auto-hospedada",
+   "complejidad": 2
   },
   {
    "id": "kestra",
@@ -2451,8 +2451,8 @@
    ],
    "source_archived": false,
    "puntuacion": 80,
-   "complejidad": 2,
-   "grupo": "g-orquestadores-de-workflows-de-datos-y-tareas"
+   "grupo": "g-orquestadores-de-workflows-de-datos-y-tareas",
+   "complejidad": 2
   },
   {
    "id": "activepieces",
@@ -2530,8 +2530,8 @@
    ],
    "source_archived": false,
    "puntuacion": 66,
-   "complejidad": 1,
-   "grupo": "g-automatizacion-por-eventos-auto-hospedada"
+   "grupo": "g-automatizacion-por-eventos-auto-hospedada",
+   "complejidad": 1
   },
   {
    "id": "windmill",
@@ -2574,8 +2574,8 @@
    ],
    "source_archived": false,
    "puntuacion": 62,
-   "complejidad": 2,
-   "grupo": "g-orquestadores-de-workflows-de-datos-y-tareas"
+   "grupo": "g-orquestadores-de-workflows-de-datos-y-tareas",
+   "complejidad": 2
   },
   {
    "id": "trigger-dev",
@@ -2614,8 +2614,8 @@
    ],
    "source_archived": false,
    "puntuacion": 67,
-   "complejidad": 2,
-   "grupo": "g-orquestadores-de-workflows-de-datos-y-tareas"
+   "grupo": "g-orquestadores-de-workflows-de-datos-y-tareas",
+   "complejidad": 2
   },
   {
    "id": "whatsapp-web-js",
@@ -2654,8 +2654,8 @@
    ],
    "source_archived": false,
    "puntuacion": 68,
-   "complejidad": 2,
-   "grupo": "g-apis-y-librerias-no-oficiales-de-whatsapp"
+   "grupo": "g-apis-y-librerias-no-oficiales-de-whatsapp",
+   "complejidad": 2
   },
   {
    "id": "openwa",
@@ -2732,8 +2732,8 @@
    ],
    "source_archived": false,
    "puntuacion": 63,
-   "complejidad": 2,
-   "grupo": "g-apis-y-librerias-no-oficiales-de-whatsapp"
+   "grupo": "g-apis-y-librerias-no-oficiales-de-whatsapp",
+   "complejidad": 2
   },
   {
    "id": "fluxer",
@@ -2811,8 +2811,8 @@
    ],
    "source_archived": false,
    "puntuacion": 57,
-   "complejidad": 3,
-   "grupo": "g-apis-y-librerias-no-oficiales-de-whatsapp"
+   "grupo": "g-apis-y-librerias-no-oficiales-de-whatsapp",
+   "complejidad": 3
   },
   {
    "id": "waha",
@@ -2851,8 +2851,8 @@
    ],
    "source_archived": false,
    "puntuacion": 61,
-   "complejidad": 1,
-   "grupo": "g-apis-y-librerias-no-oficiales-de-whatsapp"
+   "grupo": "g-apis-y-librerias-no-oficiales-de-whatsapp",
+   "complejidad": 1
   },
   {
    "id": "whatsapp-agentkit",
@@ -3002,8 +3002,8 @@
    ],
    "source_archived": false,
    "puntuacion": 65,
-   "complejidad": 3,
-   "grupo": "g-crm-y-erp-auto-hospedados"
+   "grupo": "g-crm-y-erp-auto-hospedados",
+   "complejidad": 3
   },
   {
    "id": "twenty-main",
@@ -3048,8 +3048,8 @@
    ],
    "source_archived": false,
    "puntuacion": 79,
-   "complejidad": 3,
-   "grupo": "g-crm-y-erp-auto-hospedados"
+   "grupo": "g-crm-y-erp-auto-hospedados",
+   "complejidad": 3
   },
   {
    "id": "erpnext",
@@ -3085,8 +3085,8 @@
    ],
    "source_archived": false,
    "puntuacion": 72,
-   "complejidad": 3,
-   "grupo": "g-crm-y-erp-auto-hospedados"
+   "grupo": "g-crm-y-erp-auto-hospedados",
+   "complejidad": 3
   },
   {
    "id": "chatwoot",
@@ -3273,8 +3273,8 @@
    ],
    "source_archived": false,
    "puntuacion": 72,
-   "complejidad": 1,
-   "grupo": "g-herramientas-internas-y-bases-de-datos-no-code"
+   "grupo": "g-herramientas-internas-y-bases-de-datos-no-code",
+   "complejidad": 1
   },
   {
    "id": "tooljet",
@@ -3317,8 +3317,8 @@
    ],
    "source_archived": false,
    "puntuacion": 74,
-   "complejidad": 2,
-   "grupo": "g-herramientas-internas-y-bases-de-datos-no-code"
+   "grupo": "g-herramientas-internas-y-bases-de-datos-no-code",
+   "complejidad": 2
   },
   {
    "id": "appsmith",
@@ -3360,8 +3360,8 @@
    ],
    "source_archived": false,
    "puntuacion": 71,
-   "complejidad": 3,
-   "grupo": "g-herramientas-internas-y-bases-de-datos-no-code"
+   "grupo": "g-herramientas-internas-y-bases-de-datos-no-code",
+   "complejidad": 3
   },
   {
    "id": "budibase",
@@ -3402,8 +3402,8 @@
    ],
    "source_archived": false,
    "puntuacion": 62,
-   "complejidad": 2,
-   "grupo": "g-herramientas-internas-y-bases-de-datos-no-code"
+   "grupo": "g-herramientas-internas-y-bases-de-datos-no-code",
+   "complejidad": 2
   },
   {
    "id": "anthropic-skills",
@@ -3486,8 +3486,8 @@
    ],
    "source_archived": false,
    "puntuacion": 62,
-   "complejidad": 1,
-   "grupo": "g-catalogos-de-skills-y-plugins-para-agentes"
+   "grupo": "g-catalogos-de-skills-y-plugins-para-agentes",
+   "complejidad": 1
   },
   {
    "id": "awesome-claude-skills",
@@ -3567,8 +3567,8 @@
    ],
    "source_archived": false,
    "puntuacion": 50,
-   "complejidad": 1,
-   "grupo": "g-catalogos-de-skills-y-plugins-para-agentes"
+   "grupo": "g-catalogos-de-skills-y-plugins-para-agentes",
+   "complejidad": 1
   },
   {
    "id": "antigravity-awesome-skills",
@@ -3612,8 +3612,8 @@
    ],
    "source_archived": false,
    "puntuacion": 68,
-   "complejidad": 1,
-   "grupo": "g-catalogos-de-skills-y-plugins-para-agentes"
+   "grupo": "g-catalogos-de-skills-y-plugins-para-agentes",
+   "complejidad": 1
   },
   {
    "id": "wshobson-agents",
@@ -3656,8 +3656,8 @@
    ],
    "source_archived": false,
    "puntuacion": 50,
-   "complejidad": 1,
-   "grupo": "g-catalogos-de-skills-y-plugins-para-agentes"
+   "grupo": "g-catalogos-de-skills-y-plugins-para-agentes",
+   "complejidad": 1
   },
   {
    "id": "awesome-copilot",
@@ -3734,8 +3734,8 @@
    ],
    "source_archived": false,
    "puntuacion": 52,
-   "complejidad": 1,
-   "grupo": "g-catalogos-de-skills-y-plugins-para-agentes"
+   "grupo": "g-catalogos-de-skills-y-plugins-para-agentes",
+   "complejidad": 1
   },
   {
    "id": "agent-skills",
@@ -3774,8 +3774,8 @@
    ],
    "source_archived": false,
    "puntuacion": 60,
-   "complejidad": 1,
-   "grupo": "g-metodologias-y-harness-para-agentes-de-codigo"
+   "grupo": "g-metodologias-y-harness-para-agentes-de-codigo",
+   "complejidad": 1
   },
   {
    "id": "skills",
@@ -3856,8 +3856,8 @@
    ],
    "source_archived": false,
    "puntuacion": 56,
-   "complejidad": 1,
-   "grupo": "g-metodologias-y-harness-para-agentes-de-codigo"
+   "grupo": "g-metodologias-y-harness-para-agentes-de-codigo",
+   "complejidad": 1
   },
   {
    "id": "ecc",
@@ -3899,8 +3899,8 @@
    ],
    "source_archived": false,
    "puntuacion": 68,
-   "complejidad": 2,
-   "grupo": "g-metodologias-y-harness-para-agentes-de-codigo"
+   "grupo": "g-metodologias-y-harness-para-agentes-de-codigo",
+   "complejidad": 2
   },
   {
    "id": "andrej-karpathy-skills",
@@ -4016,8 +4016,8 @@
    ],
    "source_archived": false,
    "puntuacion": 76,
-   "complejidad": 1,
-   "grupo": "g-desarrollo-guiado-por-especificaciones"
+   "grupo": "g-desarrollo-guiado-por-especificaciones",
+   "complejidad": 1
   },
   {
    "id": "bmad-method",
@@ -4057,8 +4057,8 @@
    ],
    "source_archived": false,
    "puntuacion": 59,
-   "complejidad": 1,
-   "grupo": "g-desarrollo-guiado-por-especificaciones"
+   "grupo": "g-desarrollo-guiado-por-especificaciones",
+   "complejidad": 1
   },
   {
    "id": "skillspector",
@@ -4179,8 +4179,8 @@
    ],
    "source_archived": false,
    "puntuacion": 71,
-   "complejidad": 1,
-   "grupo": "g-skills-para-quitar-el-tono-de-ia-a-los-textos"
+   "grupo": "g-skills-para-quitar-el-tono-de-ia-a-los-textos",
+   "complejidad": 1
   },
   {
    "id": "stop-slop",
@@ -4219,8 +4219,8 @@
    ],
    "source_archived": false,
    "puntuacion": 40,
-   "complejidad": 1,
-   "grupo": "g-skills-para-quitar-el-tono-de-ia-a-los-textos"
+   "grupo": "g-skills-para-quitar-el-tono-de-ia-a-los-textos",
+   "complejidad": 1
   },
   {
    "id": "marketingskills",
@@ -4423,8 +4423,8 @@
    ],
    "source_archived": false,
    "puntuacion": 64,
-   "complejidad": 1,
-   "grupo": "g-colecciones-de-prompts"
+   "grupo": "g-colecciones-de-prompts",
+   "complejidad": 1
   },
   {
    "id": "prompts-chat",
@@ -4464,8 +4464,8 @@
    ],
    "source_archived": false,
    "puntuacion": 67,
-   "complejidad": 1,
-   "grupo": "g-colecciones-de-prompts"
+   "grupo": "g-colecciones-de-prompts",
+   "complejidad": 1
   },
   {
    "id": "prompt-master",
@@ -4542,8 +4542,8 @@
    ],
    "source_archived": false,
    "puntuacion": 64,
-   "complejidad": 1,
-   "grupo": "g-cursos-de-microsoft-para-principiantes"
+   "grupo": "g-cursos-de-microsoft-para-principiantes",
+   "complejidad": 1
   },
   {
    "id": "ai-agents-for-beginners",
@@ -4585,8 +4585,8 @@
    ],
    "source_archived": false,
    "puntuacion": 67,
-   "complejidad": 1,
-   "grupo": "g-cursos-de-microsoft-para-principiantes"
+   "grupo": "g-cursos-de-microsoft-para-principiantes",
+   "complejidad": 1
   },
   {
    "id": "awesome-llm-apps",
@@ -4636,8 +4636,8 @@
    ],
    "source_archived": false,
    "puntuacion": 75,
-   "complejidad": 1,
-   "grupo": "g-cookbooks-y-ejemplos-de-apps-con-llm"
+   "grupo": "g-cookbooks-y-ejemplos-de-apps-con-llm",
+   "complejidad": 1
   },
   {
    "id": "openai-cookbook",
@@ -4678,8 +4678,8 @@
    ],
    "source_archived": false,
    "puntuacion": 58,
-   "complejidad": 1,
-   "grupo": "g-cookbooks-y-ejemplos-de-apps-con-llm"
+   "grupo": "g-cookbooks-y-ejemplos-de-apps-con-llm",
+   "complejidad": 1
   },
   {
    "id": "claude-cookbooks",
@@ -4723,8 +4723,8 @@
    ],
    "source_archived": false,
    "puntuacion": 53,
-   "complejidad": 1,
-   "grupo": "g-cookbooks-y-ejemplos-de-apps-con-llm"
+   "grupo": "g-cookbooks-y-ejemplos-de-apps-con-llm",
+   "complejidad": 1
   },
   {
    "id": "12-factor-agents",
@@ -4933,8 +4933,8 @@
    ],
    "source_archived": false,
    "puntuacion": 77,
-   "complejidad": 1,
-   "grupo": "g-agentes-de-programacion-en-terminal"
+   "grupo": "g-agentes-de-programacion-en-terminal",
+   "complejidad": 1
   },
   {
    "id": "claude-code",
@@ -4985,8 +4985,8 @@
    ],
    "source_archived": false,
    "puntuacion": 59,
-   "complejidad": 1,
-   "grupo": "g-agentes-de-programacion-en-terminal"
+   "grupo": "g-agentes-de-programacion-en-terminal",
+   "complejidad": 1
   },
   {
    "id": "codex",
@@ -5033,8 +5033,8 @@
    ],
    "source_archived": false,
    "puntuacion": 67,
-   "complejidad": 1,
-   "grupo": "g-agentes-de-programacion-en-terminal"
+   "grupo": "g-agentes-de-programacion-en-terminal",
+   "complejidad": 1
   },
   {
    "id": "gemini-cli",
@@ -5081,8 +5081,8 @@
    "desc": "Agente de terminal de Google. Su aviso actual diferencia el acceso empresarial de Gemini Code Assist, Antigravity CLI para usuarios individuales y Gemini API CLI para llamadas sin estado. Revisa esa distinción antes de instalar o asumir una cuota gratuita.",
    "source_archived": false,
    "puntuacion": 66,
-   "complejidad": 1,
-   "grupo": "g-agentes-de-programacion-en-terminal"
+   "grupo": "g-agentes-de-programacion-en-terminal",
+   "complejidad": 1
   },
   {
    "id": "openhands",
@@ -5125,8 +5125,8 @@
    ],
    "source_archived": false,
    "puntuacion": 74,
-   "complejidad": 2,
-   "grupo": "g-agentes-que-resuelven-issues-de-software"
+   "grupo": "g-agentes-que-resuelven-issues-de-software",
+   "complejidad": 2
   },
   {
    "id": "cline",
@@ -5172,8 +5172,8 @@
    ],
    "source_archived": false,
    "puntuacion": 64,
-   "complejidad": 1,
-   "grupo": "g-agentes-de-codigo-en-el-editor"
+   "grupo": "g-agentes-de-codigo-en-el-editor",
+   "complejidad": 1
   },
   {
    "id": "open-interpreter",
@@ -5263,8 +5263,8 @@
    ],
    "source_archived": false,
    "puntuacion": 60,
-   "complejidad": 1,
-   "grupo": "g-agentes-de-programacion-en-terminal"
+   "grupo": "g-agentes-de-programacion-en-terminal",
+   "complejidad": 1
   },
   {
    "id": "t3code",
@@ -5305,8 +5305,8 @@
    ],
    "source_archived": false,
    "puntuacion": 74,
-   "complejidad": 1,
-   "grupo": "g-gestores-de-sesiones-de-agentes-de-codigo"
+   "grupo": "g-gestores-de-sesiones-de-agentes-de-codigo",
+   "complejidad": 1
   },
   {
    "id": "aider",
@@ -5349,8 +5349,8 @@
    ],
    "source_archived": false,
    "puntuacion": 49,
-   "complejidad": 1,
-   "grupo": "g-agentes-de-programacion-en-terminal"
+   "grupo": "g-agentes-de-programacion-en-terminal",
+   "complejidad": 1
   },
   {
    "id": "open-swe",
@@ -5391,8 +5391,8 @@
    ],
    "source_archived": false,
    "puntuacion": 58,
-   "complejidad": 2,
-   "grupo": "g-agentes-que-resuelven-issues-de-software"
+   "grupo": "g-agentes-que-resuelven-issues-de-software",
+   "complejidad": 2
   },
   {
    "id": "langgraph",
@@ -5440,8 +5440,8 @@
    ],
    "source_archived": false,
    "puntuacion": 72,
-   "complejidad": 2,
-   "grupo": "g-frameworks-de-agentes-en-python"
+   "grupo": "g-frameworks-de-agentes-en-python",
+   "complejidad": 2
   },
   {
    "id": "langchain",
@@ -5481,8 +5481,8 @@
    ],
    "source_archived": false,
    "puntuacion": 81,
-   "complejidad": 2,
-   "grupo": "g-frameworks-de-rag-y-orquestacion-de-llm"
+   "grupo": "g-frameworks-de-rag-y-orquestacion-de-llm",
+   "complejidad": 2
   },
   {
    "id": "crewai",
@@ -5526,8 +5526,8 @@
    ],
    "source_archived": false,
    "puntuacion": 71,
-   "complejidad": 2,
-   "grupo": "g-frameworks-de-agentes-en-python"
+   "grupo": "g-frameworks-de-agentes-en-python",
+   "complejidad": 2
   },
   {
    "id": "llama-index",
@@ -5570,8 +5570,8 @@
    ],
    "source_archived": false,
    "puntuacion": 61,
-   "complejidad": 2,
-   "grupo": "g-frameworks-de-rag-y-orquestacion-de-llm"
+   "grupo": "g-frameworks-de-rag-y-orquestacion-de-llm",
+   "complejidad": 2
   },
   {
    "id": "agno",
@@ -5617,8 +5617,8 @@
    ],
    "source_archived": false,
    "puntuacion": 59,
-   "complejidad": 1,
-   "grupo": "g-frameworks-de-agentes-en-python"
+   "grupo": "g-frameworks-de-agentes-en-python",
+   "complejidad": 1
   },
   {
    "id": "dspy",
@@ -5701,8 +5701,8 @@
    ],
    "source_archived": false,
    "puntuacion": 70,
-   "complejidad": 1,
-   "grupo": "g-frameworks-de-agentes-en-python"
+   "grupo": "g-frameworks-de-agentes-en-python",
+   "complejidad": 1
   },
   {
    "id": "openai-agents-python",
@@ -5745,8 +5745,8 @@
    ],
    "source_archived": false,
    "puntuacion": 68,
-   "complejidad": 2,
-   "grupo": "g-frameworks-de-agentes-en-python"
+   "grupo": "g-frameworks-de-agentes-en-python",
+   "complejidad": 2
   },
   {
    "id": "smolagents",
@@ -5787,8 +5787,8 @@
    ],
    "source_archived": false,
    "puntuacion": 57,
-   "complejidad": 2,
-   "grupo": "g-frameworks-de-agentes-en-python"
+   "grupo": "g-frameworks-de-agentes-en-python",
+   "complejidad": 2
   },
   {
    "id": "haystack",
@@ -5834,8 +5834,8 @@
    ],
    "source_archived": false,
    "puntuacion": 65,
-   "complejidad": 2,
-   "grupo": "g-frameworks-de-rag-y-orquestacion-de-llm"
+   "grupo": "g-frameworks-de-rag-y-orquestacion-de-llm",
+   "complejidad": 2
   },
   {
    "id": "adk-python",
@@ -5876,8 +5876,8 @@
    ],
    "source_archived": false,
    "puntuacion": 67,
-   "complejidad": 2,
-   "grupo": "g-frameworks-de-agentes-en-python"
+   "grupo": "g-frameworks-de-agentes-en-python",
+   "complejidad": 2
   },
   {
    "id": "pydantic-ai",
@@ -5921,8 +5921,8 @@
    ],
    "source_archived": false,
    "puntuacion": 66,
-   "complejidad": 2,
-   "grupo": "g-frameworks-de-agentes-en-python"
+   "grupo": "g-frameworks-de-agentes-en-python",
+   "complejidad": 2
   },
   {
    "id": "ag2",
@@ -6039,8 +6039,8 @@
    ],
    "source_archived": false,
    "puntuacion": 67,
-   "complejidad": 2,
-   "grupo": "g-frameworks-de-agentes-en-typescript"
+   "grupo": "g-frameworks-de-agentes-en-typescript",
+   "complejidad": 2
   },
   {
    "id": "vercel-ai",
@@ -6086,8 +6086,8 @@
    ],
    "source_archived": false,
    "puntuacion": 67,
-   "complejidad": 2,
-   "grupo": "g-frameworks-de-agentes-en-typescript"
+   "grupo": "g-frameworks-de-agentes-en-typescript",
+   "complejidad": 2
   },
   {
    "id": "agent-framework",
@@ -6168,8 +6168,8 @@
    ],
    "source_archived": false,
    "puntuacion": 59,
-   "complejidad": 2,
-   "grupo": "g-frameworks-de-agentes-en-typescript"
+   "grupo": "g-frameworks-de-agentes-en-typescript",
+   "complejidad": 2
   },
   {
    "id": "sim",
@@ -6216,8 +6216,8 @@
    ],
    "source_archived": false,
    "puntuacion": 58,
-   "complejidad": 2,
-   "grupo": "g-builders-visuales-de-agentes"
+   "grupo": "g-builders-visuales-de-agentes",
+   "complejidad": 2
   },
   {
    "id": "autogpt",
@@ -6262,8 +6262,8 @@
    ],
    "source_archived": false,
    "puntuacion": 71,
-   "complejidad": 3,
-   "grupo": "g-builders-visuales-de-agentes"
+   "grupo": "g-builders-visuales-de-agentes",
+   "complejidad": 3
   },
   {
    "id": "dify",
@@ -6305,8 +6305,8 @@
    ],
    "source_archived": false,
    "puntuacion": 72,
-   "complejidad": 2,
-   "grupo": "g-builders-visuales-de-agentes"
+   "grupo": "g-builders-visuales-de-agentes",
+   "complejidad": 2
   },
   {
    "id": "langflow",
@@ -6350,8 +6350,8 @@
    ],
    "source_archived": false,
    "puntuacion": 71,
-   "complejidad": 2,
-   "grupo": "g-builders-visuales-de-agentes"
+   "grupo": "g-builders-visuales-de-agentes",
+   "complejidad": 2
   },
   {
    "id": "openclaw",
@@ -6398,8 +6398,8 @@
    ],
    "source_archived": false,
    "puntuacion": 83,
-   "complejidad": 2,
-   "grupo": "g-asistentes-personales-autonomos"
+   "grupo": "g-asistentes-personales-autonomos",
+   "complejidad": 2
   },
   {
    "id": "hermes-agent",
@@ -6440,8 +6440,8 @@
    ],
    "source_archived": false,
    "puntuacion": 77,
-   "complejidad": 2,
-   "grupo": "g-asistentes-personales-autonomos"
+   "grupo": "g-asistentes-personales-autonomos",
+   "complejidad": 2
   },
   {
    "id": "ruflo",
@@ -6569,8 +6569,8 @@
    ],
    "source_archived": false,
    "puntuacion": 55,
-   "complejidad": 2,
-   "grupo": "g-paneles-para-coordinar-equipos-de-agentes"
+   "grupo": "g-paneles-para-coordinar-equipos-de-agentes",
+   "complejidad": 2
   },
   {
    "id": "mercury-agent",
@@ -6611,8 +6611,8 @@
    ],
    "source_archived": false,
    "puntuacion": 47,
-   "complejidad": 1,
-   "grupo": "g-asistentes-personales-autonomos"
+   "grupo": "g-asistentes-personales-autonomos",
+   "complejidad": 1
   },
   {
    "id": "autoresearch",
@@ -6728,8 +6728,8 @@
    ],
    "source_archived": false,
    "puntuacion": 60,
-   "complejidad": 2,
-   "grupo": "g-agentes-de-investigacion-autonoma"
+   "grupo": "g-agentes-de-investigacion-autonoma",
+   "complejidad": 2
   },
   {
    "id": "gpt-researcher",
@@ -6775,8 +6775,8 @@
    ],
    "source_archived": false,
    "puntuacion": 65,
-   "complejidad": 2,
-   "grupo": "g-agentes-de-investigacion-autonoma"
+   "grupo": "g-agentes-de-investigacion-autonoma",
+   "complejidad": 2
   },
   {
    "id": "composio",
@@ -6854,8 +6854,8 @@
    ],
    "source_archived": false,
    "puntuacion": 65,
-   "complejidad": 1,
-   "grupo": "g-sandboxes-para-agentes"
+   "grupo": "g-sandboxes-para-agentes",
+   "complejidad": 1
   },
   {
    "id": "nemoclaw",
@@ -6893,8 +6893,8 @@
    ],
    "source_archived": false,
    "puntuacion": 65,
-   "complejidad": 3,
-   "grupo": "g-sandboxes-para-agentes"
+   "grupo": "g-sandboxes-para-agentes",
+   "complejidad": 3
   },
   {
    "id": "sandbox",
@@ -6937,8 +6937,8 @@
    ],
    "source_archived": false,
    "puntuacion": 53,
-   "complejidad": 2,
-   "grupo": "g-sandboxes-para-agentes"
+   "grupo": "g-sandboxes-para-agentes",
+   "complejidad": 2
   },
   {
    "id": "computer-use-preview",
@@ -7166,8 +7166,8 @@
    ],
    "source_archived": false,
    "puntuacion": 75,
-   "complejidad": 2,
-   "grupo": "g-crawlers-que-entregan-contenido-listo-para-llm"
+   "grupo": "g-crawlers-que-entregan-contenido-listo-para-llm",
+   "complejidad": 2
   },
   {
    "id": "scrapling",
@@ -7248,8 +7248,8 @@
    ],
    "source_archived": false,
    "puntuacion": 69,
-   "complejidad": 2,
-   "grupo": "g-crawlers-que-entregan-contenido-listo-para-llm"
+   "grupo": "g-crawlers-que-entregan-contenido-listo-para-llm",
+   "complejidad": 2
   },
   {
    "id": "scrapy",
@@ -7318,8 +7318,8 @@
    ],
    "source_archived": false,
    "puntuacion": 67,
-   "complejidad": 2,
-   "grupo": "g-crawlee-node-js-y-python"
+   "grupo": "g-crawlee-node-js-y-python",
+   "complejidad": 2
   },
   {
    "id": "jina-reader",
@@ -7357,8 +7357,8 @@
    ],
    "source_archived": false,
    "puntuacion": 52,
-   "complejidad": 1,
-   "grupo": "g-crawlers-que-entregan-contenido-listo-para-llm"
+   "grupo": "g-crawlers-que-entregan-contenido-listo-para-llm",
+   "complejidad": 1
   },
   {
    "id": "crawlee-python",
@@ -7394,8 +7394,8 @@
    ],
    "source_archived": false,
    "puntuacion": 65,
-   "complejidad": 2,
-   "grupo": "g-crawlee-node-js-y-python"
+   "grupo": "g-crawlee-node-js-y-python",
+   "complejidad": 2
   },
   {
    "id": "scrapegraph-ai",
@@ -7436,8 +7436,8 @@
    ],
    "source_archived": false,
    "puntuacion": 70,
-   "complejidad": 2,
-   "grupo": "g-scraping-guiado-por-llm"
+   "grupo": "g-scraping-guiado-por-llm",
+   "complejidad": 2
   },
   {
    "id": "maxun",
@@ -7480,8 +7480,8 @@
    ],
    "source_archived": false,
    "puntuacion": 69,
-   "complejidad": 2,
-   "grupo": "g-scraping-guiado-por-llm"
+   "grupo": "g-scraping-guiado-por-llm",
+   "complejidad": 2
   },
   {
    "id": "llm-scraper",
@@ -7519,8 +7519,8 @@
    ],
    "source_archived": false,
    "puntuacion": 44,
-   "complejidad": 2,
-   "grupo": "g-scraping-guiado-por-llm"
+   "grupo": "g-scraping-guiado-por-llm",
+   "complejidad": 2
   },
   {
    "id": "stagehand",
@@ -7564,8 +7564,8 @@
    ],
    "source_archived": false,
    "puntuacion": 61,
-   "complejidad": 2,
-   "grupo": "g-agentes-que-navegan-la-web"
+   "grupo": "g-agentes-que-navegan-la-web",
+   "complejidad": 2
   },
   {
    "id": "browser-use",
@@ -7612,8 +7612,8 @@
    ],
    "source_archived": false,
    "puntuacion": 75,
-   "complejidad": 2,
-   "grupo": "g-agentes-que-navegan-la-web"
+   "grupo": "g-agentes-que-navegan-la-web",
+   "complejidad": 2
   },
   {
    "id": "playwright",
@@ -7657,8 +7657,8 @@
    ],
    "source_archived": false,
    "puntuacion": 79,
-   "complejidad": 2,
-   "grupo": "g-automatizacion-de-navegador-y-pruebas-e2e"
+   "grupo": "g-automatizacion-de-navegador-y-pruebas-e2e",
+   "complejidad": 2
   },
   {
    "id": "puppeteer",
@@ -7701,8 +7701,8 @@
    ],
    "source_archived": false,
    "puntuacion": 73,
-   "complejidad": 2,
-   "grupo": "g-automatizacion-de-navegador-y-pruebas-e2e"
+   "grupo": "g-automatizacion-de-navegador-y-pruebas-e2e",
+   "complejidad": 2
   },
   {
    "id": "lightpanda",
@@ -7781,8 +7781,8 @@
    ],
    "source_archived": false,
    "puntuacion": 60,
-   "complejidad": 2,
-   "grupo": "g-automatizacion-de-navegador-y-pruebas-e2e"
+   "grupo": "g-automatizacion-de-navegador-y-pruebas-e2e",
+   "complejidad": 2
   },
   {
    "id": "skyvern",
@@ -7826,8 +7826,8 @@
    ],
    "source_archived": false,
    "puntuacion": 59,
-   "complejidad": 2,
-   "grupo": "g-agentes-que-navegan-la-web"
+   "grupo": "g-agentes-que-navegan-la-web",
+   "complejidad": 2
   },
   {
    "id": "browser-harness",
@@ -7870,8 +7870,8 @@
    ],
    "source_archived": false,
    "puntuacion": 58,
-   "complejidad": 1,
-   "grupo": "g-agentes-que-navegan-la-web"
+   "grupo": "g-agentes-que-navegan-la-web",
+   "complejidad": 1
   },
   {
    "id": "playwright-cli",
@@ -7911,8 +7911,8 @@
    ],
    "source_archived": false,
    "puntuacion": 56,
-   "complejidad": 1,
-   "grupo": "g-clis-de-navegador-para-agentes"
+   "grupo": "g-clis-de-navegador-para-agentes",
+   "complejidad": 1
   },
   {
    "id": "searxng",
@@ -8258,8 +8258,8 @@
    ],
    "source_archived": false,
    "puntuacion": 75,
-   "complejidad": 2,
-   "grupo": "g-sdks-de-mcp-en-python"
+   "grupo": "g-sdks-de-mcp-en-python",
+   "complejidad": 2
   },
   {
    "id": "mcp-typescript-sdk",
@@ -8297,8 +8297,8 @@
    ],
    "source_archived": false,
    "puntuacion": 60,
-   "complejidad": 2,
-   "grupo": "g-sdks-de-mcp-en-typescript"
+   "grupo": "g-sdks-de-mcp-en-typescript",
+   "complejidad": 2
   },
   {
    "id": "mcp-python-sdk",
@@ -8336,8 +8336,8 @@
    ],
    "source_archived": false,
    "puntuacion": 63,
-   "complejidad": 2,
-   "grupo": "g-sdks-de-mcp-en-python"
+   "grupo": "g-sdks-de-mcp-en-python",
+   "complejidad": 2
   },
   {
    "id": "mcp-inspector",
@@ -8410,8 +8410,8 @@
    ],
    "source_archived": false,
    "puntuacion": 63,
-   "complejidad": 2,
-   "grupo": "g-sdks-de-mcp-en-typescript"
+   "grupo": "g-sdks-de-mcp-en-typescript",
+   "complejidad": 2
   },
   {
    "id": "context7",
@@ -8496,8 +8496,8 @@
    ],
    "source_archived": false,
    "puntuacion": 62,
-   "complejidad": 1,
-   "grupo": "g-servidores-mcp-de-navegador"
+   "grupo": "g-servidores-mcp-de-navegador",
+   "complejidad": 1
   },
   {
    "id": "servers",
@@ -8578,8 +8578,8 @@
    ],
    "source_archived": false,
    "puntuacion": 75,
-   "complejidad": 1,
-   "grupo": "g-servidores-mcp-de-navegador"
+   "grupo": "g-servidores-mcp-de-navegador",
+   "complejidad": 1
   },
   {
    "id": "github-mcp-server",
@@ -8788,8 +8788,8 @@
    "desc": "Colección del programa Neo4j Labs, mantenida por el equipo Field GenAI, con servidores para Cypher, memoria, modelado y Aura. Los autores advierten que no tiene SLA ni garantías de compatibilidad del equipo de producto y enlazan un repositorio distinto para el servidor oficial de producto.",
    "source_archived": false,
    "puntuacion": 51,
-   "complejidad": 2,
-   "grupo": "g-servidores-mcp-de-neo4j"
+   "grupo": "g-servidores-mcp-de-neo4j",
+   "complejidad": 2
   },
   {
    "id": "mcp-for-beginners",
@@ -9018,8 +9018,8 @@
    ],
    "source_archived": false,
    "puntuacion": 76,
-   "complejidad": 1,
-   "grupo": "g-memoria-persistente-para-agentes-de-codigo"
+   "grupo": "g-memoria-persistente-para-agentes-de-codigo",
+   "complejidad": 1
   },
   {
    "id": "mem0",
@@ -9063,8 +9063,8 @@
    ],
    "source_archived": false,
    "puntuacion": 72,
-   "complejidad": 2,
-   "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia"
+   "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia",
+   "complejidad": 2
   },
   {
    "id": "mempalace",
@@ -9152,8 +9152,8 @@
    ],
    "source_archived": false,
    "puntuacion": 70,
-   "complejidad": 2,
-   "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia"
+   "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia",
+   "complejidad": 2
   },
   {
    "id": "graphiti",
@@ -9199,8 +9199,8 @@
    ],
    "source_archived": false,
    "puntuacion": 62,
-   "complejidad": 2,
-   "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia"
+   "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia",
+   "complejidad": 2
   },
   {
    "id": "supermemory",
@@ -9242,8 +9242,8 @@
    ],
    "source_archived": false,
    "puntuacion": 61,
-   "complejidad": 1,
-   "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia"
+   "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia",
+   "complejidad": 1
   },
   {
    "id": "agentmemory",
@@ -9288,8 +9288,8 @@
    ],
    "source_archived": false,
    "puntuacion": 54,
-   "complejidad": 2,
-   "grupo": "g-memoria-persistente-para-agentes-de-codigo"
+   "grupo": "g-memoria-persistente-para-agentes-de-codigo",
+   "complejidad": 2
   },
   {
    "id": "letta",
@@ -9332,8 +9332,8 @@
    ],
    "source_archived": false,
    "puntuacion": 59,
-   "complejidad": 2,
-   "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia"
+   "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia",
+   "complejidad": 2
   },
   {
    "id": "engram",
@@ -9378,8 +9378,8 @@
    ],
    "source_archived": false,
    "puntuacion": 59,
-   "complejidad": 1,
-   "grupo": "g-memoria-persistente-para-agentes-de-codigo"
+   "grupo": "g-memoria-persistente-para-agentes-de-codigo",
+   "complejidad": 1
   },
   {
    "id": "ragflow",
@@ -9422,8 +9422,8 @@
    ],
    "source_archived": false,
    "puntuacion": 80,
-   "complejidad": 3,
-   "grupo": "g-rag-con-grafos-e-indices-de-conocimiento"
+   "grupo": "g-rag-con-grafos-e-indices-de-conocimiento",
+   "complejidad": 3
   },
   {
    "id": "lightrag",
@@ -9465,8 +9465,8 @@
    ],
    "source_archived": false,
    "puntuacion": 71,
-   "complejidad": 2,
-   "grupo": "g-rag-con-grafos-e-indices-de-conocimiento"
+   "grupo": "g-rag-con-grafos-e-indices-de-conocimiento",
+   "complejidad": 2
   },
   {
    "id": "pageindex",
@@ -9506,8 +9506,8 @@
    ],
    "source_archived": false,
    "puntuacion": 58,
-   "complejidad": 2,
-   "grupo": "g-rag-con-grafos-e-indices-de-conocimiento"
+   "grupo": "g-rag-con-grafos-e-indices-de-conocimiento",
+   "complejidad": 2
   },
   {
    "id": "graphrag",
@@ -9546,8 +9546,8 @@
    ],
    "source_archived": false,
    "puntuacion": 55,
-   "complejidad": 2,
-   "grupo": "g-rag-con-grafos-e-indices-de-conocimiento"
+   "grupo": "g-rag-con-grafos-e-indices-de-conocimiento",
+   "complejidad": 2
   },
   {
    "id": "qdrant",
@@ -9589,8 +9589,8 @@
    ],
    "source_archived": false,
    "puntuacion": 63,
-   "complejidad": 1,
-   "grupo": "g-bases-y-librerias-vectoriales"
+   "grupo": "g-bases-y-librerias-vectoriales",
+   "complejidad": 1
   },
   {
    "id": "milvus",
@@ -9631,8 +9631,8 @@
    ],
    "source_archived": false,
    "puntuacion": 76,
-   "complejidad": 3,
-   "grupo": "g-bases-y-librerias-vectoriales"
+   "grupo": "g-bases-y-librerias-vectoriales",
+   "complejidad": 3
   },
   {
    "id": "faiss",
@@ -9670,8 +9670,8 @@
    ],
    "source_archived": false,
    "puntuacion": 56,
-   "complejidad": 2,
-   "grupo": "g-bases-y-librerias-vectoriales"
+   "grupo": "g-bases-y-librerias-vectoriales",
+   "complejidad": 2
   },
   {
    "id": "chroma",
@@ -9712,8 +9712,8 @@
    ],
    "source_archived": false,
    "puntuacion": 66,
-   "complejidad": 1,
-   "grupo": "g-bases-y-librerias-vectoriales"
+   "grupo": "g-bases-y-librerias-vectoriales",
+   "complejidad": 1
   },
   {
    "id": "pgvector",
@@ -9753,8 +9753,8 @@
    ],
    "source_archived": false,
    "puntuacion": 61,
-   "complejidad": 2,
-   "grupo": "g-bases-y-librerias-vectoriales"
+   "grupo": "g-bases-y-librerias-vectoriales",
+   "complejidad": 2
   },
   {
    "id": "turbovec",
@@ -9830,8 +9830,8 @@
    ],
    "source_archived": false,
    "puntuacion": 78,
-   "complejidad": 3,
-   "grupo": "g-servidores-de-inferencia-de-alto-rendimiento"
+   "grupo": "g-servidores-de-inferencia-de-alto-rendimiento",
+   "complejidad": 3
   },
   {
    "id": "litellm",
@@ -9875,8 +9875,8 @@
    ],
    "source_archived": false,
    "puntuacion": 73,
-   "complejidad": 2,
-   "grupo": "g-pasarelas-y-routers-de-proveedores-llm"
+   "grupo": "g-pasarelas-y-routers-de-proveedores-llm",
+   "complejidad": 2
   },
   {
    "id": "sglang",
@@ -9915,8 +9915,8 @@
    ],
    "source_archived": false,
    "puntuacion": 70,
-   "complejidad": 3,
-   "grupo": "g-servidores-de-inferencia-de-alto-rendimiento"
+   "grupo": "g-servidores-de-inferencia-de-alto-rendimiento",
+   "complejidad": 3
   },
   {
    "id": "headroom",
@@ -9958,8 +9958,8 @@
    ],
    "source_archived": false,
    "puntuacion": 62,
-   "complejidad": 2,
-   "grupo": "g-compactar-contexto-y-tokens"
+   "grupo": "g-compactar-contexto-y-tokens",
+   "complejidad": 2
   },
   {
    "id": "promptfoo",
@@ -10005,8 +10005,8 @@
    ],
    "source_archived": false,
    "puntuacion": 80,
-   "complejidad": 1,
-   "grupo": "g-evaluacion-y-pruebas-de-llm"
+   "grupo": "g-evaluacion-y-pruebas-de-llm",
+   "complejidad": 1
   },
   {
    "id": "langfuse",
@@ -10053,8 +10053,8 @@
    ],
    "source_archived": false,
    "puntuacion": 79,
-   "complejidad": 2,
-   "grupo": "g-observabilidad-y-trazas-de-llm"
+   "grupo": "g-observabilidad-y-trazas-de-llm",
+   "complejidad": 2
   },
   {
    "id": "mlflow",
@@ -10095,8 +10095,8 @@
    ],
    "source_archived": false,
    "puntuacion": 71,
-   "complejidad": 1,
-   "grupo": "g-observabilidad-y-trazas-de-llm"
+   "grupo": "g-observabilidad-y-trazas-de-llm",
+   "complejidad": 1
   },
   {
    "id": "loguru",
@@ -10175,8 +10175,8 @@
    ],
    "source_archived": false,
    "puntuacion": 72,
-   "complejidad": 2,
-   "grupo": "g-observabilidad-y-trazas-de-llm"
+   "grupo": "g-observabilidad-y-trazas-de-llm",
+   "complejidad": 2
   },
   {
    "id": "deepeval",
@@ -10217,8 +10217,8 @@
    ],
    "source_archived": false,
    "puntuacion": 62,
-   "complejidad": 2,
-   "grupo": "g-evaluacion-y-pruebas-de-llm"
+   "grupo": "g-evaluacion-y-pruebas-de-llm",
+   "complejidad": 2
   },
   {
    "id": "ragas",
@@ -10258,8 +10258,8 @@
    ],
    "source_archived": false,
    "puntuacion": 52,
-   "complejidad": 2,
-   "grupo": "g-evaluacion-y-pruebas-de-llm"
+   "grupo": "g-evaluacion-y-pruebas-de-llm",
+   "complejidad": 2
   },
   {
    "id": "phoenix",
@@ -10302,8 +10302,8 @@
    ],
    "source_archived": false,
    "puntuacion": 54,
-   "complejidad": 1,
-   "grupo": "g-observabilidad-y-trazas-de-llm"
+   "grupo": "g-observabilidad-y-trazas-de-llm",
+   "complejidad": 1
   },
   {
    "id": "guardrails",
@@ -10379,8 +10379,8 @@
    ],
    "source_archived": false,
    "puntuacion": 54,
-   "complejidad": 1,
-   "grupo": "g-mapas-e-indices-de-codigo-para-agentes"
+   "grupo": "g-mapas-e-indices-de-codigo-para-agentes",
+   "complejidad": 1
   },
   {
    "id": "graphify",
@@ -10425,8 +10425,8 @@
    "desc": "Permite consultar símbolos y relaciones de una base de código desde distintos agentes. El análisis de código es determinista y local; documentos, PDFs, imágenes y video requieren la ruta semántica y sus dependencias. Ofrece adaptadores documentados para Claude Code, Codex y Antigravity.",
    "source_archived": false,
    "puntuacion": 73,
-   "complejidad": 2,
-   "grupo": "g-mapas-e-indices-de-codigo-para-agentes"
+   "grupo": "g-mapas-e-indices-de-codigo-para-agentes",
+   "complejidad": 2
   },
   {
    "id": "codegraph",
@@ -10471,8 +10471,8 @@
    ],
    "source_archived": false,
    "puntuacion": 64,
-   "complejidad": 1,
-   "grupo": "g-mapas-e-indices-de-codigo-para-agentes"
+   "grupo": "g-mapas-e-indices-de-codigo-para-agentes",
+   "complejidad": 1
   },
   {
    "id": "codebase-memory-mcp",
@@ -10520,8 +10520,8 @@
    ],
    "source_archived": false,
    "puntuacion": 62,
-   "complejidad": 1,
-   "grupo": "g-mapas-e-indices-de-codigo-para-agentes"
+   "grupo": "g-mapas-e-indices-de-codigo-para-agentes",
+   "complejidad": 1
   },
   {
    "id": "gitnexus",
@@ -10791,8 +10791,8 @@
    ],
    "source_archived": false,
    "puntuacion": 82,
-   "complejidad": 3,
-   "grupo": "g-fine-tuning-de-llm"
+   "grupo": "g-fine-tuning-de-llm",
+   "complejidad": 3
   },
   {
    "id": "transformers",
@@ -10866,8 +10866,8 @@
    ],
    "source_archived": false,
    "puntuacion": 77,
-   "complejidad": 3,
-   "grupo": "g-frameworks-de-deep-learning"
+   "grupo": "g-frameworks-de-deep-learning",
+   "complejidad": 3
   },
   {
    "id": "llama-factory",
@@ -10907,8 +10907,8 @@
    ],
    "source_archived": false,
    "puntuacion": 60,
-   "complejidad": 3,
-   "grupo": "g-fine-tuning-de-llm"
+   "grupo": "g-fine-tuning-de-llm",
+   "complejidad": 3
   },
   {
    "id": "peft",
@@ -11019,8 +11019,8 @@
    ],
    "source_archived": false,
    "puntuacion": 52,
-   "complejidad": 1,
-   "grupo": "g-aprender-llm-desde-cero"
+   "grupo": "g-aprender-llm-desde-cero",
+   "complejidad": 1
   },
   {
    "id": "llms-from-scratch",
@@ -11059,8 +11059,8 @@
    ],
    "source_archived": false,
    "puntuacion": 74,
-   "complejidad": 1,
-   "grupo": "g-aprender-llm-desde-cero"
+   "grupo": "g-aprender-llm-desde-cero",
+   "complejidad": 1
   },
   {
    "id": "nanochat",
@@ -11422,8 +11422,8 @@
    ],
    "source_archived": false,
    "puntuacion": 68,
-   "complejidad": 2,
-   "grupo": "g-procesamiento-de-datos-tabulares"
+   "grupo": "g-procesamiento-de-datos-tabulares",
+   "complejidad": 2
   },
   {
    "id": "marimo",
@@ -11464,8 +11464,8 @@
    ],
    "source_archived": false,
    "puntuacion": 76,
-   "complejidad": 1,
-   "grupo": "g-notebooks"
+   "grupo": "g-notebooks",
+   "complejidad": 1
   },
   {
    "id": "polars",
@@ -11503,8 +11503,8 @@
    ],
    "source_archived": false,
    "puntuacion": 68,
-   "complejidad": 2,
-   "grupo": "g-procesamiento-de-datos-tabulares"
+   "grupo": "g-procesamiento-de-datos-tabulares",
+   "complejidad": 2
   },
   {
    "id": "awesome-bigdata",
@@ -11587,8 +11587,8 @@
    ],
    "source_archived": false,
    "puntuacion": 84,
-   "complejidad": 1,
-   "grupo": "g-motores-para-correr-llm-en-local"
+   "grupo": "g-motores-para-correr-llm-en-local",
+   "complejidad": 1
   },
   {
    "id": "llama-cpp",
@@ -11630,8 +11630,8 @@
    ],
    "source_archived": false,
    "puntuacion": 79,
-   "complejidad": 2,
-   "grupo": "g-motores-para-correr-llm-en-local"
+   "grupo": "g-motores-para-correr-llm-en-local",
+   "complejidad": 2
   },
   {
    "id": "localai",
@@ -11673,8 +11673,8 @@
    ],
    "source_archived": false,
    "puntuacion": 72,
-   "complejidad": 2,
-   "grupo": "g-motores-para-correr-llm-en-local"
+   "grupo": "g-motores-para-correr-llm-en-local",
+   "complejidad": 2
   },
   {
    "id": "exo",
@@ -11791,8 +11791,8 @@
    ],
    "source_archived": false,
    "puntuacion": 53,
-   "complejidad": 1,
-   "grupo": "g-motores-para-correr-llm-en-local"
+   "grupo": "g-motores-para-correr-llm-en-local",
+   "complejidad": 1
   },
   {
    "id": "open-webui",
@@ -11840,8 +11840,8 @@
    ],
    "source_archived": false,
    "puntuacion": 74,
-   "complejidad": 1,
-   "grupo": "g-interfaces-de-chat-con-llm"
+   "grupo": "g-interfaces-de-chat-con-llm",
+   "complejidad": 1
   },
   {
    "id": "jan",
@@ -11885,8 +11885,8 @@
    ],
    "source_archived": false,
    "puntuacion": 64,
-   "complejidad": 1,
-   "grupo": "g-interfaces-de-chat-con-llm"
+   "grupo": "g-interfaces-de-chat-con-llm",
+   "complejidad": 1
   },
   {
    "id": "lobehub",
@@ -11936,8 +11936,8 @@
    ],
    "source_archived": false,
    "puntuacion": 70,
-   "complejidad": 2,
-   "grupo": "g-interfaces-de-chat-con-llm"
+   "grupo": "g-interfaces-de-chat-con-llm",
+   "complejidad": 2
   },
   {
    "id": "cherry-studio",
@@ -11983,8 +11983,8 @@
    ],
    "source_archived": false,
    "puntuacion": 72,
-   "complejidad": 1,
-   "grupo": "g-interfaces-de-chat-con-llm"
+   "grupo": "g-interfaces-de-chat-con-llm",
+   "complejidad": 1
   },
   {
    "id": "textgen",
@@ -12026,8 +12026,8 @@
    ],
    "source_archived": false,
    "puntuacion": 51,
-   "complejidad": 2,
-   "grupo": "g-interfaces-de-chat-con-llm"
+   "grupo": "g-interfaces-de-chat-con-llm",
+   "complejidad": 2
   },
   {
    "id": "librechat",
@@ -12074,8 +12074,8 @@
    ],
    "source_archived": false,
    "puntuacion": 70,
-   "complejidad": 2,
-   "grupo": "g-interfaces-de-chat-con-llm"
+   "grupo": "g-interfaces-de-chat-con-llm",
+   "complejidad": 2
   },
   {
    "id": "anything-llm",
@@ -12124,8 +12124,8 @@
    ],
    "source_archived": false,
    "puntuacion": 78,
-   "complejidad": 1,
-   "grupo": "g-workspaces-privados-con-documentos-y-chat"
+   "grupo": "g-workspaces-privados-con-documentos-y-chat",
+   "complejidad": 1
   },
   {
    "id": "odysseus",
@@ -12208,8 +12208,8 @@
    ],
    "source_archived": false,
    "puntuacion": 68,
-   "complejidad": 2,
-   "grupo": "g-workspaces-privados-con-documentos-y-chat"
+   "grupo": "g-workspaces-privados-con-documentos-y-chat",
+   "complejidad": 2
   },
   {
    "id": "khoj",
@@ -12254,8 +12254,8 @@
    ],
    "source_archived": false,
    "puntuacion": 49,
-   "complejidad": 2,
-   "grupo": "g-workspaces-privados-con-documentos-y-chat"
+   "grupo": "g-workspaces-privados-con-documentos-y-chat",
+   "complejidad": 2
   },
   {
    "id": "hermes-desktop",
@@ -12336,8 +12336,8 @@
    ],
    "source_archived": false,
    "puntuacion": 64,
-   "complejidad": 2,
-   "grupo": "g-alternativas-a-notebooklm"
+   "grupo": "g-alternativas-a-notebooklm",
+   "complejidad": 2
   },
   {
    "id": "open-notebook",
@@ -12380,8 +12380,8 @@
    "desc": "Aplicación auto-hospedada para reunir fuentes, consultar documentos y producir resúmenes o audio. Permite elegir proveedores de chat, embeddings y audio locales o remotos; la privacidad del procesamiento depende de esa configuración.",
    "source_archived": false,
    "puntuacion": 68,
-   "complejidad": 2,
-   "grupo": "g-alternativas-a-notebooklm"
+   "grupo": "g-alternativas-a-notebooklm",
+   "complejidad": 2
   },
   {
    "id": "notebooklm-py",
@@ -12504,8 +12504,8 @@
    ],
    "source_archived": false,
    "puntuacion": 75,
-   "complejidad": 2,
-   "grupo": "g-bibliotecas-de-componentes-react"
+   "grupo": "g-bibliotecas-de-componentes-react",
+   "complejidad": 2
   },
   {
    "id": "ant-design",
@@ -12543,8 +12543,8 @@
    ],
    "source_archived": false,
    "puntuacion": 77,
-   "complejidad": 2,
-   "grupo": "g-bibliotecas-de-componentes-react"
+   "grupo": "g-bibliotecas-de-componentes-react",
+   "complejidad": 2
   },
   {
    "id": "mui",
@@ -12588,8 +12588,8 @@
    ],
    "source_archived": false,
    "puntuacion": 71,
-   "complejidad": 2,
-   "grupo": "g-bibliotecas-de-componentes-react"
+   "grupo": "g-bibliotecas-de-componentes-react",
+   "complejidad": 2
   },
   {
    "id": "react-bits",
@@ -12629,8 +12629,8 @@
    ],
    "source_archived": false,
    "puntuacion": 57,
-   "complejidad": 2,
-   "grupo": "g-componentes-animados-para-react"
+   "grupo": "g-componentes-animados-para-react",
+   "complejidad": 2
   },
   {
    "id": "swr",
@@ -12667,8 +12667,8 @@
    ],
    "source_archived": false,
    "puntuacion": 59,
-   "complejidad": 2,
-   "grupo": "g-obtencion-de-datos-en-react"
+   "grupo": "g-obtencion-de-datos-en-react",
+   "complejidad": 2
   },
   {
    "id": "heroui",
@@ -12708,8 +12708,8 @@
    ],
    "source_archived": false,
    "puntuacion": 59,
-   "complejidad": 2,
-   "grupo": "g-bibliotecas-de-componentes-react"
+   "grupo": "g-bibliotecas-de-componentes-react",
+   "complejidad": 2
   },
   {
    "id": "lucide",
@@ -12779,8 +12779,8 @@
    ],
    "source_archived": false,
    "puntuacion": 54,
-   "complejidad": 2,
-   "grupo": "g-componentes-animados-para-react"
+   "grupo": "g-componentes-animados-para-react",
+   "complejidad": 2
   },
   {
    "id": "radix-primitives",
@@ -12962,8 +12962,8 @@
    ],
    "source_archived": false,
    "puntuacion": 70,
-   "complejidad": 3,
-   "grupo": "g-motores-3d-para-la-web"
+   "grupo": "g-motores-3d-para-la-web",
+   "complejidad": 3
   },
   {
    "id": "animejs",
@@ -13001,8 +13001,8 @@
    ],
    "source_archived": false,
    "puntuacion": 63,
-   "complejidad": 2,
-   "grupo": "g-animacion-web-en-javascript"
+   "grupo": "g-animacion-web-en-javascript",
+   "complejidad": 2
   },
   {
    "id": "motion",
@@ -13043,8 +13043,8 @@
    ],
    "source_archived": false,
    "puntuacion": 77,
-   "complejidad": 2,
-   "grupo": "g-animacion-web-en-javascript"
+   "grupo": "g-animacion-web-en-javascript",
+   "complejidad": 2
   },
   {
    "id": "react-three-fiber",
@@ -13117,8 +13117,8 @@
    ],
    "source_archived": false,
    "puntuacion": 53,
-   "complejidad": 2,
-   "grupo": "g-animacion-web-en-javascript"
+   "grupo": "g-animacion-web-en-javascript",
+   "complejidad": 2
   },
   {
    "id": "excalidraw",
@@ -13157,8 +13157,8 @@
    ],
    "source_archived": false,
    "puntuacion": 69,
-   "complejidad": 1,
-   "grupo": "g-pizarras-y-diagramas-a-mano-alzada"
+   "grupo": "g-pizarras-y-diagramas-a-mano-alzada",
+   "complejidad": 1
   },
   {
    "id": "open-design",
@@ -13201,8 +13201,8 @@
    ],
    "source_archived": false,
    "puntuacion": 76,
-   "complejidad": 2,
-   "grupo": "g-editores-visuales-de-diseno-con-ia"
+   "grupo": "g-editores-visuales-de-diseno-con-ia",
+   "complejidad": 2
   },
   {
    "id": "penpot",
@@ -13278,8 +13278,8 @@
    ],
    "source_archived": false,
    "puntuacion": 54,
-   "complejidad": 2,
-   "grupo": "g-pizarras-y-diagramas-a-mano-alzada"
+   "grupo": "g-pizarras-y-diagramas-a-mano-alzada",
+   "complejidad": 2
   },
   {
    "id": "onlook",
@@ -13321,8 +13321,8 @@
    ],
    "source_archived": false,
    "puntuacion": 59,
-   "complejidad": 1,
-   "grupo": "g-editores-visuales-de-diseno-con-ia"
+   "grupo": "g-editores-visuales-de-diseno-con-ia",
+   "complejidad": 1
   },
   {
    "id": "plasmic",
@@ -13397,8 +13397,8 @@
    ],
    "source_archived": false,
    "puntuacion": 70,
-   "complejidad": 2,
-   "grupo": "g-componentes-de-chat-y-copilotos-para-react"
+   "grupo": "g-componentes-de-chat-y-copilotos-para-react",
+   "complejidad": 2
   },
   {
    "id": "screenshot-to-code",
@@ -13440,8 +13440,8 @@
    ],
    "source_archived": false,
    "puntuacion": 61,
-   "complejidad": 2,
-   "grupo": "g-de-diseno-o-captura-a-codigo"
+   "grupo": "g-de-diseno-o-captura-a-codigo",
+   "complejidad": 2
   },
   {
    "id": "openui",
@@ -13518,8 +13518,8 @@
    ],
    "source_archived": false,
    "puntuacion": 64,
-   "complejidad": 2,
-   "grupo": "g-componentes-de-chat-y-copilotos-para-react"
+   "grupo": "g-componentes-de-chat-y-copilotos-para-react",
+   "complejidad": 2
   },
   {
    "id": "stitch-sdk",
@@ -13562,8 +13562,8 @@
    ],
    "source_archived": false,
    "puntuacion": 50,
-   "complejidad": 2,
-   "grupo": "g-de-diseno-o-captura-a-codigo"
+   "grupo": "g-de-diseno-o-captura-a-codigo",
+   "complejidad": 2
   },
   {
    "id": "stitch-skills",
@@ -13648,8 +13648,8 @@
    ],
    "source_archived": false,
    "puntuacion": 74,
-   "complejidad": 1,
-   "grupo": "g-skills-de-diseno-de-interfaces-para-agentes"
+   "grupo": "g-skills-de-diseno-de-interfaces-para-agentes",
+   "complejidad": 1
   },
   {
    "id": "taste-skill",
@@ -13693,8 +13693,8 @@
    ],
    "source_archived": false,
    "puntuacion": 69,
-   "complejidad": 1,
-   "grupo": "g-skills-de-diseno-de-interfaces-para-agentes"
+   "grupo": "g-skills-de-diseno-de-interfaces-para-agentes",
+   "complejidad": 1
   },
   {
    "id": "impeccable",
@@ -13739,8 +13739,8 @@
    ],
    "source_archived": false,
    "puntuacion": 60,
-   "complejidad": 1,
-   "grupo": "g-skills-de-diseno-de-interfaces-para-agentes"
+   "grupo": "g-skills-de-diseno-de-interfaces-para-agentes",
+   "complejidad": 1
   },
   {
    "id": "skills-emil",
@@ -13854,8 +13854,8 @@
    ],
    "source_archived": false,
    "puntuacion": 71,
-   "complejidad": 1,
-   "grupo": "g-analitica-web-auto-hospedada"
+   "grupo": "g-analitica-web-auto-hospedada",
+   "complejidad": 1
   },
   {
    "id": "posthog",
@@ -13932,8 +13932,8 @@
    ],
    "source_archived": false,
    "puntuacion": 60,
-   "complejidad": 2,
-   "grupo": "g-analitica-web-auto-hospedada"
+   "grupo": "g-analitica-web-auto-hospedada",
+   "complejidad": 2
   },
   {
    "id": "matomo",
@@ -13971,8 +13971,8 @@
    ],
    "source_archived": false,
    "puntuacion": 61,
-   "complejidad": 2,
-   "grupo": "g-analitica-web-auto-hospedada"
+   "grupo": "g-analitica-web-auto-hospedada",
+   "complejidad": 2
   },
   {
    "id": "superset",
@@ -14011,8 +14011,8 @@
    ],
    "source_archived": false,
    "puntuacion": 84,
-   "complejidad": 2,
-   "grupo": "g-bi-y-dashboards"
+   "grupo": "g-bi-y-dashboards",
+   "complejidad": 2
   },
   {
    "id": "wrenai",
@@ -14131,8 +14131,8 @@
    ],
    "source_archived": false,
    "puntuacion": 66,
-   "complejidad": 2,
-   "grupo": "g-bi-y-dashboards"
+   "grupo": "g-bi-y-dashboards",
+   "complejidad": 2
   },
   {
    "id": "redash",
@@ -14170,8 +14170,8 @@
    ],
    "source_archived": false,
    "puntuacion": 58,
-   "complejidad": 2,
-   "grupo": "g-bi-y-dashboards"
+   "grupo": "g-bi-y-dashboards",
+   "complejidad": 2
   },
   {
    "id": "recharts",
@@ -14209,8 +14209,8 @@
    ],
    "source_archived": false,
    "puntuacion": 70,
-   "complejidad": 2,
-   "grupo": "g-librerias-de-graficos"
+   "grupo": "g-librerias-de-graficos",
+   "complejidad": 2
   },
   {
    "id": "d3",
@@ -14246,8 +14246,8 @@
    ],
    "source_archived": false,
    "puntuacion": 70,
-   "complejidad": 2,
-   "grupo": "g-librerias-de-graficos"
+   "grupo": "g-librerias-de-graficos",
+   "complejidad": 2
   },
   {
    "id": "chart-js",
@@ -14284,8 +14284,8 @@
    ],
    "source_archived": false,
    "puntuacion": 68,
-   "complejidad": 2,
-   "grupo": "g-librerias-de-graficos"
+   "grupo": "g-librerias-de-graficos",
+   "complejidad": 2
   },
   {
    "id": "echarts",
@@ -14323,8 +14323,8 @@
    ],
    "source_archived": false,
    "puntuacion": 70,
-   "complejidad": 2,
-   "grupo": "g-librerias-de-graficos"
+   "grupo": "g-librerias-de-graficos",
+   "complejidad": 2
   },
   {
    "id": "uplot",
@@ -14404,8 +14404,8 @@
    ],
    "source_archived": false,
    "puntuacion": 71,
-   "complejidad": 2,
-   "grupo": "g-apps-web-de-datos-en-python"
+   "grupo": "g-apps-web-de-datos-en-python",
+   "complejidad": 2
   },
   {
    "id": "streamlit",
@@ -14449,8 +14449,8 @@
    ],
    "source_archived": false,
    "puntuacion": 77,
-   "complejidad": 2,
-   "grupo": "g-apps-web-de-datos-en-python"
+   "grupo": "g-apps-web-de-datos-en-python",
+   "complejidad": 2
   },
   {
    "id": "dash",
@@ -14640,8 +14640,8 @@
    ],
    "source_archived": false,
    "puntuacion": 73,
-   "complejidad": 3,
-   "grupo": "g-interfaces-de-creacion-de-imagenes"
+   "grupo": "g-interfaces-de-creacion-de-imagenes",
+   "complejidad": 3
   },
   {
    "id": "krita-ai-diffusion",
@@ -14682,8 +14682,8 @@
    ],
    "source_archived": false,
    "puntuacion": 58,
-   "complejidad": 2,
-   "grupo": "g-interfaces-de-creacion-de-imagenes"
+   "grupo": "g-interfaces-de-creacion-de-imagenes",
+   "complejidad": 2
   },
   {
    "id": "flux2",
@@ -14905,8 +14905,8 @@
    ],
    "source_archived": false,
    "puntuacion": 75,
-   "complejidad": 3,
-   "grupo": "g-intercambio-de-rostros"
+   "grupo": "g-intercambio-de-rostros",
+   "complejidad": 3
   },
   {
    "id": "facefusion",
@@ -14945,8 +14945,8 @@
    ],
    "source_archived": false,
    "puntuacion": 56,
-   "complejidad": 2,
-   "grupo": "g-intercambio-de-rostros"
+   "grupo": "g-intercambio-de-rostros",
+   "complejidad": 2
   },
   {
    "id": "insightface",
@@ -15201,8 +15201,8 @@
    ],
    "source_archived": false,
    "puntuacion": 71,
-   "complejidad": 1,
-   "grupo": "g-etiquetado-de-datos-para-vision"
+   "grupo": "g-etiquetado-de-datos-para-vision",
+   "complejidad": 1
   },
   {
    "id": "whisper-cpp",
@@ -15244,8 +15244,8 @@
    ],
    "source_archived": false,
    "puntuacion": 70,
-   "complejidad": 1,
-   "grupo": "g-transcripcion-con-whisper"
+   "grupo": "g-transcripcion-con-whisper",
+   "complejidad": 1
   },
   {
    "id": "whisper",
@@ -15284,8 +15284,8 @@
    ],
    "source_archived": false,
    "puntuacion": 62,
-   "complejidad": 2,
-   "grupo": "g-transcripcion-con-whisper"
+   "grupo": "g-transcripcion-con-whisper",
+   "complejidad": 2
   },
   {
    "id": "faster-whisper",
@@ -15324,8 +15324,8 @@
    ],
    "source_archived": false,
    "puntuacion": 66,
-   "complejidad": 2,
-   "grupo": "g-transcripcion-con-whisper"
+   "grupo": "g-transcripcion-con-whisper",
+   "complejidad": 2
   },
   {
    "id": "whisperx",
@@ -15364,8 +15364,8 @@
    ],
    "source_archived": false,
    "puntuacion": 64,
-   "complejidad": 2,
-   "grupo": "g-transcripcion-con-modelos-nvidia-y-alineacion"
+   "grupo": "g-transcripcion-con-modelos-nvidia-y-alineacion",
+   "complejidad": 2
   },
   {
    "id": "nemo",
@@ -15404,8 +15404,8 @@
    ],
    "source_archived": false,
    "puntuacion": 65,
-   "complejidad": 3,
-   "grupo": "g-transcripcion-con-modelos-nvidia-y-alineacion"
+   "grupo": "g-transcripcion-con-modelos-nvidia-y-alineacion",
+   "complejidad": 3
   },
   {
    "id": "kokoro",
@@ -15449,8 +15449,8 @@
    ],
    "source_archived": false,
    "puntuacion": 49,
-   "complejidad": 2,
-   "grupo": "g-tts-ligero-y-rapido"
+   "grupo": "g-tts-ligero-y-rapido",
+   "complejidad": 2
   },
   {
    "id": "omnivoice-studio",
@@ -15529,8 +15529,8 @@
    ],
    "source_archived": false,
    "puntuacion": 71,
-   "complejidad": 2,
-   "grupo": "g-clonacion-de-voz-y-tts-multilingue"
+   "grupo": "g-clonacion-de-voz-y-tts-multilingue",
+   "complejidad": 2
   },
   {
    "id": "vibevoice",
@@ -15686,8 +15686,8 @@
    ],
    "source_archived": false,
    "puntuacion": 60,
-   "complejidad": 3,
-   "grupo": "g-clonacion-de-voz-y-tts-multilingue"
+   "grupo": "g-clonacion-de-voz-y-tts-multilingue",
+   "complejidad": 3
   },
   {
    "id": "index-tts",
@@ -15727,8 +15727,8 @@
    ],
    "source_archived": false,
    "puntuacion": 52,
-   "complejidad": 2,
-   "grupo": "g-clonacion-de-voz-y-tts-multilingue"
+   "grupo": "g-clonacion-de-voz-y-tts-multilingue",
+   "complejidad": 2
   },
   {
    "id": "cosyvoice",
@@ -15770,8 +15770,8 @@
    ],
    "source_archived": false,
    "puntuacion": 62,
-   "complejidad": 2,
-   "grupo": "g-clonacion-de-voz-y-tts-multilingue"
+   "grupo": "g-clonacion-de-voz-y-tts-multilingue",
+   "complejidad": 2
   },
   {
    "id": "luxtts",
@@ -15812,8 +15812,8 @@
    ],
    "source_archived": false,
    "puntuacion": 52,
-   "complejidad": 2,
-   "grupo": "g-tts-ligero-y-rapido"
+   "grupo": "g-tts-ligero-y-rapido",
+   "complejidad": 2
   },
   {
    "id": "pipecat",
@@ -15862,8 +15862,8 @@
    ],
    "source_archived": false,
    "puntuacion": 73,
-   "complejidad": 2,
-   "grupo": "g-agentes-de-voz-en-tiempo-real"
+   "grupo": "g-agentes-de-voz-en-tiempo-real",
+   "complejidad": 2
   },
   {
    "id": "livekit-agents",
@@ -15912,8 +15912,8 @@
    ],
    "source_archived": false,
    "puntuacion": 70,
-   "complejidad": 2,
-   "grupo": "g-agentes-de-voz-en-tiempo-real"
+   "grupo": "g-agentes-de-voz-en-tiempo-real",
+   "complejidad": 2
   },
   {
    "id": "ffmpeg",
@@ -15992,8 +15992,8 @@
    ],
    "source_archived": false,
    "puntuacion": 54,
-   "complejidad": 2,
-   "grupo": "g-video-y-escenas-por-codigo"
+   "grupo": "g-video-y-escenas-por-codigo",
+   "complejidad": 2
   },
   {
    "id": "opencut",
@@ -16033,8 +16033,8 @@
    ],
    "source_archived": false,
    "puntuacion": 62,
-   "complejidad": 2,
-   "grupo": "g-editores-de-video"
+   "grupo": "g-editores-de-video",
+   "complejidad": 2
   },
   {
    "id": "obs-studio",
@@ -16240,8 +16240,8 @@
    ],
    "source_archived": false,
    "puntuacion": 76,
-   "complejidad": 1,
-   "grupo": "g-video-y-escenas-por-codigo"
+   "grupo": "g-video-y-escenas-por-codigo",
+   "complejidad": 1
   },
   {
    "id": "skills-remotion",
@@ -16319,8 +16319,8 @@
    ],
    "source_archived": false,
    "puntuacion": 52,
-   "complejidad": 2,
-   "grupo": "g-animaciones-matematicas-manim"
+   "grupo": "g-animaciones-matematicas-manim",
+   "complejidad": 2
   },
   {
    "id": "remotion",
@@ -16367,8 +16367,8 @@
    ],
    "source_archived": false,
    "puntuacion": 67,
-   "complejidad": 2,
-   "grupo": "g-video-y-escenas-por-codigo"
+   "grupo": "g-video-y-escenas-por-codigo",
+   "complejidad": 2
   },
   {
    "id": "video-use",
@@ -16411,8 +16411,8 @@
    ],
    "source_archived": false,
    "puntuacion": 60,
-   "complejidad": 2,
-   "grupo": "g-skills-y-flujos-de-produccion-de-video"
+   "grupo": "g-skills-y-flujos-de-produccion-de-video",
+   "complejidad": 2
   },
   {
    "id": "videofy-minimal",
@@ -16492,8 +16492,8 @@
    ],
    "source_archived": false,
    "puntuacion": 47,
-   "complejidad": 2,
-   "grupo": "g-skills-y-flujos-de-produccion-de-video"
+   "grupo": "g-skills-y-flujos-de-produccion-de-video",
+   "complejidad": 2
   },
   {
    "id": "openmontage",
@@ -16538,8 +16538,8 @@
    ],
    "source_archived": false,
    "puntuacion": 71,
-   "complejidad": 2,
-   "grupo": "g-skills-y-flujos-de-produccion-de-video"
+   "grupo": "g-skills-y-flujos-de-produccion-de-video",
+   "complejidad": 2
   },
   {
    "id": "moneyprinterturbo",
@@ -16586,8 +16586,8 @@
    ],
    "source_archived": false,
    "puntuacion": 72,
-   "complejidad": 2,
-   "grupo": "g-generacion-automatica-de-videos-cortos"
+   "grupo": "g-generacion-automatica-de-videos-cortos",
+   "complejidad": 2
   },
   {
    "id": "wan2-2",
@@ -16630,8 +16630,8 @@
    ],
    "source_archived": false,
    "puntuacion": 68,
-   "complejidad": 3,
-   "grupo": "g-modelos-abiertos-de-video-generativo"
+   "grupo": "g-modelos-abiertos-de-video-generativo",
+   "complejidad": 3
   },
   {
    "id": "hunyuanvideo",
@@ -16673,8 +16673,8 @@
    ],
    "source_archived": false,
    "puntuacion": 53,
-   "complejidad": 3,
-   "grupo": "g-modelos-abiertos-de-video-generativo"
+   "grupo": "g-modelos-abiertos-de-video-generativo",
+   "complejidad": 3
   },
   {
    "id": "wan2gp",
@@ -16764,8 +16764,8 @@
    ],
    "source_archived": false,
    "puntuacion": 51,
-   "complejidad": 2,
-   "grupo": "g-generacion-de-musica"
+   "grupo": "g-generacion-de-musica",
+   "complejidad": 2
   },
   {
    "id": "docling",
@@ -16812,8 +16812,8 @@
    ],
    "source_archived": false,
    "puntuacion": 79,
-   "complejidad": 2,
-   "grupo": "g-conversion-de-documentos-a-markdown-json-para-ia"
+   "grupo": "g-conversion-de-documentos-a-markdown-json-para-ia",
+   "complejidad": 2
   },
   {
    "id": "markitdown",
@@ -16894,8 +16894,8 @@
    ],
    "source_archived": false,
    "puntuacion": 69,
-   "complejidad": 2,
-   "grupo": "g-conversion-de-documentos-a-markdown-json-para-ia"
+   "grupo": "g-conversion-de-documentos-a-markdown-json-para-ia",
+   "complejidad": 2
   },
   {
    "id": "pandoc",
@@ -16969,8 +16969,8 @@
    ],
    "source_archived": false,
    "puntuacion": 60,
-   "complejidad": 2,
-   "grupo": "g-conversion-de-documentos-a-markdown-json-para-ia"
+   "grupo": "g-conversion-de-documentos-a-markdown-json-para-ia",
+   "complejidad": 2
   },
   {
    "id": "pdf-inspector",
@@ -17047,8 +17047,8 @@
    ],
    "source_archived": false,
    "puntuacion": 59,
-   "complejidad": 2,
-   "grupo": "g-conversion-de-documentos-a-markdown-json-para-ia"
+   "grupo": "g-conversion-de-documentos-a-markdown-json-para-ia",
+   "complejidad": 2
   },
   {
    "id": "paddleocr",
@@ -17088,8 +17088,8 @@
    ],
    "source_archived": false,
    "puntuacion": 72,
-   "complejidad": 2,
-   "grupo": "g-ocr-de-documentos"
+   "grupo": "g-ocr-de-documentos",
+   "complejidad": 2
   },
   {
    "id": "ocrmypdf",
@@ -17162,8 +17162,8 @@
    ],
    "source_archived": false,
    "puntuacion": 65,
-   "complejidad": 1,
-   "grupo": "g-ocr-de-documentos"
+   "grupo": "g-ocr-de-documentos",
+   "complejidad": 1
   },
   {
    "id": "unlimited-ocr",
@@ -17203,8 +17203,8 @@
    ],
    "source_archived": false,
    "puntuacion": 62,
-   "complejidad": 3,
-   "grupo": "g-ocr-de-documentos"
+   "grupo": "g-ocr-de-documentos",
+   "complejidad": 3
   },
   {
    "id": "olmocr",
@@ -17247,8 +17247,8 @@
    ],
    "source_archived": false,
    "puntuacion": 50,
-   "complejidad": 3,
-   "grupo": "g-ocr-de-documentos"
+   "grupo": "g-ocr-de-documentos",
+   "complejidad": 3
   },
   {
    "id": "stirling-pdf",
@@ -17284,8 +17284,8 @@
    ],
    "source_archived": false,
    "puntuacion": 76,
-   "complejidad": 1,
-   "grupo": "g-suites-de-herramientas-pdf"
+   "grupo": "g-suites-de-herramientas-pdf",
+   "complejidad": 1
   },
   {
    "id": "pdfmathtranslate",
@@ -17365,8 +17365,8 @@
    ],
    "source_archived": false,
    "puntuacion": 55,
-   "complejidad": 1,
-   "grupo": "g-suites-de-herramientas-pdf"
+   "grupo": "g-suites-de-herramientas-pdf",
+   "complejidad": 1
   },
   {
    "id": "pdfding",
@@ -17441,8 +17441,8 @@
    ],
    "source_archived": false,
    "puntuacion": 73,
-   "complejidad": 1,
-   "grupo": "g-presentaciones-desde-markdown"
+   "grupo": "g-presentaciones-desde-markdown",
+   "complejidad": 1
   },
   {
    "id": "ppt-master",
@@ -17482,8 +17482,8 @@
    ],
    "source_archived": false,
    "puntuacion": 69,
-   "complejidad": 1,
-   "grupo": "g-generacion-de-presentaciones-con-ia"
+   "grupo": "g-generacion-de-presentaciones-con-ia",
+   "complejidad": 1
   },
   {
    "id": "reveal.js",
@@ -17520,8 +17520,8 @@
    ],
    "source_archived": false,
    "puntuacion": 60,
-   "complejidad": 2,
-   "grupo": "g-presentaciones-desde-markdown"
+   "grupo": "g-presentaciones-desde-markdown",
+   "complejidad": 2
   },
   {
    "id": "marp",
@@ -17558,8 +17558,8 @@
    ],
    "source_archived": false,
    "puntuacion": 49,
-   "complejidad": 1,
-   "grupo": "g-presentaciones-desde-markdown"
+   "grupo": "g-presentaciones-desde-markdown",
+   "complejidad": 1
   },
   {
    "id": "presenton",
@@ -17605,8 +17605,8 @@
    ],
    "source_archived": false,
    "puntuacion": 58,
-   "complejidad": 1,
-   "grupo": "g-generacion-de-presentaciones-con-ia"
+   "grupo": "g-generacion-de-presentaciones-con-ia",
+   "complejidad": 1
   },
   {
    "id": "mermaid",
@@ -17645,8 +17645,8 @@
    ],
    "source_archived": false,
    "puntuacion": 80,
-   "complejidad": 2,
-   "grupo": "g-diagramas-como-codigo"
+   "grupo": "g-diagramas-como-codigo",
+   "complejidad": 2
   },
   {
    "id": "guia",
@@ -17737,8 +17737,8 @@
    ],
    "source_archived": false,
    "puntuacion": 69,
-   "complejidad": 3,
-   "grupo": "g-reservas-y-citas"
+   "grupo": "g-reservas-y-citas",
+   "complejidad": 3
   },
   {
    "id": "compai-crm",
@@ -17811,8 +17811,8 @@
    ],
    "source_archived": false,
    "puntuacion": 47,
-   "complejidad": 2,
-   "grupo": "g-apis-y-librerias-no-oficiales-de-whatsapp"
+   "grupo": "g-apis-y-librerias-no-oficiales-de-whatsapp",
+   "complejidad": 2
   },
   {
    "id": "500-ai-agents-projects",
@@ -18604,8 +18604,8 @@
    ],
    "source_archived": false,
    "puntuacion": 54,
-   "complejidad": 2,
-   "grupo": "g-agentes-de-investigacion-autonoma"
+   "grupo": "g-agentes-de-investigacion-autonoma",
+   "complejidad": 2
   },
   {
    "id": "metagpt",
@@ -18693,8 +18693,8 @@
    ],
    "source_archived": false,
    "puntuacion": 48,
-   "complejidad": 2,
-   "grupo": "g-agentes-de-programacion-en-terminal"
+   "grupo": "g-agentes-de-programacion-en-terminal",
+   "complejidad": 2
   },
   {
    "id": "nodeterm",
@@ -18833,8 +18833,8 @@
    ],
    "source_archived": false,
    "puntuacion": 68,
-   "complejidad": 3,
-   "grupo": "g-paneles-para-coordinar-equipos-de-agentes"
+   "grupo": "g-paneles-para-coordinar-equipos-de-agentes",
+   "complejidad": 3
   },
   {
    "id": "social-media-agent",
@@ -18909,8 +18909,8 @@
    ],
    "source_archived": false,
    "puntuacion": 65,
-   "complejidad": 1,
-   "grupo": "g-clis-de-navegador-para-agentes"
+   "grupo": "g-clis-de-navegador-para-agentes",
+   "complejidad": 1
   },
   {
    "id": "awesome-chrome-devtools",
@@ -19201,8 +19201,8 @@
    ],
    "source_archived": false,
    "puntuacion": 67,
-   "complejidad": 1,
-   "grupo": "g-compactar-contexto-y-tokens"
+   "grupo": "g-compactar-contexto-y-tokens",
+   "complejidad": 1
   },
   {
    "id": "tensorrt-llm",
@@ -19399,8 +19399,8 @@
    ],
    "source_archived": false,
    "puntuacion": 50,
-   "complejidad": 3,
-   "grupo": "g-formatos-de-tabla-para-data-lakes"
+   "grupo": "g-formatos-de-tabla-para-data-lakes",
+   "complejidad": 3
   },
   {
    "id": "tensorflow",
@@ -19445,8 +19445,8 @@
    ],
    "source_archived": false,
    "puntuacion": 77,
-   "complejidad": 3,
-   "grupo": "g-frameworks-de-deep-learning"
+   "grupo": "g-frameworks-de-deep-learning",
+   "complejidad": 3
   },
   {
    "id": "train-llm-from-scratch",
@@ -19576,8 +19576,8 @@
    ],
    "source_archived": false,
    "puntuacion": 53,
-   "complejidad": 1,
-   "grupo": "g-interfaces-de-chat-con-llm"
+   "grupo": "g-interfaces-de-chat-con-llm",
+   "complejidad": 1
   },
   {
    "id": "nextcloud-server",
@@ -19992,8 +19992,8 @@
    ],
    "source_archived": false,
    "puntuacion": 53,
-   "complejidad": 2,
-   "grupo": "g-paneles-osint-sobre-globo-3d"
+   "grupo": "g-paneles-osint-sobre-globo-3d",
+   "complejidad": 2
   },
   {
    "id": "pythia",
@@ -20193,8 +20193,8 @@
    ],
    "source_archived": false,
    "puntuacion": 69,
-   "complejidad": 3,
-   "grupo": "g-generacion-de-musica"
+   "grupo": "g-generacion-de-musica",
+   "complejidad": 3
   },
   {
    "id": "ai-youtube-shorts-generator",
@@ -20276,8 +20276,8 @@
    ],
    "source_archived": false,
    "puntuacion": 62,
-   "complejidad": 2,
-   "grupo": "g-tts-ligero-y-rapido"
+   "grupo": "g-tts-ligero-y-rapido",
+   "complejidad": 2
   },
   {
    "id": "manim-community",
@@ -20318,8 +20318,8 @@
    ],
    "source_archived": false,
    "puntuacion": 71,
-   "complejidad": 2,
-   "grupo": "g-animaciones-matematicas-manim"
+   "grupo": "g-animaciones-matematicas-manim",
+   "complejidad": 2
   },
   {
    "id": "rea-video",
@@ -20408,8 +20408,8 @@
    ],
    "source_archived": false,
    "puntuacion": 49,
-   "complejidad": 2,
-   "grupo": "g-generacion-automatica-de-videos-cortos"
+   "grupo": "g-generacion-automatica-de-videos-cortos",
+   "complejidad": 2
   },
   {
    "id": "archify",
@@ -20458,8 +20458,8 @@
    ],
    "source_archived": false,
    "puntuacion": 72,
-   "complejidad": 1,
-   "grupo": "g-skills-de-diagramas-de-arquitectura"
+   "grupo": "g-skills-de-diagramas-de-arquitectura",
+   "complejidad": 1
   },
   {
    "id": "openrv",
@@ -20573,8 +20573,8 @@
    ],
    "source_archived": false,
    "puntuacion": 62,
-   "complejidad": 1,
-   "grupo": "g-bloqueo-de-anuncios-por-dns"
+   "grupo": "g-bloqueo-de-anuncios-por-dns",
+   "complejidad": 1
   },
   {
    "id": "audiobookshelf",
@@ -20690,8 +20690,8 @@
    ],
    "source_archived": false,
    "puntuacion": 59,
-   "complejidad": 2,
-   "grupo": "g-obsidian-como-segundo-cerebro-para-agentes"
+   "grupo": "g-obsidian-como-segundo-cerebro-para-agentes",
+   "complejidad": 2
   },
   {
    "id": "claude-seo",
@@ -20995,8 +20995,8 @@
    ],
    "source_archived": false,
    "puntuacion": 48,
-   "complejidad": 1,
-   "grupo": "g-espacios-de-trabajo-local-first-tipo-notion"
+   "grupo": "g-espacios-de-trabajo-local-first-tipo-notion",
+   "complejidad": 1
   },
   {
    "id": "appflowy",
@@ -21035,8 +21035,8 @@
    ],
    "source_archived": false,
    "puntuacion": 63,
-   "complejidad": 1,
-   "grupo": "g-espacios-de-trabajo-local-first-tipo-notion"
+   "grupo": "g-espacios-de-trabajo-local-first-tipo-notion",
+   "complejidad": 1
   },
   {
    "id": "blender-skills",
@@ -21231,8 +21231,8 @@
    ],
    "source_archived": false,
    "puntuacion": 69,
-   "complejidad": 2,
-   "grupo": "g-paneles-osint-sobre-globo-3d"
+   "grupo": "g-paneles-osint-sobre-globo-3d",
+   "complejidad": 2
   },
   {
    "id": "bitwarden-clients",
@@ -21382,8 +21382,8 @@
    ],
    "source_archived": false,
    "puntuacion": 55,
-   "complejidad": 2,
-   "grupo": "g-skills-de-diagramas-de-arquitectura"
+   "grupo": "g-skills-de-diagramas-de-arquitectura",
+   "complejidad": 2
   },
   {
    "id": "ccxt",
@@ -21468,8 +21468,8 @@
    ],
    "source_archived": false,
    "puntuacion": 77,
-   "complejidad": 3,
-   "grupo": "g-pasarelas-y-routers-de-proveedores-llm"
+   "grupo": "g-pasarelas-y-routers-de-proveedores-llm",
+   "complejidad": 3
   },
   {
    "id": "opencode-manager",
@@ -21507,8 +21507,8 @@
    ],
    "source_archived": false,
    "puntuacion": 44,
-   "complejidad": 2,
-   "grupo": "g-gestores-de-sesiones-de-agentes-de-codigo"
+   "grupo": "g-gestores-de-sesiones-de-agentes-de-codigo",
+   "complejidad": 2
   },
   {
    "id": "threejs-skills",
@@ -21549,8 +21549,8 @@
    ],
    "source_archived": false,
    "puntuacion": 52,
-   "complejidad": 2,
-   "grupo": "g-skills-de-visualizacion-3d"
+   "grupo": "g-skills-de-visualizacion-3d",
+   "complejidad": 2
   },
   {
    "id": "openpose",
@@ -21628,8 +21628,8 @@
    ],
    "source_archived": false,
    "puntuacion": 74,
-   "complejidad": 2,
-   "grupo": "g-paneles-de-auto-hospedaje-y-paas-propios"
+   "grupo": "g-paneles-de-auto-hospedaje-y-paas-propios",
+   "complejidad": 2
   },
   {
    "id": "unity-mcp",
@@ -21746,8 +21746,8 @@
    ],
    "source_archived": false,
    "puntuacion": 68,
-   "complejidad": 2,
-   "grupo": "g-gestores-de-contrasenas"
+   "grupo": "g-gestores-de-contrasenas",
+   "complejidad": 2
   },
   {
    "id": "scenejs",
@@ -21942,8 +21942,8 @@
    ],
    "source_archived": false,
    "puntuacion": 64,
-   "complejidad": 2,
-   "grupo": "g-agentes-de-voz-en-tiempo-real"
+   "grupo": "g-agentes-de-voz-en-tiempo-real",
+   "complejidad": 2
   },
   {
    "id": "papermorph",
@@ -22099,8 +22099,8 @@
    ],
    "source_archived": false,
    "puntuacion": 62,
-   "complejidad": 2,
-   "grupo": "g-obsidian-como-segundo-cerebro-para-agentes"
+   "grupo": "g-obsidian-como-segundo-cerebro-para-agentes",
+   "complejidad": 2
   },
   {
    "id": "open-seo",
@@ -22336,8 +22336,8 @@
    ],
    "source_archived": false,
    "puntuacion": 66,
-   "complejidad": 2,
-   "grupo": "g-metodologias-y-harness-para-agentes-de-codigo"
+   "grupo": "g-metodologias-y-harness-para-agentes-de-codigo",
+   "complejidad": 2
   },
   {
    "id": "cleanyourtv",
@@ -22726,8 +22726,8 @@
    ],
    "source_archived": false,
    "puntuacion": 70,
-   "complejidad": 2,
-   "grupo": "g-pruebas-de-carga"
+   "grupo": "g-pruebas-de-carga",
+   "complejidad": 2
   },
   {
    "id": "gsap-skills",
@@ -23031,8 +23031,8 @@
    ],
    "source_archived": false,
    "puntuacion": 52,
-   "complejidad": 1,
-   "grupo": "g-paneles-de-auto-hospedaje-y-paas-propios"
+   "grupo": "g-paneles-de-auto-hospedaje-y-paas-propios",
+   "complejidad": 1
   },
   {
    "id": "ilspy",
@@ -23141,8 +23141,8 @@
    ],
    "source_archived": false,
    "puntuacion": 56,
-   "complejidad": 2,
-   "grupo": "g-skills-para-redes-sociales"
+   "grupo": "g-skills-para-redes-sociales",
+   "complejidad": 2
   },
   {
    "id": "linkedin-agent-skill",
@@ -23179,8 +23179,8 @@
    ],
    "source_archived": false,
    "puntuacion": 48,
-   "complejidad": 2,
-   "grupo": "g-skills-para-redes-sociales"
+   "grupo": "g-skills-para-redes-sociales",
+   "complejidad": 2
   },
   {
    "id": "ai-website-cloner-template",
@@ -23601,8 +23601,8 @@
    ],
    "source_archived": false,
    "puntuacion": 64,
-   "complejidad": 2,
-   "grupo": "g-pentesting-autonomo-con-agentes"
+   "grupo": "g-pentesting-autonomo-con-agentes",
+   "complejidad": 2
   },
   {
    "id": "konva",
@@ -24416,8 +24416,8 @@
    ],
    "source_archived": false,
    "puntuacion": 54,
-   "complejidad": 3,
-   "grupo": "g-pasarelas-y-routers-de-proveedores-llm"
+   "grupo": "g-pasarelas-y-routers-de-proveedores-llm",
+   "complejidad": 3
   },
   {
    "id": "laya",
@@ -24497,8 +24497,8 @@
    ],
    "source_archived": false,
    "puntuacion": 71,
-   "complejidad": 3,
-   "grupo": "g-ingenieria-inversa-y-desensambladores"
+   "grupo": "g-ingenieria-inversa-y-desensambladores",
+   "complejidad": 3
   },
   {
    "id": "nautilus-trader",
@@ -24577,8 +24577,8 @@
    ],
    "source_archived": false,
    "puntuacion": 50,
-   "complejidad": 2,
-   "grupo": "g-skills-de-diseno-de-interfaces-para-agentes"
+   "grupo": "g-skills-de-diseno-de-interfaces-para-agentes",
+   "complejidad": 2
   },
   {
    "id": "jev-fraud",
@@ -25037,8 +25037,8 @@
    ],
    "source_archived": false,
    "puntuacion": 57,
-   "complejidad": 2,
-   "grupo": "g-fotogrametria-con-drones"
+   "grupo": "g-fotogrametria-con-drones",
+   "complejidad": 2
   },
   {
    "id": "openfilm",
@@ -25339,8 +25339,8 @@
    ],
    "source_archived": false,
    "puntuacion": 56,
-   "complejidad": 2,
-   "grupo": "g-backtesting-en-python"
+   "grupo": "g-backtesting-en-python",
+   "complejidad": 2
   },
   {
    "id": "py-sdk",
@@ -25455,8 +25455,8 @@
    ],
    "source_archived": false,
    "puntuacion": 68,
-   "complejidad": 3,
-   "grupo": "g-ingenieria-inversa-y-desensambladores"
+   "grupo": "g-ingenieria-inversa-y-desensambladores",
+   "complejidad": 3
   },
   {
    "id": "regl",
@@ -25530,8 +25530,8 @@
    ],
    "source_archived": false,
    "puntuacion": 48,
-   "complejidad": 3,
-   "grupo": "g-ingenieria-inversa-y-desensambladores"
+   "grupo": "g-ingenieria-inversa-y-desensambladores",
+   "complejidad": 3
   },
   {
    "id": "shepherd",
@@ -25765,8 +25765,8 @@
    ],
    "source_archived": false,
    "puntuacion": 76,
-   "complejidad": 3,
-   "grupo": "g-backends-como-servicio-auto-hospedados"
+   "grupo": "g-backends-como-servicio-auto-hospedados",
+   "complejidad": 3
   },
   {
    "id": "syncthing",
@@ -26004,8 +26004,8 @@
    ],
    "source_archived": false,
    "puntuacion": 71,
-   "complejidad": 2,
-   "grupo": "g-pentesting-autonomo-con-agentes"
+   "grupo": "g-pentesting-autonomo-con-agentes",
+   "complejidad": 2
   },
   {
    "id": "mediabunny",
@@ -26159,8 +26159,8 @@
    ],
    "source_archived": false,
    "puntuacion": 51,
-   "complejidad": 2,
-   "grupo": "g-skills-de-visualizacion-3d"
+   "grupo": "g-skills-de-visualizacion-3d",
+   "complejidad": 2
   },
   {
    "id": "video-shotcraft",
@@ -26317,8 +26317,8 @@
    ],
    "source_archived": false,
    "puntuacion": 61,
-   "complejidad": 3,
-   "grupo": "g-fotogrametria-con-drones"
+   "grupo": "g-fotogrametria-con-drones",
+   "complejidad": 3
   },
   {
    "id": "imhex",
@@ -26830,8 +26830,8 @@
     "antigravity"
    ],
    "puntuacion": 60,
-   "complejidad": 2,
-   "grupo": "g-servidores-mcp-de-neo4j"
+   "grupo": "g-servidores-mcp-de-neo4j",
+   "complejidad": 2
   },
   {
    "id": "deepseek-harness",
@@ -26916,8 +26916,8 @@
     "no_api"
    ],
    "puntuacion": 74,
-   "complejidad": 2,
-   "grupo": "g-obtencion-de-datos-en-react"
+   "grupo": "g-obtencion-de-datos-en-react",
+   "complejidad": 2
   },
   {
    "id": "antigravity-cli",
@@ -26963,8 +26963,8 @@
     "antigravity"
    ],
    "puntuacion": 30,
-   "complejidad": 1,
-   "grupo": "g-agentes-de-programacion-en-terminal"
+   "grupo": "g-agentes-de-programacion-en-terminal",
+   "complejidad": 1
   },
   {
    "id": "openbot",
@@ -27055,8 +27055,8 @@
     "api"
    ],
    "puntuacion": 40,
-   "complejidad": 3,
-   "grupo": "g-modelos-abiertos-de-video-generativo"
+   "grupo": "g-modelos-abiertos-de-video-generativo",
+   "complejidad": 3
   },
   {
    "id": "apache-iceberg",
@@ -27097,8 +27097,8 @@
     "no_api"
    ],
    "puntuacion": 61,
-   "complejidad": 2,
-   "grupo": "g-formatos-de-tabla-para-data-lakes"
+   "grupo": "g-formatos-de-tabla-para-data-lakes",
+   "complejidad": 2
   },
   {
    "id": "delta-lake",
@@ -27139,8 +27139,8 @@
     "no_api"
    ],
    "puntuacion": 64,
-   "complejidad": 2,
-   "grupo": "g-formatos-de-tabla-para-data-lakes"
+   "grupo": "g-formatos-de-tabla-para-data-lakes",
+   "complejidad": 2
   },
   {
    "id": "jupyterlab",
@@ -27180,8 +27180,8 @@
     "no_api"
    ],
    "puntuacion": 65,
-   "complejidad": 1,
-   "grupo": "g-notebooks"
+   "grupo": "g-notebooks",
+   "complejidad": 1
   },
   {
    "id": "pyannote-audio",
@@ -27306,8 +27306,8 @@
     "api"
    ],
    "puntuacion": 54,
-   "complejidad": 1,
-   "grupo": "g-herramientas-internas-y-bases-de-datos-no-code"
+   "grupo": "g-herramientas-internas-y-bases-de-datos-no-code",
+   "complejidad": 1
   },
   {
    "id": "airflow",
@@ -27349,8 +27349,8 @@
     "no_api"
    ],
    "puntuacion": 80,
-   "complejidad": 3,
-   "grupo": "g-orquestadores-de-workflows-de-datos-y-tareas"
+   "grupo": "g-orquestadores-de-workflows-de-datos-y-tareas",
+   "complejidad": 3
   },
   {
    "id": "temporal",
@@ -27431,8 +27431,8 @@
     "api"
    ],
    "puntuacion": 56,
-   "complejidad": 2,
-   "grupo": "g-herramientas-internas-y-bases-de-datos-no-code"
+   "grupo": "g-herramientas-internas-y-bases-de-datos-no-code",
+   "complejidad": 2
   },
   {
    "id": "baserow",
@@ -27475,8 +27475,8 @@
     "api"
    ],
    "puntuacion": 52,
-   "complejidad": 1,
-   "grupo": "g-herramientas-internas-y-bases-de-datos-no-code"
+   "grupo": "g-herramientas-internas-y-bases-de-datos-no-code",
+   "complejidad": 1
   },
   {
    "id": "prefect",
@@ -27517,8 +27517,8 @@
     "no_api"
    ],
    "puntuacion": 71,
-   "complejidad": 2,
-   "grupo": "g-orquestadores-de-workflows-de-datos-y-tareas"
+   "grupo": "g-orquestadores-de-workflows-de-datos-y-tareas",
+   "complejidad": 2
   },
   {
    "id": "dagster",
@@ -27559,8 +27559,8 @@
     "no_api"
    ],
    "puntuacion": 56,
-   "complejidad": 2,
-   "grupo": "g-orquestadores-de-workflows-de-datos-y-tareas"
+   "grupo": "g-orquestadores-de-workflows-de-datos-y-tareas",
+   "complejidad": 2
   },
   {
    "id": "agentscope",
@@ -27830,8 +27830,8 @@
     "no_api"
    ],
    "puntuacion": 66,
-   "complejidad": 1,
-   "grupo": "g-lectores-rss-auto-hospedados"
+   "grupo": "g-lectores-rss-auto-hospedados",
+   "complejidad": 1
   },
   {
    "id": "wallabag",
@@ -27909,8 +27909,8 @@
     "no_api"
    ],
    "puntuacion": 58,
-   "complejidad": 1,
-   "grupo": "g-lectores-rss-auto-hospedados"
+   "grupo": "g-lectores-rss-auto-hospedados",
+   "complejidad": 1
   },
   {
    "id": "colly",
@@ -28145,8 +28145,8 @@
     "api"
    ],
    "puntuacion": 64,
-   "complejidad": 2,
-   "grupo": "g-bases-y-librerias-vectoriales"
+   "grupo": "g-bases-y-librerias-vectoriales",
+   "complejidad": 2
   },
   {
    "id": "meilisearch",
@@ -28305,8 +28305,8 @@
     "no_api"
    ],
    "puntuacion": 63,
-   "complejidad": 2,
-   "grupo": "g-bases-y-librerias-vectoriales"
+   "grupo": "g-bases-y-librerias-vectoriales",
+   "complejidad": 2
   },
   {
    "id": "ruff",
@@ -28384,8 +28384,8 @@
     "no_api"
    ],
    "puntuacion": 62,
-   "complejidad": 1,
-   "grupo": "g-deteccion-de-secretos-en-repos"
+   "grupo": "g-deteccion-de-secretos-en-repos",
+   "complejidad": 1
   },
   {
    "id": "trufflehog",
@@ -28425,8 +28425,8 @@
     "no_api"
    ],
    "puntuacion": 63,
-   "complejidad": 1,
-   "grupo": "g-deteccion-de-secretos-en-repos"
+   "grupo": "g-deteccion-de-secretos-en-repos",
+   "complejidad": 1
   },
   {
    "id": "biome",
@@ -28736,8 +28736,8 @@
     "api"
    ],
    "puntuacion": 63,
-   "complejidad": 2,
-   "grupo": "g-interfaces-de-chat-con-llm"
+   "grupo": "g-interfaces-de-chat-con-llm",
+   "complejidad": 2
   },
   {
    "id": "mlc-llm",
@@ -28817,8 +28817,8 @@
     "local_model"
    ],
    "puntuacion": 46,
-   "complejidad": 3,
-   "grupo": "g-motores-para-correr-llm-en-local"
+   "grupo": "g-motores-para-correr-llm-en-local",
+   "complejidad": 3
   },
   {
    "id": "mlx-lm",
@@ -28935,8 +28935,8 @@
     "no_api"
    ],
    "puntuacion": 73,
-   "complejidad": 2,
-   "grupo": "g-mapas-web-interactivos"
+   "grupo": "g-mapas-web-interactivos",
+   "complejidad": 2
   },
   {
    "id": "sherlock",
@@ -28976,8 +28976,8 @@
     "no_api"
    ],
    "puntuacion": 65,
-   "complejidad": 1,
-   "grupo": "g-busqueda-de-usuarios-en-redes-sociales"
+   "grupo": "g-busqueda-de-usuarios-en-redes-sociales",
+   "complejidad": 1
   },
   {
    "id": "maigret",
@@ -29017,8 +29017,8 @@
     "no_api"
    ],
    "puntuacion": 66,
-   "complejidad": 1,
-   "grupo": "g-busqueda-de-usuarios-en-redes-sociales"
+   "grupo": "g-busqueda-de-usuarios-en-redes-sociales",
+   "complejidad": 1
   },
   {
    "id": "upscayl",
@@ -29212,8 +29212,8 @@
     "no_api"
    ],
    "puntuacion": 64,
-   "complejidad": 2,
-   "grupo": "g-bibliotecas-de-componentes-react"
+   "grupo": "g-bibliotecas-de-componentes-react",
+   "complejidad": 2
   },
   {
    "id": "mantine",
@@ -29254,8 +29254,8 @@
     "no_api"
    ],
    "puntuacion": 58,
-   "complejidad": 2,
-   "grupo": "g-bibliotecas-de-componentes-react"
+   "grupo": "g-bibliotecas-de-componentes-react",
+   "complejidad": 2
   },
   {
    "id": "evidence",
@@ -29409,8 +29409,8 @@
     "no_api"
    ],
    "puntuacion": 66,
-   "complejidad": 2,
-   "grupo": "g-mapas-web-interactivos"
+   "grupo": "g-mapas-web-interactivos",
+   "complejidad": 2
   },
   {
    "id": "kepler.gl",
@@ -29603,8 +29603,8 @@
     "no_api"
    ],
    "puntuacion": 58,
-   "complejidad": 1,
-   "grupo": "g-editores-de-video"
+   "grupo": "g-editores-de-video",
+   "complejidad": 1
   },
   {
    "id": "kdenlive",
@@ -29645,8 +29645,8 @@
     "no_api"
    ],
    "puntuacion": 60,
-   "complejidad": 1,
-   "grupo": "g-editores-de-video"
+   "grupo": "g-editores-de-video",
+   "complejidad": 1
   },
   {
    "id": "xberg",
@@ -29688,8 +29688,8 @@
     "api"
    ],
    "puntuacion": 62,
-   "complejidad": 2,
-   "grupo": "g-conversion-de-documentos-a-markdown-json-para-ia"
+   "grupo": "g-conversion-de-documentos-a-markdown-json-para-ia",
+   "complejidad": 2
   },
   {
    "id": "tika",
@@ -29731,8 +29731,8 @@
     "api"
    ],
    "puntuacion": 60,
-   "complejidad": 2,
-   "grupo": "g-conversion-de-documentos-a-markdown-json-para-ia"
+   "grupo": "g-conversion-de-documentos-a-markdown-json-para-ia",
+   "complejidad": 2
   },
   {
    "id": "openbb",
@@ -29811,8 +29811,8 @@
     "local_model"
    ],
    "puntuacion": 81,
-   "complejidad": 2,
-   "grupo": "g-gestion-de-fotos-auto-hospedada"
+   "grupo": "g-gestion-de-fotos-auto-hospedada",
+   "complejidad": 2
   },
   {
    "id": "frigate",
@@ -29967,8 +29967,8 @@
     "no_api"
    ],
    "puntuacion": 66,
-   "complejidad": 1,
-   "grupo": "g-bloqueo-de-anuncios-por-dns"
+   "grupo": "g-bloqueo-de-anuncios-por-dns",
+   "complejidad": 1
   },
   {
    "id": "fingpt",
@@ -30085,8 +30085,8 @@
     "no_api"
    ],
    "puntuacion": 51,
-   "complejidad": 2,
-   "grupo": "g-backtesting-en-python"
+   "grupo": "g-backtesting-en-python",
+   "complejidad": 2
   },
   {
    "id": "photoprism",
@@ -30127,8 +30127,8 @@
     "local_model"
    ],
    "puntuacion": 66,
-   "complejidad": 2,
-   "grupo": "g-gestion-de-fotos-auto-hospedada"
+   "grupo": "g-gestion-de-fotos-auto-hospedada",
+   "complejidad": 2
   },
   {
    "id": "zigbee2mqtt",
@@ -30244,8 +30244,8 @@
     "no_api"
    ],
    "puntuacion": 45,
-   "complejidad": 1,
-   "grupo": "g-bibliotecas-de-libros-y-comics"
+   "grupo": "g-bibliotecas-de-libros-y-comics",
+   "complejidad": 1
   },
   {
    "id": "kavita",
@@ -30285,8 +30285,8 @@
     "no_api"
    ],
    "puntuacion": 55,
-   "complejidad": 1,
-   "grupo": "g-bibliotecas-de-libros-y-comics"
+   "grupo": "g-bibliotecas-de-libros-y-comics",
+   "complejidad": 1
   },
   {
    "id": "joplin",
@@ -30327,8 +30327,8 @@
     "no_api"
    ],
    "puntuacion": 59,
-   "complejidad": 1,
-   "grupo": "g-notas-y-bases-de-conocimiento-personales"
+   "grupo": "g-notas-y-bases-de-conocimiento-personales",
+   "complejidad": 1
   },
   {
    "id": "siyuan",
@@ -30371,8 +30371,8 @@
     "api"
    ],
    "puntuacion": 75,
-   "complejidad": 1,
-   "grupo": "g-notas-y-bases-de-conocimiento-personales"
+   "grupo": "g-notas-y-bases-de-conocimiento-personales",
+   "complejidad": 1
   },
   {
    "id": "logseq",
@@ -30414,8 +30414,8 @@
     "no_api"
    ],
    "puntuacion": 59,
-   "complejidad": 1,
-   "grupo": "g-notas-y-bases-de-conocimiento-personales"
+   "grupo": "g-notas-y-bases-de-conocimiento-personales",
+   "complejidad": 1
   },
   {
    "id": "trilium",
@@ -30458,8 +30458,8 @@
     "api"
    ],
    "puntuacion": 64,
-   "complejidad": 1,
-   "grupo": "g-notas-y-bases-de-conocimiento-personales"
+   "grupo": "g-notas-y-bases-de-conocimiento-personales",
+   "complejidad": 1
   },
   {
    "id": "actual",
@@ -30499,8 +30499,8 @@
     "no_api"
    ],
    "puntuacion": 73,
-   "complejidad": 2,
-   "grupo": "g-finanzas-personales"
+   "grupo": "g-finanzas-personales",
+   "complejidad": 2
   },
   {
    "id": "firefly-iii",
@@ -30540,8 +30540,8 @@
     "no_api"
    ],
    "puntuacion": 62,
-   "complejidad": 2,
-   "grupo": "g-finanzas-personales"
+   "grupo": "g-finanzas-personales",
+   "complejidad": 2
   },
   {
    "id": "ghostfolio",
@@ -30660,8 +30660,8 @@
     "no_api"
    ],
    "puntuacion": 79,
-   "complejidad": 1,
-   "grupo": "g-escaneres-de-vulnerabilidades-de-contenedores"
+   "grupo": "g-escaneres-de-vulnerabilidades-de-contenedores",
+   "complejidad": 1
   },
   {
    "id": "metasploit",
@@ -31005,8 +31005,8 @@
     "no_api"
    ],
    "puntuacion": 75,
-   "complejidad": 2,
-   "grupo": "g-bloqueo-de-ip-por-comportamiento"
+   "grupo": "g-bloqueo-de-ip-por-comportamiento",
+   "complejidad": 2
   },
   {
    "id": "locust",
@@ -31046,8 +31046,8 @@
     "no_api"
    ],
    "puntuacion": 77,
-   "complejidad": 1,
-   "grupo": "g-pruebas-de-carga"
+   "grupo": "g-pruebas-de-carga",
+   "complejidad": 1
   },
   {
    "id": "hashcat",
@@ -31087,8 +31087,8 @@
     "no_api"
    ],
    "puntuacion": 63,
-   "complejidad": 2,
-   "grupo": "g-cracking-de-contrasenas"
+   "grupo": "g-cracking-de-contrasenas",
+   "complejidad": 2
   },
   {
    "id": "ffuf",
@@ -31129,8 +31129,8 @@
     "no_api"
    ],
    "puntuacion": 65,
-   "complejidad": 1,
-   "grupo": "g-fuzzing-de-rutas-y-contenido-web"
+   "grupo": "g-fuzzing-de-rutas-y-contenido-web",
+   "complejidad": 1
   },
   {
    "id": "zaproxy",
@@ -31170,8 +31170,8 @@
     "no_api"
    ],
    "puntuacion": 74,
-   "complejidad": 2,
-   "grupo": "g-proxies-de-pruebas-de-aplicaciones-web"
+   "grupo": "g-proxies-de-pruebas-de-aplicaciones-web",
+   "complejidad": 2
   },
   {
    "id": "subfinder",
@@ -31250,8 +31250,8 @@
     "no_api"
    ],
    "puntuacion": 55,
-   "complejidad": 2,
-   "grupo": "g-cracking-de-contrasenas"
+   "grupo": "g-cracking-de-contrasenas",
+   "complejidad": 2
   },
   {
    "id": "wireshark",
@@ -31444,8 +31444,8 @@
     "api"
    ],
    "puntuacion": 60,
-   "complejidad": 2,
-   "grupo": "g-agentes-de-codigo-en-el-editor"
+   "grupo": "g-agentes-de-codigo-en-el-editor",
+   "complejidad": 2
   },
   {
    "id": "qwen-code",
@@ -31487,8 +31487,8 @@
     "api"
    ],
    "puntuacion": 64,
-   "complejidad": 1,
-   "grupo": "g-agentes-de-programacion-en-terminal"
+   "grupo": "g-agentes-de-programacion-en-terminal",
+   "complejidad": 1
   },
   {
    "id": "uptime-kuma",
@@ -31566,8 +31566,8 @@
     "no_api"
    ],
    "puntuacion": 68,
-   "complejidad": 2,
-   "grupo": "g-paneles-de-auto-hospedaje-y-paas-propios"
+   "grupo": "g-paneles-de-auto-hospedaje-y-paas-propios",
+   "complejidad": 2
   },
   {
    "id": "frp",
@@ -31645,8 +31645,8 @@
     "no_api"
    ],
    "puntuacion": 67,
-   "complejidad": 2,
-   "grupo": "g-redes-privadas-tipo-mesh-wireguard"
+   "grupo": "g-redes-privadas-tipo-mesh-wireguard",
+   "complejidad": 2
   },
   {
    "id": "discord-js",
@@ -31726,8 +31726,8 @@
     "no_api"
    ],
    "puntuacion": 77,
-   "complejidad": 2,
-   "grupo": "g-chat-de-equipo-auto-hospedado"
+   "grupo": "g-chat-de-equipo-auto-hospedado",
+   "complejidad": 2
   },
   {
    "id": "mattermost",
@@ -31768,8 +31768,8 @@
     "no_api"
    ],
    "puntuacion": 72,
-   "complejidad": 2,
-   "grupo": "g-chat-de-equipo-auto-hospedado"
+   "grupo": "g-chat-de-equipo-auto-hospedado",
+   "complejidad": 2
   },
   {
    "id": "synapse",
@@ -31884,8 +31884,8 @@
     "no_api"
    ],
    "puntuacion": 61,
-   "complejidad": 3,
-   "grupo": "g-help-desk-y-tickets"
+   "grupo": "g-help-desk-y-tickets",
+   "complejidad": 3
   },
   {
    "id": "freescout",
@@ -31925,8 +31925,8 @@
     "no_api"
    ],
    "puntuacion": 58,
-   "complejidad": 2,
-   "grupo": "g-help-desk-y-tickets"
+   "grupo": "g-help-desk-y-tickets",
+   "complejidad": 2
   },
   {
    "id": "espocrm",
@@ -31968,8 +31968,8 @@
     "no_api"
    ],
    "puntuacion": 53,
-   "complejidad": 2,
-   "grupo": "g-crm-y-erp-auto-hospedados"
+   "grupo": "g-crm-y-erp-auto-hospedados",
+   "complejidad": 2
   },
   {
    "id": "easyappointments",
@@ -32009,8 +32009,8 @@
     "no_api"
    ],
    "puntuacion": 46,
-   "complejidad": 2,
-   "grupo": "g-reservas-y-citas"
+   "grupo": "g-reservas-y-citas",
+   "complejidad": 2
   },
   {
    "id": "zed",
@@ -32091,8 +32091,8 @@
     "api"
    ],
    "puntuacion": 54,
-   "complejidad": 1,
-   "grupo": "g-agentes-que-resuelven-issues-de-software"
+   "grupo": "g-agentes-que-resuelven-issues-de-software",
+   "complejidad": 1
   },
   {
    "id": "caddy",
@@ -32132,8 +32132,8 @@
     "no_api"
    ],
    "puntuacion": 70,
-   "complejidad": 2,
-   "grupo": "g-proxies-inversos-con-https-automatico"
+   "grupo": "g-proxies-inversos-con-https-automatico",
+   "complejidad": 2
   },
   {
    "id": "traefik",
@@ -32173,8 +32173,8 @@
     "no_api"
    ],
    "puntuacion": 69,
-   "complejidad": 2,
-   "grupo": "g-proxies-inversos-con-https-automatico"
+   "grupo": "g-proxies-inversos-con-https-automatico",
+   "complejidad": 2
   },
   {
    "id": "appwrite",
@@ -32215,8 +32215,8 @@
     "no_api"
    ],
    "puntuacion": 73,
-   "complejidad": 2,
-   "grupo": "g-backends-como-servicio-auto-hospedados"
+   "grupo": "g-backends-como-servicio-auto-hospedados",
+   "complejidad": 2
   },
   {
    "id": "portainer",
@@ -32294,8 +32294,8 @@
     "no_api"
    ],
    "puntuacion": 64,
-   "complejidad": 2,
-   "grupo": "g-redes-privadas-tipo-mesh-wireguard"
+   "grupo": "g-redes-privadas-tipo-mesh-wireguard",
+   "complejidad": 2
   },
   {
    "id": "wg-easy",
@@ -32456,8 +32456,8 @@
     "local_model"
    ],
    "puntuacion": 61,
-   "complejidad": 3,
-   "grupo": "g-fine-tuning-de-llm"
+   "grupo": "g-fine-tuning-de-llm",
+   "complejidad": 3
   },
   {
    "id": "openllmetry",
@@ -32535,8 +32535,8 @@
     "no_api"
    ],
    "puntuacion": 50,
-   "complejidad": 2,
-   "grupo": "g-observabilidad-y-trazas-de-llm"
+   "grupo": "g-observabilidad-y-trazas-de-llm",
+   "complejidad": 2
   },
   {
    "id": "ray",
@@ -32809,8 +32809,8 @@
     "no_api"
    ],
    "puntuacion": 67,
-   "complejidad": 3,
-   "grupo": "g-frameworks-de-deep-learning"
+   "grupo": "g-frameworks-de-deep-learning",
+   "complejidad": 3
   },
   {
    "id": "pytorch-lightning",
@@ -32888,8 +32888,8 @@
     "local_model"
    ],
    "puntuacion": 70,
-   "complejidad": 4,
-   "grupo": "g-aprendizaje-por-refuerzo-para-llm"
+   "grupo": "g-aprendizaje-por-refuerzo-para-llm",
+   "complejidad": 4
   },
   {
    "id": "openrlhf",
@@ -32930,8 +32930,8 @@
     "local_model"
    ],
    "puntuacion": 56,
-   "complejidad": 4,
-   "grupo": "g-aprendizaje-por-refuerzo-para-llm"
+   "grupo": "g-aprendizaje-por-refuerzo-para-llm",
+   "complejidad": 4
   },
   {
    "id": "accelerate",
@@ -33049,8 +33049,8 @@
     "no_api"
    ],
    "puntuacion": 76,
-   "complejidad": 2,
-   "grupo": "g-procesamiento-de-datos-tabulares"
+   "grupo": "g-procesamiento-de-datos-tabulares",
+   "complejidad": 2
   },
   {
    "id": "dbt",
@@ -33132,8 +33132,8 @@
     "no_api"
    ],
    "puntuacion": 70,
-   "complejidad": 2,
-   "grupo": "g-apps-web-de-datos-en-python"
+   "grupo": "g-apps-web-de-datos-en-python",
+   "complejidad": 2
   },
   {
    "id": "nicegui",
@@ -33177,8 +33177,8 @@
     "no_api"
    ],
    "puntuacion": 68,
-   "complejidad": 2,
-   "grupo": "g-apps-web-de-datos-en-python"
+   "grupo": "g-apps-web-de-datos-en-python",
+   "complejidad": 2
   },
   {
    "id": "panel",
@@ -33222,8 +33222,8 @@
     "no_api"
    ],
    "puntuacion": 56,
-   "complejidad": 2,
-   "grupo": "g-apps-web-de-datos-en-python"
+   "grupo": "g-apps-web-de-datos-en-python",
+   "complejidad": 2
   },
   {
    "id": "clickhouse",
@@ -33496,8 +33496,8 @@
     "no_api"
    ],
    "puntuacion": 78,
-   "complejidad": 2,
-   "grupo": "g-motores-de-videojuegos"
+   "grupo": "g-motores-de-videojuegos",
+   "complejidad": 2
   },
   {
    "id": "pixijs",
@@ -33578,8 +33578,8 @@
     "no_api"
    ],
    "puntuacion": 67,
-   "complejidad": 2,
-   "grupo": "g-motores-3d-para-la-web"
+   "grupo": "g-motores-3d-para-la-web",
+   "complejidad": 2
   },
   {
    "id": "playcanvas",
@@ -33621,8 +33621,8 @@
     "no_api"
    ],
    "puntuacion": 66,
-   "complejidad": 2,
-   "grupo": "g-motores-3d-para-la-web"
+   "grupo": "g-motores-3d-para-la-web",
+   "complejidad": 2
   },
   {
    "id": "bevy",
@@ -33663,8 +33663,8 @@
     "no_api"
    ],
    "puntuacion": 66,
-   "complejidad": 2,
-   "grupo": "g-motores-de-videojuegos"
+   "grupo": "g-motores-de-videojuegos",
+   "complejidad": 2
   },
   {
    "id": "freecad",
@@ -33939,8 +33939,8 @@
     "no_api"
    ],
    "puntuacion": 68,
-   "complejidad": 2,
-   "grupo": "g-etiquetado-de-datos-para-vision"
+   "grupo": "g-etiquetado-de-datos-para-vision",
+   "complejidad": 2
   },
   {
    "id": "dlib",
@@ -34102,8 +34102,8 @@
     "local_model"
    ],
    "puntuacion": 66,
-   "complejidad": 3,
-   "grupo": "g-clonacion-de-voz-y-tts-multilingue"
+   "grupo": "g-clonacion-de-voz-y-tts-multilingue",
+   "complejidad": 3
   },
   {
    "id": "audacity",
@@ -34222,8 +34222,8 @@
     "local_model"
    ],
    "puntuacion": 67,
-   "complejidad": 4,
-   "grupo": "g-generacion-de-musica"
+   "grupo": "g-generacion-de-musica",
+   "complejidad": 4
   },
   {
    "id": "ten-framework",
@@ -34266,8 +34266,8 @@
     "api"
    ],
    "puntuacion": 46,
-   "complejidad": 3,
-   "grupo": "g-agentes-de-voz-en-tiempo-real"
+   "grupo": "g-agentes-de-voz-en-tiempo-real",
+   "complejidad": 3
   },
   {
    "id": "motion-canvas",
@@ -34309,8 +34309,8 @@
     "no_api"
    ],
    "puntuacion": 58,
-   "complejidad": 2,
-   "grupo": "g-video-y-escenas-por-codigo"
+   "grupo": "g-video-y-escenas-por-codigo",
+   "complejidad": 2
   },
   {
    "id": "revideo",
@@ -34352,8 +34352,8 @@
     "no_api"
    ],
    "puntuacion": 51,
-   "complejidad": 2,
-   "grupo": "g-video-y-escenas-por-codigo"
+   "grupo": "g-video-y-escenas-por-codigo",
+   "complejidad": 2
   },
   {
    "id": "d2",
@@ -34395,8 +34395,8 @@
     "no_api"
    ],
    "puntuacion": 62,
-   "complejidad": 1,
-   "grupo": "g-diagramas-como-codigo"
+   "grupo": "g-diagramas-como-codigo",
+   "complejidad": 1
   },
   {
    "id": "drawio",
@@ -34476,8 +34476,8 @@
     "no_api"
    ],
    "puntuacion": 53,
-   "complejidad": 1,
-   "grupo": "g-diagramas-como-codigo"
+   "grupo": "g-diagramas-como-codigo",
+   "complejidad": 1
   },
   {
    "id": "kroki",
@@ -34718,8 +34718,8 @@
     "no_api"
    ],
    "puntuacion": 66,
-   "complejidad": 2,
-   "grupo": "g-automatizacion-de-navegador-y-pruebas-e2e"
+   "grupo": "g-automatizacion-de-navegador-y-pruebas-e2e",
+   "complejidad": 2
   },
   {
    "id": "webdriverio",
@@ -34764,8 +34764,8 @@
     "no_api"
    ],
    "puntuacion": 60,
-   "complejidad": 2,
-   "grupo": "g-automatizacion-de-navegador-y-pruebas-e2e"
+   "grupo": "g-automatizacion-de-navegador-y-pruebas-e2e",
+   "complejidad": 2
   },
   {
    "id": "ladybird",
@@ -34806,8 +34806,8 @@
     "no_api"
    ],
    "puntuacion": 72,
-   "complejidad": 4,
-   "grupo": "g-motores-de-navegador-independientes"
+   "grupo": "g-motores-de-navegador-independientes",
+   "complejidad": 4
   },
   {
    "id": "servo",
@@ -34849,8 +34849,8 @@
     "local_model"
    ],
    "puntuacion": 59,
-   "complejidad": 4,
-   "grupo": "g-motores-de-navegador-independientes"
+   "grupo": "g-motores-de-navegador-independientes",
+   "complejidad": 4
   },
   {
    "id": "amass",
@@ -35078,8 +35078,8 @@
     "no_api"
    ],
    "puntuacion": 67,
-   "complejidad": 4,
-   "grupo": "g-frameworks-de-c2-y-post-explotacion"
+   "grupo": "g-frameworks-de-c2-y-post-explotacion",
+   "complejidad": 4
   },
   {
    "id": "atomic-red-team",
@@ -35304,8 +35304,8 @@
     "no_api"
    ],
    "puntuacion": 68,
-   "complejidad": 1,
-   "grupo": "g-escaneres-de-vulnerabilidades-de-contenedores"
+   "grupo": "g-escaneres-de-vulnerabilidades-de-contenedores",
+   "complejidad": 1
   },
   {
    "id": "suricata",
@@ -35641,8 +35641,8 @@
     "reference"
    ],
    "puntuacion": 66,
-   "complejidad": 1,
-   "grupo": "g-listas-de-payloads-y-diccionarios"
+   "grupo": "g-listas-de-payloads-y-diccionarios",
+   "complejidad": 1
   },
   {
    "id": "payloadsallthethings",
@@ -35682,8 +35682,8 @@
     "reference"
    ],
    "puntuacion": 63,
-   "complejidad": 1,
-   "grupo": "g-listas-de-payloads-y-diccionarios"
+   "grupo": "g-listas-de-payloads-y-diccionarios",
+   "complejidad": 1
   },
   {
    "id": "evilginx2",
@@ -35905,8 +35905,8 @@
     "no_api"
    ],
    "puntuacion": 56,
-   "complejidad": 1,
-   "grupo": "g-fuzzing-de-rutas-y-contenido-web"
+   "grupo": "g-fuzzing-de-rutas-y-contenido-web",
+   "complejidad": 1
   },
   {
    "id": "feroxbuster",
@@ -35946,8 +35946,8 @@
     "no_api"
    ],
    "puntuacion": 57,
-   "complejidad": 1,
-   "grupo": "g-fuzzing-de-rutas-y-contenido-web"
+   "grupo": "g-fuzzing-de-rutas-y-contenido-web",
+   "complejidad": 1
   },
   {
    "id": "dirsearch",
@@ -35986,8 +35986,8 @@
     "no_api"
    ],
    "puntuacion": 58,
-   "complejidad": 1,
-   "grupo": "g-fuzzing-de-rutas-y-contenido-web"
+   "grupo": "g-fuzzing-de-rutas-y-contenido-web",
+   "complejidad": 1
   },
   {
    "id": "rustscan",
@@ -36133,8 +36133,8 @@
     "no_api"
    ],
    "puntuacion": 75,
-   "complejidad": 1,
-   "grupo": "g-aplicaciones-web-vulnerables-para-practicar"
+   "grupo": "g-aplicaciones-web-vulnerables-para-practicar",
+   "complejidad": 1
   },
   {
    "id": "certipy",
@@ -36353,8 +36353,8 @@
     "no_api"
    ],
    "puntuacion": 48,
-   "complejidad": 4,
-   "grupo": "g-frameworks-de-c2-y-post-explotacion"
+   "grupo": "g-frameworks-de-c2-y-post-explotacion",
+   "complejidad": 4
   },
   {
    "id": "empire",
@@ -36393,8 +36393,8 @@
     "no_api"
    ],
    "puntuacion": 60,
-   "complejidad": 4,
-   "grupo": "g-frameworks-de-c2-y-post-explotacion"
+   "grupo": "g-frameworks-de-c2-y-post-explotacion",
+   "complejidad": 4
   },
   {
    "id": "kube-bench",
@@ -36468,8 +36468,8 @@
     "no_api"
    ],
    "puntuacion": 70,
-   "complejidad": 1,
-   "grupo": "g-generadores-de-sbom"
+   "grupo": "g-generadores-de-sbom",
+   "complejidad": 1
   },
   {
    "id": "cosign",
@@ -36541,8 +36541,8 @@
     "no_api"
    ],
    "puntuacion": 77,
-   "complejidad": 1,
-   "grupo": "g-analisis-de-dependencias-vulnerables"
+   "grupo": "g-analisis-de-dependencias-vulnerables",
+   "complejidad": 1
   },
   {
    "id": "pacu",
@@ -37048,8 +37048,8 @@
     "no_api"
    ],
    "puntuacion": 62,
-   "complejidad": 2,
-   "grupo": "g-bloqueo-de-ip-por-comportamiento"
+   "grupo": "g-bloqueo-de-ip-por-comportamiento",
+   "complejidad": 2
   },
   {
    "id": "coreruleset",
@@ -37271,8 +37271,8 @@
     "no_api"
    ],
    "puntuacion": 39,
-   "complejidad": 1,
-   "grupo": "g-proxies-de-pruebas-de-aplicaciones-web"
+   "grupo": "g-proxies-de-pruebas-de-aplicaciones-web",
+   "complejidad": 1
   },
   {
    "id": "detection-rules",
@@ -37527,8 +37527,8 @@
     "no_api"
    ],
    "puntuacion": 54,
-   "complejidad": 1,
-   "grupo": "g-gestores-de-contrasenas"
+   "grupo": "g-gestores-de-contrasenas",
+   "complejidad": 1
   },
   {
    "id": "formbricks",
@@ -37607,8 +37607,8 @@
     "no_api"
    ],
    "puntuacion": 64,
-   "complejidad": 3,
-   "grupo": "g-chat-de-equipo-auto-hospedado"
+   "grupo": "g-chat-de-equipo-auto-hospedado",
+   "complejidad": 3
   },
   {
    "id": "element-web",
@@ -37684,8 +37684,8 @@
     "no_api"
    ],
    "puntuacion": 68,
-   "complejidad": 3,
-   "grupo": "g-proveedores-de-identidad-y-sso"
+   "grupo": "g-proveedores-de-identidad-y-sso",
+   "complejidad": 3
   },
   {
    "id": "keycloak",
@@ -37724,8 +37724,8 @@
     "no_api"
    ],
    "puntuacion": 67,
-   "complejidad": 3,
-   "grupo": "g-proveedores-de-identidad-y-sso"
+   "grupo": "g-proveedores-de-identidad-y-sso",
+   "complejidad": 3
   },
   {
    "id": "dagger",
@@ -37803,8 +37803,8 @@
     "no_api"
    ],
    "puntuacion": 45,
-   "complejidad": 2,
-   "grupo": "g-crm-y-erp-auto-hospedados"
+   "grupo": "g-crm-y-erp-auto-hospedados",
+   "complejidad": 2
   },
   {
    "id": "dependency-track",
@@ -37922,8 +37922,8 @@
     "no_api"
    ],
    "puntuacion": 60,
-   "complejidad": 1,
-   "grupo": "g-analisis-de-dependencias-vulnerables"
+   "grupo": "g-analisis-de-dependencias-vulnerables",
+   "complejidad": 1
   },
   {
    "id": "modsecurity",
@@ -37965,8 +37965,8 @@
     "local_model"
    ],
    "puntuacion": 66,
-   "complejidad": 4,
-   "grupo": "g-waf-compatibles-con-seclang"
+   "grupo": "g-waf-compatibles-con-seclang",
+   "complejidad": 4
   },
   {
    "id": "coraza",
@@ -38006,8 +38006,8 @@
     "no_api"
    ],
    "puntuacion": 62,
-   "complejidad": 2,
-   "grupo": "g-waf-compatibles-con-seclang"
+   "grupo": "g-waf-compatibles-con-seclang",
+   "complejidad": 2
   },
   {
    "id": "nettacker",
@@ -38085,8 +38085,8 @@
     "no_api"
    ],
    "puntuacion": 68,
-   "complejidad": 1,
-   "grupo": "g-modelado-de-amenazas"
+   "grupo": "g-modelado-de-amenazas",
+   "complejidad": 1
   },
   {
    "id": "webgoat",
@@ -38127,8 +38127,8 @@
     "no_api"
    ],
    "puntuacion": 55,
-   "complejidad": 1,
-   "grupo": "g-aplicaciones-web-vulnerables-para-practicar"
+   "grupo": "g-aplicaciones-web-vulnerables-para-practicar",
+   "complejidad": 1
   },
   {
    "id": "wstg",
@@ -38649,8 +38649,8 @@
     "no_api"
    ],
    "puntuacion": 60,
-   "complejidad": 1,
-   "grupo": "g-analisis-de-dependencias-vulnerables"
+   "grupo": "g-analisis-de-dependencias-vulnerables",
+   "complejidad": 1
   },
   {
    "id": "cdxgen",
@@ -38692,8 +38692,8 @@
     "no_api"
    ],
    "puntuacion": 63,
-   "complejidad": 1,
-   "grupo": "g-generadores-de-sbom"
+   "grupo": "g-generadores-de-sbom",
+   "complejidad": 1
   },
   {
    "id": "securecodebox",
@@ -38854,8 +38854,8 @@
     "no_api"
    ],
    "puntuacion": 59,
-   "complejidad": 2,
-   "grupo": "g-modelado-de-amenazas"
+   "grupo": "g-modelado-de-amenazas",
+   "complejidad": 2
   },
   {
    "id": "java-html-sanitizer",
@@ -41828,8 +41828,8 @@
     "api"
    ],
    "puntuacion": 76,
-   "complejidad": 3,
-   "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia"
+   "grupo": "g-capas-de-memoria-para-apps-y-agentes-de-ia",
+   "complejidad": 3
   },
   {
    "id": "harnessminusminus",
@@ -42282,6 +42282,85 @@
     "local_model"
    ],
    "puntuacion": 49,
+   "complejidad": 3
+  },
+  {
+   "id": "advisoryguard",
+   "name": "AdvisoryGuard",
+   "cat": 16,
+   "sub": "defensa",
+   "role": "app",
+   "exec": "local",
+   "setup": "easy",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "avisos de seguridad",
+    "OSV",
+    "CVSS",
+    "revisión de cambios"
+   ],
+   "stars": 1224,
+   "gh": "zuhairhalawa/AdvisoryGuard",
+   "lib": false,
+   "pick": false,
+   "one": "Compara dos versiones de un aviso de seguridad y marca si se perdieron datos de severidad o cambiaron los rangos de versiones afectados.",
+   "alt": [],
+   "doc": "human/fichas/advisoryguard.md",
+   "github_id": 1434694809,
+   "lang": "TypeScript",
+   "license": "MIT",
+   "added_at": "2026-12-23",
+   "github_checked": "2026-12-23",
+   "goals": [
+    "seguridad"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api"
+   ],
+   "puntuacion": 54,
+   "complejidad": 1
+  },
+  {
+   "id": "nvidia-dynamo",
+   "name": "NVIDIA Dynamo",
+   "cat": 23,
+   "sub": "serving",
+   "role": "platform",
+   "exec": "local",
+   "setup": "heavy",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "GPU",
+    "inferencia",
+    "Kubernetes",
+    "vLLM",
+    "SGLang",
+    "TensorRT-LLM"
+   ],
+   "stars": 8763,
+   "gh": "ai-dynamo/dynamo",
+   "lib": false,
+   "pick": false,
+   "one": "Coordina servidores de inferencia como vLLM y SGLang para repartir solicitudes y reutilizar memoria entre equipos con GPU.",
+   "alt": [],
+   "doc": "human/fichas/nvidia-dynamo.md",
+   "github_id": 942206898,
+   "lang": "Rust",
+   "license": "Apache-2.0",
+   "added_at": "2026-12-23",
+   "github_checked": "2026-12-23",
+   "goals": [
+    "local"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api",
+    "local_model"
+   ],
+   "puntuacion": 71,
    "complejidad": 3
   }
  ],

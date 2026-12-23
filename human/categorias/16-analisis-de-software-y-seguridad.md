@@ -4,7 +4,7 @@
 
 Depuradores, descompiladores, análisis de binarios, pruebas de intrusión, detección y seguridad de nube. Trabaja sobre sistemas propios o con autorización escrita y separa análisis, pruebas activas y defensa.
 
-145 repos · 14 secciones
+146 repos · 14 secciones
 
 ## Puntos de partida
 
@@ -26,7 +26,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 - [Detección, SIEM e IDS](#detección-siem-e-ids) — 15 repos
 - [Nube, contenedores e IaC](#nube-contenedores-e-iac) — 12 repos
 - [Análisis y pruebas con agentes](#análisis-y-pruebas-con-agentes) — 5 repos
-- [Protección y verificación de software](#protección-y-verificación-de-software) — 18 repos
+- [Protección y verificación de software](#protección-y-verificación-de-software) — 19 repos
 - [Directorios y aprendizaje](#directorios-y-aprendizaje) — 15 repos
 - [Skills de análisis y seguridad](#skills-de-análisis-y-seguridad) — 4 repos
 - [Respuesta a incidentes y forense](#respuesta-a-incidentes-y-forense) — 5 repos
@@ -196,6 +196,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [OWASP Threat Dragon](../fichas/threat-dragon.md) | Herramienta OWASP de modelado de amenazas: diagramas de flujo de datos con amenazas STRIDE, LINDDUN o CIA, en escritorio o web. | Tu objetivo encaja con estos ejemplos: modelar las amenazas de una API nueva durante el diseño; documentar mitigaciones STRIDE para una revisión de arquitectura | Sin clave propia de API de IA en la ruta básica |
 | [OWASP Noir](../fichas/noir.md) | Descubre endpoints y parámetros en el código fuente (y API ocultas) para mapear la superficie de ataque y alimentar pruebas DAST. | Tu objetivo encaja con estos ejemplos: listar todos los endpoints de un repositorio propio antes de un pentest; pasar endpoints descubiertos a ZAP para un escaneo autorizado | Sin clave propia de API de IA en la ruta básica |
 | [OWASP dep-scan](../fichas/dep-scan.md) | Auditoría OWASP de riesgo en dependencias: vulnerabilidades, avisos, licencias y alcanzabilidad a partir de SBOM CycloneDX generados con cdxgen. | Tu objetivo encaja con estos ejemplos: auditar las dependencias de un repositorio en CI; priorizar CVE alcanzables en un proyecto Java o JavaScript | Sin clave propia de API de IA en la ruta básica |
+| [AdvisoryGuard](../fichas/advisoryguard.md) | Compara dos versiones de un aviso de seguridad y marca si se perdieron datos de severidad o cambiaron los rangos de versiones afectados. | Tu objetivo encaja con estos ejemplos: Detectar que una edición al nombre de un paquete quitó la severidad de un aviso ficticio.; Comprobar en una revisión de Git si un cambio de formato también modificó las versiones afectadas. | Sin clave propia de API de IA en la ruta básica |
 | [OWASP pytm](../fichas/pytm.md) | Modelado de amenazas como código en Python: describe el sistema y obtén diagramas de flujo, secuencia y un informe de amenazas. | Tu objetivo encaja con estos ejemplos: versionar el modelo de amenazas junto al código de un servicio; generar informes de amenazas en CI | Sin clave propia de API de IA en la ruta básica |
 | [cdxgen](../fichas/cdxgen.md) | Generador de SBOM CycloneDX del ecosistema OWASP para código fuente, contenedores y binarios en decenas de lenguajes y gestores de paquetes. | Tu objetivo encaja con estos ejemplos: generar el SBOM de cada release en CI; inventariar componentes de una imagen Docker propia | Sin clave propia de API de IA en la ruta básica |
 | [OWASP Java HTML Sanitizer](../fichas/java-html-sanitizer.md) | Biblioteca Java de OWASP que limpia HTML de terceros con políticas configurables para incrustarlo sin riesgo de XSS. | Tu objetivo encaja con estos ejemplos: permitir HTML enriquecido de usuarios en comentarios sin XSS; sanear contenido importado de fuentes externas | Sin clave propia de API de IA en la ruta básica |

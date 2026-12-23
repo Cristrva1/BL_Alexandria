@@ -1050,12 +1050,13 @@ El código generado por agentes suele dejar huecos conocidos en el inicio de ses
 3. Escanea el código con análisis estático (Semgrep, CodeQL) o con un escáner con IA como Codex Security.
 4. Usa revisores que intenten refutar cada hallazgo y quédate solo con lo comprobado.
 5. Con dos cuentas ficticias de tu app de prueba, verifica que cada cuenta pueda leer su propio registro y reciba una denegación al pedir el de la otra. Guarda ambos casos en la prueba automatizada del servidor.
+6. Abre la versión publicada de OWASP ASVS y elige el control de autorización que corresponda a ese recorrido. Anota la versión del estándar, el identificador del requisito y el enlace a tu prueba. Si cambia el requisito o la aplicación, vuelve a comprobar el caso.
 
 **Por qué ayuda:** Cierras los fallos más comunes antes de que otra persona los encuentre.
 
 **Antes de usarla:** Los pentesters autónomos como Shannon intentan explotar vulnerabilidades: úsalos solo en entornos de prueba autorizados y sobre sistemas propios.
 
-Fuentes: [Repositorio de Codex Security](https://github.com/openai/codex-security) · [Skill de auditoría de seguridad de Cloudflare](https://github.com/cloudflare/security-audit-skill) · [Repositorio de Shannon](https://github.com/KeygraphHQ/shannon) · [Repositorio de open-code-review](https://github.com/alibaba/open-code-review) · [OWASP: comprobar la autorización en cada solicitud](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)
+Fuentes: [Repositorio de Codex Security](https://github.com/openai/codex-security) · [Skill de auditoría de seguridad de Cloudflare](https://github.com/cloudflare/security-audit-skill) · [Repositorio de Shannon](https://github.com/KeygraphHQ/shannon) · [Repositorio de open-code-review](https://github.com/alibaba/open-code-review) · [OWASP: comprobar la autorización en cada solicitud](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html) · [OWASP, estándar público de verificación de aplicaciones](https://owasp.org/projects/asvs/)
 
 ### Lista de comprobación legal y básica antes de publicar una web
 
@@ -1138,12 +1139,13 @@ Mantén un conjunto de tareas reales con su respuesta correcta y vuelve a ejecut
 4. Pide además una revisión que corrija lo seguro y liste el resto para que lo decidas tú.
 5. Si el agente dice que guardó algo, abre el destino de prueba y verifica qué quedó guardado. Con una lista ficticia, pide crear una sola tarea y añade un caso que debe pedir información. Anota si la salida y el estado final coinciden con lo esperado.
 6. Para probar una habilidad, prepara dos casos ficticios. En uno, el agente debe activarla y completar la tarea. En el otro, debe continuar sin ella. Con el mismo modelo, registra por separado la activación de la habilidad y el resultado observable.
+7. Antes de usar un modelo como evaluador, marca a mano qué respuestas aprueban en una muestra ficticia. Reserva casos distintos para comprobar el acuerdo con tu criterio. Si ambos discrepan, revisa la regla y registra el desacuerdo antes de comparar modelos.
 
 **Por qué ayuda:** Decides con datos propios en lugar de con benchmarks ajenos o impresiones.
 
 **Antes de usarla:** Un conjunto pequeño no lo cubre todo: amplíalo cuando aparezcan fallos nuevos y no lo confundas con una evaluación de seguridad formal.
 
-Fuentes: [Claude: definir criterios de éxito y crear evaluaciones](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) · [Anthropic: recomendaciones para evaluaciones de seguridad de modelos](https://www.anthropic.com/research/building-strong-safety-evaluations) · [Publicación en X: pasos para operar una empresa con agentes](https://x.com/gregisenberg/status/2121331227009364340) · [Publicación en X: revisar proyectos con cada modelo nuevo](https://x.com/alexalbert__/status/2119884951550386671) · [Anthropic, verificar el resultado que deja un agente](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) · [OpenAI, evaluar habilidades de agentes con pruebas repetibles](https://developers.openai.com/blog/eval-skills) · [OpenAI, buenas prácticas para evaluaciones](https://developers.openai.com/api/docs/guides/evaluation-best-practices)
+Fuentes: [Claude: definir criterios de éxito y crear evaluaciones](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) · [Anthropic: recomendaciones para evaluaciones de seguridad de modelos](https://www.anthropic.com/research/building-strong-safety-evaluations) · [Publicación en X: pasos para operar una empresa con agentes](https://x.com/gregisenberg/status/2121331227009364340) · [Publicación en X: revisar proyectos con cada modelo nuevo](https://x.com/alexalbert__/status/2119884951550386671) · [Anthropic, verificar el resultado que deja un agente](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) · [OpenAI, evaluar habilidades de agentes con pruebas repetibles](https://developers.openai.com/blog/eval-skills) · [OpenAI, buenas prácticas para evaluaciones](https://developers.openai.com/api/docs/guides/evaluation-best-practices) · [Eugene Yan, etiquetas humanas y evaluación de producto](https://eugeneyan.com/writing/product-evals)
 
 ### Llevar un PR hasta la fusión con /code-review, /ship y /steward
 

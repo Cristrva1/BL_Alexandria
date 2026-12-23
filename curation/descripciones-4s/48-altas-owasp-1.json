@@ -114,6 +114,12 @@
      "id": "osv-scanner",
      "motivo": "OSV-Scanner contrasta resultados con la base OSV y reduce falsos negativos.",
      "orden_instalacion": "Ejecuta ambos en CI y compara hallazgos."
+    },
+    {
+     "id": "advisoryguard",
+     "motivo": "Combinación recíproca: AdvisoryGuard lo enlaza como «Complementa la revisión de metadatos con el análisis de dependencias del propio proyecto».",
+     "orden_instalacion": "Orden indicado desde AdvisoryGuard: sin orden específico",
+     "reciproca_de": "advisoryguard"
     }
    ],
    "fuentes": [

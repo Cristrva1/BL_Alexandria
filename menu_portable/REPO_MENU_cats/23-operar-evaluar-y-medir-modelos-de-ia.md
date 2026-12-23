@@ -528,6 +528,36 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `dspy`, `transformers`, `deepeval`, `ragas`, `qlib`, `airflow`
 **Alternativas (elige una):** `langfuse`
 
+## `nvidia-dynamo`
+role=platform · exec=local · setup=heavy · mcp=False · prov=— · tags=GPU,inferencia,Kubernetes,vLLM,SGLang,TensorRT-LLM
+
+**Qué es:** Coordina servidores de inferencia como vLLM y SGLang para repartir solicitudes y reutilizar memoria entre equipos con GPU.
+**Stack:** Rust, Cargo.toml, pyproject.toml
+**Acceso y costes:**
+- API de IA: Sin clave propia de API de IA en la ruta básica. El ejemplo expone una API HTTP en tu equipo. No necesita una clave de OpenAI ni una API de inferencia de pago.
+- Claude Code: Integración no documentada
+- Codex: Integración no documentada
+- Antigravity: Integración no documentada
+- Modelos locales: Modelos locales documentados. La GPU del equipo procesa el modelo público del inicio rápido una vez descargados sus pesos. Un modelo restringido puede pedir un token y condiciones diferentes.
+- Coste: Sin pago a un modelo en la ruta básica. El código principal está bajo Apache-2.0; consulta las notas de licencia de datos de prueba. La prueba con equipo propio y Qwen público no exige contratar un servicio. GPU alquilada, electricidad y operación se pagan aparte si aplican.
+- Equipo: GPU o infraestructura especializada. Linux, GPU y controlador según la matriz de compatibilidad, Docker Engine con NVIDIA Container Toolkit y espacio para la imagen y los pesos.
+**Repo:** https://github.com/ai-dynamo/dynamo
+
+**Instalación** [?]:
+
+```
+Seguir la instalación original: https://github.com/ai-dynamo/dynamo/blob/main/README.md
+```
+
+_No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Servir un modelo Qwen pequeño en una GPU propia desde una aplicación que usa una API compatible con OpenAI.; Probar el contenedor auxiliar para un motor vLLM ya conocido antes de preparar un clúster compartido.
+**Evita si:** no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones
+**Primera prueba propuesta:** Usa el inicio rápido v1.8.0 con una GPU compatible y envía la petición local del README.
+**Qué comprobar:** El JSON de respuesta contiene una salida generada por el modelo Qwen registrado.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `vllm`, `sglang`, `tensorrt-llm`
+
 ## `omniroute`
 role=platform · exec=hybrid · setup=heavy · mcp=False · prov=local · tags=serving,server,typescript
 
@@ -865,7 +895,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Primera prueba propuesta:** Comprueba la matriz de hardware y ejecuta el ejemplo mínimo de inferencia antes de optimizar
 **Qué comprobar:** Puedes relacionar motor, modelo y configuración de memoria
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `litellm`, `open-webui`, `transformers`, `deepseek-v3`, `gpustack`
+**Combina con:** `litellm`, `open-webui`, `transformers`, `deepseek-v3`, `gpustack`, `nvidia-dynamo`
 
 ## `toon-format`
 role=library · exec=local · setup=medium · mcp=False · prov=— · tags=json,tokens,typescript,contexto

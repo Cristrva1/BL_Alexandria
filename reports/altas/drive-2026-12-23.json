@@ -1,0 +1,71 @@
+{
+  "lote": "drive-2026-12-23",
+  "checked_at": "2026-12-23",
+  "added": [
+    {
+      "id": "advisoryguard",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "zuhairhalawa/AdvisoryGuard",
+      "github_id": 1434694809,
+      "stars": 1224,
+      "license": "MIT",
+      "pushed_at": "2026-12-21",
+      "archived": false,
+      "topics": [
+        "cli",
+        "cvss",
+        "osv",
+        "security",
+        "security-advisories",
+        "supply-chain-security",
+        "typescript"
+      ],
+      "homepage": "https://www.npmjs.com/package/advisoryguard",
+      "default_branch": "main",
+      "language": "TypeScript",
+      "description": "Catch accidental data loss and risky metadata changes in security advisories before publication."
+    },
+    {
+      "id": "nvidia-dynamo",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "ai-dynamo/dynamo",
+      "github_id": 942206898,
+      "stars": 8763,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-23",
+      "archived": false,
+      "topics": [
+        "diffusion",
+        "disaggregated-serving",
+        "kubernetes",
+        "llm-inference",
+        "omni",
+        "routing-engine",
+        "rust",
+        "sglang",
+        "tensorrt-llm",
+        "vllm"
+      ],
+      "homepage": "https://docs.nvidia.com/dynamo/latest",
+      "default_branch": "main",
+      "language": "Rust",
+      "description": "A Datacenter Scale Distributed Inference Serving Framework"
+    }
+  ],
+  "skipped": [],
+  "warnings": [],
+  "reciprocal": {
+    "dependency-check": [
+      "advisoryguard"
+    ],
+    "tensorrt-llm": [
+      "nvidia-dynamo"
+    ]
+  },
+  "new_subs": [],
+  "notes": [
+    "Identidades consultadas en GitHub. Las pruebas de instalación se registran por separado."
+  ]
+}

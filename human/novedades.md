@@ -6,6 +6,8 @@ La fecha es la primera aparición del repo en el historial de esta biblioteca. N
 
 | Añadido | Repo | Qué hace | Acceso básico |
 |---|---|---|---|
+| 2026-12-23 | [NVIDIA Dynamo](fichas/nvidia-dynamo.md) | Coordina servidores de inferencia como vLLM y SGLang para repartir solicitudes y reutilizar memoria entre equipos con GPU. | Sin clave propia de API de IA en la ruta básica |
+| 2026-12-23 | [AdvisoryGuard](fichas/advisoryguard.md) | Compara dos versiones de un aviso de seguridad y marca si se perdieron datos de severidad o cambiaron los rangos de versiones afectados. | Sin clave propia de API de IA en la ruta básica |
 | 2026-12-22 | [Spanner Code Graph](fichas/spannercg.md) | Crea un grafo de funciones y referencias del código que varios agentes pueden consultar. Tiene una ruta de pruebas local con Spanner Omni. | Sin clave propia de API de IA en la ruta básica |
 | 2026-12-22 | [Diffusers.js](fichas/diffusers-js.md) | Librería JavaScript para generar imágenes, video o música con modelos de difusión que se ejecutan en un navegador con WebGPU. | Sin clave propia de API de IA en la ruta básica |
 | 2026-12-21 | [Quant Trading Math](fichas/quant-trading-math.md) | Curso y librería Python para practicar estadística, series de tiempo y evaluación de simulaciones de mercado con datos ficticios. | Sin clave propia de API de IA en la ruta básica |

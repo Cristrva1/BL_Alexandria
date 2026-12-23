@@ -96,7 +96,7 @@ Comprender procesos y examinar cómo se comporta el software.
 
 Revisar tráfico, aplicaciones web, contraseñas, rendimiento y endurecimiento.
 
-`aflplusplus`, `aircrack-ng`, `bandit`, `bettercap`, `bla`, `brakeman`, `caido`, `cdxgen`, `codeql`, `crapi`, `defectdojo`, `dep-scan`, `dependency-check`, `dependency-track`, `dirsearch`, `feroxbuster`, `ffuf`, `gobuster`, `gosec`, `hashcat`, `java-html-sanitizer`, `john`, `juice-shop`, `k6`, `locust`, `lynis`, `mitmproxy`, `mobsf`, `nettacker`, `noir`, `nuclei`, `owasp-java-encoder`, `owtf`, `pwntools`, `pytm`, `securecodebox`, `semgrep`, `sqlmap`, `syzkaller`, `threat-dragon`, `webgoat`, `wireshark`, `wpscan`, `wrongsecrets`, `zaproxy`
+`advisoryguard`, `aflplusplus`, `aircrack-ng`, `bandit`, `bettercap`, `bla`, `brakeman`, `caido`, `cdxgen`, `codeql`, `crapi`, `defectdojo`, `dep-scan`, `dependency-check`, `dependency-track`, `dirsearch`, `feroxbuster`, `ffuf`, `gobuster`, `gosec`, `hashcat`, `java-html-sanitizer`, `john`, `juice-shop`, `k6`, `locust`, `lynis`, `mitmproxy`, `mobsf`, `nettacker`, `noir`, `nuclei`, `owasp-java-encoder`, `owtf`, `pwntools`, `pytm`, `securecodebox`, `semgrep`, `sqlmap`, `syzkaller`, `threat-dragon`, `webgoat`, `wireshark`, `wpscan`, `wrongsecrets`, `zaproxy`
 
 ### Pruebas de intrusión autorizadas
 
@@ -480,7 +480,7 @@ Bibliotecas para entrenar o adaptar modelos a tus datos.
 
 Servir modelos y organizar el acceso de tus aplicaciones.
 
-`bentoml`, `claude-code-router`, `gpustack`, `libretranslate`, `litellm`, `omniroute`, `portkey-gateway`, `ray`, `sglang`, `tensorrt-llm`, `vllm`, `xinference`
+`bentoml`, `claude-code-router`, `gpustack`, `libretranslate`, `litellm`, `nvidia-dynamo`, `omniroute`, `portkey-gateway`, `ray`, `sglang`, `tensorrt-llm`, `vllm`, `xinference`
 
 ### Elegir equipo y modelo
 
@@ -682,7 +682,7 @@ Medir resultados y revisar lo que hace una aplicación de IA.
 
 Reducir contexto innecesario y organizar el acceso a modelos.
 
-`bentoml`, `claude-code-router`, `gptcache`, `gpustack`, `harnessminusminus`, `headroom`, `litellm`, `llmlingua`, `omniroute`, `portkey-gateway`, `ray`, `rtk`, `sglang`, `tensorrt-llm`, `toon-format`, `vllm`, `xinference`
+`bentoml`, `claude-code-router`, `gptcache`, `gpustack`, `harnessminusminus`, `headroom`, `litellm`, `llmlingua`, `nvidia-dynamo`, `omniroute`, `portkey-gateway`, `ray`, `rtk`, `sglang`, `tensorrt-llm`, `toon-format`, `vllm`, `xinference`
 
 ### Desarrollo móvil
 

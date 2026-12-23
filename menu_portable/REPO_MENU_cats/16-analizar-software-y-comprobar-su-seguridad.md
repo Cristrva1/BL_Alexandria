@@ -3,6 +3,36 @@
 > Abre este archivo SOLO si tienes finalistas en esta categoría.
 > Cada entrada: desc, stack, instalación, choose/avoid, combina/compite.
 
+## `advisoryguard`
+role=app · exec=local · setup=easy · mcp=False · prov=— · tags=avisos de seguridad,OSV,CVSS,revisión de cambios
+
+**Qué es:** Compara dos versiones de un aviso de seguridad y marca si se perdieron datos de severidad o cambiaron los rangos de versiones afectados.
+**Stack:** TypeScript, package.json
+**Acceso y costes:**
+- API de IA: Sin clave propia de API de IA en la ruta básica. La instalación descarga el paquete de npm. Después la comparación se puede ejecutar sin red ni clave.
+- Claude Code: Integración no documentada
+- Codex: Integración no documentada
+- Antigravity: Integración no documentada
+- Modelos locales: La función básica no necesita un modelo. Las reglas se ejecutan en el equipo con Node.js y sin modelo de IA.
+- Coste: Sin pago a un modelo en la ruta básica. Paquete MIT, instalación y comparación local sin pago obligatorio.
+- Equipo: Equipo normal; revisar dependencias. Node.js 20 o superior. Git es necesario para el modo git-diff; los dos JSON se pueden comparar sin Git.
+**Repo:** https://github.com/zuhairhalawa/AdvisoryGuard
+
+**Instalación** [+]:
+
+```
+npm install --global advisoryguard
+```
+
+_Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Detectar que una edición al nombre de un paquete quitó la severidad de un aviso ficticio.; Comprobar en una revisión de Git si un cambio de formato también modificó las versiones afectadas.
+**Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales
+**Primera prueba propuesta:** Compara los dos JSON del ejemplo oficial con la CLI local.
+**Qué comprobar:** El informe marca AG210 para la pérdida de severidad y el código de salida indica que hace falta revisión.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `osv-scanner`, `syft`, `dependency-check`
+
 ## `aflplusplus`
 role=app · exec=local · setup=hard · mcp=False · prov=— · tags=security
 
@@ -1092,7 +1122,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Primera prueba propuesta:** Instala la CLI con Homebrew como indica el README y analiza el directorio de un proyecto propio.
 **Qué comprobar:** Obtienes un informe HTML con las dependencias y los CVE asociados.
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `dependency-track`, `defectdojo`, `osv-scanner`
+**Combina con:** `dependency-track`, `defectdojo`, `osv-scanner`, `advisoryguard`
 
 ## `dependency-track`
 role=platform · exec=local · setup=medium · mcp=False · prov=— · tags=security,sbom,sca,supply-chain,cyclonedx,java

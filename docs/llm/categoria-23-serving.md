@@ -1,6 +1,6 @@
 # Alexandría para agentes · Serving y gateways de LLM
 
-Categoría 23 «Operar, evaluar y medir modelos de IA» › subcategoría `serving`. 11 repos. Generado el 2026-12-22 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 23 «Operar, evaluar y medir modelos de IA» › subcategoría `serving`. 12 repos. Generado el 2026-12-23 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=23&sub=serving · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -23,6 +23,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `omniroute` | Pasarela local para conectar proveedores de IA, enrutar solicitudes y gestionar… | 3 Avanzado | 77 | MIT (OSI permisiva) | recomendado |
 | `ray` | Motor de cómputo distribuido para IA: escala Python de un portátil a un… | 2 Intermedio | 76 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `litellm` | Gateway/SDK que unifica el acceso a 100+ proveedores de LLM bajo una sola… | 2 Intermedio | 73 | MIT + licencia Enterprise (litellm/enterprise/) (open-core) | alternativa |
+| `nvidia-dynamo` | Coordina servidores de inferencia como vLLM y SGLang para repartir solicitudes… | 3 Avanzado | 71 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `sglang` | Framework de servicio de alto rendimiento para LLM y modelos multimodales. | 3 Avanzado | 70 | Apache-2.0 (OSI permisiva) | alternativa |
 | `xinference` | Plataforma abierta de inferencia para modelos de lenguaje, visión, embeddings… | 3 Avanzado | 66 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `gpustack` | Gestor de clústeres de GPU para servir modelos de IA: configura vLLM, SGLang o… | 3 Avanzado | 64 | Apache-2.0 (OSI permisiva) | sin grupo |
@@ -46,7 +47,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   docker run --rm -it --ipc=host --gpus all -p 8000:8000 -v "$HOST_MODELS_DIR":/models --name tensorrt_llm nvcr.io/nvidia/tensorrt-llm/release:1.3.0rc25 /bin/bash
   ```
 - **Primera prueba propuesta (no ejecutada):** Comprueba la matriz de hardware y ejecuta el ejemplo mínimo de inferencia antes de optimizar Éxito: Puedes relacionar motor, modelo y configuración de memoria
-- **Combina con:** `litellm`, `open-webui` [8/chats], `transformers` [24/entrenamiento], `deepseek-v3` [24/modelos], `gpustack`
+- **Combina con:** `litellm`, `open-webui` [8/chats], `transformers` [24/entrenamiento], `deepseek-v3` [24/modelos], `gpustack`, `nvidia-dynamo`
 - **Riesgos y avisos:** Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Sin alternativas declaradas. Recoge telemetría por defecto. Exclusivo de NVIDIA. Es infraestructura especializada y no una instalación universal para cualquier portátil o GPU.
 
 ### vLLM (`vllm`)
@@ -100,6 +101,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `ollama` [8/motores], `open-webui` [8/chats], `langfuse` [23/observabilidad], `claude-code` [20/terminal]
 - **Alternativas:** `omniroute`, `claude-code-router`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Licencia confirmada leyendo LICENSE el 2026-11-16 (GitHub: NOASSERTION). Alternativas (elige una): omniroute, claude-code-router. Incidente de cadena de suministro de marzo de 2026 (PYSEC-2026-2): si instalaste 1.82.7 o 1.82.8, rota…. Documenta harnesses de Claude Code y Codex en el SDK; pasar por el gateway no incorpora suscripciones ni elimina diferencias entre protocolos.
+
+### NVIDIA Dynamo (`nvidia-dynamo`)
+
+- **Repo:** https://github.com/ai-dynamo/dynamo · Apache-2.0 · nivel 3 · 71/100
+- **Qué es:** Una capa de orquestación de inferencia distribuida que se instala por encima de los motores de modelos.
+- **Cuándo elegirlo:** Casos: Servir un modelo Qwen pequeño en una GPU propia desde una aplicación que usa una API compatible con OpenAI.; Probar el contenedor auxiliar para un motor vLLM ya conocido antes de preparar un….
+- **Requisitos:** nivel 3: preparación pesada, necesita GPU; Rust, Cargo.toml, pyproject.toml; hardware gpu; API de IA: no.
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/ai-dynamo/dynamo/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Usa el inicio rápido v1.8.0 con una GPU compatible y envía la petición local del README. Éxito: El JSON de respuesta contiene una salida generada por el modelo Qwen registrado.
+- **Combina con:** `vllm`, `sglang`, `tensorrt-llm`
 
 ### SGLang (`sglang`)
 

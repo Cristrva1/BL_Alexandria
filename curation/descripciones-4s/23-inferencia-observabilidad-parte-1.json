@@ -126,6 +126,12 @@
      "motivo": "Combinación recíproca: GPUStack lo enlaza como «GPUStack configura TensorRT-LLM en GPU NVIDIA».",
      "orden_instalacion": "Orden indicado desde GPUStack: Elige TensorRT-LLM como motor en el despliegue.",
      "reciproca_de": "gpustack"
+    },
+    {
+     "id": "nvidia-dynamo",
+     "motivo": "Combinación recíproca: NVIDIA Dynamo lo enlaza como «Comprueba la matriz de compatibilidad antes de preparar recetas que usan TensorRT-LLM».",
+     "orden_instalacion": "Orden indicado desde NVIDIA Dynamo: sin orden específico",
+     "reciproca_de": "nvidia-dynamo"
     }
    ],
    "notas": "Sin alternativas declaradas. Recoge telemetría por defecto. Exclusivo de NVIDIA.",

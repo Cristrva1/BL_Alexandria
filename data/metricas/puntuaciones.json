@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-22",
+ "fecha": "2026-12-23",
  "rubrica": {
   "pesos": {
    "adopcion": 25,
@@ -428,6 +428,40 @@
    ],
    "fecha_metricas": "2026-12-15",
    "fecha_puntuacion": "2026-12-22"
+  },
+  "advisoryguard": {
+   "puntuacion": 53.7,
+   "ejes": {
+    "adopcion": 12.5,
+    "mantenimiento": 8.2,
+    "madurez": 4.2,
+    "licencia": 15.0,
+    "respaldo": 5.0,
+    "seguridad": 3.8,
+    "encaje": 5.0
+   },
+   "percentiles": {
+    "estrellas_anio": 0.886,
+    "descargas_mes": 0.163,
+    "estrellas": 0.115,
+    "commits_90d": 0.399,
+    "releases_365d": 0.399,
+    "bus_factor": 0.02
+   },
+   "licencia": {
+    "clase": "osi_permisiva",
+    "detalle": "MIT"
+   },
+   "respaldo": "individual",
+   "encaje": [
+    "lenguaje TypeScript",
+    "se ejecuta en local"
+   ],
+   "notas": [
+    "Mantenimiento: sin dato de primera_respuesta_dias, ratio_cerradas (se reparte el peso)"
+   ],
+   "fecha_metricas": "2026-12-23",
+   "fecha_puntuacion": "2026-12-23"
   },
   "aflplusplus": {
    "puntuacion": 64.5,
@@ -21394,6 +21428,42 @@
    "notas": [],
    "fecha_metricas": "2026-12-15",
    "fecha_puntuacion": "2026-12-22"
+  },
+  "nvidia-dynamo": {
+   "puntuacion": 70.6,
+   "ejes": {
+    "adopcion": 14.7,
+    "mantenimiento": 18.1,
+    "madurez": 8.4,
+    "licencia": 15.0,
+    "respaldo": 8.0,
+    "seguridad": 2.5,
+    "encaje": 4.0
+   },
+   "percentiles": {
+    "estrellas_anio": 0.738,
+    "estrellas": 0.224,
+    "commits_90d": 0.791,
+    "releases_365d": 0.831,
+    "primera_respuesta_dias": 0.878,
+    "ratio_cerradas": 0.153,
+    "bus_factor": 0.854
+   },
+   "licencia": {
+    "clase": "osi_permisiva",
+    "detalle": "NOASSERTION: MIT/Apache/BSD/ISC/CC0 o equivalente según el texto"
+   },
+   "respaldo": "organizacion",
+   "encaje": [
+    "se ejecuta en local",
+    "admite modelos locales/Ollama"
+   ],
+   "notas": [
+    "Adopción: sin dato de descargas_mes (se reparte el peso)",
+    "Sin OpenSSF Scorecard publicado: seguridad neutral"
+   ],
+   "fecha_metricas": "2026-12-23",
+   "fecha_puntuacion": "2026-12-23"
   },
   "obs-studio": {
    "puntuacion": 70.2,
