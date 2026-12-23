@@ -92,7 +92,7 @@
     {
       "num": 16,
       "title": "Analizar software y comprobar su seguridad",
-      "count": 145
+      "count": 146
     },
     {
       "num": 17,
@@ -127,7 +127,7 @@
     {
       "num": 23,
       "title": "Operar, evaluar y medir modelos de IA",
-      "count": 31
+      "count": 32
     },
     {
       "num": 24,
@@ -2003,6 +2003,7 @@
             "k6"
           ],
           "repo_ids": [
+            "advisoryguard",
             "aflplusplus",
             "aircrack-ng",
             "bandit",
@@ -2049,7 +2050,7 @@
             "wrongsecrets",
             "zaproxy"
           ],
-          "count": 45
+          "count": 46
         },
         {
           "id": "seguridad-ofensiva",
@@ -2374,6 +2375,7 @@
       ],
       "repo_ids": [
         "adguardhome",
+        "advisoryguard",
         "aflplusplus",
         "age",
         "aircrack-ng",
@@ -2530,7 +2532,7 @@
         "zaproxy",
         "zeek"
       ],
-      "count": 156
+      "count": 157
     },
     {
       "id": "audiovisual",
@@ -4749,6 +4751,7 @@
             "gpustack",
             "libretranslate",
             "litellm",
+            "nvidia-dynamo",
             "omniroute",
             "portkey-gateway",
             "ray",
@@ -4757,7 +4760,7 @@
             "vllm",
             "xinference"
           ],
-          "count": 12
+          "count": 13
         },
         {
           "id": "local-hardware",
@@ -4846,6 +4849,7 @@
         "nextchat",
         "notebooklm-mcp-cli",
         "notebooklm-py",
+        "nvidia-dynamo",
         "odysseus",
         "ollama",
         "omniroute",
@@ -4875,7 +4879,7 @@
         "vllm",
         "xinference"
       ],
-      "count": 72
+      "count": 73
     },
     {
       "id": "documentos",
@@ -6079,6 +6083,7 @@
             "headroom",
             "litellm",
             "llmlingua",
+            "nvidia-dynamo",
             "omniroute",
             "portkey-gateway",
             "ray",
@@ -6089,7 +6094,7 @@
             "vllm",
             "xinference"
           ],
-          "count": 17
+          "count": 18
         },
         {
           "id": "dev-movil",
@@ -6200,6 +6205,7 @@
         "netbird",
         "nodeterm",
         "npkill",
+        "nvidia-dynamo",
         "omniroute",
         "open-code-review",
         "open-interpreter",
@@ -6251,7 +6257,7 @@
         "xinference",
         "zed"
       ],
-      "count": 119
+      "count": 120
     },
     {
       "id": "vision",
@@ -68935,6 +68941,130 @@
       "alt": []
     },
     {
+      "id": "advisoryguard",
+      "name": "AdvisoryGuard",
+      "cat": 16,
+      "role": "app",
+      "exec": "local",
+      "setup": "easy",
+      "complejidad": 1,
+      "puntuacion": 54,
+      "grupo": null,
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "avisos de seguridad",
+        "OSV",
+        "CVSS",
+        "revisión de cambios"
+      ],
+      "routes": [
+        "no_api"
+      ],
+      "access": {
+        "api": "not_required",
+        "local_model": "not_applicable",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Comparación local de dos avisos ficticios descargados del repositorio.",
+        "api_note": "La instalación descarga el paquete de npm. Después la comparación se puede ejecutar sin red ni clave.",
+        "subscription_note": "La CLI funciona sin suscripción de Claude Code, Codex o Antigravity. Puedes pedir a un agente que ayude a interpretar el informe sin darle los avisos privados.",
+        "local_note": "Las reglas se ejecutan en el equipo con Node.js y sin modelo de IA.",
+        "cost_note": "Paquete MIT, instalación y comparación local sin pago obligatorio.",
+        "hardware_note": "Node.js 20 o superior. Git es necesario para el modo git-diff; los dos JSON se pueden comparar sin Git.",
+        "checked_at": "2026-12-23",
+        "review": "documented",
+        "sources": [
+          "https://github.com/zuhairhalawa/AdvisoryGuard/blob/main/README.md",
+          "https://github.com/zuhairhalawa/AdvisoryGuard/blob/v0.5.0/README.md",
+          "https://github.com/zuhairhalawa/AdvisoryGuard/blob/v0.5.0/package.json",
+          "https://github.com/zuhairhalawa/AdvisoryGuard/blob/v0.5.0/package-lock.json",
+          "https://github.com/zuhairhalawa/AdvisoryGuard/tree/v0.5.0/test/fixtures",
+          "https://github.com/zuhairhalawa/AdvisoryGuard/actions/runs/50018362509",
+          "https://www.npmjs.com/package/advisoryguard/v/0.5.0"
+        ],
+        "mode": "software",
+        "source_blob_sha": "3c166ddbda8d9e9555d31110e661fd5e62642644"
+      },
+      "getting_started": {
+        "kind": "source",
+        "audience": "setup",
+        "prerequisites": [
+          "Un entorno de instalación o servidor y las dependencias indicadas por el README.",
+          "Software o sistemas propios o con autorización, y un entorno de prueba separado del uso real."
+        ],
+        "steps": [
+          "Instala Node.js 20 o posterior. Abre npm y comprueba que advisoryguard corresponde al repositorio de esta ficha. La versión examinada es 0.5.0.",
+          "En una terminal de prueba ejecuta el comando de instalación del README y comprueba la versión con advisoryguard --version.",
+          "Descarga regression-before.json y regression-after-bug.json del directorio test/fixtures de la etiqueta v0.5.0 y guárdalos en una carpeta de prueba.",
+          "Desde la carpeta, ejecuta advisoryguard diff regression-before.json regression-after-bug.json. El resultado debe pedir revisión por los campos de severidad eliminados. El código de salida 1 es esperado en ese ejemplo. Prueba el mismo archivo en ambos argumentos para comprobar el caso sin cambios."
+        ],
+        "command": "npm install --global advisoryguard",
+        "command_status": "documented",
+        "entry_url": "https://github.com/zuhairhalawa/AdvisoryGuard/blob/v0.5.0/README.md#quick-demo",
+        "source": "https://github.com/zuhairhalawa/AdvisoryGuard/blob/main/README.md",
+        "checked_at": "2026-12-23",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Compara los dos JSON del ejemplo oficial con la CLI local.",
+        "success": "El informe marca AG210 para la pérdida de severidad y el código de salida indica que hace falta revisión.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Detectar que una edición al nombre de un paquete quitó la severidad de un aviso ficticio.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Comprobar en una revisión de Git si un cambio de formato también modificó las versiones afectadas.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-23",
+        "source": "https://github.com/zuhairhalawa/AdvisoryGuard/blob/main/README.md",
+        "source_blob_sha": "3c166ddbda8d9e9555d31110e661fd5e62642644",
+        "previous_category": [
+          16,
+          "defensa"
+        ],
+        "category_verdict": "confirmed",
+        "note": "La CI de la etiqueta v0.5.0 instaló el paquete, ejecutó pruebas funcionales y comprobó el ejemplo de severidad perdida en Windows, Linux y macOS. La revisión del catálogo no instaló el paquete en el equipo local.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Compara dos versiones de un aviso de seguridad y marca si se perdieron datos de severidad o cambiaron los rangos de versiones afectados.",
+      "desc": "Compara dos versiones de un aviso de seguridad y marca si se perdieron datos de severidad o cambiaron los rangos de versiones afectados.",
+      "stack": "TypeScript, package.json",
+      "repo": "https://github.com/zuhairhalawa/AdvisoryGuard",
+      "install": "npm install --global advisoryguard",
+      "install_conf": "ok",
+      "install_note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Detectar que una edición al nombre de un paquete quitó la severidad de un aviso ficticio.; Comprobar en una revisión de Git si un cambio de formato también modificó las versiones afectadas.",
+      "avoid_if": "necesitas una instalación sin cuentas ni dependencias adicionales",
+      "combines_with": [
+        "osv-scanner",
+        "syft",
+        "dependency-check"
+      ],
+      "alt": []
+    },
+    {
       "id": "aflplusplus",
       "name": "AFL++",
       "cat": 16,
@@ -73183,7 +73313,8 @@
       "combines_with": [
         "dependency-track",
         "defectdojo",
-        "osv-scanner"
+        "osv-scanner",
+        "advisoryguard"
       ],
       "alt": []
     },
@@ -105001,6 +105132,135 @@
       ]
     },
     {
+      "id": "nvidia-dynamo",
+      "name": "NVIDIA Dynamo",
+      "cat": 23,
+      "role": "platform",
+      "exec": "local",
+      "setup": "heavy",
+      "complejidad": 3,
+      "puntuacion": 71,
+      "grupo": null,
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "GPU",
+        "inferencia",
+        "Kubernetes",
+        "vLLM",
+        "SGLang",
+        "TensorRT-LLM"
+      ],
+      "routes": [
+        "no_api",
+        "local_model"
+      ],
+      "access": {
+        "api": "not_required",
+        "local_model": "supported",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "gpu",
+        "scope": "Inicio rápido en GPU propia con contenedor NVIDIA, vLLM y modelo Qwen público.",
+        "api_note": "El ejemplo expone una API HTTP en tu equipo. No necesita una clave de OpenAI ni una API de inferencia de pago.",
+        "subscription_note": "El repositorio incluye instrucciones para que Claude Code y Codex ayuden a configurar Dynamo. El servicio ejecuta el modelo del motor elegido y funciona sin suscripciones de esos agentes o de Antigravity.",
+        "local_note": "La GPU del equipo procesa el modelo público del inicio rápido una vez descargados sus pesos. Un modelo restringido puede pedir un token y condiciones diferentes.",
+        "cost_note": "El código principal está bajo Apache-2.0; consulta las notas de licencia de datos de prueba. La prueba con equipo propio y Qwen público no exige contratar un servicio. GPU alquilada, electricidad y operación se pagan aparte si aplican.",
+        "hardware_note": "Linux, GPU y controlador según la matriz de compatibilidad, Docker Engine con NVIDIA Container Toolkit y espacio para la imagen y los pesos.",
+        "checked_at": "2026-12-23",
+        "review": "documented",
+        "sources": [
+          "https://github.com/ai-dynamo/dynamo/blob/main/README.md",
+          "https://github.com/ai-dynamo/dynamo/blob/v1.8.0/README.md",
+          "https://github.com/ai-dynamo/dynamo/blob/v1.8.0/LICENSE",
+          "https://github.com/ai-dynamo/dynamo/blob/v1.8.0/pyproject.toml",
+          "https://docs.nvidia.com/dynamo/v1.8.0/cli/getting-started/quickstart",
+          "https://docs.nvidia.com/dynamo/v1.8.0/cli/installation/install-dynamo",
+          "https://docs.nvidia.com/dynamo/v1.8.0/kubernetes/model-deployment/deploy-with-a-sidecar-engine",
+          "https://github.com/ai-dynamo/dynamo/actions/runs/51141013425",
+          "https://cveawg.mitre.org/api/cve/CVE-2026-67467",
+          "https://docs.nvidia.com/dynamo/latest/reference/releases/v1-8-0"
+        ],
+        "mode": "software",
+        "source_blob_sha": "a69c67682ab04ce4766f8cfa327da1a8acd73266"
+      },
+      "getting_started": {
+        "kind": "source",
+        "audience": "setup",
+        "prerequisites": [
+          "Un entorno de instalación o servidor y las dependencias indicadas por el README."
+        ],
+        "steps": [
+          "Comprueba la tabla de compatibilidad de Dynamo 1.8.0. Para el ejemplo usa un Linux aislado, una GPU NVIDIA compatible, controlador admitido, Docker Engine y NVIDIA Container Toolkit.",
+          "Abre Quick Start en el README de v1.8.0 y elige la opción vLLM. Usa la imagen oficial etiquetada como 1.8.0 en un equipo de prueba sin acceso desde redes externas. La receta usa la red del host.",
+          "Dentro del contenedor inicia los dos procesos que indica la guía: la entrada HTTP y el motor vLLM con el modelo público Qwen/Qwen3-0.6B. Ambos se encuentran con el modo file, apropiado para una prueba de un solo equipo.",
+          "Envía la solicitud de prueba a localhost del README. Confirma que el servidor devuelve JSON con una respuesta. Cierra los procesos y el contenedor al terminar."
+        ],
+        "command": "",
+        "command_status": "readme",
+        "entry_url": "https://docs.nvidia.com/dynamo/v1.8.0/cli/getting-started/quickstart",
+        "source": "https://github.com/ai-dynamo/dynamo/blob/main/README.md",
+        "checked_at": "2026-12-23",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Usa el inicio rápido v1.8.0 con una GPU compatible y envía la petición local del README.",
+        "success": "El JSON de respuesta contiene una salida generada por el modelo Qwen registrado.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Servir un modelo Qwen pequeño en una GPU propia desde una aplicación que usa una API compatible con OpenAI.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Probar el contenedor auxiliar para un motor vLLM ya conocido antes de preparar un clúster compartido.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-23",
+        "source": "https://github.com/ai-dynamo/dynamo/blob/main/README.md",
+        "source_blob_sha": "a69c67682ab04ce4766f8cfa327da1a8acd73266",
+        "previous_category": [
+          23,
+          "serving"
+        ],
+        "category_verdict": "confirmed",
+        "note": "El pipeline del commit de v1.8.0 completó pruebas de vLLM con GPU y del contenedor auxiliar con una y dos GPU. Los registros del proveedor permiten cotejar la versión. El contenedor no se ejecutó durante la curaduría.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "one": "Coordina servidores de inferencia como vLLM y SGLang para repartir solicitudes y reutilizar memoria entre equipos con GPU.",
+      "desc": "Coordina servidores de inferencia como vLLM y SGLang para repartir solicitudes y reutilizar memoria entre equipos con GPU.",
+      "stack": "Rust, Cargo.toml, pyproject.toml",
+      "repo": "https://github.com/ai-dynamo/dynamo",
+      "install": "Seguir la instalación original: https://github.com/ai-dynamo/dynamo/blob/main/README.md",
+      "install_conf": "clone",
+      "install_note": "No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Servir un modelo Qwen pequeño en una GPU propia desde una aplicación que usa una API compatible con OpenAI.; Probar el contenedor auxiliar para un motor vLLM ya conocido antes de preparar un clúster compartido.",
+      "avoid_if": "no quieres mantener un servidor, sus copias de seguridad y sus actualizaciones",
+      "combines_with": [
+        "vllm",
+        "sglang",
+        "tensorrt-llm"
+      ],
+      "alt": []
+    },
+    {
       "id": "omniroute",
       "name": "OmniRoute",
       "cat": 23,
@@ -106378,7 +106638,8 @@
         "open-webui",
         "transformers",
         "deepseek-v3",
-        "gpustack"
+        "gpustack",
+        "nvidia-dynamo"
       ],
       "alt": []
     },

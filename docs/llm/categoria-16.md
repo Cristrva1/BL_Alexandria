@@ -1,6 +1,6 @@
 # Alexandría para agentes · Analizar software y comprobar su seguridad
 
-Categoría 16 completa (145 repos, 14 subcategorías). Generado el 2026-12-22 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 16 completa (146 repos, 14 subcategorías). Generado el 2026-12-23 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=16 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -136,6 +136,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `java-html-sanitizer` | defensa | Biblioteca Java de OWASP que limpia HTML de terceros con políticas… | 2 Intermedio | 56 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `lynis` | defensa | Herramienta de auditoría de seguridad y endurecimiento para Linux, macOS y… | 1 Básico | 56 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `owasp-java-encoder` | defensa | Codificación contextual de salida para Java (HTML, JavaScript, CSS, XML, URI)… | 2 Intermedio | 56 | BSD-3-Clause (OSI permisiva) | sin grupo |
+| `advisoryguard` | defensa | Compara dos versiones de un aviso de seguridad y marca si se perdieron datos de… | 1 Básico | 54 | MIT (OSI permisiva) | sin grupo |
 | `brakeman` | defensa | Revisa el código de aplicaciones Ruby on Rails sin ponerlas en marcha y avisa… | 1 Básico | 44 | Brakeman Public Use License (sin licencia detectada) | sin grupo |
 | `cheatsheetseries` | referencias | Cheatsheets OWASP de desarrollo seguro: ASVS, auth, XSS, secrets… orientadas a… | 1 Básico | 80 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
 | `wstg` | referencias | Guía OWASP de referencia para probar la seguridad de aplicaciones web… | 1 Básico | 71 | CC-BY-SA-4.0 (OSI copyleft) | sin grupo |
@@ -172,7 +173,7 @@ Este tema supera ~25k tokens, así que las fichas están en partes. Carga solo l
 
 - `categoria-16-parte-1.md`: `angr`, `ghidra`, `radare2`, `ilspy`, `apktool`, `jadx`, `imhex`, `capa`, `frida`, `yara`, `rizin`, `x64dbg`, `pwndbg`, `raddebugger`, `dnspy`, `nuclei`, `mitmproxy`, `locust`, `juice-shop`, `zaproxy`, `sqlmap`, `wireshark`, `k6`, `pwntools`, `bettercap`, `ffuf`, `aflplusplus`, `hashcat`, `wrongsecrets`, `nettacker`, `dirsearch`, `feroxbuster`, `securecodebox`, `gobuster`, `john`, `syzkaller`, `webgoat`, `wpscan`, `owtf`, `aircrack-ng`, `crapi`, `caido`, `httpx`, `subfinder`, `naabu`, `amass`, `dnsx`, `interactsh`, `nmap`, `rustscan`, `masscan`
 - `categoria-16-parte-2.md`: `metasploit`, `peass-ng`, `sliver`, `caldera`, `empire`, `atomic-red-team`, `evilginx2`, `mythic`, `ligolo-ng`, `social-engineer-toolkit`, `netexec`, `bloodhound`, `impacket`, `goad`, `certipy`, `responder`, `mimikatz`, `rubeus`, `wazuh`, `crowdsec`, `osquery`, `zeek`, `modsecurity`, `coreruleset`, `arkime`, `coraza`, `fail2ban`, `suricata`, `sigma`, `securityonion`, `shuffle`, `detection-rules`, `pi-alert-leiweibau`, `trivy`, `osv-scanner`, `checkov`, `falco`, `cosign`, `prowler`, `syft`, `grype`, `kube-bench`, `clouds-against-humanity`, `scubagear`, `pacu`, `rea`, `strix`, `shannon`, `garak`, `craft-anything`, `semgrep`, `bla`, `gosec`
-- `categoria-16-parte-3.md`: `mobsf`, `defectdojo`, `threat-dragon`, `codeql`, `cdxgen`, `bandit`, `dependency-track`, `dep-scan`, `dependency-check`, `noir`, `pytm`, `java-html-sanitizer`, `lynis`, `owasp-java-encoder`, `brakeman`, `cheatsheetseries`, `wstg`, `mastg`, `seclists`, `payloadsallthethings`, `hacktricks`, `awesome-reverse-engineering`, `masvs`, `asvs`, `owasp-top10`, `owasp-llm-top10`, `aisvs`, `owasp-devguide`, `owasp-api-security`, `owasp-ai-testing-guide`, `skillspector`, `security-audit-skill`, `cybersecurity-skills`, `defending-code-reference-harness`, `velociraptor`, `hayabusa`, `volatility3`, `sleuthkit`, `autopsy`, `opencti`, `misp`
+- `categoria-16-parte-3.md`: `mobsf`, `defectdojo`, `threat-dragon`, `codeql`, `cdxgen`, `bandit`, `dependency-track`, `dep-scan`, `dependency-check`, `noir`, `pytm`, `java-html-sanitizer`, `lynis`, `owasp-java-encoder`, `advisoryguard`, `brakeman`, `cheatsheetseries`, `wstg`, `mastg`, `seclists`, `payloadsallthethings`, `hacktricks`, `awesome-reverse-engineering`, `masvs`, `asvs`, `owasp-top10`, `owasp-llm-top10`, `aisvs`, `owasp-devguide`, `owasp-api-security`, `owasp-ai-testing-guide`, `skillspector`, `security-audit-skill`, `cybersecurity-skills`, `defending-code-reference-harness`, `velociraptor`, `hayabusa`, `volatility3`, `sleuthkit`, `autopsy`, `opencti`, `misp`
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

@@ -39,9 +39,9 @@ Se usa con la imagen Docker `lmsysorg/sglang` o con `uv pip install --prerelease
 
 ## Usado por
 
-Repos que lo citan en sus combinaciones sin que figuren arriba (4). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
+Repos que lo citan en sus combinaciones sin que figuren arriba (5). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
 
-[GPUStack](gpustack.md) · [LM Evaluation Harness](lm-eval-harness.md) · [Unlimited-OCR](unlimited-ocr.md) · [verl](verl.md)
+[GPUStack](gpustack.md) · [LM Evaluation Harness](lm-eval-harness.md) · [NVIDIA Dynamo](nvidia-dynamo.md) · [Unlimited-OCR](unlimited-ocr.md) · [verl](verl.md)
 
 **Notas:** Alternativas (elige una): vllm.
 

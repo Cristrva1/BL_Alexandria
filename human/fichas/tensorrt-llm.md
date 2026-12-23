@@ -37,6 +37,7 @@ Se instala con pip o con contenedores NGC y solo funciona en GPU NVIDIA con CUDA
 | [Transformers](transformers.md) | Partir de checkpoints de Hugging Face para optimizarlos. (combinación por arquitectura) | Descarga el modelo con Transformers/Hub y cárgalo en la LLM API. |
 | [DeepSeek-V3](deepseek-v3.md) | Combinación recíproca: DeepSeek-V3 lo enlaza como «Soporte documentado para GPU NVIDIA». | Orden indicado desde DeepSeek-V3: Construye el motor con TensorRT-LLM. |
 | [GPUStack](gpustack.md) | Combinación recíproca: GPUStack lo enlaza como «GPUStack configura TensorRT-LLM en GPU NVIDIA». | Orden indicado desde GPUStack: Elige TensorRT-LLM como motor en el despliegue. |
+| [NVIDIA Dynamo](nvidia-dynamo.md) | Combinación recíproca: NVIDIA Dynamo lo enlaza como «Comprueba la matriz de compatibilidad antes de preparar recetas que usan TensorRT-LLM». | Orden indicado desde NVIDIA Dynamo: sin orden específico |
 
 **Notas:** Sin alternativas declaradas. Recoge telemetría por defecto. Exclusivo de NVIDIA.
 

@@ -4,7 +4,7 @@
 
 Servidores de inferencia, gateways, evaluación, trazas y control de contexto. Cada pieza cubre una etapa: ejecutar el modelo, observarlo o comprobar la calidad de sus respuestas.
 
-31 repos · 3 secciones
+32 repos · 3 secciones
 
 ## Puntos de partida
 
@@ -18,7 +18,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 
 ## Secciones
 
-- [Serving y gateways de LLM](#serving-y-gateways-de-llm) — 11 repos
+- [Serving y gateways de LLM](#serving-y-gateways-de-llm) — 12 repos
 - [Ahorro de contexto y tokens](#ahorro-de-contexto-y-tokens) — 6 repos
 - [Observabilidad, evaluación y guardrails](#observabilidad-evaluación-y-guardrails) — 14 repos
 
@@ -36,6 +36,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [Portkey AI Gateway](../fichas/portkey-gateway.md) | Centraliza llamadas a distintos proveedores de modelos mediante una pasarela con reglas de ruta, presupuestos y registro de solicitudes. | necesitas cambiar de proveedor o controlar presupuestos desde una configuración compartida | Depende de la ruta elegida |
 | [Xinference](../fichas/xinference.md) | Plataforma abierta de inferencia para modelos de lenguaje, visión, embeddings, reranking, imagen, audio y vídeo, con API compatible con OpenAI y varios motores. | Tu objetivo encaja con estos ejemplos: servir un LLM, un modelo de embeddings y uno de voz desde un mismo servidor; conectar Dify, LangChain o LlamaIndex a modelos propios | Sin clave propia de API de IA en la ruta básica |
 | [BentoML](../fichas/bentoml.md) | Framework Python para convertir modelos y pipelines de IA en APIs de producción, con empaquetado en imágenes Docker y despliegue reproducible. | Tu objetivo encaja con estos ejemplos: publicar un modelo de Transformers como API REST; empaquetar un LLM servido con vLLM en una imagen desplegable | Sin clave propia de API de IA en la ruta básica |
+| [NVIDIA Dynamo](../fichas/nvidia-dynamo.md) | Coordina servidores de inferencia como vLLM y SGLang para repartir solicitudes y reutilizar memoria entre equipos con GPU. | Tu objetivo encaja con estos ejemplos: Servir un modelo Qwen pequeño en una GPU propia desde una aplicación que usa una API compatible con OpenAI.; Probar el contenedor auxiliar para un motor vLLM ya conocido antes de preparar un clúster compartido. | Sin clave propia de API de IA en la ruta básica |
 | [GPUStack](../fichas/gpustack.md) | Gestor de clústeres de GPU para servir modelos de IA: configura vLLM, SGLang o TensorRT-LLM, expone APIs compatibles con OpenAI y aprovisiona instancias GPU. | Tu objetivo encaja con estos ejemplos: servir varios modelos en las GPU de tu laboratorio con una sola consola; dar a tu equipo claves de API compatibles con OpenAI sobre modelos propios | Sin clave propia de API de IA en la ruta básica |
 
 ## Ahorro de contexto y tokens

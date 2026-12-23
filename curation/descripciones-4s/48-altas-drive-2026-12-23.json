@@ -1,0 +1,84 @@
+{
+ "batch": "altas-drive-2026-12-23",
+ "checked_at": "2026-12-23",
+ "method": "Identidad canónica, versión etiquetada, origen del paquete, permisos, avisos públicos y pruebas del mantenedor.",
+ "repos": {
+  "advisoryguard": {
+   "que_es": "Una aplicación de terminal para revisar ediciones a registros de avisos de seguridad en formato OSV.",
+   "que_hace": "Señala cambios en paquetes, rangos, severidad y referencias antes de que un equipo apruebe el aviso.",
+   "como_lo_hace": "Lee JSON o YAML, comprueba el esquema y aplica reglas de comparación deterministas.",
+   "combina_con": [
+    {
+     "id": "osv-scanner",
+     "motivo": "Tras revisar los datos del aviso, comprueba en una tarea aparte qué dependencias de tu proyecto aparecen en la base OSV."
+    },
+    {
+     "id": "syft",
+     "motivo": "Genera un inventario de paquetes instalado para revisar el nombre y la versión mencionados en un aviso."
+    },
+    {
+     "id": "dependency-check",
+     "motivo": "Complementa la revisión de metadatos con el análisis de dependencias del propio proyecto."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/zuhairhalawa/AdvisoryGuard/blob/main/README.md",
+    "https://github.com/zuhairhalawa/AdvisoryGuard/blob/v0.5.0/README.md",
+    "https://github.com/zuhairhalawa/AdvisoryGuard/blob/v0.5.0/package.json",
+    "https://github.com/zuhairhalawa/AdvisoryGuard/blob/v0.5.0/package-lock.json",
+    "https://github.com/zuhairhalawa/AdvisoryGuard/tree/v0.5.0/test/fixtures",
+    "https://github.com/zuhairhalawa/AdvisoryGuard/actions/runs/50018362509",
+    "https://www.npmjs.com/package/advisoryguard/v/0.5.0"
+   ],
+   "github": {
+    "name_with_owner": "zuhairhalawa/AdvisoryGuard",
+    "archived": false,
+    "pushed_at": "2026-12-21",
+    "license": "MIT",
+    "primary_language": "TypeScript",
+    "checked_at": "2026-12-23",
+    "latest_release": "v0.5.0 (2026-12-17)"
+   }
+  },
+  "nvidia-dynamo": {
+   "que_es": "Una capa de orquestación de inferencia distribuida que se instala por encima de los motores de modelos.",
+   "que_hace": "Expone un punto de acceso HTTP para varios procesos de inferencia y puede repartir solicitudes y ajustar capacidad.",
+   "como_lo_hace": "Dirige solicitudes según el motor y el estado de su caché. En Kubernetes, un contenedor auxiliar permite integrar motores con su imagen propia.",
+   "combina_con": [
+    {
+     "id": "vllm",
+     "motivo": "Usa vLLM como el motor de inferencia de la primera prueba."
+    },
+    {
+     "id": "sglang",
+     "motivo": "Dedica una prueba aparte a SGLang si tu modelo ya funciona en ese motor."
+    },
+    {
+     "id": "tensorrt-llm",
+     "motivo": "Comprueba la matriz de compatibilidad antes de preparar recetas que usan TensorRT-LLM."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/ai-dynamo/dynamo/blob/main/README.md",
+    "https://github.com/ai-dynamo/dynamo/blob/v1.8.0/README.md",
+    "https://github.com/ai-dynamo/dynamo/blob/v1.8.0/LICENSE",
+    "https://github.com/ai-dynamo/dynamo/blob/v1.8.0/pyproject.toml",
+    "https://docs.nvidia.com/dynamo/v1.8.0/cli/getting-started/quickstart",
+    "https://docs.nvidia.com/dynamo/v1.8.0/cli/installation/install-dynamo",
+    "https://docs.nvidia.com/dynamo/v1.8.0/kubernetes/model-deployment/deploy-with-a-sidecar-engine",
+    "https://github.com/ai-dynamo/dynamo/actions/runs/51141013425",
+    "https://cveawg.mitre.org/api/cve/CVE-2026-67467",
+    "https://docs.nvidia.com/dynamo/latest/reference/releases/v1-8-0"
+   ],
+   "github": {
+    "name_with_owner": "ai-dynamo/dynamo",
+    "archived": false,
+    "pushed_at": "2026-12-23",
+    "license": "NOASSERTION",
+    "primary_language": "Rust",
+    "checked_at": "2026-12-23",
+    "latest_release": "v1.8.0 (2026-12-18)"
+   }
+  }
+ }
+}

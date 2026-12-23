@@ -4,7 +4,7 @@
 
 Herramientas valiosas pero pesadas (GPU, varios servicios o mucha configuración): instálalas solo cuando sean finalistas claros.
 
-**136 repos.**
+**137 repos.**
 
 ## ⏳ Diferir
 
@@ -112,6 +112,7 @@ _Pesado: solo si llega a finalista._
 | [claude-code-router](fichas/claude-code-router.md) | 🧬 Operar, evaluar y medir modelos de IA | Pasarela para configurar proveedores y modelos y enrutar el trabajo de agentes mediante un punto de control local. |
 | [TensorRT-LLM](fichas/tensorrt-llm.md) | 🧬 Operar, evaluar y medir modelos de IA | Herramientas de NVIDIA para optimizar y desplegar inferencia de modelos de lenguaje con kernels y runtimes especializados. |
 | [Portkey AI Gateway](fichas/portkey-gateway.md) | 🧬 Operar, evaluar y medir modelos de IA | Centraliza llamadas a distintos proveedores de modelos mediante una pasarela con reglas de ruta, presupuestos y registro de solicitudes. |
+| [NVIDIA Dynamo](fichas/nvidia-dynamo.md) | 🧬 Operar, evaluar y medir modelos de IA | Coordina servidores de inferencia como vLLM y SGLang para repartir solicitudes y reutilizar memoria entre equipos con GPU. |
 | [GPUStack](fichas/gpustack.md) | 🧬 Operar, evaluar y medir modelos de IA | Gestor de clústeres de GPU para servir modelos de IA: configura vLLM, SGLang o TensorRT-LLM, expone APIs compatibles con OpenAI y aprovisiona instancias GPU. |
 | [tensorflow](fichas/tensorflow.md) | 🧑‍💻 Modelos abiertos y entrenamiento | Framework de aprendizaje automático para construir, entrenar y desplegar modelos mediante Python y otros entornos. |
 | [DeepSeek-V3](fichas/deepseek-v3.md) | 🧑‍💻 Modelos abiertos y entrenamiento | Modelo de lenguaje abierto de DeepSeek (671B parámetros, MoE) para chat, código y razonamiento; se usa por su API compatible con OpenAI o en servidores con varias GPU. |

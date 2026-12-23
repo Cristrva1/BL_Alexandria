@@ -2,7 +2,7 @@
 
 [Explorar por áreas prácticas y configuración de asistentes](REPO_AREAS.md).
 
-> Revisión del índice: 2026-12-22 · 997 repos curados · Documento 100% para IA.
+> Revisión del índice: 2026-12-23 · 999 repos curados · Documento 100% para IA.
 > COPIA esta carpeta (`menu_portable/`) a la raíz de tu proyecto y
 > referencia este archivo desde tu AGENTS.md / system prompt.
 
@@ -11,7 +11,7 @@
 ## INSTRUCCIONES PARA EL AGENTE (léeme entero, soy corto)
 
 Eres un agente que debe elegir qué repositorios instalar/usar para un
-proyecto concreto. Tienes un menú curado de **997 repos** de IA y
+proyecto concreto. Tienes un menú curado de **999 repos** de IA y
 automatización. Objeto: gastar MÍNIMOS tokens y NO visitar la web.
 
 PROTOCOLO (en orden):
@@ -723,9 +723,10 @@ Detalle: `REPO_MENU_cats/15-organizar-notas-archivos-y-servicios-personales.md`
 - `vaultwarden` [P|loc|H|+] — Servidor no oficial compatible con clientes Bitwarden para alojar una bóveda de credenciales en infraestructur — tags: privacidad,server,rust — alt: keepassxc
 - `zigbee2mqtt` [P|loc|M|?] — Puente de Zigbee a MQTT para usar dispositivos Zigbee de muchas marcas sin pasarelas propietarias, integrable — tags: automation,typescript,iot,self-hosted
 
-### 16. Analizar software y comprobar su seguridad (145)
+### 16. Analizar software y comprobar su seguridad (146)
 Detalle: `REPO_MENU_cats/16-analizar-software-y-comprobar-su-seguridad.md`
 
+- `advisoryguard` [A|loc|E|+] — Compara dos versiones de un aviso de seguridad y marca si se perdieron datos de severidad o cambiaron los rang — tags: avisos de seguridad,OSV,CVSS,revisión de cambios
 - `aflplusplus` [A|loc|D|+] — Fuzzer de cobertura de referencia (AFL++) para encontrar crashes en software propio o autorizado. — tags: security
 - `aircrack-ng` [A|loc|M|+] — Suite de auditoría Wi-Fi (captura, ataque a handshakes, cracking) solo sobre redes propias o autorizadas. — tags: security
 - `aisvs` [D|loc|E|?] — Estándar OWASP de verificación de seguridad para sistemas de IA: requisitos verificables para datos, modelos, — tags: security,ai,standard,requirements
@@ -1034,7 +1035,7 @@ Detalle: `REPO_MENU_cats/22-infraestructura-despliegue-y-herramientas-para-agent
 - `uptime-kuma` [P|loc|E|+] — Monitor de disponibilidad autoalojado: comprueba webs y servicios, envía alertas por decenas de servicios de n — tags: monitoring,self-hosted,javascript,docker
 - `wg-easy` [P|loc|E|+] — Ejecuta una VPN WireGuard con interfaz web para gestionar clientes, códigos QR, estadísticas y 2FA. — tags: network,self-hosted,docker,vpn
 
-### 23. Operar, evaluar y medir modelos de IA (31)
+### 23. Operar, evaluar y medir modelos de IA (32)
 Detalle: `REPO_MENU_cats/23-operar-evaluar-y-medir-modelos-de-ia.md`
 
 - `bentoml` [L|loc|M|+] — Framework Python para convertir modelos y pipelines de IA en APIs de producción, con empaquetado en imágenes D — tags: serving,python,ml,docker
@@ -1054,6 +1055,7 @@ Detalle: `REPO_MENU_cats/23-operar-evaluar-y-medir-modelos-de-ia.md`
 - `lm-eval-harness` [L|hyb|M|+] — Arnés estándar de EleutherAI para evaluar modelos de lenguaje en cientos de benchmarks académicos con backends — tags: evaluation,python,llm,benchmark
 - `loguru` [L|loc|E|+] — Librería de logging para Python centrada en la simplicidad ("logging that doesn't suck"), lista para usar sin — tags: observability,evaluation,python
 - `mlflow` [P|loc|E|+] — Plataforma open source para el ciclo de vida de modelos de ML y apps de LLM: experimentos, trazas y registro. — tags: observability,training,evaluation,python — alt: langfuse
+- `nvidia-dynamo` [P|loc|H|?] — Coordina servidores de inferencia como vLLM y SGLang para repartir solicitudes y reutilizar memoria entre equi — tags: GPU,inferencia,Kubernetes,vLLM,SGLang,TensorRT-LLM
 - `omniroute` [P|hyb|H|+] — Pasarela local para conectar proveedores de IA, enrutar solicitudes y gestionar cuotas y alternativas de acces — tags: serving,server,typescript — prov: local — alt: claude-code-router,litellm
 - `openllmetry` [L|loc|E|+] — Instrumentación abierta basada en OpenTelemetry para aplicaciones de LLM: traza llamadas a modelos, bases vect — tags: observability,python,llm,opentelemetry
 - `opik` [P|loc|M|+] — Plataforma de Comet para depurar, evaluar y monitorear apps de LLM, RAG y agentes. — tags: observability,evaluation,python — alt: langfuse,phoenix

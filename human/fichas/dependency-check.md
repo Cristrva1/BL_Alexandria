@@ -33,6 +33,7 @@ Descarga y mantiene en caché la NVD (se recomienda una clave de API de NVD) y o
 | [Dependency-Track](dependency-track.md) | Dependency-Check cubre el análisis en build; Dependency-Track mantiene el inventario continuo. | Dependency-Check en CI; Dependency-Track como servidor central. |
 | [DefectDojo](defectdojo.md) | DefectDojo importa el informe XML de Dependency-Check para su seguimiento. | Genera el informe XML e impórtalo en DefectDojo. |
 | [OSV-Scanner](osv-scanner.md) | OSV-Scanner contrasta resultados con la base OSV y reduce falsos negativos. | Ejecuta ambos en CI y compara hallazgos. |
+| [AdvisoryGuard](advisoryguard.md) | Combinación recíproca: AdvisoryGuard lo enlaza como «Complementa la revisión de metadatos con el análisis de dependencias del propio proyecto». | Orden indicado desde AdvisoryGuard: sin orden específico |
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada v13.0.0 (2026-08-03) · licencia declarada Apache-2.0 (consultado el 2026-11-16).
 

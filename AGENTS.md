@@ -3,7 +3,7 @@
 Esta biblioteca es un menú curado de repos de IA y automatización, con datos completos para cada uno. Este archivo te dice cómo elegir los repos correctos **gastando el mínimo de tokens**. Es corto, así que léelo entero y luego abre solo lo que necesites.
 
 <!-- BL:STATS -->
-**997 repos curados** · **14 áreas de trabajo** · **3 colecciones de configuración** · **134 subcategorías prácticas** · **32 categorías técnicas** · **118 subcategorías técnicas**
+**999 repos curados** · **14 áreas de trabajo** · **3 colecciones de configuración** · **134 subcategorías prácticas** · **32 categorías técnicas** · **118 subcategorías técnicas**
 <!-- /BL:STATS -->
 
 ---
@@ -93,14 +93,14 @@ Las secciones técnicas siguientes conservan sus números y rutas. La lógica co
 | 13 | 📄 PDF, OCR y procesamiento de documentos | 24 | Conversión de documentos para IA, OCR, Herramientas PDF, Gestión y archivo de documentos | `human/categorias/13-documentos-presentaciones.md` |
 | 14 | 📈 Investigar finanzas y mercados | 27 | Agentes de investigación financiera, Modelos y backtesting cuantitativo, Bots y conexiones a exchanges, Ejemplos y aprendizaje | `human/categorias/14-investigar-finanzas-y-mercados.md` |
 | 15 | 🗂️ Organizar notas, archivos y servicios personales | 52 | Notas, bóvedas y conocimiento personal, Sincronización y gestión de archivos, Credenciales y privacidad, Libros, podcasts y bibliotecas personales, Automatización del hogar, Herramientas y organización personal, Aprendizaje asistido | `human/categorias/15-notas-archivos-y-servicios-personales.md` |
-| 16 | 🔍 Analizar software y comprobar su seguridad | 145 | Ingeniería inversa y formatos binarios, Depuración e inspección de procesos, Tráfico, rendimiento y pruebas, Reconocimiento y superficie de ataque, Explotación, C2 y post-explotación, Active Directory y red interna, Detección, SIEM e IDS, Nube, contenedores e IaC, Análisis y pruebas con agentes, Protección y verificación de software, Directorios y aprendizaje, Skills de análisis y seguridad, Respuesta a incidentes y forense, Inteligencia de amenazas | `human/categorias/16-analisis-de-software-y-seguridad.md` |
+| 16 | 🔍 Analizar software y comprobar su seguridad | 146 | Ingeniería inversa y formatos binarios, Depuración e inspección de procesos, Tráfico, rendimiento y pruebas, Reconocimiento y superficie de ataque, Explotación, C2 y post-explotación, Active Directory y red interna, Detección, SIEM e IDS, Nube, contenedores e IaC, Análisis y pruebas con agentes, Protección y verificación de software, Directorios y aprendizaje, Skills de análisis y seguridad, Respuesta a incidentes y forense, Inteligencia de amenazas | `human/categorias/16-analisis-de-software-y-seguridad.md` |
 | 17 | 🤖 WhatsApp, mensajería y chatbots | 18 | WhatsApp y mensajería, Chatbots y asistentes conversacionales, Comunidades,chat y llamadas | `human/categorias/17-mensajeria-chatbots.md` |
 | 18 | 🤖 CRM, ventas y marketing | 19 | CRM, ERP y soporte al cliente, Email, marketing y notificaciones, Reservas y programación de citas, Encuestas y feedback | `human/categorias/18-crm-ventas-marketing.md` |
 | 19 | 🧠 Aprender IA y escribir mejores prompts | 31 | Prompts y prompt engineering, Guías, cursos y cookbooks, Aprender LLMs desde cero | `human/categorias/19-aprender-ia-prompts.md` |
 | 20 | 🕸️ Programar con agentes de código | 21 | Agentes de terminal, Editores y extensiones de código, Agentes para issues y tareas de ingeniería, Interfaces para gestionar sesiones | `human/categorias/20-agentes-de-codigo.md` |
 | 21 | 🕸️ Asistentes e investigación con agentes | 17 | Asistentes autónomos y equipos de agentes, Agentes de research autónomo | `human/categorias/21-asistentes-investigacion.md` |
 | 22 | 🕸️ Infraestructura, despliegue y herramientas para agentes | 32 | Infraestructura: sandboxes, herramientas y protocolos, Dominios y recursos de infraestructura, Redes y transporte, Alojamiento y backend | `human/categorias/22-infraestructura-despliegue.md` |
-| 23 | 🧬 Operar, evaluar y medir modelos de IA | 31 | Serving y gateways de LLM, Ahorro de contexto y tokens, Observabilidad, evaluación y guardrails | `human/categorias/23-operacion-evaluacion-modelos.md` |
+| 23 | 🧬 Operar, evaluar y medir modelos de IA | 32 | Serving y gateways de LLM, Ahorro de contexto y tokens, Observabilidad, evaluación y guardrails | `human/categorias/23-operacion-evaluacion-modelos.md` |
 | 24 | 🧑‍💻 Modelos abiertos y entrenamiento | 25 | Entrenar y afinar modelos, Modelos abiertos y fundacionales | `human/categorias/24-modelos-entrenamiento.md` |
 | 25 | 🧑‍💻 Procesar datos y trabajar con notebooks | 21 | Datos y notebooks, Apps de datos en Python | `human/categorias/25-datos-notebooks.md` |
 | 26 | 🎨 Animación, gráficos y creación 3D | 33 | Animación y 3D, Creación, renderizado y animación 3D, Física y simulación | `human/categorias/26-animacion-graficos-3d.md` |

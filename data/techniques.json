@@ -1874,7 +1874,8 @@
         "Activa verificación en dos pasos u OTP en las cuentas sensibles.",
         "Escanea el código con análisis estático (Semgrep, CodeQL) o con un escáner con IA como Codex Security.",
         "Usa revisores que intenten refutar cada hallazgo y quédate solo con lo comprobado.",
-        "Con dos cuentas ficticias de tu app de prueba, verifica que cada cuenta pueda leer su propio registro y reciba una denegación al pedir el de la otra. Guarda ambos casos en la prueba automatizada del servidor."
+        "Con dos cuentas ficticias de tu app de prueba, verifica que cada cuenta pueda leer su propio registro y reciba una denegación al pedir el de la otra. Guarda ambos casos en la prueba automatizada del servidor.",
+        "Abre la versión publicada de OWASP ASVS y elige el control de autorización que corresponda a ese recorrido. Anota la versión del estándar, el identificador del requisito y el enlace a tu prueba. Si cambia el requisito o la aplicación, vuelve a comprobar el caso."
       ],
       "why": "Cierras los fallos más comunes antes de que otra persona los encuentre.",
       "caution": "Los pentesters autónomos como Shannon intentan explotar vulnerabilidades: úsalos solo en entornos de prueba autorizados y sobre sistemas propios.",
@@ -1912,6 +1913,10 @@
         {
           "title": "OWASP: comprobar la autorización en cada solicitud",
           "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+        },
+        {
+          "title": "OWASP, estándar público de verificación de aplicaciones",
+          "url": "https://owasp.org/projects/asvs/"
         }
       ],
       "commands": []
@@ -2061,7 +2066,8 @@
         "Usa siempre la misma prueba para comparar modelos entre sí.",
         "Pide además una revisión que corrija lo seguro y liste el resto para que lo decidas tú.",
         "Si el agente dice que guardó algo, abre el destino de prueba y verifica qué quedó guardado. Con una lista ficticia, pide crear una sola tarea y añade un caso que debe pedir información. Anota si la salida y el estado final coinciden con lo esperado.",
-        "Para probar una habilidad, prepara dos casos ficticios. En uno, el agente debe activarla y completar la tarea. En el otro, debe continuar sin ella. Con el mismo modelo, registra por separado la activación de la habilidad y el resultado observable."
+        "Para probar una habilidad, prepara dos casos ficticios. En uno, el agente debe activarla y completar la tarea. En el otro, debe continuar sin ella. Con el mismo modelo, registra por separado la activación de la habilidad y el resultado observable.",
+        "Antes de usar un modelo como evaluador, marca a mano qué respuestas aprueban en una muestra ficticia. Reserva casos distintos para comprobar el acuerdo con tu criterio. Si ambos discrepan, revisa la regla y registra el desacuerdo antes de comparar modelos."
       ],
       "why": "Decides con datos propios en lugar de con benchmarks ajenos o impresiones.",
       "caution": "Un conjunto pequeño no lo cubre todo: amplíalo cuando aparezcan fallos nuevos y no lo confundas con una evaluación de seguridad formal.",
@@ -2098,6 +2104,10 @@
         {
           "title": "OpenAI, buenas prácticas para evaluaciones",
           "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices"
+        },
+        {
+          "title": "Eugene Yan, etiquetas humanas y evaluación de producto",
+          "url": "https://eugeneyan.com/writing/product-evals"
         }
       ],
       "commands": []

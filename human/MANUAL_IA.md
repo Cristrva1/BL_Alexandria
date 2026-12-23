@@ -348,6 +348,7 @@ Lee un repositorio, modifica archivos y ejecuta herramientas desde un entorno de
 - Si mantienes un proyecto que coordina agentes, prueba la auditoría en una copia con datos ficticios. Pídele que señale una regla heredada, como el límite del bucle de trabajo, y que muestre la propuesta como diff. Confirma en el código en qué se basa antes de aplicar cambios.
 - Si tu proyecto incluye un asistente, prepara ejemplos ficticios con resultados esperados y conserva algunos fuera de la ronda de ajustes. Úsalos al final para comprobar si la mejora se mantiene.
 - Para una tarea de varias sesiones, anota en el proyecto el recorrido que quieres cambiar y la prueba que lo acredita. Coloca los comandos compartidos en CLAUDE.md y guarda tus preferencias personales en CLAUDE.local.md, excluido de Git. Abre una nueva sesión y verifica qué instrucciones cargó.
+- Para evaluar Opus 5.6 en Claude Code, elige una tarea ficticia con una salida comprobable. Indica qué prueba repetir si aparece un fallo y qué evidencia revisar al final. Compara tiempo, uso y resultado con Sonnet 5.6 antes de elegir modelo y nivel de esfuerzo.
 
 ### Límites
 
@@ -355,6 +356,7 @@ Lee un repositorio, modifica archivos y ejecuta herramientas desde un entorno de
 - Puedes consultar Claude Academy sin cuenta. Una cuenta gratuita guarda el avance y permite obtener insignias de finalización. Los exámenes supervisados de certificación son un programa de pago.
 - El comando se añadió en la versión 2.1.335 de Claude Code: actualiza el cliente si no aparece. Su ejecución usa la cuenta y el modelo de la sesión. Evalúa las propuestas con casos pequeños antes de incorporar cambios al proyecto.
 - Las evaluaciones que llaman a una API pueden consumir saldo. Trabaja con entradas ficticias y acuerda un límite de gasto y rondas antes de ejecutar repeticiones.
+- La guía del 21 de diciembre indica que el mismo nivel de esfuerzo puede dedicar tiempos distintos según el modelo. Opus 5.6 y Sonnet 5.6 también figuran en Model Garden de Google Cloud. Esa vía tiene habilitación, permisos y facturación de Google Cloud.
 
 ### Comando: Revisar supuestos antiguos del código que coordina a un agente
 
@@ -417,6 +419,9 @@ Fichas del catálogo: [claude-code](fichas/claude-code.md) · [claude-plugins-of
 - [Claude, diseño y mejora iterativa de evaluaciones](https://claude.dev/blog/automating-eval-design-and-hillclimbing/) · 2026-12-18
 - [Buenas prácticas de Claude Code e instrucciones por ámbito](https://code.claude.com/docs/en/best-practices) · 2026-12-19
 - [Anthropic, cómo empezar a integrar IA en el ciclo de desarrollo](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start) · 2026-12-19
+- [Anthropic, guía de trabajo y esfuerzo para Opus 5.6](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/) · 2026-12-23
+- [Anthropic, disponibilidad de Opus 5.6 y Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · 2026-12-23
+- [Google Cloud, disponibilidad de Claude en Model Garden](https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes) · 2026-12-23
 
 <a id="antigravity"></a>
 
@@ -1211,10 +1216,24 @@ Un agente de NousResearch con herramientas, skills y formas de acceso a proveedo
 - Convierte una rutina probada en una skill pequeña.
 - Añade un canal cada vez y verifica su destinatario.
 - Conserva copias de configuración y estado antes de actualizar.
+- Configura un solo conector MCP en un perfil de prueba. Usa tools.include para registrar solo las herramientas que necesites. Empieza con una que consulte datos ficticios y deja fuera las que editan archivos o crean tareas.
 
 ### Límites
 
 - Nous Research publica su propia app Hermes Desktop en hermes-agent.nousresearch.com. La app comunitaria del repositorio fathah/hermes-desktop usa el mismo nombre, pero es otro proyecto: comprueba de dónde la descargas.
+- El filtro de herramientas de Hermes reduce lo que ve el agente. Revisa también qué permisos ya tiene el servidor MCP y la cuenta asociada. Si usas OAuth, autoriza una cuenta de prueba con el alcance mínimo.
+
+### Comando: Comprobar un servidor MCP de prueba
+
+Dónde: Terminal con Hermes Agent, usando el nombre de tu servidor de prueba en lugar de <name>
+
+```text
+hermes mcp test <name>
+```
+
+Comprueba la conexión del servidor configurado. En una sesión abierta, /reload mcp carga el servidor agregado. Confirma que la única herramienta disponible sea la autorizada.
+
+[Fuente del comando](https://hermesagent.com/docs/user-guide/features/mcp)
 
 Fichas del catálogo: [hermes-agent](fichas/hermes-agent.md)
 
@@ -1222,6 +1241,7 @@ Fichas del catálogo: [hermes-agent](fichas/hermes-agent.md)
 
 - [Documentación oficial del proyecto o servicio](https://github.com/NousResearch/hermes-agent) · 2026-11-15
 - [Sitio oficial y descargas](https://hermes-agent.nousresearch.com/) · 2026-12-05
+- [Nous Research, comprobar conexiones MCP y seleccionar herramientas](https://hermesagent.com/docs/user-guide/features/mcp) · 2026-12-23
 
 <a id="devin"></a>
 
@@ -5218,6 +5238,7 @@ Revisa [ruta o fragmento]. Tengo que conservar [comportamiento visible]. Usa [da
 Antes de editar, ejecuta una prueba pequeña y muestra el resultado. Si el caso ya falla, descríbelo y deja pendiente la simplificación.
 Si sospechas que el mismo arreglo se repite, señala dos casos concretos en el historial o en el código. Pide que los confirme y dibuja un esquema corto del flujo actual y del flujo propuesto. Identifica una sola parte redundante. Simplifícala sin cambiar los datos de entrada, los mensajes que ve la persona o los permisos.
 Ejecuta la misma prueba y compara los resultados. Devuelve el cambio, la evidencia y cualquier comportamiento que quedó fuera de la prueba.
+Si decides corregir por separado un fallo detectado antes de simplificar, conserva un caso inocuo que falle antes de la corrección y pase después. Por ejemplo, una etiqueta que pierde el acento al exportarla. Anota la entrada, el resultado esperado y los dos resultados observados con la misma prueba.
 ```
 
 **Resultado esperado:** Una modificación pequeña con una comparación reproducible de lo que hace el código antes y después.

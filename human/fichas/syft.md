@@ -35,9 +35,9 @@ Script oficial / releases.
 
 ## Usado por
 
-Repos que lo citan en sus combinaciones sin que figuren arriba (2). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
+Repos que lo citan en sus combinaciones sin que figuren arriba (3). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
 
-[Cosign](cosign.md) · [Dependency-Track](dependency-track.md)
+[AdvisoryGuard](advisoryguard.md) · [Cosign](cosign.md) · [Dependency-Track](dependency-track.md)
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada v1.57.1 (2026-11-09) · licencia declarada Apache-2.0 (consultado el 2026-11-16).
 

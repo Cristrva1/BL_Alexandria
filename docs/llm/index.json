@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-22",
+ "fecha": "2026-12-23",
  "max_tokens": 25000,
  "estimacion": "caracteres / 3.5",
  "archivos": [
@@ -718,10 +718,10 @@
    "cat": 16,
    "sub": "defensa",
    "titulo": "Protección y verificación de software",
-   "repos": 18,
+   "repos": 19,
    "archivo": "categoria-16-defensa.md",
-   "caracteres": 26947,
-   "tokens_estimados": 7700
+   "caracteres": 28162,
+   "tokens_estimados": 8047
   },
   {
    "cat": 16,
@@ -763,21 +763,21 @@
    "cat": 16,
    "sub": null,
    "titulo": "Analizar software y comprobar su seguridad",
-   "repos": 145,
+   "repos": 146,
    "archivo": "categoria-16.md",
    "partes": [
     "categoria-16-parte-1.md",
     "categoria-16-parte-2.md",
     "categoria-16-parte-3.md"
    ],
-   "caracteres": 29381,
-   "tokens_estimados": 8395
+   "caracteres": 29561,
+   "tokens_estimados": 8447
   },
   {
    "cat": 16,
    "sub": null,
    "titulo": "Analizar software y comprobar su seguridad",
-   "repos": 145,
+   "repos": 146,
    "archivo": "categoria-16-parte-1.md",
    "parte": 1,
    "caracteres": 60167,
@@ -787,7 +787,7 @@
    "cat": 16,
    "sub": null,
    "titulo": "Analizar software y comprobar su seguridad",
-   "repos": 145,
+   "repos": 146,
    "archivo": "categoria-16-parte-2.md",
    "parte": 2,
    "caracteres": 60020,
@@ -797,11 +797,11 @@
    "cat": 16,
    "sub": null,
    "titulo": "Analizar software y comprobar su seguridad",
-   "repos": 145,
+   "repos": 146,
    "archivo": "categoria-16-parte-3.md",
    "parte": 3,
-   "caracteres": 48605,
-   "tokens_estimados": 13888
+   "caracteres": 49667,
+   "tokens_estimados": 14191
   },
   {
    "cat": 17,
@@ -1041,10 +1041,10 @@
    "cat": 23,
    "sub": "serving",
    "titulo": "Serving y gateways de LLM",
-   "repos": 11,
+   "repos": 12,
    "archivo": "categoria-23-serving.md",
-   "caracteres": 19812,
-   "tokens_estimados": 5661
+   "caracteres": 20980,
+   "tokens_estimados": 5995
   },
   {
    "cat": 23,
@@ -1068,10 +1068,10 @@
    "cat": 23,
    "sub": null,
    "titulo": "Operar, evaluar y medir modelos de IA",
-   "repos": 31,
+   "repos": 32,
    "archivo": "categoria-23.md",
-   "caracteres": 51535,
-   "tokens_estimados": 14725
+   "caracteres": 52713,
+   "tokens_estimados": 15061
   },
   {
    "cat": 24,

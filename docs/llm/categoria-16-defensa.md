@@ -1,6 +1,6 @@
 # Alexandría para agentes · Protección y verificación de software
 
-Categoría 16 «Analizar software y comprobar su seguridad» › subcategoría `defensa`. 18 repos. Generado el 2026-12-22 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 16 «Analizar software y comprobar su seguridad» › subcategoría `defensa`. 19 repos. Generado el 2026-12-23 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=16&sub=defensa · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -35,6 +35,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=1
 | `java-html-sanitizer` | Biblioteca Java de OWASP que limpia HTML de terceros con políticas… | 2 Intermedio | 56 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `lynis` | Herramienta de auditoría de seguridad y endurecimiento para Linux, macOS y… | 1 Básico | 56 | GPL-3.0 (OSI copyleft) | sin grupo |
 | `owasp-java-encoder` | Codificación contextual de salida para Java (HTML, JavaScript, CSS, XML, URI)… | 2 Intermedio | 56 | BSD-3-Clause (OSI permisiva) | sin grupo |
+| `advisoryguard` | Compara dos versiones de un aviso de seguridad y marca si se perdieron datos de… | 1 Básico | 54 | MIT (OSI permisiva) | sin grupo |
 | `brakeman` | Revisa el código de aplicaciones Ruby on Rails sin ponerlas en marcha y avisa… | 1 Básico | 44 | Brakeman Public Use License (sin licencia detectada) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
@@ -172,7 +173,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 1: preparación sencilla; Java, Dockerfile, pom.xml; API de IA: no.
 - **Instalación (documentada en la fuente; no ejecutada):** `brew update && brew install dependency-check` — fuente: https://github.com/dependency-check/DependencyCheck/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Instala la CLI con Homebrew como indica el README y analiza el directorio de un proyecto propio. Éxito: Obtienes un informe HTML con las dependencias y los CVE asociados.
-- **Combina con:** `dependency-track`, `defectdojo`, `osv-scanner` [16/nube-contenedores]
+- **Combina con:** `dependency-track`, `defectdojo`, `osv-scanner` [16/nube-contenedores], `advisoryguard`
 - **Alternativas:** `osv-scanner`, `dep-scan`
 
 ### OWASP Noir (`noir`)
@@ -227,6 +228,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/OWASP/owasp-java-encoder/blob/main/README.md
 - **Primera prueba propuesta (no ejecutada):** Añade la dependencia Maven del README a un proyecto Java de prueba y usa Encode.forHtml. Éxito: La salida queda codificada para el contexto HTML.
 - **Combina con:** `java-html-sanitizer`, `cheatsheetseries` [16/referencias]
+
+### AdvisoryGuard (`advisoryguard`)
+
+- **Repo:** https://github.com/zuhairhalawa/AdvisoryGuard · MIT · nivel 1 · 54/100
+- **Qué es:** Una aplicación de terminal para revisar ediciones a registros de avisos de seguridad en formato OSV.
+- **Cuándo elegirlo:** Casos: Detectar que una edición al nombre de un paquete quitó la severidad de un aviso ficticio.; Comprobar en una revisión de Git si un cambio de formato también modificó las versiones afectadas.
+- **Requisitos:** nivel 1: preparación sencilla; TypeScript, package.json; API de IA: no.
+- **Instalación (documentada en la fuente; no ejecutada):** `npm install --global advisoryguard` — fuente: https://github.com/zuhairhalawa/AdvisoryGuard/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Compara los dos JSON del ejemplo oficial con la CLI local. Éxito: El informe marca AG210 para la pérdida de severidad y el código de salida indica que hace falta revisión.
+- **Combina con:** `osv-scanner` [16/nube-contenedores], `syft` [16/nube-contenedores], `dependency-check`
 
 ### Brakeman (`brakeman`)
 
