@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-24",
   "groups": [
     {
       "id": "agentes",
@@ -96,13 +96,15 @@
         "Si SVG & 3D Design aparece en Plugins en tu cliente de escritorio, crea un icono sencillo en una carpeta de prueba. Solicita un SVG con formas editables y pide un cambio de color. Vuelve a abrir el archivo para comprobar el cambio.",
         "Si prefieres no instalar nada en tu equipo, prueba Codex Cloud: en una tarea nueva elige Work in > Cloud. Si aparece Default environment en el selector, puedes empezar sin elegir repositorio. Para un proyecto propio, crea un entorno con Create environment, revisa el informe de configuración y pulsa Publish.",
         "Si Skydive aparece en la barra lateral de ChatGPT para Windows o Mac, abre antes un documento ficticio y pide que señale un botón sin pulsarlo. Revisa los permisos de pantalla y control de aplicaciones antes de solicitar cambios.",
-        "Si mantienes un proyecto de código abierto, consulta los criterios de Codex for Open Source. Verifica si el proyecto cumple los requisitos y solicita el beneficio desde la página oficial. La elegibilidad y la aprobación determinan el acceso."
+        "Si mantienes un proyecto de código abierto, consulta los criterios de Codex for Open Source. Verifica si el proyecto cumple los requisitos y solicita el beneficio desde la página oficial. La elegibilidad y la aprobación determinan el acceso.",
+        "Desde Codex CLI 0.180.0, los comandos de ejecución y revisión admiten --effort por tarea. Para probarlo, localiza la opción en la ayuda de ambos comandos. Después elige un nivel compatible con tu modelo y pruébalo en una copia con un cambio pequeño."
       ],
       "limits": [
         "Una configuración local no habilita por sí misma funciones cloud, conectores o permisos de una organización.",
         "La disponibilidad del plugin y del modelo depende de la superficie, la cuenta y la configuración del espacio de trabajo. Comprueba el acceso antes de depender de esa ruta.",
         "Codex Cloud trabaja en una máquina remota de OpenAI: no pongas claves ni datos personales en una tarea de prueba. Browser Use y Computer Use no están disponibles en todas las tareas en la nube, y OpenAI planea retirar la experiencia Codex Cloud (Legacy). La tabla de máquinas de la documentación solo incluye planes de pago (Plus, Pro, Business, Enterprise y Edu): comprueba que el tuyo incluye Codex Cloud.",
-        "La disponibilidad en el selector depende de tu cuenta y superficie. El acceso y la facturación de la API se comprueban por separado."
+        "La disponibilidad en el selector depende de tu cuenta y superficie. El acceso y la facturación de la API se comprueban por separado.",
+        "Ajustar el esfuerzo cambia el razonamiento solicitado al modelo. Comprueba qué niveles admite el modelo de esa sesión y revisa el consumo de esa tarea en el método de acceso activo."
       ],
       "sources": [
         {
@@ -159,6 +161,11 @@
           "title": "OpenAI, condiciones del programa Codex for Open Source",
           "url": "https://learn.chatgpt.com/docs/codex-for-oss-terms",
           "checked_at": "2026-12-22"
+        },
+        {
+          "title": "Notas de Codex CLI 0.180.0 y opción de esfuerzo por ejecución",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+          "checked_at": "2026-12-24"
         }
       ],
       "repo_ids": [
@@ -211,14 +218,16 @@
         "Si mantienes un proyecto que coordina agentes, prueba la auditoría en una copia con datos ficticios. Pídele que señale una regla heredada, como el límite del bucle de trabajo, y que muestre la propuesta como diff. Confirma en el código en qué se basa antes de aplicar cambios.",
         "Si tu proyecto incluye un asistente, prepara ejemplos ficticios con resultados esperados y conserva algunos fuera de la ronda de ajustes. Úsalos al final para comprobar si la mejora se mantiene.",
         "Para una tarea de varias sesiones, anota en el proyecto el recorrido que quieres cambiar y la prueba que lo acredita. Coloca los comandos compartidos en CLAUDE.md y guarda tus preferencias personales en CLAUDE.local.md, excluido de Git. Abre una nueva sesión y verifica qué instrucciones cargó.",
-        "Para evaluar Opus 5.6 en Claude Code, elige una tarea ficticia con una salida comprobable. Indica qué prueba repetir si aparece un fallo y qué evidencia revisar al final. Compara tiempo, uso y resultado con Sonnet 5.6 antes de elegir modelo y nivel de esfuerzo."
+        "Para evaluar Opus 5.6 en Claude Code, elige una tarea ficticia con una salida comprobable. Indica qué prueba repetir si aparece un fallo y qué evidencia revisar al final. Compara tiempo, uso y resultado con Sonnet 5.6 antes de elegir modelo y nivel de esfuerzo.",
+        "Para un cambio visible, usa /verify en una copia del proyecto con datos ficticios. Pide a Claude Code que abra la aplicación y compruebe un resultado concreto, como que un filtro deje solo una fila. Revisa la evidencia y cualquier archivo de verificación que haya guardado."
       ],
       "limits": [
         "Un catálogo de skills no se instala como si fuera una sola aplicación; revisa cada paquete y su cliente.",
         "Puedes consultar Claude Academy sin cuenta. Una cuenta gratuita guarda el avance y permite obtener insignias de finalización. Los exámenes supervisados de certificación son un programa de pago.",
         "El comando se añadió en la versión 2.1.335 de Claude Code: actualiza el cliente si no aparece. Su ejecución usa la cuenta y el modelo de la sesión. Evalúa las propuestas con casos pequeños antes de incorporar cambios al proyecto.",
         "Las evaluaciones que llaman a una API pueden consumir saldo. Trabaja con entradas ficticias y acuerda un límite de gasto y rondas antes de ejecutar repeticiones.",
-        "La guía del 21 de diciembre indica que el mismo nivel de esfuerzo puede dedicar tiempos distintos según el modelo. Opus 5.6 y Sonnet 5.6 también figuran en Model Garden de Google Cloud. Esa vía tiene habilitación, permisos y facturación de Google Cloud."
+        "La guía del 21 de diciembre indica que el mismo nivel de esfuerzo puede dedicar tiempos distintos según el modelo. Opus 5.6 y Sonnet 5.6 también figuran en Model Garden de Google Cloud. Esa vía tiene habilitación, permisos y facturación de Google Cloud.",
+        "Al verificar la aplicación, Claude Code puede ejecutar comandos de arranque y guardar la receta como skill del proyecto. Revisa los permisos y cualquier modificación en .claude/skills antes de incorporarla."
       ],
       "sources": [
         {
@@ -280,6 +289,11 @@
           "title": "Google Cloud, disponibilidad de Claude en Model Garden",
           "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
           "checked_at": "2026-12-23"
+        },
+        {
+          "title": "Anthropic, cómo ejecutar y verificar una aplicación con skills incluidas",
+          "url": "https://code.claude.com/docs/en/skills#run-and-verify-your-app",
+          "checked_at": "2026-12-24"
         }
       ],
       "repo_ids": [
@@ -316,6 +330,13 @@
           "where": "En una sesión de Claude Code abierta en el proyecto",
           "effect": "Muestra el contexto cargado para confirmar que el agente ve el archivo de instrucciones que esperas.",
           "source": "https://code.claude.com/docs/en/best-practices"
+        },
+        {
+          "title": "Comprobar un cambio en la aplicación abierta",
+          "text": "/verify",
+          "where": "En Claude Code, dentro de una copia del proyecto con un cambio que puedas ver o ejecutar",
+          "effect": "Compila, arranca y prueba el comportamiento. Puede guardar lo que funcionó en .claude/skills/verify/SKILL.md.",
+          "source": "https://code.claude.com/docs/en/skills#run-and-verify-your-app"
         }
       ]
     },

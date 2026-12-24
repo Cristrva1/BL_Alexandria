@@ -528,6 +528,36 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `dspy`, `transformers`, `deepeval`, `ragas`, `qlib`, `airflow`
 **Alternativas (elige una):** `langfuse`
 
+## `nvidia-autofa`
+role=app · exec=hybrid · setup=medium · mcp=False · prov=— · tags=evaluación,trazas,informes HTML,diagnóstico de fallos
+
+**Qué es:** Examina ejecuciones de agentes que ya terminaron y organiza el informe para distinguir fallos del modelo, de la prueba y del sistema que lo coordina.
+**Stack:** Python, pyproject.toml
+**Acceso y costes:**
+- API de IA: API de IA opcional. Ver el informe ya generado y calcular métricas locales no requiere una clave de IA. El análisis con modelo depende de la configuración y del proveedor.
+- Claude Code: Integración documentada por el proyecto
+- Codex: Integración documentada por el proyecto
+- Antigravity: Integración no documentada
+- Modelos locales: Modelos locales documentados. El informe HTML y las estadísticas no necesitan un modelo. Para análisis con modelos, NVIDIA documenta servidores compatibles con la API de OpenAI, incluidos vLLM y SGLang locales.
+- Coste: Sin pago a un modelo en la ruta básica. El informe público y el cálculo local de métricas se pueden usar sin contratar un servicio. El análisis con modelos hospedados puede consumir cuota o saldo.
+- Equipo: Equipo normal; revisar dependencias. Un navegador basta para la demostración. Para generar métricas usa Python 3.12, uv y memoria suficiente para leer tu evaluación local. El modelo local opcional tiene su propio requisito de equipo.
+**Repo:** https://github.com/NVIDIA/AutoFA
+
+**Instalación** [+]:
+
+```
+uv sync --python 3.12 --inexact
+```
+
+_Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Abrir un informe de demostración para ver si una respuesta aparentemente válida quedó rechazada por el evaluador.; Comparar el número de turnos de los aciertos y errores en una evaluación ficticia ya guardada en el equipo.
+**Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales
+**Primera prueba propuesta:** Descarga el informe de Inkling-Small del tutorial oficial y ábrelo sin iniciar un agente.
+**Qué comprobar:** Se ve un resumen de fallos y puedes abrir el detalle de un caso asociado a una categoría.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `claude-code`, `codex`, `langfuse`
+
 ## `nvidia-dynamo`
 role=platform · exec=local · setup=heavy · mcp=False · prov=— · tags=GPU,inferencia,Kubernetes,vLLM,SGLang,TensorRT-LLM
 

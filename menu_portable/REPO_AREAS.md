@@ -676,7 +676,7 @@ Infraestructura, servicios y herramientas de operación.
 
 Medir resultados y revisar lo que hace una aplicación de IA.
 
-`ccusage`, `claude-code-usage-monitor`, `deepeval`, `guardrails`, `helicone`, `langfuse`, `lm-eval-harness`, `loguru`, `mlflow`, `openllmetry`, `opik`, `phoenix`, `promptfoo`, `ragas`
+`ccusage`, `claude-code-usage-monitor`, `deepeval`, `guardrails`, `helicone`, `langfuse`, `lm-eval-harness`, `loguru`, `mlflow`, `nvidia-autofa`, `openllmetry`, `opik`, `phoenix`, `promptfoo`, `ragas`
 
 ### Contexto, consumo y enrutamiento
 

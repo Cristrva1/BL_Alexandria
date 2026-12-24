@@ -1,8 +1,8 @@
 {
   "files": {
-    "REPO_AREAS.md": "33d94147:b5ea0765:6293bb92:2d1cf08d:d447525a:da277a9a:67d79a26:61662606",
-    "REPO_MENU.md": "55c3f5bf:c4cb5fbc:a0f4883e:e6e692f4:a7c954f5:7d04c918:bb285dd6:1bd15cc7",
-    "REPO_MENU_DATA.json": "b150579a:3e15ca97:d775a4d5:ac95bab0:6706e61c:b6bccaf9:147a56a9:aaafebfe",
+    "REPO_AREAS.md": "f08a4702:07668c3b:08b7de20:fb607795:07a13c7b:3cfe2cb0:e2317483:6734dab2",
+    "REPO_MENU.md": "8988df0d:39254716:c656a28a:fdb53b57:bbde268c:fb782f93:dbcc5d56:b76e4894",
+    "REPO_MENU_DATA.json": "0638827b:2d69c6c9:d9fdf341:c8023e97:c745dda9:7b606ac3:daf1301f:447d653c",
     "REPO_MENU_cats/01-automatizar-procesos-y-crear-herramientas-internas.md": "8fb0376f:1d4900e3:843a0348:c1b4701d:5d7c18eb:82e1a4ba:1ccff6eb:cac7fd4b",
     "REPO_MENU_cats/02-skills-plugins-y-m-todos-para-agentes.md": "ce9bc249:ec5f81b6:4d07615a:9959d59d:5a9d56ed:c3052872:baa3b0ee:604ef2f4",
     "REPO_MENU_cats/03-construir-agentes-y-coordinar-equipos-de-ia.md": "a54f75ad:b0214144:f2977095:887d4fcc:8cc08d97:f268b400:e556f4d0:60c9813a",
@@ -25,7 +25,7 @@
     "REPO_MENU_cats/20-programar-con-agentes-de-c-digo.md": "be8f86ce:b1376e3c:6620c803:14537ccc:bd33c288:50c1c1a6:85bd4fe7:09f80f06",
     "REPO_MENU_cats/21-asistentes-e-investigaci-n-con-agentes.md": "57ce6da9:959296b3:d95395cd:fb806211:62b07f9e:a7c89839:49bf5408:ca9d975c",
     "REPO_MENU_cats/22-infraestructura-despliegue-y-herramientas-para-agentes.md": "eb55bc5a:953b979b:936b8cb9:7e982e7a:1567d5d8:41fd2722:3739495f:ad0b205b",
-    "REPO_MENU_cats/23-operar-evaluar-y-medir-modelos-de-ia.md": "53cea531:af896019:872baa7f:6212ce65:b522c913:ec4be36d:36f3b922:566027b4",
+    "REPO_MENU_cats/23-operar-evaluar-y-medir-modelos-de-ia.md": "2c7f7ea9:3a6415ba:602d21ec:00280717:662e551b:75ce43ca:d42f8c9d:a0c46995",
     "REPO_MENU_cats/24-modelos-abiertos-y-entrenamiento.md": "9ce23171:5806110c:5f996328:3637f4d6:78139410:b4b44f8c:4c73adcf:43393d16",
     "REPO_MENU_cats/25-procesar-datos-y-trabajar-con-notebooks.md": "3d194a36:ca7f1eb0:0d89c941:c360a4c3:7624c66b:dca3d375:931ef629:26eea665",
     "REPO_MENU_cats/26-animaci-n-gr-ficos-y-creaci-n-3d.md": "be77ab6a:0e0ac1c2:7f276440:3bbacdaf:1d09633b:f67bb841:bc6746f2:6eb9778d",

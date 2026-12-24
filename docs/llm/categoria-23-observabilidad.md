@@ -1,6 +1,6 @@
 # Alexandría para agentes · Observabilidad, evaluación y guardrails
 
-Categoría 23 «Operar, evaluar y medir modelos de IA» › subcategoría `observabilidad`. 14 repos. Generado el 2026-12-23 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 23 «Operar, evaluar y medir modelos de IA» › subcategoría `observabilidad`. 15 repos. Generado el 2026-12-24 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=23&sub=observabilidad · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -32,6 +32,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `ragas` | Librería para evaluar aplicaciones de LLM y RAG con métricas objetivas y datos… | 2 Intermedio | 52 | Apache-2.0 (OSI permisiva) | alternativa |
 | `claude-code-usage-monitor` | Monitor de uso de Claude Code que presenta consumo, previsiones y avisos a… | 2 Intermedio | 51 | MIT (OSI permisiva) | sin grupo |
 | `helicone` | Pasarela de IA y plataforma de observabilidad de LLM abierta: registra… | 2 Intermedio | 50 | Apache-2.0 (OSI permisiva) | alternativa |
+| `nvidia-autofa` | Examina ejecuciones de agentes que ya terminaron y organiza el informe para… | 2 Intermedio | 49 | Apache-2.0 (OSI permisiva) | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -230,6 +231,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `litellm` [23/serving], `langchain` [3/py], `open-webui` [8/chats]
 - **Alternativas:** `langfuse`, `opik`, `mlflow`, `phoenix`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): langfuse. Al usar la pasarela, las peticiones pasan por Helicone: valora la privacidad.
+
+### NVIDIA AutoFA (`nvidia-autofa`)
+
+- **Repo:** https://github.com/NVIDIA/AutoFA · Apache-2.0 · nivel 2 · 49/100
+- **Qué es:** Una herramienta experimental de NVIDIA para revisar resultados de evaluaciones ya realizadas con agentes de IA.
+- **Cuándo elegirlo:** Casos: Abrir un informe de demostración para ver si una respuesta aparentemente válida quedó rechazada por el evaluador.; Comparar el número de turnos de los aciertos y errores en una evaluación….
+- **Requisitos:** nivel 2: preparación media; Python, pyproject.toml; API de IA: opcional.
+- **Instalación (documentada en la fuente; no ejecutada):** `uv sync --python 3.12 --inexact` — fuente: https://github.com/NVIDIA/AutoFA/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Descarga el informe de Inkling-Small del tutorial oficial y ábrelo sin iniciar un agente. Éxito: Se ve un resumen de fallos y puedes abrir el detalle de un caso asociado a una categoría.
+- **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `langfuse`
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

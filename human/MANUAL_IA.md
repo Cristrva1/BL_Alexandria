@@ -2,7 +2,7 @@
 
 Generado desde `data/handbook.json`. Guías de orientación documental; no acreditan instalación ni rendimiento. Las plantillas son originales de Alexandría.
 
-Revisión: 2026-12-14. Los precios, planes y versiones pueden cambiar.
+Revisión: 2026-12-24. Los precios, planes y versiones pueden cambiar.
 
 ## Índice
 
@@ -266,6 +266,7 @@ Trabaja sobre un proyecto desde CLI, editor o escritorio; las superficies y perm
 - Si prefieres no instalar nada en tu equipo, prueba Codex Cloud: en una tarea nueva elige Work in > Cloud. Si aparece Default environment en el selector, puedes empezar sin elegir repositorio. Para un proyecto propio, crea un entorno con Create environment, revisa el informe de configuración y pulsa Publish.
 - Si Skydive aparece en la barra lateral de ChatGPT para Windows o Mac, abre antes un documento ficticio y pide que señale un botón sin pulsarlo. Revisa los permisos de pantalla y control de aplicaciones antes de solicitar cambios.
 - Si mantienes un proyecto de código abierto, consulta los criterios de Codex for Open Source. Verifica si el proyecto cumple los requisitos y solicita el beneficio desde la página oficial. La elegibilidad y la aprobación determinan el acceso.
+- Desde Codex CLI 0.180.0, los comandos de ejecución y revisión admiten --effort por tarea. Para probarlo, localiza la opción en la ayuda de ambos comandos. Después elige un nivel compatible con tu modelo y pruébalo en una copia con un cambio pequeño.
 
 ### Límites
 
@@ -273,6 +274,7 @@ Trabaja sobre un proyecto desde CLI, editor o escritorio; las superficies y perm
 - La disponibilidad del plugin y del modelo depende de la superficie, la cuenta y la configuración del espacio de trabajo. Comprueba el acceso antes de depender de esa ruta.
 - Codex Cloud trabaja en una máquina remota de OpenAI: no pongas claves ni datos personales en una tarea de prueba. Browser Use y Computer Use no están disponibles en todas las tareas en la nube, y OpenAI planea retirar la experiencia Codex Cloud (Legacy). La tabla de máquinas de la documentación solo incluye planes de pago (Plus, Pro, Business, Enterprise y Edu): comprueba que el tuyo incluye Codex Cloud.
 - La disponibilidad en el selector depende de tu cuenta y superficie. El acceso y la facturación de la API se comprueban por separado.
+- Ajustar el esfuerzo cambia el razonamiento solicitado al modelo. Comprueba qué niveles admite el modelo de esa sesión y revisa el consumo de esa tarea en el método de acceso activo.
 
 ### Comando: Comprobar el método de autenticación activo
 
@@ -313,6 +315,7 @@ Fichas del catálogo: [codex](fichas/codex.md)
 - [OpenAI, uso de Skydive en Mac y Windows, permisos y prueba temporal](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows) · 2026-12-21
 - [OpenAI, beneficios y criterios de Codex for Open Source](https://learn.chatgpt.com/community/codex-for-oss) · 2026-12-22
 - [OpenAI, condiciones del programa Codex for Open Source](https://learn.chatgpt.com/docs/codex-for-oss-terms) · 2026-12-22
+- [Notas de Codex CLI 0.180.0 y opción de esfuerzo por ejecución](https://github.com/openai/codex/releases/tag/rust-v0.180.0) · 2026-12-24
 
 <a id="claude-code"></a>
 
@@ -349,6 +352,7 @@ Lee un repositorio, modifica archivos y ejecuta herramientas desde un entorno de
 - Si tu proyecto incluye un asistente, prepara ejemplos ficticios con resultados esperados y conserva algunos fuera de la ronda de ajustes. Úsalos al final para comprobar si la mejora se mantiene.
 - Para una tarea de varias sesiones, anota en el proyecto el recorrido que quieres cambiar y la prueba que lo acredita. Coloca los comandos compartidos en CLAUDE.md y guarda tus preferencias personales en CLAUDE.local.md, excluido de Git. Abre una nueva sesión y verifica qué instrucciones cargó.
 - Para evaluar Opus 5.6 en Claude Code, elige una tarea ficticia con una salida comprobable. Indica qué prueba repetir si aparece un fallo y qué evidencia revisar al final. Compara tiempo, uso y resultado con Sonnet 5.6 antes de elegir modelo y nivel de esfuerzo.
+- Para un cambio visible, usa /verify en una copia del proyecto con datos ficticios. Pide a Claude Code que abra la aplicación y compruebe un resultado concreto, como que un filtro deje solo una fila. Revisa la evidencia y cualquier archivo de verificación que haya guardado.
 
 ### Límites
 
@@ -357,6 +361,7 @@ Lee un repositorio, modifica archivos y ejecuta herramientas desde un entorno de
 - El comando se añadió en la versión 2.1.335 de Claude Code: actualiza el cliente si no aparece. Su ejecución usa la cuenta y el modelo de la sesión. Evalúa las propuestas con casos pequeños antes de incorporar cambios al proyecto.
 - Las evaluaciones que llaman a una API pueden consumir saldo. Trabaja con entradas ficticias y acuerda un límite de gasto y rondas antes de ejecutar repeticiones.
 - La guía del 21 de diciembre indica que el mismo nivel de esfuerzo puede dedicar tiempos distintos según el modelo. Opus 5.6 y Sonnet 5.6 también figuran en Model Garden de Google Cloud. Esa vía tiene habilitación, permisos y facturación de Google Cloud.
+- Al verificar la aplicación, Claude Code puede ejecutar comandos de arranque y guardar la receta como skill del proyecto. Revisa los permisos y cualquier modificación en .claude/skills antes de incorporarla.
 
 ### Comando: Revisar supuestos antiguos del código que coordina a un agente
 
@@ -406,6 +411,18 @@ Muestra el contexto cargado para confirmar que el agente ve el archivo de instru
 
 [Fuente del comando](https://code.claude.com/docs/en/best-practices)
 
+### Comando: Comprobar un cambio en la aplicación abierta
+
+Dónde: En Claude Code, dentro de una copia del proyecto con un cambio que puedas ver o ejecutar
+
+```text
+/verify
+```
+
+Compila, arranca y prueba el comportamiento. Puede guardar lo que funcionó en .claude/skills/verify/SKILL.md.
+
+[Fuente del comando](https://code.claude.com/docs/en/skills#run-and-verify-your-app)
+
 Fichas del catálogo: [claude-code](fichas/claude-code.md) · [claude-plugins-official](fichas/claude-plugins-official.md) · [awesome-claude-code](fichas/awesome-claude-code.md)
 
 ### Fuentes
@@ -422,6 +439,7 @@ Fichas del catálogo: [claude-code](fichas/claude-code.md) · [claude-plugins-of
 - [Anthropic, guía de trabajo y esfuerzo para Opus 5.6](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/) · 2026-12-23
 - [Anthropic, disponibilidad de Opus 5.6 y Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · 2026-12-23
 - [Google Cloud, disponibilidad de Claude en Model Garden](https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes) · 2026-12-23
+- [Anthropic, cómo ejecutar y verificar una aplicación con skills incluidas](https://code.claude.com/docs/en/skills#run-and-verify-your-app) · 2026-12-24
 
 <a id="antigravity"></a>
 

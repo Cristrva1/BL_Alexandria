@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23",
-  "title": "Índice IA — 999 repos curados de IA, automatización y herramientas",
+  "generated_at": "2026-12-24",
+  "title": "Índice IA — 1000 repos curados de IA, automatización y herramientas",
   "counts": {
-    "repos": 999,
+    "repos": 1000,
     "categories": 32,
     "areas": 17,
     "work_areas": 14,
@@ -4880,7 +4880,7 @@
   },
   "handbook": {
     "schema_version": 1,
-    "updated_at": "2026-12-14",
+    "updated_at": "2026-12-24",
     "groups": [
       {
         "id": "agentes",
@@ -4976,13 +4976,15 @@
           "Si SVG & 3D Design aparece en Plugins en tu cliente de escritorio, crea un icono sencillo en una carpeta de prueba. Solicita un SVG con formas editables y pide un cambio de color. Vuelve a abrir el archivo para comprobar el cambio.",
           "Si prefieres no instalar nada en tu equipo, prueba Codex Cloud: en una tarea nueva elige Work in > Cloud. Si aparece Default environment en el selector, puedes empezar sin elegir repositorio. Para un proyecto propio, crea un entorno con Create environment, revisa el informe de configuración y pulsa Publish.",
           "Si Skydive aparece en la barra lateral de ChatGPT para Windows o Mac, abre antes un documento ficticio y pide que señale un botón sin pulsarlo. Revisa los permisos de pantalla y control de aplicaciones antes de solicitar cambios.",
-          "Si mantienes un proyecto de código abierto, consulta los criterios de Codex for Open Source. Verifica si el proyecto cumple los requisitos y solicita el beneficio desde la página oficial. La elegibilidad y la aprobación determinan el acceso."
+          "Si mantienes un proyecto de código abierto, consulta los criterios de Codex for Open Source. Verifica si el proyecto cumple los requisitos y solicita el beneficio desde la página oficial. La elegibilidad y la aprobación determinan el acceso.",
+          "Desde Codex CLI 0.180.0, los comandos de ejecución y revisión admiten --effort por tarea. Para probarlo, localiza la opción en la ayuda de ambos comandos. Después elige un nivel compatible con tu modelo y pruébalo en una copia con un cambio pequeño."
         ],
         "limits": [
           "Una configuración local no habilita por sí misma funciones cloud, conectores o permisos de una organización.",
           "La disponibilidad del plugin y del modelo depende de la superficie, la cuenta y la configuración del espacio de trabajo. Comprueba el acceso antes de depender de esa ruta.",
           "Codex Cloud trabaja en una máquina remota de OpenAI: no pongas claves ni datos personales en una tarea de prueba. Browser Use y Computer Use no están disponibles en todas las tareas en la nube, y OpenAI planea retirar la experiencia Codex Cloud (Legacy). La tabla de máquinas de la documentación solo incluye planes de pago (Plus, Pro, Business, Enterprise y Edu): comprueba que el tuyo incluye Codex Cloud.",
-          "La disponibilidad en el selector depende de tu cuenta y superficie. El acceso y la facturación de la API se comprueban por separado."
+          "La disponibilidad en el selector depende de tu cuenta y superficie. El acceso y la facturación de la API se comprueban por separado.",
+          "Ajustar el esfuerzo cambia el razonamiento solicitado al modelo. Comprueba qué niveles admite el modelo de esa sesión y revisa el consumo de esa tarea en el método de acceso activo."
         ],
         "sources": [
           {
@@ -5039,6 +5041,11 @@
             "title": "OpenAI, condiciones del programa Codex for Open Source",
             "url": "https://learn.chatgpt.com/docs/codex-for-oss-terms",
             "checked_at": "2026-12-22"
+          },
+          {
+            "title": "Notas de Codex CLI 0.180.0 y opción de esfuerzo por ejecución",
+            "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+            "checked_at": "2026-12-24"
           }
         ],
         "repo_ids": [
@@ -5091,14 +5098,16 @@
           "Si mantienes un proyecto que coordina agentes, prueba la auditoría en una copia con datos ficticios. Pídele que señale una regla heredada, como el límite del bucle de trabajo, y que muestre la propuesta como diff. Confirma en el código en qué se basa antes de aplicar cambios.",
           "Si tu proyecto incluye un asistente, prepara ejemplos ficticios con resultados esperados y conserva algunos fuera de la ronda de ajustes. Úsalos al final para comprobar si la mejora se mantiene.",
           "Para una tarea de varias sesiones, anota en el proyecto el recorrido que quieres cambiar y la prueba que lo acredita. Coloca los comandos compartidos en CLAUDE.md y guarda tus preferencias personales en CLAUDE.local.md, excluido de Git. Abre una nueva sesión y verifica qué instrucciones cargó.",
-          "Para evaluar Opus 5.6 en Claude Code, elige una tarea ficticia con una salida comprobable. Indica qué prueba repetir si aparece un fallo y qué evidencia revisar al final. Compara tiempo, uso y resultado con Sonnet 5.6 antes de elegir modelo y nivel de esfuerzo."
+          "Para evaluar Opus 5.6 en Claude Code, elige una tarea ficticia con una salida comprobable. Indica qué prueba repetir si aparece un fallo y qué evidencia revisar al final. Compara tiempo, uso y resultado con Sonnet 5.6 antes de elegir modelo y nivel de esfuerzo.",
+          "Para un cambio visible, usa /verify en una copia del proyecto con datos ficticios. Pide a Claude Code que abra la aplicación y compruebe un resultado concreto, como que un filtro deje solo una fila. Revisa la evidencia y cualquier archivo de verificación que haya guardado."
         ],
         "limits": [
           "Un catálogo de skills no se instala como si fuera una sola aplicación; revisa cada paquete y su cliente.",
           "Puedes consultar Claude Academy sin cuenta. Una cuenta gratuita guarda el avance y permite obtener insignias de finalización. Los exámenes supervisados de certificación son un programa de pago.",
           "El comando se añadió en la versión 2.1.335 de Claude Code: actualiza el cliente si no aparece. Su ejecución usa la cuenta y el modelo de la sesión. Evalúa las propuestas con casos pequeños antes de incorporar cambios al proyecto.",
           "Las evaluaciones que llaman a una API pueden consumir saldo. Trabaja con entradas ficticias y acuerda un límite de gasto y rondas antes de ejecutar repeticiones.",
-          "La guía del 21 de diciembre indica que el mismo nivel de esfuerzo puede dedicar tiempos distintos según el modelo. Opus 5.6 y Sonnet 5.6 también figuran en Model Garden de Google Cloud. Esa vía tiene habilitación, permisos y facturación de Google Cloud."
+          "La guía del 21 de diciembre indica que el mismo nivel de esfuerzo puede dedicar tiempos distintos según el modelo. Opus 5.6 y Sonnet 5.6 también figuran en Model Garden de Google Cloud. Esa vía tiene habilitación, permisos y facturación de Google Cloud.",
+          "Al verificar la aplicación, Claude Code puede ejecutar comandos de arranque y guardar la receta como skill del proyecto. Revisa los permisos y cualquier modificación en .claude/skills antes de incorporarla."
         ],
         "sources": [
           {
@@ -5160,6 +5169,11 @@
             "title": "Google Cloud, disponibilidad de Claude en Model Garden",
             "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
             "checked_at": "2026-12-23"
+          },
+          {
+            "title": "Anthropic, cómo ejecutar y verificar una aplicación con skills incluidas",
+            "url": "https://code.claude.com/docs/en/skills#run-and-verify-your-app",
+            "checked_at": "2026-12-24"
           }
         ],
         "repo_ids": [
@@ -5196,6 +5210,13 @@
             "where": "En una sesión de Claude Code abierta en el proyecto",
             "effect": "Muestra el contexto cargado para confirmar que el agente ve el archivo de instrucciones que esperas.",
             "source": "https://code.claude.com/docs/en/best-practices"
+          },
+          {
+            "title": "Comprobar un cambio en la aplicación abierta",
+            "text": "/verify",
+            "where": "En Claude Code, dentro de una copia del proyecto con un cambio que puedas ver o ejecutar",
+            "effect": "Compila, arranca y prueba el comportamiento. Puede guardar lo que funcionó en .claude/skills/verify/SKILL.md.",
+            "source": "https://code.claude.com/docs/en/skills#run-and-verify-your-app"
           }
         ]
       },
@@ -11037,7 +11058,7 @@
   },
   "techniques": {
     "schema_version": 1,
-    "updated_at": "2026-12-14",
+    "updated_at": "2026-12-24",
     "areas": [
       {
         "id": "agentes",
@@ -11323,7 +11344,8 @@
           "Haz una lista de las reglas cuyo incumplimiento causa daño real: secretos, borrados, pruebas sin pasar.",
           "Protege los secretos con un hook PreToolUse o una regla deny, y exige las pruebas con un hook Stop.",
           "Cuando el agente repita un error, pídele que lo convierta en regla de lint o prueba de regresión en vez de añadir otra línea de instrucciones.",
-          "Deja en CLAUDE.md lo que orienta y saca de ahí lo que debe garantizarse."
+          "Deja en CLAUDE.md lo que orienta y saca de ahí lo que debe garantizarse.",
+          "Para proteger la separación entre módulos, prueba una importación prohibida en una copia. Por ejemplo, haz que el módulo de pedidos intente usar una función interna de pagos. Configura el compilador o el sistema de compilación para que rechace esa importación y comprueba que el acceso por la interfaz pública sí pasa."
         ],
         "why": "Una instrucción se puede olvidar; una acción bloqueada por configuración simplemente no ocurre.",
         "caution": "Hooks y reglas mal escritos pueden bloquear trabajo legítimo; pruébalos en un repositorio de ensayo antes de extenderlos a todos tus proyectos.",
@@ -11352,6 +11374,10 @@
           {
             "title": "Ejemplos y guía de hooks de Claude Code",
             "url": "https://github.com/disler/claude-code-hooks-mastery"
+          },
+          {
+            "title": "Grok, cómo el equipo de Android comprueba las dependencias entre módulos",
+            "url": "https://grok.com/news/how-we-built-grok-android"
           }
         ],
         "commands": [],
@@ -11523,7 +11549,8 @@
           "Guarda los eventos entrantes (webhooks, mensajes) en una tabla, confirma su recepción rápido y agrupa los mensajes seguidos.",
           "Separa los temporizadores puntuales de los recurrentes y deja que un proceso los pase a la bandeja de entrada.",
           "Guarda solo lo que no puedas volver a consultar y carga un índice pequeño al despertar.",
-          "No metas claves de API en el sandbox: inyéctalas desde un proxy externo y exige aprobación para las acciones de riesgo."
+          "No metas claves de API en el sandbox: inyéctalas desde un proxy externo y exige aprobación para las acciones de riesgo.",
+          "Cuando varios agentes compartan instrucciones, registra quién propone cada regla, quién la aprueba y cuándo vence. En una prueba ficticia, haz que un agente proponga dejar de avisar sobre errores y comprueba que la regla no entra en vigor sin aprobación humana."
         ],
         "why": "Reduce costos, evita reacciones duplicadas y limita el daño si el agente se equivoca.",
         "caution": "Es una arquitectura para quien ya programa; los agentes persistentes pueden tomar acciones no deseadas, así que dales permisos mínimos y supervisión propia.",
@@ -11540,6 +11567,14 @@
           {
             "title": "Blog de OpenAI sobre cómo asegurar agentes persistentes",
             "url": "https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai"
+          },
+          {
+            "title": "Anthropic, cómo se acumulan y se revisan las reglas entre agentes",
+            "url": "https://www.anthropic.com/research/multi-agent-governance"
+          },
+          {
+            "title": "METR, evaluación independiente de la supervisión de agentes de Anthropic",
+            "url": "https://evals.alignment.org/blog/2026-12-22-anthropic-control-assessment/"
           }
         ],
         "commands": [],
@@ -15524,6 +15559,43 @@
           }
         ],
         "commands": [],
+        "repo_ids": []
+      },
+      {
+        "id": "repetir-instrucciones-gemini-en-chrome",
+        "title": "Guardar una instrucción para repetirla con Gemini en Chrome",
+        "area": "automatizar",
+        "kind": "Técnica",
+        "level": "inicial",
+        "summary": "Guarda como skill una instrucción que usas a menudo en páginas web. Puedes llamarla manualmente y comprobar qué skill usó Gemini.",
+        "steps": [
+          "En Chrome de escritorio abre una página pública, como el horario de un museo. Comprueba si tu cuenta muestra Ask Gemini. Google documenta sus requisitos de región, idioma y cuenta.",
+          "Pide a Gemini una skill llamada horarios-publicos. Indícale que copie el horario, incluya el enlace y escriba «sin dato» cuando la página no indique un día. Revisa y guarda las instrucciones.",
+          "Abre la página pública de otro museo y escribe / seguido del nombre de la skill en el panel. Si tu versión muestra una etiqueta con el nombre de la skill, comprueba que coincide.",
+          "Compara las horas y el enlace con la página. Corrige las instrucciones si el resultado omitió un dato o completó uno que no estaba publicado."
+        ],
+        "why": "Repites la misma tarea en páginas distintas con un formato estable y un modo de comprobar el resultado.",
+        "caution": "La prueba usa una cuenta personal con Gemini en Chrome ya habilitado y no necesita una clave de API. Comprueba si está disponible antes de empezar. Usa una pestaña pública: la función trabaja con el contenido de la pestaña activa.",
+        "tools": [
+          "Gemini en Chrome"
+        ],
+        "github": [],
+        "sources": [
+          {
+            "title": "Google, crear y ejecutar skills en Gemini en Chrome",
+            "url": "https://support.google.com/gemini/answer/16988996"
+          },
+          {
+            "title": "Google, disponibilidad y requisitos de Gemini en Chrome",
+            "url": "https://support.google.com/gemini/answer/17140089"
+          },
+          {
+            "title": "Google, ideas y ejemplos para guardar instrucciones en Chrome",
+            "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+          }
+        ],
+        "commands": [],
+        "featured": false,
         "repo_ids": []
       }
     ],
@@ -21419,13 +21491,14 @@
               "lm-eval-harness",
               "loguru",
               "mlflow",
+              "nvidia-autofa",
               "openllmetry",
               "opik",
               "phoenix",
               "promptfoo",
               "ragas"
             ],
-            "count": 14
+            "count": 15
           },
           {
             "id": "dev-contexto",
@@ -21579,6 +21652,7 @@
           "netbird",
           "nodeterm",
           "npkill",
+          "nvidia-autofa",
           "nvidia-dynamo",
           "omniroute",
           "open-code-review",
@@ -21631,7 +21705,7 @@
           "xinference",
           "zed"
         ],
-        "count": 120
+        "count": 121
       },
       {
         "id": "vision",
@@ -29978,7 +30052,7 @@
           "title": "Observabilidad, evaluación y guardrails"
         }
       ],
-      "count": 32,
+      "count": 33,
       "starters": [
         "mlflow",
         "phoenix",
@@ -197495,6 +197569,7 @@
         "notebooklm-mcp-cli",
         "notebooklm-py",
         "auto-ontology",
+        "nvidia-autofa",
         "obsidian-sample-plugin",
         "obsidian-second-brain",
         "obsidian-skills",
@@ -198285,6 +198360,7 @@
         "notebooklm-mcp-cli",
         "notebooklm-py",
         "auto-ontology",
+        "nvidia-autofa",
         "obsidian-second-brain",
         "obsidian-skills",
         "onlook",
@@ -217359,6 +217435,7 @@
         "loguru",
         "mastra",
         "agent-framework",
+        "nvidia-autofa",
         "openai-agents-python",
         "promptfoo",
         "pydantic-ai",
@@ -218889,6 +218966,237 @@
         {
           "id": "vllm",
           "label": "vllm"
+        }
+      ],
+      "areas": [
+        "desarrollo"
+      ],
+      "topics": [
+        "dev-evaluar"
+      ],
+      "discovery_text": " Programación, backend y despliegue programacion backend devops despliegue desarrollo de software Evaluación, trazas y observabilidad"
+    },
+    {
+      "id": "nvidia-autofa",
+      "name": "NVIDIA AutoFA",
+      "cat": 23,
+      "role": "app",
+      "exec": "hybrid",
+      "setup": "medium",
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "evaluación",
+        "trazas",
+        "informes HTML",
+        "diagnóstico de fallos"
+      ],
+      "one": "Examina ejecuciones de agentes que ya terminaron y organiza el informe para distinguir fallos del modelo, de la prueba y del sistema que lo coordina.",
+      "desc": "Examina ejecuciones de agentes que ya terminaron y organiza el informe para distinguir fallos del modelo, de la prueba y del sistema que lo coordina.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Abrir un informe de demostración para ver si una respuesta aparentemente válida quedó rechazada por el evaluador.; Comparar el número de turnos de los aciertos y errores en una evaluación ficticia ya guardada en el equipo.",
+      "avoid_if": "necesitas una instalación sin cuentas ni dependencias adicionales",
+      "combines_with": [
+        "claude-code",
+        "codex",
+        "langfuse"
+      ],
+      "alt": [],
+      "stack": "Python, pyproject.toml",
+      "repo_url": "https://github.com/NVIDIA/AutoFA",
+      "doc": "human/fichas/nvidia-autofa.md",
+      "agent_tools": [],
+      "sub": "observabilidad",
+      "how": "Lee archivos de evaluaciones previas y muestra casos, evidencias y métricas en un informe HTML. Puede calcular estadísticas locales o buscar patrones con un modelo.",
+      "why": "Usos propuestos: Abrir un informe de demostración para ver si una respuesta aparentemente válida quedó rechazada por el evaluador.; Comparar el número de turnos de los aciertos y errores en una evaluación ficticia ya guardada en el equipo..",
+      "cases": [
+        "Abrir un informe de demostración para ver si una respuesta aparentemente válida quedó rechazada por el evaluador.",
+        "Comparar el número de turnos de los aciertos y errores en una evaluación ficticia ya guardada en el equipo."
+      ],
+      "gh": "NVIDIA/AutoFA",
+      "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Es una vista previa de investigación. Usa trazas de ejemplo o anonimizadas, confirma cualquier conclusión mirando la evidencia y comprueba consumo y destino antes de activar un modelo. Los hallazgos del informe de muestra son del proveedor.",
+      "getting_started": {
+        "kind": "source",
+        "audience": "setup",
+        "prerequisites": [
+          "Un entorno de instalación o servidor y las dependencias indicadas por el README."
+        ],
+        "steps": [
+          "Para la primera prueba, abre el tutorial de ejemplos de NVIDIA y descarga uno de los informes HTML ya generados. Ábrelo en el navegador de un entorno de prueba sin datos de trabajo ni credenciales. Localiza una categoría de fallo y mira un ejemplo asociado.",
+          "Para generar un informe propio, descarga o extrae el código de la revisión d16baf19fcf0 enlazada en Fuentes. En la raíz del proyecto, usa Python 3.12 y uv. Ejecuta el comando de instalación que indica la guía de NVIDIA. Instala solo las dependencias necesarias para leer el formato que vas a usar.",
+          "Prepara una sola evaluación local compatible de Harbor o NeMo Gym con datos ficticios y resultados correctos e incorrectos. Abre el selector con uv run --no-sync autofa. En Analysis settings activa Efficiency metrics y desactiva Failure discovery y las comprobaciones opcionales para probar solo las métricas.",
+          "Con suficientes casos en cada grupo, abre el informe efficiency.html que indica la consola. Comprueba los recuentos y una métrica, por ejemplo, el número de turnos. Si hay pocos casos o faltan datos, utiliza el mensaje del programa para elegir otra evaluación."
+        ],
+        "command": "uv sync --python 3.12 --inexact",
+        "command_status": "documented",
+        "entry_url": "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/eval_data/README.md#example-reports",
+        "source": "https://github.com/NVIDIA/AutoFA/blob/main/README.md",
+        "checked_at": "2026-12-24",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Descarga el informe de Inkling-Small del tutorial oficial y ábrelo sin iniciar un agente.",
+        "success": "Se ve un resumen de fallos y puedes abrir el detalle de un caso asociado a una categoría.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Abrir un informe de demostración para ver si una respuesta aparentemente válida quedó rechazada por el evaluador.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Comparar el número de turnos de los aciertos y errores en una evaluación ficticia ya guardada en el equipo.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-24",
+        "source": "https://github.com/NVIDIA/AutoFA/blob/main/README.md",
+        "source_blob_sha": "6a9accf493c6ef428cdbd2fa22c4a61012a42f76",
+        "previous_category": [
+          23,
+          "observabilidad"
+        ],
+        "category_verdict": "confirmed",
+        "note": "Las pruebas de NVIDIA con Python 3.12 y la instalación de la distribución en Python 3.12, 3.13 y 3.14 pasaron en la revisión enlazada. La revisión editorial verificó las fuentes y los resultados del mantenedor.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "access": {
+        "api": "optional",
+        "local_model": "supported",
+        "claude_code": "project_integration",
+        "codex": "project_integration",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Informe HTML público de NVIDIA y cálculo local de métricas sobre una evaluación preparada.",
+        "api_note": "Ver el informe ya generado y calcular métricas locales no requiere una clave de IA. El análisis con modelo depende de la configuración y del proveedor.",
+        "subscription_note": "NVIDIA documenta habilidades para Claude Code y Codex. El acceso del modelo usado en los análisis se configura por separado. Para Antigravity no se confirmó una integración.",
+        "local_note": "El informe HTML y las estadísticas no necesitan un modelo. Para análisis con modelos, NVIDIA documenta servidores compatibles con la API de OpenAI, incluidos vLLM y SGLang locales.",
+        "cost_note": "El informe público y el cálculo local de métricas se pueden usar sin contratar un servicio. El análisis con modelos hospedados puede consumir cuota o saldo.",
+        "hardware_note": "Un navegador basta para la demostración. Para generar métricas usa Python 3.12, uv y memoria suficiente para leer tu evaluación local. El modelo local opcional tiene su propio requisito de equipo.",
+        "checked_at": "2026-12-24",
+        "review": "documented",
+        "sources": [
+          "https://github.com/NVIDIA/AutoFA/blob/main/README.md",
+          "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/README.md",
+          "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/LICENSE",
+          "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/pyproject.toml",
+          "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/docs/agent-setup.md",
+          "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/docs/efficiency.md",
+          "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/docs/llm-endpoints.md",
+          "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/SECURITY.md",
+          "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/eval_data/README.md#example-reports",
+          "https://github.com/NVIDIA/AutoFA/actions/runs/50873925909",
+          "https://github.com/NVIDIA/AutoFA/actions/runs/50873925878"
+        ],
+        "mode": "software",
+        "source_blob_sha": "6a9accf493c6ef428cdbd2fa22c4a61012a42f76"
+      },
+      "routes": [
+        "no_api",
+        "claude",
+        "codex",
+        "local_model",
+        "api"
+      ],
+      "goals": [
+        "operar-modelos"
+      ],
+      "added_at": "2026-12-24",
+      "status": "",
+      "pick": false,
+      "stars": 1019,
+      "license": "Apache-2.0",
+      "homepage": "",
+      "combina_con": [
+        {
+          "id": "claude-code",
+          "motivo": "NVIDIA publica una skill para guiar la configuración y el análisis desde Claude Code."
+        },
+        {
+          "id": "codex",
+          "motivo": "NVIDIA documenta una skill para controlar el análisis desde Codex."
+        },
+        {
+          "id": "langfuse",
+          "motivo": "Observa el comportamiento habitual en Langfuse y usa una evaluación separada compatible con AutoFA para estudiar fallos con más detalle."
+        }
+      ],
+      "calidad": {
+        "puntuacion": 49.1,
+        "fecha": "2026-12-24"
+      },
+      "complejidad": {
+        "nivel": 2,
+        "nombre": "Intermedio",
+        "motivos": [
+          "preparación media"
+        ],
+        "origen": "auto"
+      },
+      "que_es": "Una herramienta experimental de NVIDIA para revisar resultados de evaluaciones ya realizadas con agentes de IA.",
+      "que_hace": "Agrupa fallos en un informe navegable y, si los datos tienen los campos necesarios, compara métricas como turnos y tokens.",
+      "como_lo_hace": "Lee ejecuciones compatibles y prepara estadísticas sobre las trazas. El análisis avanzado puede llamar a un modelo para sugerir patrones y mostrar los ejemplos que los sustentan.",
+      "descripcion_fuentes": [
+        "https://github.com/NVIDIA/AutoFA/blob/main/README.md",
+        "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/README.md",
+        "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/LICENSE",
+        "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/pyproject.toml",
+        "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/docs/agent-setup.md",
+        "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/docs/efficiency.md",
+        "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/docs/llm-endpoints.md",
+        "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/SECURITY.md",
+        "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/eval_data/README.md#example-reports",
+        "https://github.com/NVIDIA/AutoFA/actions/runs/50873925909",
+        "https://github.com/NVIDIA/AutoFA/actions/runs/50873925878"
+      ],
+      "descripcion_revision": {
+        "batch": "altas-drive-2026-12-24",
+        "checked_at": "2026-12-24",
+        "status": "source_reviewed",
+        "installation_tested": false
+      },
+      "descripcion_github": {
+        "name_with_owner": "NVIDIA/AutoFA",
+        "archived": false,
+        "pushed_at": "2026-12-21",
+        "license": "NOASSERTION",
+        "primary_language": "Python",
+        "checked_at": "2026-12-24",
+        "latest_release": "v0.1.0 (2026-11-26)"
+      },
+      "lead": "Examina ejecuciones de agentes que ya terminaron y organiza el informe para distinguir fallos del modelo, de la prueba y del sistema que lo coordina.",
+      "body": "Examina ejecuciones de agentes que ya terminaron y organiza el informe para distinguir fallos del modelo, de la prueba y del sistema que lo coordina.",
+      "install": {
+        "command": "uv sync --python 3.12 --inexact",
+        "confidence": "ok",
+        "note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación."
+      },
+      "alt_refs": [],
+      "combine_refs": [
+        {
+          "id": "claude-code",
+          "label": "claude-code"
+        },
+        {
+          "id": "codex",
+          "label": "codex"
+        },
+        {
+          "id": "langfuse",
+          "label": "langfuse"
         }
       ],
       "areas": [
@@ -281108,12 +281416,12 @@
     },
     "23/observabilidad": {
       "file": "llm/categoria-23-observabilidad.md",
-      "tokens": 7223,
+      "tokens": 7562,
       "parts": []
     },
     "23": {
       "file": "llm/categoria-23.md",
-      "tokens": 15061,
+      "tokens": 15405,
       "parts": []
     },
     "24/entrenamiento": {

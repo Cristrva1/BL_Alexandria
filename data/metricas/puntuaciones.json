@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-23",
+ "fecha": "2026-12-24",
  "rubrica": {
   "pesos": {
    "adopcion": 25,
@@ -21428,6 +21428,42 @@
    "notas": [],
    "fecha_metricas": "2026-12-15",
    "fecha_puntuacion": "2026-12-22"
+  },
+  "nvidia-autofa": {
+   "puntuacion": 49.1,
+   "ejes": {
+    "adopcion": 7.0,
+    "mantenimiento": 10.4,
+    "madurez": 1.1,
+    "licencia": 15.0,
+    "respaldo": 8.0,
+    "seguridad": 2.5,
+    "encaje": 5.0
+   },
+   "percentiles": {
+    "estrellas_anio": 0.526,
+    "descargas_mes": 0.05,
+    "estrellas": 0.058,
+    "commits_90d": 0.613,
+    "releases_365d": 0.19,
+    "primera_respuesta_dias": 0.647,
+    "ratio_cerradas": 0.043,
+    "bus_factor": 0.394
+   },
+   "licencia": {
+    "clase": "osi_permisiva",
+    "detalle": "NOASSERTION: MIT/Apache/BSD/ISC/CC0 o equivalente según el texto"
+   },
+   "respaldo": "organizacion",
+   "encaje": [
+    "lenguaje Python",
+    "admite modelos locales/Ollama"
+   ],
+   "notas": [
+    "Sin OpenSSF Scorecard publicado: seguridad neutral"
+   ],
+   "fecha_metricas": "2026-12-24",
+   "fecha_puntuacion": "2026-12-24"
   },
   "nvidia-dynamo": {
    "puntuacion": 70.6,
