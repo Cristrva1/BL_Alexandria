@@ -1,7 +1,7 @@
 {
  "$schema_version": "1.2",
  "meta": {
-  "title": "Índice IA — 999 repos curados de IA, automatización y herramientas",
+  "title": "Índice IA — 1000 repos curados de IA, automatización y herramientas",
   "purpose": "Que una persona o un agente elija repos útiles con bajo gasto de tokens. Empieza por AGENTS.md.",
   "how_to_use": [
    "1. Lee solo este JSON. Filtra por cat/sub/tags/role/exec/setup/prov y la frase one.",
@@ -171,7 +171,7 @@
     ]
    }
   ],
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "local_inventory": {
    "checked_at": "2026-11-14",
    "status": "library_deleted_by_user",
@@ -920,7 +920,7 @@
      "title": "Observabilidad, evaluación y guardrails"
     }
    ],
-   "count": 32
+   "count": 33
   },
   {
    "num": 24,
@@ -42362,6 +42362,48 @@
    ],
    "puntuacion": 71,
    "complejidad": 3
+  },
+  {
+   "id": "nvidia-autofa",
+   "name": "NVIDIA AutoFA",
+   "cat": 23,
+   "sub": "observabilidad",
+   "role": "app",
+   "exec": "hybrid",
+   "setup": "medium",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "evaluación",
+    "trazas",
+    "informes HTML",
+    "diagnóstico de fallos"
+   ],
+   "stars": 1019,
+   "gh": "NVIDIA/AutoFA",
+   "lib": false,
+   "pick": false,
+   "one": "Examina ejecuciones de agentes que ya terminaron y organiza el informe para distinguir fallos del modelo, de la prueba y del sistema que lo coordina.",
+   "alt": [],
+   "doc": "human/fichas/nvidia-autofa.md",
+   "github_id": 1461338888,
+   "lang": "Python",
+   "license": "Apache-2.0",
+   "added_at": "2026-12-24",
+   "github_checked": "2026-12-24",
+   "goals": [
+    "operar-modelos"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api",
+    "claude",
+    "codex",
+    "local_model",
+    "api"
+   ],
+   "puntuacion": 49,
+   "complejidad": 2
   }
  ],
  "discovery": {

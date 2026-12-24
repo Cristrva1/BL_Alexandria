@@ -4,7 +4,7 @@
 
 Elige un agente de código, comprende un proyecto y prepara su infraestructura, pruebas y seguimiento.
 
-120 repos únicos · 7 subcategorías. [Ver en el explorador](../../docs/index.html#/area/desarrollo).
+121 repos únicos · 7 subcategorías. [Ver en el explorador](../../docs/index.html#/area/desarrollo).
 
 ## Opciones para empezar
 
@@ -130,7 +130,7 @@ Infraestructura, servicios y herramientas de operación.
 
 Medir resultados y revisar lo que hace una aplicación de IA.
 
-[Explorar 14 repos](../../docs/index.html#/explorar?area=desarrollo&topic=dev-evaluar)
+[Explorar 15 repos](../../docs/index.html#/explorar?area=desarrollo&topic=dev-evaluar)
 
 | Repositorio | Para qué sirve | API de IA |
 |---|---|---|
@@ -143,6 +143,7 @@ Medir resultados y revisar lo que hace una aplicación de IA.
 | [loguru](../fichas/loguru.md) | Librería de logging para Python centrada en la simplicidad ("logging that doesn't suck"), lista para usar sin configuración previa. | Sin clave propia de API de IA en la ruta básica |
 | [MLflow](../fichas/mlflow.md) | Plataforma open source para el ciclo de vida de modelos de ML y apps de LLM: experimentos, trazas y registro. | API de IA opcional |
 | [NeMo Guardrails](../fichas/guardrails.md) | Toolkit de NVIDIA para añadir barreras programables a sistemas conversacionales con LLM. | Depende de la ruta elegida |
+| [NVIDIA AutoFA](../fichas/nvidia-autofa.md) | Examina ejecuciones de agentes que ya terminaron y organiza el informe para distinguir fallos del modelo, de la prueba y del sistema que lo coordina. | API de IA opcional |
 | [OpenLLMetry](../fichas/openllmetry.md) | Instrumentación abierta basada en OpenTelemetry para aplicaciones de LLM: traza llamadas a modelos, bases vectoriales y frameworks hacia tu backend de observabilidad. | Sin clave propia de API de IA en la ruta básica |
 | [Opik](../fichas/opik.md) | Plataforma de Comet para depurar, evaluar y monitorear apps de LLM, RAG y agentes. | API de IA opcional |
 | [Phoenix](../fichas/phoenix.md) | Plataforma open source de Arize para observar, trazar y evaluar apps de LLM, con OpenTelemetry. | API de IA opcional |

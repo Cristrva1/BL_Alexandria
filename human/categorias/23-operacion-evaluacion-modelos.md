@@ -4,7 +4,7 @@
 
 Servidores de inferencia, gateways, evaluación, trazas y control de contexto. Cada pieza cubre una etapa: ejecutar el modelo, observarlo o comprobar la calidad de sus respuestas.
 
-32 repos · 3 secciones
+33 repos · 3 secciones
 
 ## Puntos de partida
 
@@ -20,7 +20,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 
 - [Serving y gateways de LLM](#serving-y-gateways-de-llm) — 12 repos
 - [Ahorro de contexto y tokens](#ahorro-de-contexto-y-tokens) — 6 repos
-- [Observabilidad, evaluación y guardrails](#observabilidad-evaluación-y-guardrails) — 14 repos
+- [Observabilidad, evaluación y guardrails](#observabilidad-evaluación-y-guardrails) — 15 repos
 
 ## Serving y gateways de LLM
 
@@ -68,6 +68,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [OpenLLMetry](../fichas/openllmetry.md) | Instrumentación abierta basada en OpenTelemetry para aplicaciones de LLM: traza llamadas a modelos, bases vectoriales y frameworks hacia tu backend de observabilidad. | Tu objetivo encaja con estos ejemplos: trazar llamadas a OpenAI, LangChain o Ollama en Grafana o Datadog; añadir observabilidad de LLM a una pila OpenTelemetry existente | Sin clave propia de API de IA en la ruta básica |
 | [NeMo Guardrails](../fichas/guardrails.md) | Toolkit de NVIDIA para añadir barreras programables a sistemas conversacionales con LLM. | Tu objetivo encaja con estos ejemplos: Guiar un asistente de soporte; Evaluar controles de una app propia | Depende de la ruta elegida |
 | [Helicone](../fichas/helicone.md) | Pasarela de IA y plataforma de observabilidad de LLM abierta: registra peticiones, costes y latencias, gestiona prompts y enruta peticiones entre proveedores de modelos. | Tu objetivo encaja con estos ejemplos: ver coste y latencia de todas las llamadas a modelos de tu aplicación; versionar prompts y enrutar entre proveedores con reintentos | Sin clave propia de API de IA en la ruta básica |
+| [NVIDIA AutoFA](../fichas/nvidia-autofa.md) | Examina ejecuciones de agentes que ya terminaron y organiza el informe para distinguir fallos del modelo, de la prueba y del sistema que lo coordina. | Tu objetivo encaja con estos ejemplos: Abrir un informe de demostración para ver si una respuesta aparentemente válida quedó rechazada por el evaluador.; Comparar el número de turnos de los aciertos y errores en una evaluación ficticia ya guardada en el equipo. | API de IA opcional |
 
 ## Recetas relacionadas
 

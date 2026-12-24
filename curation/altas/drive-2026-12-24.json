@@ -1,0 +1,75 @@
+{
+ "lote": "drive-2026-12-24",
+ "fecha": "2026-12-24",
+ "metodo": "Identidad canónica, revisión publicada, licencia, permisos y pruebas de funcionalidad del mantenedor.",
+ "repos": [
+  {
+   "gh": "NVIDIA/AutoFA",
+   "id": "nvidia-autofa",
+   "name": "NVIDIA AutoFA",
+   "cat": 23,
+   "sub": "observabilidad",
+   "kind": "app",
+   "license": "Apache-2.0",
+   "setup": "medium",
+   "one": "Examina ejecuciones de agentes que ya terminaron y organiza el informe para distinguir fallos del modelo, de la prueba y del sistema que lo coordina.",
+   "how": "Lee archivos de evaluaciones previas y muestra casos, evidencias y métricas en un informe HTML. Puede calcular estadísticas locales o buscar patrones con un modelo.",
+   "tags": [
+    "evaluación",
+    "trazas",
+    "informes HTML",
+    "diagnóstico de fallos"
+   ],
+   "url": "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/eval_data/README.md#example-reports",
+   "cmd": "uv sync --python 3.12 --inexact",
+   "steps": [
+    "Para la primera prueba, abre el tutorial de ejemplos de NVIDIA y descarga uno de los informes HTML ya generados. Ábrelo en el navegador de un entorno de prueba sin datos de trabajo ni credenciales. Localiza una categoría de fallo y mira un ejemplo asociado.",
+    "Para generar un informe propio, descarga o extrae el código de la revisión d16baf19fcf0 enlazada en Fuentes. En la raíz del proyecto, usa Python 3.12 y uv. Ejecuta el comando de instalación que indica la guía de NVIDIA. Instala solo las dependencias necesarias para leer el formato que vas a usar.",
+    "Prepara una sola evaluación local compatible de Harbor o NeMo Gym con datos ficticios y resultados correctos e incorrectos. Abre el selector con uv run --no-sync autofa. En Analysis settings activa Efficiency metrics y desactiva Failure discovery y las comprobaciones opcionales para probar solo las métricas.",
+    "Con suficientes casos en cada grupo, abre el informe efficiency.html que indica la consola. Comprueba los recuentos y una métrica, por ejemplo, el número de turnos. Si hay pocos casos o faltan datos, utiliza el mensaje del programa para elegir otra evaluación."
+   ],
+   "examples": [
+    "Abrir un informe de demostración para ver si una respuesta aparentemente válida quedó rechazada por el evaluador.",
+    "Comparar el número de turnos de los aciertos y errores en una evaluación ficticia ya guardada en el equipo."
+   ],
+   "try": [
+    "Descarga el informe de Inkling-Small del tutorial oficial y ábrelo sin iniciar un agente.",
+    "Se ve un resumen de fallos y puedes abrir el detalle de un caso asociado a una categoría."
+   ],
+   "alt": [],
+   "access": {
+    "api": "optional",
+    "claude_code": "project_integration",
+    "codex": "project_integration",
+    "antigravity": "not_documented",
+    "local_model": "supported",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "scope": "Informe HTML público de NVIDIA y cálculo local de métricas sobre una evaluación preparada.",
+    "api_note": "Ver el informe ya generado y calcular métricas locales no requiere una clave de IA. El análisis con modelo depende de la configuración y del proveedor.",
+    "subscription_note": "NVIDIA documenta habilidades para Claude Code y Codex. El acceso del modelo usado en los análisis se configura por separado. Para Antigravity no se confirmó una integración.",
+    "cost_note": "El informe público y el cálculo local de métricas se pueden usar sin contratar un servicio. El análisis con modelos hospedados puede consumir cuota o saldo.",
+    "local_note": "El informe HTML y las estadísticas no necesitan un modelo. Para análisis con modelos, NVIDIA documenta servidores compatibles con la API de OpenAI, incluidos vLLM y SGLang locales.",
+    "hardware_note": "Un navegador basta para la demostración. Para generar métricas usa Python 3.12, uv y memoria suficiente para leer tu evaluación local. El modelo local opcional tiene su propio requisito de equipo.",
+    "sources": [
+     "https://github.com/NVIDIA/AutoFA/blob/main/README.md",
+     "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/README.md",
+     "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/LICENSE",
+     "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/pyproject.toml",
+     "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/docs/agent-setup.md",
+     "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/docs/efficiency.md",
+     "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/docs/llm-endpoints.md",
+     "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/SECURITY.md",
+     "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/eval_data/README.md#example-reports",
+     "https://github.com/NVIDIA/AutoFA/actions/runs/50873925909",
+     "https://github.com/NVIDIA/AutoFA/actions/runs/50873925878"
+    ]
+   },
+   "note": "Las pruebas de NVIDIA con Python 3.12 y la instalación de la distribución en Python 3.12, 3.13 y 3.14 pasaron en la revisión enlazada. La revisión editorial verificó las fuentes y los resultados del mantenedor.",
+   "caveat": "Es una vista previa de investigación. Usa trazas de ejemplo o anonimizadas, confirma cualquier conclusión mirando la evidencia y comprueba consumo y destino antes de activar un modelo. Los hallazgos del informe de muestra son del proveedor.",
+   "goals": [
+    "operar-modelos"
+   ]
+  }
+ ]
+}

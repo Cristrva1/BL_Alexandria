@@ -2,7 +2,7 @@
 
 Generado desde `data/techniques.json`. Textos propios de Alexandría a partir de publicaciones y documentación pública; las cifras citadas por terceros no se verificaron y ninguna técnica se ejecutó aquí.
 
-Revisión: 2026-12-14.
+Revisión: 2026-12-24.
 
 ## Diez reglas para empezar
 
@@ -110,12 +110,13 @@ Lo que escribes en CLAUDE.md orienta al modelo, pero puede pasarlo por alto. Par
 2. Protege los secretos con un hook PreToolUse o una regla deny, y exige las pruebas con un hook Stop.
 3. Cuando el agente repita un error, pídele que lo convierta en regla de lint o prueba de regresión en vez de añadir otra línea de instrucciones.
 4. Deja en CLAUDE.md lo que orienta y saca de ahí lo que debe garantizarse.
+5. Para proteger la separación entre módulos, prueba una importación prohibida en una copia. Por ejemplo, haz que el módulo de pedidos intente usar una función interna de pagos. Configura el compilador o el sistema de compilación para que rechace esa importación y comprueba que el acceso por la interfaz pública sí pasa.
 
 **Por qué ayuda:** Una instrucción se puede olvidar; una acción bloqueada por configuración simplemente no ocurre.
 
 **Antes de usarla:** Hooks y reglas mal escritos pueden bloquear trabajo legítimo; pruébalos en un repositorio de ensayo antes de extenderlos a todos tus proyectos.
 
-Fuentes: [Buenas prácticas de Claude Code: instrucciones deterministas y no deterministas](https://code.claude.com/docs/en/best-practices#deterministic-and-non-deterministic-instructions) · [Documentación de hooks de Claude Code](https://code.claude.com/docs/en/hooks) · [Plugins oficiales de Claude Code](https://github.com/anthropics/claude-plugins-official) · [Ejemplos y guía de hooks de Claude Code](https://github.com/disler/claude-code-hooks-mastery)
+Fuentes: [Buenas prácticas de Claude Code: instrucciones deterministas y no deterministas](https://code.claude.com/docs/en/best-practices#deterministic-and-non-deterministic-instructions) · [Documentación de hooks de Claude Code](https://code.claude.com/docs/en/hooks) · [Plugins oficiales de Claude Code](https://github.com/anthropics/claude-plugins-official) · [Ejemplos y guía de hooks de Claude Code](https://github.com/disler/claude-code-hooks-mastery) · [Grok, cómo el equipo de Android comprueba las dependencias entre módulos](https://grok.com/news/how-we-built-grok-android)
 
 ### Regla de dos: qué no debe reunir un agente en una misma sesión
 
@@ -190,12 +191,13 @@ Un agente «siempre activo» pasa casi todo el tiempo en reposo y se activa con 
 2. Separa los temporizadores puntuales de los recurrentes y deja que un proceso los pase a la bandeja de entrada.
 3. Guarda solo lo que no puedas volver a consultar y carga un índice pequeño al despertar.
 4. No metas claves de API en el sandbox: inyéctalas desde un proxy externo y exige aprobación para las acciones de riesgo.
+5. Cuando varios agentes compartan instrucciones, registra quién propone cada regla, quién la aprueba y cuándo vence. En una prueba ficticia, haz que un agente proponga dejar de avisar sobre errores y comprueba que la regla no entra en vigor sin aprobación humana.
 
 **Por qué ayuda:** Reduce costos, evita reacciones duplicadas y limita el daño si el agente se equivoca.
 
 **Antes de usarla:** Es una arquitectura para quien ya programa; los agentes persistentes pueden tomar acciones no deseadas, así que dales permisos mínimos y supervisión propia.
 
-Fuentes: [Artículo de Anthropic sobre agentes siempre activos](https://claude.com/resources/articles/building-always-on-agents) · [Blog de OpenAI sobre cómo asegurar agentes persistentes](https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai)
+Fuentes: [Artículo de Anthropic sobre agentes siempre activos](https://claude.com/resources/articles/building-always-on-agents) · [Blog de OpenAI sobre cómo asegurar agentes persistentes](https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai) · [Anthropic, cómo se acumulan y se revisan las reglas entre agentes](https://www.anthropic.com/research/multi-agent-governance) · [METR, evaluación independiente de la supervisión de agentes de Anthropic](https://evals.alignment.org/blog/2026-12-22-anthropic-control-assessment/)
 
 ### Subir de nivel el harness solo cuando el fallo lo justifique
 
@@ -2124,6 +2126,23 @@ uv add "fastapi[standard-no-fastapi-cloud-cli]"
 Instala FastAPI y sus dependencias estándar y actualiza el archivo de versiones del proyecto. Deja fuera la herramienta de despliegue en FastAPI Cloud.
 
 Fuentes: [Instalación de FastAPI](https://fastapi.tiangolo.com/tutorial/) · [Ejemplo de WebSockets con FastAPI](https://fastapi.tiangolo.com/es/advanced/websockets/) · [Prueba de WebSockets con TestClient](https://fastapi.tiangolo.com/es/advanced/testing-websockets/)
+
+### Guardar una instrucción para repetirla con Gemini en Chrome
+
+*Técnica · nivel inicial*
+
+Guarda como skill una instrucción que usas a menudo en páginas web. Puedes llamarla manualmente y comprobar qué skill usó Gemini.
+
+1. En Chrome de escritorio abre una página pública, como el horario de un museo. Comprueba si tu cuenta muestra Ask Gemini. Google documenta sus requisitos de región, idioma y cuenta.
+2. Pide a Gemini una skill llamada horarios-publicos. Indícale que copie el horario, incluya el enlace y escriba «sin dato» cuando la página no indique un día. Revisa y guarda las instrucciones.
+3. Abre la página pública de otro museo y escribe / seguido del nombre de la skill en el panel. Si tu versión muestra una etiqueta con el nombre de la skill, comprueba que coincide.
+4. Compara las horas y el enlace con la página. Corrige las instrucciones si el resultado omitió un dato o completó uno que no estaba publicado.
+
+**Por qué ayuda:** Repites la misma tarea en páginas distintas con un formato estable y un modo de comprobar el resultado.
+
+**Antes de usarla:** La prueba usa una cuenta personal con Gemini en Chrome ya habilitado y no necesita una clave de API. Comprueba si está disponible antes de empezar. Usa una pestaña pública: la función trabaja con el contenido de la pestaña activa.
+
+Fuentes: [Google, crear y ejecutar skills en Gemini en Chrome](https://support.google.com/gemini/answer/16988996) · [Google, disponibilidad y requisitos de Gemini en Chrome](https://support.google.com/gemini/answer/17140089) · [Google, ideas y ejemplos para guardar instrucciones en Chrome](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/)
 
 ## Sitios y servicios útiles
 

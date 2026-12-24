@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-23",
+ "fecha": "2026-12-24",
  "max_tokens": 25000,
  "estimacion": "caracteres / 3.5",
  "archivos": [
@@ -1059,19 +1059,19 @@
    "cat": 23,
    "sub": "observabilidad",
    "titulo": "Observabilidad, evaluación y guardrails",
-   "repos": 14,
+   "repos": 15,
    "archivo": "categoria-23-observabilidad.md",
-   "caracteres": 25280,
-   "tokens_estimados": 7223
+   "caracteres": 26465,
+   "tokens_estimados": 7562
   },
   {
    "cat": 23,
    "sub": null,
    "titulo": "Operar, evaluar y medir modelos de IA",
-   "repos": 32,
+   "repos": 33,
    "archivo": "categoria-23.md",
-   "caracteres": 52713,
-   "tokens_estimados": 15061
+   "caracteres": 53915,
+   "tokens_estimados": 15405
   },
   {
    "cat": 24,

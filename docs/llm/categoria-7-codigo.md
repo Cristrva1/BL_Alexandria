@@ -1,6 +1,6 @@
 # Alexandría para agentes · Entender y empaquetar código para agentes
 
-Categoría 7 «Entender código y comprobar su calidad» › subcategoría `codigo`. 8 repos. Generado el 2026-12-23 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 7 «Entender código y comprobar su calidad» › subcategoría `codigo`. 8 repos. Generado el 2026-12-24 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=7&sub=codigo · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente

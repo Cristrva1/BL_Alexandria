@@ -1,0 +1,36 @@
+{
+  "lote": "drive-2026-12-24",
+  "checked_at": "2026-12-24",
+  "added": [
+    {
+      "id": "nvidia-autofa",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "NVIDIA/AutoFA",
+      "github_id": 1461338888,
+      "stars": 1019,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-21",
+      "archived": false,
+      "topics": [
+        "agent-traces",
+        "ai-agents",
+        "evaluation",
+        "failure-analysis",
+        "llm-evaluation",
+        "python"
+      ],
+      "homepage": null,
+      "default_branch": "main",
+      "language": "Python",
+      "description": "Research preview: Diagnose known failure modes and uncover emerging ones in agent traces, building a reusable knowledge bank."
+    }
+  ],
+  "skipped": [],
+  "warnings": [],
+  "reciprocal": {},
+  "new_subs": [],
+  "notes": [
+    "Identidades consultadas en GitHub. Las pruebas de instalación se registran por separado."
+  ]
+}

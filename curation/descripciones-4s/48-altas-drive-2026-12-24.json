@@ -1,0 +1,48 @@
+{
+ "batch": "altas-drive-2026-12-24",
+ "checked_at": "2026-12-24",
+ "method": "Identidad canónica, revisión publicada, licencia, permisos y pruebas de funcionalidad del mantenedor.",
+ "repos": {
+  "nvidia-autofa": {
+   "que_es": "Una herramienta experimental de NVIDIA para revisar resultados de evaluaciones ya realizadas con agentes de IA.",
+   "que_hace": "Agrupa fallos en un informe navegable y, si los datos tienen los campos necesarios, compara métricas como turnos y tokens.",
+   "como_lo_hace": "Lee ejecuciones compatibles y prepara estadísticas sobre las trazas. El análisis avanzado puede llamar a un modelo para sugerir patrones y mostrar los ejemplos que los sustentan.",
+   "combina_con": [
+    {
+     "id": "claude-code",
+     "motivo": "NVIDIA publica una skill para guiar la configuración y el análisis desde Claude Code."
+    },
+    {
+     "id": "codex",
+     "motivo": "NVIDIA documenta una skill para controlar el análisis desde Codex."
+    },
+    {
+     "id": "langfuse",
+     "motivo": "Observa el comportamiento habitual en Langfuse y usa una evaluación separada compatible con AutoFA para estudiar fallos con más detalle."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/NVIDIA/AutoFA/blob/main/README.md",
+    "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/README.md",
+    "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/LICENSE",
+    "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/pyproject.toml",
+    "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/docs/agent-setup.md",
+    "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/docs/efficiency.md",
+    "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/docs/llm-endpoints.md",
+    "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/SECURITY.md",
+    "https://github.com/NVIDIA/AutoFA/blob/d16baf19fcf0bb718f5292efa8093160bb89ba6a/eval_data/README.md#example-reports",
+    "https://github.com/NVIDIA/AutoFA/actions/runs/50873925909",
+    "https://github.com/NVIDIA/AutoFA/actions/runs/50873925878"
+   ],
+   "github": {
+    "name_with_owner": "NVIDIA/AutoFA",
+    "archived": false,
+    "pushed_at": "2026-12-21",
+    "license": "NOASSERTION",
+    "primary_language": "Python",
+    "checked_at": "2026-12-24",
+    "latest_release": "v0.1.0 (2026-11-26)"
+   }
+  }
+ }
+}

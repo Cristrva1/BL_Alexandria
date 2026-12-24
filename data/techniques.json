@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-24",
   "areas": [
     {
       "id": "agentes",
@@ -284,7 +284,8 @@
         "Haz una lista de las reglas cuyo incumplimiento causa daño real: secretos, borrados, pruebas sin pasar.",
         "Protege los secretos con un hook PreToolUse o una regla deny, y exige las pruebas con un hook Stop.",
         "Cuando el agente repita un error, pídele que lo convierta en regla de lint o prueba de regresión en vez de añadir otra línea de instrucciones.",
-        "Deja en CLAUDE.md lo que orienta y saca de ahí lo que debe garantizarse."
+        "Deja en CLAUDE.md lo que orienta y saca de ahí lo que debe garantizarse.",
+        "Para proteger la separación entre módulos, prueba una importación prohibida en una copia. Por ejemplo, haz que el módulo de pedidos intente usar una función interna de pagos. Configura el compilador o el sistema de compilación para que rechace esa importación y comprueba que el acceso por la interfaz pública sí pasa."
       ],
       "why": "Una instrucción se puede olvidar; una acción bloqueada por configuración simplemente no ocurre.",
       "caution": "Hooks y reglas mal escritos pueden bloquear trabajo legítimo; pruébalos en un repositorio de ensayo antes de extenderlos a todos tus proyectos.",
@@ -313,6 +314,10 @@
         {
           "title": "Ejemplos y guía de hooks de Claude Code",
           "url": "https://github.com/disler/claude-code-hooks-mastery"
+        },
+        {
+          "title": "Grok, cómo el equipo de Android comprueba las dependencias entre módulos",
+          "url": "https://grok.com/news/how-we-built-grok-android"
         }
       ],
       "commands": []
@@ -475,7 +480,8 @@
         "Guarda los eventos entrantes (webhooks, mensajes) en una tabla, confirma su recepción rápido y agrupa los mensajes seguidos.",
         "Separa los temporizadores puntuales de los recurrentes y deja que un proceso los pase a la bandeja de entrada.",
         "Guarda solo lo que no puedas volver a consultar y carga un índice pequeño al despertar.",
-        "No metas claves de API en el sandbox: inyéctalas desde un proxy externo y exige aprobación para las acciones de riesgo."
+        "No metas claves de API en el sandbox: inyéctalas desde un proxy externo y exige aprobación para las acciones de riesgo.",
+        "Cuando varios agentes compartan instrucciones, registra quién propone cada regla, quién la aprueba y cuándo vence. En una prueba ficticia, haz que un agente proponga dejar de avisar sobre errores y comprueba que la regla no entra en vigor sin aprobación humana."
       ],
       "why": "Reduce costos, evita reacciones duplicadas y limita el daño si el agente se equivoca.",
       "caution": "Es una arquitectura para quien ya programa; los agentes persistentes pueden tomar acciones no deseadas, así que dales permisos mínimos y supervisión propia.",
@@ -492,6 +498,14 @@
         {
           "title": "Blog de OpenAI sobre cómo asegurar agentes persistentes",
           "url": "https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai"
+        },
+        {
+          "title": "Anthropic, cómo se acumulan y se revisan las reglas entre agentes",
+          "url": "https://www.anthropic.com/research/multi-agent-governance"
+        },
+        {
+          "title": "METR, evaluación independiente de la supervisión de agentes de Anthropic",
+          "url": "https://evals.alignment.org/blog/2026-12-22-anthropic-control-assessment/"
         }
       ],
       "commands": []
@@ -4269,6 +4283,42 @@
         }
       ],
       "commands": []
+    },
+    {
+      "id": "repetir-instrucciones-gemini-en-chrome",
+      "title": "Guardar una instrucción para repetirla con Gemini en Chrome",
+      "area": "automatizar",
+      "kind": "Técnica",
+      "level": "inicial",
+      "summary": "Guarda como skill una instrucción que usas a menudo en páginas web. Puedes llamarla manualmente y comprobar qué skill usó Gemini.",
+      "steps": [
+        "En Chrome de escritorio abre una página pública, como el horario de un museo. Comprueba si tu cuenta muestra Ask Gemini. Google documenta sus requisitos de región, idioma y cuenta.",
+        "Pide a Gemini una skill llamada horarios-publicos. Indícale que copie el horario, incluya el enlace y escriba «sin dato» cuando la página no indique un día. Revisa y guarda las instrucciones.",
+        "Abre la página pública de otro museo y escribe / seguido del nombre de la skill en el panel. Si tu versión muestra una etiqueta con el nombre de la skill, comprueba que coincide.",
+        "Compara las horas y el enlace con la página. Corrige las instrucciones si el resultado omitió un dato o completó uno que no estaba publicado."
+      ],
+      "why": "Repites la misma tarea en páginas distintas con un formato estable y un modo de comprobar el resultado.",
+      "caution": "La prueba usa una cuenta personal con Gemini en Chrome ya habilitado y no necesita una clave de API. Comprueba si está disponible antes de empezar. Usa una pestaña pública: la función trabaja con el contenido de la pestaña activa.",
+      "tools": [
+        "Gemini en Chrome"
+      ],
+      "github": [],
+      "sources": [
+        {
+          "title": "Google, crear y ejecutar skills en Gemini en Chrome",
+          "url": "https://support.google.com/gemini/answer/16988996"
+        },
+        {
+          "title": "Google, disponibilidad y requisitos de Gemini en Chrome",
+          "url": "https://support.google.com/gemini/answer/17140089"
+        },
+        {
+          "title": "Google, ideas y ejemplos para guardar instrucciones en Chrome",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+        }
+      ],
+      "commands": [],
+      "featured": false
     }
   ],
   "sites": [
