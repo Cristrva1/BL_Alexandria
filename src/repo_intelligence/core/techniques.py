@@ -68,8 +68,8 @@ def render_techniques(root: Path) -> Path:
     data = load_techniques(root)
     areas = {a['id']: a for a in data['areas']}
     lines = ['# Técnicas, ideas y recomendaciones', '',
-             'Generado desde `data/techniques.json`. Textos propios de Alexandría a partir de publicaciones y documentación pública; '
-             'las cifras citadas por terceros no se verificaron y ninguna técnica se ejecutó aquí.', '',
+             'Generado desde `data/techniques.json`. Textos propios de Alexandría a partir de publicaciones y documentación pública. '
+             'Las cifras citadas por terceros se atribuyen a su fuente. Cada técnica probada indica el alcance de la comprobación.', '',
              f"Revisión: {data['updated_at']}.", '', '## Diez reglas para empezar', '']
     lines += [f"{i}. **{r['title']}.** {r['text']}" for i, r in enumerate(data['rules'], 1)]
     for area in data['areas']:

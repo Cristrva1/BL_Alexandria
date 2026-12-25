@@ -1,8 +1,8 @@
 # Técnicas, ideas y recomendaciones
 
-Generado desde `data/techniques.json`. Textos propios de Alexandría a partir de publicaciones y documentación pública; las cifras citadas por terceros no se verificaron y ninguna técnica se ejecutó aquí.
+Generado desde `data/techniques.json`. Textos propios de Alexandría a partir de publicaciones y documentación pública. Las cifras citadas por terceros se atribuyen a su fuente. Cada técnica probada indica el alcance de la comprobación.
 
-Revisión: 2026-12-24.
+Revisión: 2026-12-25.
 
 ## Diez reglas para empezar
 
@@ -1968,6 +1968,23 @@ Compara en papel el efecto de una subida y una caída de igual magnitud en un mo
 **Antes de usarla:** Los pesos son ficticios. El ejercicio calcula aportes a la varianza, no predice el precio ni valida una estrategia de inversión.
 
 Fuentes: [arch: modelo GJR-GARCH y término asimétrico](https://arch.readthedocs.io/en/stable/univariate/univariate_volatility_modeling.html#gjr-garch)
+
+### Comparar las sombras de una maqueta en Blender
+
+*Técnica · nivel intermedio*
+
+Usa Sun Position para ver cómo cambia la sombra de una maqueta entre la mañana y la tarde. Basta una escena sencilla con un cubo, un suelo y una luz.
+
+1. Con Blender 4.2 LTS o posterior, descarga Sun Position desde Blender Extensions. En Preferences → Get Extensions, abre el menú de la esquina superior derecha y elige Install from Disk. Selecciona el archivo .zip y activa la extensión.
+2. Abre una escena de prueba. Deja el cubo sobre un plano grande, quita la luz predeterminada y agrega una luz de tipo Sun. En World Properties → Sun Position, selecciona Normal y elige esa luz en Sun Object.
+3. En Location, usa Latitude 19.43, Longitude -99.13 y North Offset 0 para un ejemplo en Ciudad de México. En Time, configura el 21 de marzo de 2026, UTC Zone -6 y Time 9. Activa Rendered y guarda una captura desde una vista fija.
+4. Cambia solo Time a 15 y guarda otra captura desde la misma vista. La sombra debe cambiar de dirección. Si no cambia, comprueba que Sun Object tenga asignada la luz y que el plano reciba la sombra.
+
+**Por qué ayuda:** Mantener fija la geometría y la cámara permite atribuir el cambio de sombra a la hora. Puedes usar la misma prueba para comparar la orientación de dos propuestas.
+
+**Antes de usarla:** Prueba ejecutada sin conexión con Blender 5.2.2 LTS y Sun Position 4.4.0. El ejercicio es gratuito y se ejecuta en tu equipo. Puedes hacerlo sin cuenta, suscripción, API ni modelo de IA. Es una simulación visual aproximada. Para un proyecto real, confirma el norte, la zona horaria y las edificaciones vecinas.
+
+Fuentes: [Blender Extensions, Sun Position](https://extensions.blender.org/add-ons/sun-position/) · [Manual de Blender, instalación de extensiones](https://docs.blender.org/manual/en/4.5/editors/preferences/extensions.html) · [Manual de Blender, posición solar y orientación](https://docs.blender.org/manual/en/4.1/addons/lighting/sun_position.html) · [Manual de Blender, modos de sombreado](https://docs.blender.org/manual/en/4.5/editors/3dview/display/shading.html)
 
 
 ## ⚙️ Automatización y utilidades

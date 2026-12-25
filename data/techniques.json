@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "areas": [
     {
       "id": "agentes",
@@ -4315,6 +4315,49 @@
         {
           "title": "Google, ideas y ejemplos para guardar instrucciones en Chrome",
           "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+        }
+      ],
+      "commands": [],
+      "featured": false
+    },
+    {
+      "id": "comparar-sombras-en-blender",
+      "title": "Comparar las sombras de una maqueta en Blender",
+      "area": "negocio",
+      "kind": "Técnica",
+      "level": "intermedio",
+      "summary": "Usa Sun Position para ver cómo cambia la sombra de una maqueta entre la mañana y la tarde. Basta una escena sencilla con un cubo, un suelo y una luz.",
+      "steps": [
+        "Con Blender 4.2 LTS o posterior, descarga Sun Position desde Blender Extensions. En Preferences → Get Extensions, abre el menú de la esquina superior derecha y elige Install from Disk. Selecciona el archivo .zip y activa la extensión.",
+        "Abre una escena de prueba. Deja el cubo sobre un plano grande, quita la luz predeterminada y agrega una luz de tipo Sun. En World Properties → Sun Position, selecciona Normal y elige esa luz en Sun Object.",
+        "En Location, usa Latitude 19.43, Longitude -99.13 y North Offset 0 para un ejemplo en Ciudad de México. En Time, configura el 21 de marzo de 2026, UTC Zone -6 y Time 9. Activa Rendered y guarda una captura desde una vista fija.",
+        "Cambia solo Time a 15 y guarda otra captura desde la misma vista. La sombra debe cambiar de dirección. Si no cambia, comprueba que Sun Object tenga asignada la luz y que el plano reciba la sombra."
+      ],
+      "why": "Mantener fija la geometría y la cámara permite atribuir el cambio de sombra a la hora. Puedes usar la misma prueba para comparar la orientación de dos propuestas.",
+      "caution": "Prueba ejecutada sin conexión con Blender 5.2.2 LTS y Sun Position 4.4.0. El ejercicio es gratuito y se ejecuta en tu equipo. Puedes hacerlo sin cuenta, suscripción, API ni modelo de IA. Es una simulación visual aproximada. Para un proyecto real, confirma el norte, la zona horaria y las edificaciones vecinas.",
+      "tools": [
+        "Blender",
+        "Sun Position"
+      ],
+      "github": [
+        "blender/blender"
+      ],
+      "sources": [
+        {
+          "title": "Blender Extensions, Sun Position",
+          "url": "https://extensions.blender.org/add-ons/sun-position/"
+        },
+        {
+          "title": "Manual de Blender, instalación de extensiones",
+          "url": "https://docs.blender.org/manual/en/4.5/editors/preferences/extensions.html"
+        },
+        {
+          "title": "Manual de Blender, posición solar y orientación",
+          "url": "https://docs.blender.org/manual/en/4.1/addons/lighting/sun_position.html"
+        },
+        {
+          "title": "Manual de Blender, modos de sombreado",
+          "url": "https://docs.blender.org/manual/en/4.5/editors/3dview/display/shading.html"
         }
       ],
       "commands": [],
