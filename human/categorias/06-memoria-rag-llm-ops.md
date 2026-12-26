@@ -4,7 +4,7 @@
 
 Memoria persistente, sistemas RAG y bases vectoriales. La memoria mantiene contexto; RAG recupera documentos; una base vectorial almacena el índice de búsqueda.
 
-31 repos · 3 secciones
+32 repos · 3 secciones
 
 ## Puntos de partida
 
@@ -18,7 +18,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 
 ## Secciones
 
-- [Memoria persistente para agentes](#memoria-persistente-para-agentes) — 12 repos
+- [Memoria persistente para agentes](#memoria-persistente-para-agentes) — 13 repos
 - [RAG y motores de conocimiento](#rag-y-motores-de-conocimiento) — 10 repos
 - [Bases vectoriales y búsqueda semántica](#bases-vectoriales-y-búsqueda-semántica) — 9 repos
 
@@ -37,6 +37,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [agentmemory](../fichas/agentmemory.md) | Memoria persistente para agentes de código (Claude Code, Copilot CLI, Cursor, Gemini CLI, Codex…), construida sobre el motor iii y expuesta como capa común entre clientes. | Tu objetivo encaja con estos ejemplos: Compartir contexto entre Claude Code y Codex; Consultar decisiones por proyecto | API de IA opcional |
 | [Engram](../fichas/engram.md) | Memoria persistente para agentes de código en un solo binario Go con SQLite, MCP, API y TUI. | Tu objetivo encaja con estos ejemplos: Recordar decisiones técnicas; Hacer una entrega de contexto entre sesiones | Sin clave propia de API de IA en la ruta básica |
 | [Letta](../fichas/letta.md) | Harness de agentes con estado (Letta Code, antes MemGPT): memoria, identidad y skills que el propio agente reescribe con el tiempo. | Tu objetivo encaja con estos ejemplos: Estudiar un agente con memoria persistente; Crear un asistente que conserve preferencias | Depende de la ruta elegida |
+| [Knowledge Compiler](../fichas/knowledge-compiler.md) | Organiza notas y documentos en una biblioteca Markdown que puedes buscar, recorrer como grafo y contrastar con sus fuentes originales. | Tu objetivo encaja con estos ejemplos: Crear una carpeta de preguntas frecuentes ficticias y enlazar cada respuesta a la nota que la respalda.; Guardar apuntes públicos de un curso en Markdown y localizar referencias entre conceptos de dos unidades. | API de IA opcional |
 | [dsh-noema](../fichas/dsh-noema.md) | Plugin de memoria persistente para DeepSeek Harness con herramientas de consulta y opciones de configuración. | Tu objetivo encaja con estos ejemplos: Dar memoria a DeepSeek Harness; Importar una nota propia de otro agente | Sin clave propia de API de IA en la ruta básica |
 
 ## RAG y motores de conocimiento

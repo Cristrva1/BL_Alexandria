@@ -37,6 +37,12 @@ Bibliotecas npm para Node.js y otros runtimes de JavaScript. Para depuración, e
 | [Agent Protocol](agent-protocol.md) | Combinación recíproca: Agent Protocol lo enlaza como «Implementación open source en LangGraph.js API». | Orden indicado desde Agent Protocol: Sirve el agente JS con langgraph-api. |
 | [social-media-agent](social-media-agent.md) | Combinación recíproca: social-media-agent lo enlaza como «Runtime del agente». | Orden indicado desde social-media-agent: Arranca el servidor LangGraph. |
 
+## Usado por
+
+Repos que lo citan en sus combinaciones sin que figuren arriba (1). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
+
+[A2UI](a2ui.md)
+
 **Notas:** Alternativas (elige una): mastra, vercel-ai.
 
 Estado en GitHub: activo · último push 2026-11-16 · última versión publicada @langchain/langgraph-cli@1.7.2 (2026-11-12) · licencia declarada MIT (consultado el 2026-11-15).

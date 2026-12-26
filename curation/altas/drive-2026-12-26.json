@@ -1,0 +1,136 @@
+{
+ "lote": "drive-2026-12-26",
+ "fecha": "2026-12-26",
+ "metodo": "Identidad y licencias en GitHub, revisión de permisos y fuentes primarias, demostraciones públicas y resultados de CI en revisiones identificadas.",
+ "repos": [
+  {
+   "gh": "a2ui-project/a2ui",
+   "id": "a2ui",
+   "name": "A2UI",
+   "cat": 9,
+   "sub": "ia-ui",
+   "kind": "library",
+   "setup": "medium",
+   "license": "Apache-2.0",
+   "goals": [
+    "web"
+   ],
+   "url": "https://a2ui-project.github.io/composer/",
+   "one": "Convierte JSON en componentes de interfaz para que un agente muestre formularios y tarjetas interactivas dentro de una aplicación.",
+   "how": "El cliente interpreta mensajes JSON con un catálogo definido de componentes. Dibuja los controles y conecta sus eventos con las acciones que la aplicación permite.",
+   "tags": [
+    "interfaces",
+    "componentes",
+    "JSON",
+    "prototipos web"
+   ],
+   "steps": [
+    "Abre A2UI Composer desde el enlace de la ficha. Si aparece la opción de añadir una clave de Gemini, déjala vacía. La muestra inicial se dibuja con datos de ejemplo.",
+    "En A2UI JSON Editor localiza un texto de la interfaz de ejemplo. En Rendered A2UI Preview comprueba dónde aparece y abre Component Tree para ver qué componente lo contiene.",
+    "Para usar A2UI en una web propia, prepara un proyecto de prueba con Node.js y React. Abre How to Integrate A2UI into a Client, elige React y sigue Step 1: Install dependencies. Comprueba qué versión de @a2ui/web_core queda en el archivo de dependencias antes de iniciar el proyecto.",
+    "Prueba primero con un mensaje JSON fijo y una acción que solo registre un evento de prueba. Mantén desactivados los enlaces externos y las acciones sobre datos reales mientras compruebas el comportamiento."
+   ],
+   "examples": [
+    "Previsualizar un formulario de reservas ficticio y comprobar cómo se relacionan los campos con el JSON.",
+    "Diseñar una tarjeta de estado para un chat que muestre nombre y fecha de una tarea de prueba."
+   ],
+   "try": [
+    "Abre la muestra inicial de A2UI Composer y espera a que cargue Rendered A2UI Preview.",
+    "La vista previa muestra un formulario y Component Tree identifica sus componentes."
+   ],
+   "access": {
+    "api": "optional",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "local_model": "not_applicable",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "scope": "Vista previa de Composer y renderizado de mensajes JSON preparados.",
+    "api_note": "La muestra y el renderizado de JSON fijo funcionan sin una clave. El asistente Gemini de Composer y un generador conectado a un proveedor de IA se configuran aparte.",
+    "subscription_note": "Puedes pedir ayuda para preparar el cliente a Claude Code, Codex o Antigravity. La documentación revisada describe el renderizador y el agente propio. El modelo que genere sus mensajes depende de tu integración.",
+    "cost_note": "La demostración pública y el código abierto permiten una primera prueba sin costo. Si eliges generación mediante un proveedor, consulta sus cuotas antes de conectarlo.",
+    "local_note": "El renderizador puede recibir JSON preparado sin usar un modelo. Si construyes un agente, comprueba que el generador y el servidor que elijas respeten el esquema.",
+    "hardware_note": "Un navegador basta para probar Composer. La integración web añade Node.js y las dependencias del framework descritas en la guía.",
+    "sources": [
+     "https://github.com/a2ui-project/a2ui/blob/main/README.md",
+     "https://github.com/a2ui-project/a2ui/blob/dcc9f1820f6daacb2b8cd78ef2aa630c7f517651/README.md",
+     "https://a2ui.org/concepts/overview/",
+     "https://a2ui.org/guides/client-integration/",
+     "https://a2ui-project.github.io/composer/",
+     "https://github.com/a2ui-project/composer/blob/00a78e471b002deb2c9fa6a4e3e8fdc3db7deeee/package.json",
+     "https://github.com/a2ui-project/composer/commit/7668155342149e9d92dbe898ef7b7c534fe4e7b3",
+     "https://github.com/a2ui-project/a2ui/security/advisories/GHSA-72qq-p3r5-f7wq",
+     "https://github.com/a2ui-project/a2ui/actions/runs/51680989735"
+    ]
+   },
+   "note": "La vista previa se cargó en Chromium sin introducir una clave. La revisión publicada de Composer fija @a2ui/web_core 0.15.0, fuera del rango afectado por el aviso citado. La CI web del mantenedor pasó en la revisión enlazada.",
+   "caveat": "El aviso GHSA-72qq-p3r5-f7wq afecta a @a2ui/web_core 0.9.0, 0.9.1, 0.9.2, 0.10.0 y 0.10.1. Usa una versión corregida compatible, valida los mensajes y limita las acciones del cliente.",
+   "alt": []
+  },
+  {
+   "gh": "GoogleCloudPlatform/knowledge-compiler",
+   "id": "knowledge-compiler",
+   "name": "Knowledge Compiler",
+   "cat": 6,
+   "sub": "memoria",
+   "kind": "app",
+   "setup": "medium",
+   "license": "Apache-2.0",
+   "goals": [
+    "documentos"
+   ],
+   "url": "https://googlecloudplatform.github.io/knowledge-compiler/demo.html",
+   "one": "Organiza notas y documentos en una biblioteca Markdown que puedes buscar, recorrer como grafo y contrastar con sus fuentes originales.",
+   "how": "Usa archivos Markdown con metadatos y enlaces del formato abierto OKF. Las herramientas locales leen, validan y buscan en esa carpeta.",
+   "tags": [
+    "documentos",
+    "Markdown",
+    "búsqueda local",
+    "notas",
+    "grafos"
+   ],
+   "cmd": "python3 -m pip install -e \".[extract]\"",
+   "steps": [
+    "Abre la demostración oficial en el navegador y selecciona Search Hub. Busca BigQuery dentro del material de ejemplo y abre una nota para ver los términos y enlaces que usa.",
+    "Para instalar la CLI, prepara Git y Python 3.10 o posterior. Obtén la versión v1.4.6 desde el enlace de Fuentes, abre la carpeta del proyecto y crea un entorno virtual para aislar las dependencias.",
+    "Desde la raíz, sigue el comando de instalación del README. En Windows, el README indica py -3 en lugar de python3 para una instalación general. En un entorno virtual activo en Windows, invoca pip con el intérprete del entorno.",
+    "En esa terminal ejecuta vault-query \"BigQuery partition pruning\" --vault examples/starter-vault. Comprueba que devuelve notas de ejemplo. Abre una y verifica su referencia antes de importar documentos propios."
+   ],
+   "examples": [
+    "Crear una carpeta de preguntas frecuentes ficticias y enlazar cada respuesta a la nota que la respalda.",
+    "Guardar apuntes públicos de un curso en Markdown y localizar referencias entre conceptos de dos unidades."
+   ],
+   "try": [
+    "Abre Search Hub en el grafo de ejemplo y busca BigQuery.",
+    "Aparecen notas relacionadas que se pueden consultar sin vincular una cuenta."
+   ],
+   "access": {
+    "api": "optional",
+    "claude_code": "host",
+    "codex": "host",
+    "antigravity": "project_integration",
+    "local_model": "not_applicable",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "scope": "Demostración pública y búsqueda y validación de notas en una carpeta local.",
+    "api_note": "El grafo de ejemplo, la consulta local y la validación de Markdown funcionan sin clave de IA. Las tareas que delegues a un agente usan el acceso de ese agente.",
+    "subscription_note": "El repositorio documenta skills para Claude Code y Codex y un plugin para Antigravity. Revisa la configuración del cliente antes de darle acceso a otros archivos.",
+    "cost_note": "La demostración y la CLI se pueden usar sin contratar un servicio. El uso de un agente hospedado puede consumir cuota o saldo de su plan.",
+    "local_note": "Puedes conservar los archivos en disco y buscar en ellos sin un modelo. Si activas un agente o una sincronización, revisa qué datos envía.",
+    "hardware_note": "La demostración requiere un navegador. La guía de la CLI pide Git y Python 3.10 o posterior y recomienda 3.11.",
+    "sources": [
+     "https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/main/README.md",
+     "https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/v1.4.6/README.md",
+     "https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/v1.4.6/pyproject.toml",
+     "https://github.com/GoogleCloudPlatform/knowledge-compiler/releases/tag/v1.4.6",
+     "https://github.com/GoogleCloudPlatform/knowledge-compiler/actions/runs/51650001267",
+     "https://googlecloudplatform.github.io/knowledge-compiler/demo.html"
+    ]
+   },
+   "note": "La demostración se abrió en Chromium y se consultó el grafo de ejemplo. El mantenedor publicó pruebas aprobadas en la revisión enlazada. El comando de inicio procede del README de v1.4.6.",
+   "caveat": "Empieza con notas públicas o inventadas. Deja desactivada la sincronización y la importación de sesiones mientras verificas permisos y procedencia.",
+   "alt": []
+  }
+ ]
+}

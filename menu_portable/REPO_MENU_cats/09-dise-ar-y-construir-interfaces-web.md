@@ -3,6 +3,36 @@
 > Abre este archivo SOLO si tienes finalistas en esta categoría.
 > Cada entrada: desc, stack, instalación, choose/avoid, combina/compite.
 
+## `a2ui`
+role=library · exec=hybrid · setup=medium · mcp=False · prov=— · tags=interfaces,componentes,JSON,prototipos web
+
+**Qué es:** Convierte JSON en componentes de interfaz para que un agente muestre formularios y tarjetas interactivas dentro de una aplicación.
+**Stack:** TypeScript, package.json, pyproject.toml
+**Acceso y costes:**
+- API de IA: API de IA opcional. La muestra y el renderizado de JSON fijo funcionan sin una clave. El asistente Gemini de Composer y un generador conectado a un proveedor de IA se configuran aparte.
+- Claude Code: Integración no documentada
+- Codex: Integración no documentada
+- Antigravity: Integración no documentada
+- Modelos locales: La función básica no necesita un modelo. El renderizador puede recibir JSON preparado sin usar un modelo. Si construyes un agente, comprueba que el generador y el servidor que elijas respeten el esquema.
+- Coste: Sin pago a un modelo en la ruta básica. La demostración pública y el código abierto permiten una primera prueba sin costo. Si eliges generación mediante un proveedor, consulta sus cuotas antes de conectarlo.
+- Equipo: Equipo normal; revisar dependencias. Un navegador basta para probar Composer. La integración web añade Node.js y las dependencias del framework descritas en la guía.
+**Repo:** https://github.com/a2ui-project/a2ui
+
+**Instalación** [?]:
+
+```
+Seguir la instalación original: https://github.com/a2ui-project/a2ui/blob/main/README.md
+```
+
+_No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Previsualizar un formulario de reservas ficticio y comprobar cómo se relacionan los campos con el JSON.; Diseñar una tarjeta de estado para un chat que muestre nombre y fecha de una tarea de prueba.
+**Evita si:** buscas una aplicación lista y no quieres preparar un proyecto de código
+**Primera prueba propuesta:** Abre la muestra inicial de A2UI Composer y espera a que cargue Rendered A2UI Preview.
+**Qué comprobar:** La vista previa muestra un formulario y Component Tree identifica sus componentes.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `copilotkit`, `vitest`, `langgraphjs`
+
 ## `ai-website-cloner-template`
 role=library · exec=local · setup=medium · mcp=False · prov=— · tags=ia-ui,template,typescript
 

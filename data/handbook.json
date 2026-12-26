@@ -363,7 +363,8 @@
         "Convierte una rutina útil en una skill antes de instalar colecciones completas.",
         "Define qué evidencia debe entregar un agente al finalizar.",
         "Con Antigravity CLI 1.6.0 o posterior, abre Agent View y prueba Needs you en un proyecto ficticio. Revisa qué pide cada sesión antes de responder o aprobar una acción.",
-        "Para probar Remote Agents en la web, abre una conversación breve sin proyecto y usa texto ficticio. Revisa el plan y los permisos antes de conectar repositorios o archivos."
+        "Para probar Remote Agents en la web, abre una conversación breve sin proyecto y usa texto ficticio. Revisa el plan y los permisos antes de conectar repositorios o archivos.",
+        "En Antigravity App, abre Customizations Marketplace y busca Scientific Literature en Science Shelf. Si tu cuenta ofrece el plugin, prueba Citation Checker con una referencia pública. Verifica en el documento original que el pasaje citado respalda la afirmación y deja pendiente lo que no puedas abrir."
       ],
       "limits": [
         "No intercambies configuraciones entre App, CLI e IDE sin comprobar que la documentación las comparte.",
@@ -400,6 +401,11 @@
           "title": "Google, planes compatibles y alcance de Remote Agents",
           "url": "https://antigravity.google/docs/remote-agents/",
           "checked_at": "2026-12-22"
+        },
+        {
+          "title": "Google DeepMind: Scientific Literature y Citation Checker",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "checked_at": "2026-12-26"
         }
       ],
       "repo_ids": [
@@ -1152,7 +1158,8 @@
         "Convierte una rutina probada en una skill pequeña.",
         "Añade un canal cada vez y verifica su destinatario.",
         "Conserva copias de configuración y estado antes de actualizar.",
-        "Configura un solo conector MCP en un perfil de prueba. Usa tools.include para registrar solo las herramientas que necesites. Empieza con una que consulte datos ficticios y deja fuera las que editan archivos o crean tareas."
+        "Configura un solo conector MCP en un perfil de prueba. Usa tools.include para registrar solo las herramientas que necesites. Empieza con una que consulte datos ficticios y deja fuera las que editan archivos o crean tareas.",
+        "Si Hermes Mobile falla al conectar con un servidor propio en v1.1.0, revisa la versión del servidor. Nous corrigió el inicio de sesión en Android y la renovación de sesión en iOS en v1.1.1. Haz una copia de la configuración, sigue la guía de actualización de tu instalación y prueba una conversación de ejemplo desde el móvil."
       ],
       "limits": [
         "Nous Research publica su propia app Hermes Desktop en hermes-agent.nousresearch.com. La app comunitaria del repositorio fathah/hermes-desktop usa el mismo nombre, pero es otro proyecto: comprueba de dónde la descargas.",
@@ -1173,6 +1180,16 @@
           "title": "Nous Research, comprobar conexiones MCP y seleccionar herramientas",
           "url": "https://hermesagent.com/docs/user-guide/features/mcp",
           "checked_at": "2026-12-23"
+        },
+        {
+          "title": "Nous Research: notas de Hermes Agent v1.1.1",
+          "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
+          "checked_at": "2026-12-26"
+        },
+        {
+          "title": "Guía oficial de actualización de Hermes Agent",
+          "url": "https://github.com/NousResearch/hermes-agent/blob/main/apps/docs/content/en/getting-started/updating.md",
+          "checked_at": "2026-12-26"
         }
       ],
       "repo_ids": [

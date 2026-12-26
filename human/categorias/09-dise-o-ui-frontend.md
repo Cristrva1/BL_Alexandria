@@ -4,7 +4,7 @@
 
 Componentes, estilos, editores visuales y herramientas de UI con IA. Elige la base de tu interfaz y consulta animación o skills especializadas en sus salas.
 
-34 repos · 4 secciones
+35 repos · 4 secciones
 
 ## Puntos de partida
 
@@ -22,7 +22,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 - [Componentes, iconos y sistemas de diseño](#componentes-iconos-y-sistemas-de-diseño) — 15 repos
 - [CSS y estilos](#css-y-estilos) — 4 repos
 - [Diseño visual, canvas y builders](#diseño-visual-canvas-y-builders) — 7 repos
-- [UI generada con IA y frontends para agentes](#ui-generada-con-ia-y-frontends-para-agentes) — 8 repos
+- [UI generada con IA y frontends para agentes](#ui-generada-con-ia-y-frontends-para-agentes) — 9 repos
 
 ## Componentes, iconos y sistemas de diseño
 
@@ -72,6 +72,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [CopilotKit](../fichas/copilotkit.md) | Stack frontend para agentes y UI generativa en React, creadores del protocolo AG-UI. | Tu objetivo encaja con estos ejemplos: Añadir asistencia contextual a una app; Mostrar componentes generados a partir de respuestas | Depende de la ruta elegida |
 | [screenshot-to-code](../fichas/screenshot-to-code.md) | Convierte capturas, mockups o diseños de Figma en código limpio HTML, Tailwind, React o Vue. | Tu objetivo encaja con estos ejemplos: Convertir un mockup propio en prototipo; Explorar una estructura HTML a partir de una captura | Depende de la ruta elegida |
 | [ai-website-cloner-template](../fichas/ai-website-cloner-template.md) | Plantilla para que un agente de código estudie una web de referencia y prepare una implementación de su interfaz. | Tu objetivo encaja con estos ejemplos: Estudiar cómo traducir un diseño a componentes; Prototipar una variante de una página propia | Sin clave propia de API de IA en la ruta básica |
+| [A2UI](../fichas/a2ui.md) | Convierte JSON en componentes de interfaz para que un agente muestre formularios y tarjetas interactivas dentro de una aplicación. | Tu objetivo encaja con estos ejemplos: Previsualizar un formulario de reservas ficticio y comprobar cómo se relacionan los campos con el JSON.; Diseñar una tarjeta de estado para un chat que muestre nombre y fecha de una tarea de prueba. | API de IA opcional |
 | [json-render](../fichas/json-render.md) | Framework para generar interfaces desde una representación JSON y un catálogo de componentes definido por el desarrollador. | Tu objetivo encaja con estos ejemplos: Crear interfaces dinámicas desde datos; Acotar la UI que puede proponer un modelo | API de IA opcional |
 | [OpenUI](../fichas/openui.md) | Estándar abierto de Thesys para UI generativa: el LLM responde con interfaces, no solo texto. | Tu objetivo encaja con estos ejemplos: Crear respuestas de chat con interfaz; Construir formularios generados y acotados | Depende de la ruta elegida |
 | [assistant-ui](../fichas/assistant-ui.md) | Librería React y TypeScript para interfaces de chat con IA de calidad producción. | Tu objetivo encaja con estos ejemplos: Construir un chat para una app; Añadir herramientas y adjuntos a una conversación | Depende de la ruta elegida |

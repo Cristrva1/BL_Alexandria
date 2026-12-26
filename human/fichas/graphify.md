@@ -35,6 +35,7 @@ Se instala con `pip install graphifyy` o `uv tool install graphifyy` (paquete of
 | [Ollama](ollama.md) | Extra `[ollama]` para inferencia local. | Instala `graphifyy[ollama]` y arranca Ollama. |
 | [graphrag](graphrag.md) | Llevar el análisis de grafos a corpus documentales grandes. (combinación por arquitectura) | Usa Graphify para el código y GraphRAG para la documentación. |
 | [dependency-cruiser](dependency-cruiser.md) | Combinación recíproca: dependency-cruiser lo enlaza como «Consulta un mapa del proyecto antes de acordar qué dependencias se permiten». | Orden indicado desde dependency-cruiser: Prepara primero el mapa y después convierte una restricción acordada en regla comprobable. |
+| [Knowledge Compiler](knowledge-compiler.md) | Combinación recíproca: Knowledge Compiler lo enlaza como «Explora por separado cómo se relacionan módulos de código y manuales en un repositorio». | Orden indicado desde Knowledge Compiler: sin orden específico |
 
 **Notas:** Alternativas (elige una): codegraph, serena, codebase-memory-mcp. Ojo con paquetes PyPI de nombre parecido.
 

@@ -370,7 +370,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Primera prueba propuesta:** Indexa primero solo código y consulta qué funciones dependen de un módulo
 **Qué comprobar:** Cada relación se puede contrastar con un archivo o símbolo
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `claude-code`, `tree-sitter`, `ollama`, `graphrag`, `dependency-cruiser`
+**Combina con:** `claude-code`, `tree-sitter`, `ollama`, `graphrag`, `dependency-cruiser`, `knowledge-compiler`
 **Alternativas (elige una):** `codegraph`, `serena`, `codebase-memory-mcp`
 
 ## `hishel`
