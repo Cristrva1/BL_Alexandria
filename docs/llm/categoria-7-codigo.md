@@ -1,6 +1,6 @@
 # Alexandría para agentes · Entender y empaquetar código para agentes
 
-Categoría 7 «Entender código y comprobar su calidad» › subcategoría `codigo`. 8 repos. Generado el 2026-12-24 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 7 «Entender código y comprobar su calidad» › subcategoría `codigo`. 8 repos. Generado el 2026-12-26 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=7&sub=codigo · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -44,7 +44,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
   graphify install               # detects your assistant and registers the skill
   ```
 - **Primera prueba propuesta (no ejecutada):** Indexa primero solo código y consulta qué funciones dependen de un módulo Éxito: Cada relación se puede contrastar con un archivo o símbolo
-- **Combina con:** `claude-code` [20/terminal], `tree-sitter`, `ollama` [8/motores], `graphrag` [6/rag], `dependency-cruiser` [7/calidad]
+- **Combina con:** `claude-code` [20/terminal], `tree-sitter`, `ollama` [8/motores], `graphrag` [6/rag], `dependency-cruiser` [7/calidad], `knowledge-compiler` [6/memoria]
 - **Alternativas:** `codegraph`, `codebase-memory-mcp`, `repomix`, `serena`
 - **Riesgos y avisos:** Open-core o uso comercial limitado: parte de las funciones o datos son de pago. Alternativas (elige una): codegraph, serena, codebase-memory-mcp. Ojo con paquetes PyPI de nombre parecido. El paquete es graphifyy; el soporte Antigravity es explícito; la extracción semántica y la de código no tienen los mismos costes.
 

@@ -2,7 +2,7 @@
 
 [Explorar por áreas prácticas y configuración de asistentes](REPO_AREAS.md).
 
-> Revisión del índice: 2026-12-24 · 1000 repos curados · Documento 100% para IA.
+> Revisión del índice: 2026-12-26 · 1002 repos curados · Documento 100% para IA.
 > COPIA esta carpeta (`menu_portable/`) a la raíz de tu proyecto y
 > referencia este archivo desde tu AGENTS.md / system prompt.
 
@@ -11,7 +11,7 @@
 ## INSTRUCCIONES PARA EL AGENTE (léeme entero, soy corto)
 
 Eres un agente que debe elegir qué repositorios instalar/usar para un
-proyecto concreto. Tienes un menú curado de **1000 repos** de IA y
+proyecto concreto. Tienes un menú curado de **1002 repos** de IA y
 automatización. Objeto: gastar MÍNIMOS tokens y NO visitar la web.
 
 PROTOCOLO (en orden):
@@ -376,7 +376,7 @@ Detalle: `REPO_MENU_cats/05-conectar-herramientas-con-mcp.md`
 - `servers` [D|hyb|M|?] — Colección oficial de implementaciones de referencia de servidores MCP mantenida por el steering group, con enl — tags: mcp,typescript
 - `unity-mcp` [R|loc|M|?] — Servidor MCP que permite a un asistente operar escenas, scripts y recursos dentro de un proyecto del editor Un — tags: servidores,mcp,c
 
-### 6. Memoria, RAG y búsqueda de conocimiento (31)
+### 6. Memoria, RAG y búsqueda de conocimiento (32)
 Detalle: `REPO_MENU_cats/06-memoria-rag-y-b-squeda-de-conocimiento.md`
 
 - `agentic-rag-for-dummies` [L|hyb|M|+] — Ejemplo de RAG con agentes y LangGraph para consultar documentos, con una ruta local basada en Ollama. — tags: rag,template,jupyter-notebook — prov: local
@@ -392,6 +392,7 @@ Detalle: `REPO_MENU_cats/06-memoria-rag-y-b-squeda-de-conocimiento.md`
 - `graphiti` [L|hyb|M|+] — Librería de Zep para construir grafos de conocimiento temporales en tiempo real para agentes. — tags: memory,rag,python — prov: openai,anthropic — alt: cognee,graphrag,hindsight
 - `graphrag` [L|hyb|M|+] — Sistema de RAG de Microsoft que recupera información sobre un grafo de conocimiento extraído del corpus, en lu — tags: rag,python — alt: graphiti,cognee,lightrag
 - `hindsight` [P|hyb|H|?] — Guarda recuerdos de un agente entre sesiones y permite recuperarlos o elaborar una respuesta con la informació — tags: memoria persistente,postgresql,ollama — alt: mem0,graphiti
+- `knowledge-compiler` [A|hyb|M|+] — Organiza notas y documentos en una biblioteca Markdown que puedes buscar, recorrer como grafo y contrastar con — tags: documentos,Markdown,búsqueda local,notas,grafos
 - `kotaemon` [A|hyb|M|+] — Interfaz RAG limpia y personalizable para chatear con documentos, con modelos locales o por API y soporte de G — tags: rag,python,docs,local
 - `lancedb` [L|loc|E|+] — Base de datos vectorial embebida sobre el formato columnar Lance: búsqueda vectorial, de texto completo y SQL — tags: vector-db,rag,rust,library — alt: chroma
 - `letta` [P|hyb|M|+] — Harness de agentes con estado (Letta Code, antes MemGPT): memoria, identidad y skills que el propio agente ree — tags: memory,agents,typescript — prov: openai,anthropic,local — alt: mem0,cognee
@@ -485,9 +486,10 @@ Detalle: `REPO_MENU_cats/08-chats-modelos-locales-y-espacios-privados.md`
 - `textgen` [A|loc|M|+] — App open source para LLM locales con texto, visión, herramientas y API compatible con OpenAI y Anthropic. — tags: chatbot,local,inference,python — prov: local — alt: jan,open-webui
 - `transformers.js` [L|loc|M|+] — Biblioteca de Hugging Face que ejecuta modelos Transformers de texto, visión y audio en JavaScript. — tags: motores,browser,javascript,transformers,webml
 
-### 9. Diseñar y construir interfaces web (34)
+### 9. Diseñar y construir interfaces web (35)
 Detalle: `REPO_MENU_cats/09-dise-ar-y-construir-interfaces-web.md`
 
+- `a2ui` [L|hyb|M|?] — Convierte JSON en componentes de interfaz para que un agente muestre formularios y tarjetas interactivas dentr — tags: interfaces,componentes,JSON,prototipos web
 - `ai-website-cloner-template` [L|loc|M|+] — Plantilla para que un agente de código estudie una web de referencia y prepare una implementación de su interf — tags: ia-ui,template,typescript
 - `ant-design` [L|loc|E|+] — Lenguaje de diseño empresarial y librería de componentes React de Ant Group. — tags: ui,react,typescript — alt: mui,ui
 - `assistant-ui` [L|loc|E|+] — Librería React y TypeScript para interfaces de chat con IA de calidad producción. — tags: ui,chatbot,react,typescript — alt: copilotkit

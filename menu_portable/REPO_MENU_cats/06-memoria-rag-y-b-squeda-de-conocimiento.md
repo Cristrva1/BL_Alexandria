@@ -400,6 +400,36 @@ Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `ollama`, `hermes-agent`, `llama-index`
 **Alternativas (elige una):** `mem0`, `graphiti`
 
+## `knowledge-compiler`
+role=app · exec=hybrid · setup=medium · mcp=False · prov=— · tags=documentos,Markdown,búsqueda local,notas,grafos
+
+**Qué es:** Organiza notas y documentos en una biblioteca Markdown que puedes buscar, recorrer como grafo y contrastar con sus fuentes originales.
+**Stack:** Python, Makefile, pyproject.toml
+**Acceso y costes:**
+- API de IA: API de IA opcional. El grafo de ejemplo, la consulta local y la validación de Markdown funcionan sin clave de IA. Las tareas que delegues a un agente usan el acceso de ese agente.
+- Claude Code: Dentro del agente: skills o instrucciones
+- Codex: Dentro del agente: skills o instrucciones
+- Antigravity: Integración documentada por el proyecto
+- Modelos locales: La función básica no necesita un modelo. Puedes conservar los archivos en disco y buscar en ellos sin un modelo. Si activas un agente o una sincronización, revisa qué datos envía.
+- Coste: Sin pago a un modelo en la ruta básica. La demostración y la CLI se pueden usar sin contratar un servicio. El uso de un agente hospedado puede consumir cuota o saldo de su plan.
+- Equipo: Equipo normal; revisar dependencias. La demostración requiere un navegador. La guía de la CLI pide Git y Python 3.10 o posterior y recomienda 3.11.
+**Repo:** https://github.com/GoogleCloudPlatform/knowledge-compiler
+
+**Instalación** [+]:
+
+```
+python3 -m pip install -e ".[extract]"
+```
+
+_Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Crear una carpeta de preguntas frecuentes ficticias y enlazar cada respuesta a la nota que la respalda.; Guardar apuntes públicos de un curso en Markdown y localizar referencias entre conceptos de dos unidades.
+**Evita si:** necesitas una instalación sin cuentas ni dependencias adicionales
+**Primera prueba propuesta:** Abre Search Hub en el grafo de ejemplo y busca BigQuery.
+**Qué comprobar:** Aparecen notas relacionadas que se pueden consultar sin vincular una cuenta.
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `markitdown`, `docling`, `graphify`
+
 ## `kotaemon`
 role=app · exec=hybrid · setup=medium · mcp=False · prov=— · tags=rag,python,docs,local
 

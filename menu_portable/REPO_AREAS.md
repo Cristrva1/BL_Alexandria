@@ -26,7 +26,7 @@ Piezas de interfaz y CSS para construir una web.
 
 Generar pantallas o añadir una experiencia de IA a tu aplicación.
 
-`assistant-ui`, `copilotkit`, `json-render`, `openui`, `screenshot-to-code`, `stitch-sdk`
+`a2ui`, `assistant-ui`, `copilotkit`, `json-render`, `openui`, `screenshot-to-code`, `stitch-sdk`
 
 ### Skills de diseño y UX
 
@@ -532,7 +532,7 @@ Recuperar fuentes con RAG y búsqueda semántica.
 
 Conservar hechos y decisiones entre sesiones.
 
-`agentmemory`, `claude-mem`, `cognee`, `dsh-noema`, `engram`, `graphiti`, `hindsight`, `letta`, `mem0`, `mempalace`, `openviking`, `supermemory`
+`agentmemory`, `claude-mem`, `cognee`, `dsh-noema`, `engram`, `graphiti`, `hindsight`, `knowledge-compiler`, `letta`, `mem0`, `mempalace`, `openviking`, `supermemory`
 
 ### Lectura y archivo de PDF
 

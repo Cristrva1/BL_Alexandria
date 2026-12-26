@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-24",
+ "fecha": "2026-12-26",
  "max_tokens": 25000,
  "estimacion": "caracteres / 3.5",
  "archivos": [
@@ -187,10 +187,10 @@
    "cat": 6,
    "sub": "memoria",
    "titulo": "Memoria persistente para agentes",
-   "repos": 12,
+   "repos": 13,
    "archivo": "categoria-6-memoria.md",
-   "caracteres": 22747,
-   "tokens_estimados": 6500
+   "caracteres": 23987,
+   "tokens_estimados": 6854
   },
   {
    "cat": 6,
@@ -214,10 +214,10 @@
    "cat": 6,
    "sub": null,
    "titulo": "Memoria, RAG y búsqueda de conocimiento",
-   "repos": 31,
+   "repos": 32,
    "archivo": "categoria-6.md",
-   "caracteres": 53621,
-   "tokens_estimados": 15321
+   "caracteres": 54871,
+   "tokens_estimados": 15678
   },
   {
    "cat": 7,
@@ -225,8 +225,8 @@
    "titulo": "Entender y empaquetar código para agentes",
    "repos": 8,
    "archivo": "categoria-7-codigo.md",
-   "caracteres": 15646,
-   "tokens_estimados": 4471
+   "caracteres": 15680,
+   "tokens_estimados": 4481
   },
   {
    "cat": 7,
@@ -252,8 +252,8 @@
    "titulo": "Entender código y comprobar su calidad",
    "repos": 33,
    "archivo": "categoria-7.md",
-   "caracteres": 49399,
-   "tokens_estimados": 14115
+   "caracteres": 49433,
+   "tokens_estimados": 14124
   },
   {
    "cat": 8,
@@ -331,19 +331,19 @@
    "cat": 9,
    "sub": "ia-ui",
    "titulo": "UI generada con IA y frontends para agentes",
-   "repos": 8,
+   "repos": 9,
    "archivo": "categoria-9-ia-ui.md",
-   "caracteres": 15823,
-   "tokens_estimados": 4521
+   "caracteres": 17109,
+   "tokens_estimados": 4889
   },
   {
    "cat": 9,
    "sub": null,
    "titulo": "Diseñar y construir interfaces web",
-   "repos": 34,
+   "repos": 35,
    "archivo": "categoria-9.md",
-   "caracteres": 55431,
-   "tokens_estimados": 15838
+   "caracteres": 56725,
+   "tokens_estimados": 16208
   },
   {
    "cat": 10,

@@ -473,6 +473,7 @@ Organiza trabajo con agentes en las superficies App, CLI o IDE de Google Antigra
 - Define qué evidencia debe entregar un agente al finalizar.
 - Con Antigravity CLI 1.6.0 o posterior, abre Agent View y prueba Needs you en un proyecto ficticio. Revisa qué pide cada sesión antes de responder o aprobar una acción.
 - Para probar Remote Agents en la web, abre una conversación breve sin proyecto y usa texto ficticio. Revisa el plan y los permisos antes de conectar repositorios o archivos.
+- En Antigravity App, abre Customizations Marketplace y busca Scientific Literature en Science Shelf. Si tu cuenta ofrece el plugin, prueba Citation Checker con una referencia pública. Verifica en el documento original que el pasaje citado respalda la afirmación y deja pendiente lo que no puedas abrir.
 
 ### Límites
 
@@ -514,6 +515,7 @@ Fichas del catálogo: [antigravity-cli](fichas/antigravity-cli.md) · [antigravi
 - [Aviso de Gemini CLI sobre el paso a Antigravity CLI](https://github.com/google-gemini/gemini-cli) · 2026-12-05
 - [Google, Agent View y filtros de Antigravity CLI](https://antigravity.google/docs/cli/agent-view/) · 2026-12-22
 - [Google, planes compatibles y alcance de Remote Agents](https://antigravity.google/docs/remote-agents/) · 2026-12-22
+- [Google DeepMind: Scientific Literature y Citation Checker](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/) · 2026-12-26
 
 <a id="deepseek-harness"></a>
 
@@ -1235,6 +1237,7 @@ Un agente de NousResearch con herramientas, skills y formas de acceso a proveedo
 - Añade un canal cada vez y verifica su destinatario.
 - Conserva copias de configuración y estado antes de actualizar.
 - Configura un solo conector MCP en un perfil de prueba. Usa tools.include para registrar solo las herramientas que necesites. Empieza con una que consulte datos ficticios y deja fuera las que editan archivos o crean tareas.
+- Si Hermes Mobile falla al conectar con un servidor propio en v1.1.0, revisa la versión del servidor. Nous corrigió el inicio de sesión en Android y la renovación de sesión en iOS en v1.1.1. Haz una copia de la configuración, sigue la guía de actualización de tu instalación y prueba una conversación de ejemplo desde el móvil.
 
 ### Límites
 
@@ -1260,6 +1263,8 @@ Fichas del catálogo: [hermes-agent](fichas/hermes-agent.md)
 - [Documentación oficial del proyecto o servicio](https://github.com/NousResearch/hermes-agent) · 2026-11-15
 - [Sitio oficial y descargas](https://hermes-agent.nousresearch.com/) · 2026-12-05
 - [Nous Research, comprobar conexiones MCP y seleccionar herramientas](https://hermesagent.com/docs/user-guide/features/mcp) · 2026-12-23
+- [Nous Research: notas de Hermes Agent v1.1.1](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1) · 2026-12-26
+- [Guía oficial de actualización de Hermes Agent](https://github.com/NousResearch/hermes-agent/blob/main/apps/docs/content/en/getting-started/updating.md) · 2026-12-26
 
 <a id="devin"></a>
 

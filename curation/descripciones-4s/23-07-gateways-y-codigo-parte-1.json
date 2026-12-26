@@ -204,6 +204,12 @@
      "motivo": "Combinación recíproca: dependency-cruiser lo enlaza como «Consulta un mapa del proyecto antes de acordar qué dependencias se permiten».",
      "orden_instalacion": "Orden indicado desde dependency-cruiser: Prepara primero el mapa y después convierte una restricción acordada en regla comprobable.",
      "reciproca_de": "dependency-cruiser"
+    },
+    {
+     "id": "knowledge-compiler",
+     "motivo": "Combinación recíproca: Knowledge Compiler lo enlaza como «Explora por separado cómo se relacionan módulos de código y manuales en un repositorio».",
+     "orden_instalacion": "Orden indicado desde Knowledge Compiler: sin orden específico",
+     "reciproca_de": "knowledge-compiler"
     }
    ],
    "notas": "Alternativas (elige una): codegraph, serena, codebase-memory-mcp. Ojo con paquetes PyPI de nombre parecido.",

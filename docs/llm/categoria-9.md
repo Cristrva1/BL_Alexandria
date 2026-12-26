@@ -1,6 +1,6 @@
 # Alexandría para agentes · Diseñar y construir interfaces web
 
-Categoría 9 completa (34 repos, 4 subcategorías). Generado el 2026-12-24 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 9 completa (35 repos, 4 subcategorías). Generado el 2026-12-26 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=9 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -52,6 +52,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=9
 | `screenshot-to-code` | ia-ui | Convierte capturas, mockups o diseños de Figma en código limpio HTML, Tailwind… | 2 Intermedio | 61 | MIT (OSI permisiva) | recomendado |
 | `json-render` | ia-ui | Framework para generar interfaces desde una representación JSON y un catálogo… | 2 Intermedio | 56 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `stitch-sdk` | ia-ui | SDK de Google Labs para generar pantallas de UI desde texto y extraer su HTML y… | 2 Intermedio | 50 | Apache-2.0 (OSI permisiva) | alternativa |
+| `a2ui` | ia-ui | Convierte JSON en componentes de interfaz para que un agente muestre… | 2 Intermedio | — | Apache-2.0 | sin grupo |
 
 Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, respaldo 10, encaje 10, seguridad 5. Papel: posición en su grupo de similares; «sin grupo» = no hay otro repo equivalente en el catálogo.
 
@@ -461,6 +462,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Combina con:** `vercel-ai` [3/ts], `stitch-skills` [27/skills], `design.md` [27/skills]
 - **Alternativas:** `screenshot-to-code`
 - **Riesgos y avisos:** Alternativas (elige una): screenshot-to-code. El proxy stdio permite exponer herramientas a clientes MCP; su acceso no acredita que el plan de Antigravity pague las llamadas.
+
+### A2UI (`a2ui`)
+
+- **Repo:** https://github.com/a2ui-project/a2ui · Apache-2.0 · nivel 2 · —/100
+- **Qué es:** A2UI es una especificación abierta con bibliotecas para dibujar interfaces a partir de datos estructurados. Sirve cuando un chat necesita mostrar controles además de texto.
+- **Cuándo elegirlo:** Casos: Previsualizar un formulario de reservas ficticio y comprobar cómo se relacionan los campos con el JSON.; Diseñar una tarjeta de estado para un chat que muestre nombre y fecha de una tarea de….
+- **Requisitos:** nivel 2: preparación media, requiere programar con él; TypeScript, package.json, pyproject.toml; API de IA: opcional; Un entorno de desarrollo compatible con el lenguaje y los requisitos del README..
+- **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/a2ui-project/a2ui/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Abre la muestra inicial de A2UI Composer y espera a que cargue Rendered A2UI Preview. Éxito: La vista previa muestra un formulario y Component Tree identifica sus componentes.
+- **Combina con:** `copilotkit`, `vitest` [7/calidad], `langgraphjs` [3/ts]
 
 ## Cómo referenciarlo desde AGENTS.md o CLAUDE.md
 

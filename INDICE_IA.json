@@ -1,7 +1,7 @@
 {
  "$schema_version": "1.2",
  "meta": {
-  "title": "Índice IA — 1000 repos curados de IA, automatización y herramientas",
+  "title": "Índice IA — 1002 repos curados de IA, automatización y herramientas",
   "purpose": "Que una persona o un agente elija repos útiles con bajo gasto de tokens. Empieza por AGENTS.md.",
   "how_to_use": [
    "1. Lee solo este JSON. Filtra por cat/sub/tags/role/exec/setup/prov y la frase one.",
@@ -171,7 +171,7 @@
     ]
    }
   ],
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "local_inventory": {
    "checked_at": "2026-11-14",
    "status": "library_deleted_by_user",
@@ -422,7 +422,7 @@
    "title": "Memoria, RAG y búsqueda de conocimiento",
    "desc": "Memoria persistente, sistemas RAG y bases vectoriales. La memoria mantiene contexto; RAG recupera documentos; una base vectorial almacena el índice de búsqueda.",
    "file": "human/categorias/06-memoria-rag-llm-ops.md",
-   "count": 31,
+   "count": 32,
    "subs": [
     {
      "key": "memoria",
@@ -495,7 +495,7 @@
    "title": "Diseñar y construir interfaces web",
    "desc": "Componentes, estilos, editores visuales y herramientas de UI con IA. Elige la base de tu interfaz y consulta animación o skills especializadas en sus salas.",
    "file": "human/categorias/09-dise-o-ui-frontend.md",
-   "count": 34,
+   "count": 35,
    "subs": [
     {
      "key": "componentes",
@@ -42403,6 +42403,86 @@
     "api"
    ],
    "puntuacion": 49,
+   "complejidad": 2
+  },
+  {
+   "id": "a2ui",
+   "name": "A2UI",
+   "cat": 9,
+   "sub": "ia-ui",
+   "role": "library",
+   "exec": "hybrid",
+   "setup": "medium",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "interfaces",
+    "componentes",
+    "JSON",
+    "prototipos web"
+   ],
+   "stars": 20502,
+   "gh": "a2ui-project/a2ui",
+   "lib": false,
+   "pick": false,
+   "one": "Convierte JSON en componentes de interfaz para que un agente muestre formularios y tarjetas interactivas dentro de una aplicación.",
+   "alt": [],
+   "doc": "human/fichas/a2ui.md",
+   "github_id": 1063641074,
+   "lang": "TypeScript",
+   "license": "Apache-2.0",
+   "added_at": "2026-12-26",
+   "github_checked": "2026-12-26",
+   "goals": [
+    "web"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api",
+    "api"
+   ],
+   "complejidad": 2
+  },
+  {
+   "id": "knowledge-compiler",
+   "name": "Knowledge Compiler",
+   "cat": 6,
+   "sub": "memoria",
+   "role": "app",
+   "exec": "hybrid",
+   "setup": "medium",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "documentos",
+    "Markdown",
+    "búsqueda local",
+    "notas",
+    "grafos"
+   ],
+   "stars": 812,
+   "gh": "GoogleCloudPlatform/knowledge-compiler",
+   "lib": false,
+   "pick": false,
+   "one": "Organiza notas y documentos en una biblioteca Markdown que puedes buscar, recorrer como grafo y contrastar con sus fuentes originales.",
+   "alt": [],
+   "doc": "human/fichas/knowledge-compiler.md",
+   "github_id": 1445864628,
+   "lang": "Python",
+   "license": "Apache-2.0",
+   "added_at": "2026-12-26",
+   "github_checked": "2026-12-26",
+   "goals": [
+    "documentos"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api",
+    "claude",
+    "codex",
+    "antigravity",
+    "api"
+   ],
    "complejidad": 2
   }
  ],

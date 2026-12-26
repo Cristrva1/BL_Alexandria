@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24",
-  "title": "Índice IA — 1000 repos curados de IA, automatización y herramientas",
+  "generated_at": "2026-12-26",
+  "title": "Índice IA — 1002 repos curados de IA, automatización y herramientas",
   "counts": {
-    "repos": 1000,
+    "repos": 1002,
     "categories": 32,
     "areas": 17,
     "work_areas": 14,
@@ -5243,7 +5243,8 @@
           "Convierte una rutina útil en una skill antes de instalar colecciones completas.",
           "Define qué evidencia debe entregar un agente al finalizar.",
           "Con Antigravity CLI 1.6.0 o posterior, abre Agent View y prueba Needs you en un proyecto ficticio. Revisa qué pide cada sesión antes de responder o aprobar una acción.",
-          "Para probar Remote Agents en la web, abre una conversación breve sin proyecto y usa texto ficticio. Revisa el plan y los permisos antes de conectar repositorios o archivos."
+          "Para probar Remote Agents en la web, abre una conversación breve sin proyecto y usa texto ficticio. Revisa el plan y los permisos antes de conectar repositorios o archivos.",
+          "En Antigravity App, abre Customizations Marketplace y busca Scientific Literature en Science Shelf. Si tu cuenta ofrece el plugin, prueba Citation Checker con una referencia pública. Verifica en el documento original que el pasaje citado respalda la afirmación y deja pendiente lo que no puedas abrir."
         ],
         "limits": [
           "No intercambies configuraciones entre App, CLI e IDE sin comprobar que la documentación las comparte.",
@@ -5280,6 +5281,11 @@
             "title": "Google, planes compatibles y alcance de Remote Agents",
             "url": "https://antigravity.google/docs/remote-agents/",
             "checked_at": "2026-12-22"
+          },
+          {
+            "title": "Google DeepMind: Scientific Literature y Citation Checker",
+            "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+            "checked_at": "2026-12-26"
           }
         ],
         "repo_ids": [
@@ -6032,7 +6038,8 @@
           "Convierte una rutina probada en una skill pequeña.",
           "Añade un canal cada vez y verifica su destinatario.",
           "Conserva copias de configuración y estado antes de actualizar.",
-          "Configura un solo conector MCP en un perfil de prueba. Usa tools.include para registrar solo las herramientas que necesites. Empieza con una que consulte datos ficticios y deja fuera las que editan archivos o crean tareas."
+          "Configura un solo conector MCP en un perfil de prueba. Usa tools.include para registrar solo las herramientas que necesites. Empieza con una que consulte datos ficticios y deja fuera las que editan archivos o crean tareas.",
+          "Si Hermes Mobile falla al conectar con un servidor propio en v1.1.0, revisa la versión del servidor. Nous corrigió el inicio de sesión en Android y la renovación de sesión en iOS en v1.1.1. Haz una copia de la configuración, sigue la guía de actualización de tu instalación y prueba una conversación de ejemplo desde el móvil."
         ],
         "limits": [
           "Nous Research publica su propia app Hermes Desktop en hermes-agent.nousresearch.com. La app comunitaria del repositorio fathah/hermes-desktop usa el mismo nombre, pero es otro proyecto: comprueba de dónde la descargas.",
@@ -6053,6 +6060,16 @@
             "title": "Nous Research, comprobar conexiones MCP y seleccionar herramientas",
             "url": "https://hermesagent.com/docs/user-guide/features/mcp",
             "checked_at": "2026-12-23"
+          },
+          {
+            "title": "Nous Research: notas de Hermes Agent v1.1.1",
+            "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
+            "checked_at": "2026-12-26"
+          },
+          {
+            "title": "Guía oficial de actualización de Hermes Agent",
+            "url": "https://github.com/NousResearch/hermes-agent/blob/main/apps/docs/content/en/getting-started/updating.md",
+            "checked_at": "2026-12-26"
           }
         ],
         "repo_ids": [
@@ -17032,6 +17049,7 @@
               "copilotkit"
             ],
             "repo_ids": [
+              "a2ui",
               "assistant-ui",
               "copilotkit",
               "json-render",
@@ -17039,7 +17057,7 @@
               "screenshot-to-code",
               "stitch-sdk"
             ],
-            "count": 6
+            "count": 7
           },
           {
             "id": "web-skills",
@@ -17270,6 +17288,7 @@
           }
         ],
         "repo_ids": [
+          "a2ui",
           "ai-website-cloner-template",
           "animejs",
           "ant-design",
@@ -17348,7 +17367,7 @@
           "webgl-noise",
           "zdog"
         ],
-        "count": 77
+        "count": 78
       },
       {
         "id": "ciberseguridad",
@@ -20604,13 +20623,14 @@
               "engram",
               "graphiti",
               "hindsight",
+              "knowledge-compiler",
               "letta",
               "mem0",
               "mempalace",
               "openviking",
               "supermemory"
             ],
-            "count": 12
+            "count": 13
           },
           {
             "id": "docs-lectura",
@@ -20708,6 +20728,7 @@
           "graphrag",
           "hindsight",
           "jsoncanvas",
+          "knowledge-compiler",
           "kotaemon",
           "kroki",
           "lancedb",
@@ -20757,7 +20778,7 @@
           "weaviate",
           "xberg"
         ],
-        "count": 70
+        "count": 71
       },
       {
         "id": "datos",
@@ -29547,7 +29568,7 @@
           "title": "Bases vectoriales y búsqueda semántica"
         }
       ],
-      "count": 31,
+      "count": 32,
       "starters": [
         "meilisearch",
         "supermemory",
@@ -29636,7 +29657,7 @@
           "title": "UI generada con IA y frontends para agentes"
         }
       ],
-      "count": 34,
+      "count": 35,
       "starters": [
         "excalidraw",
         "onlook",
@@ -53186,6 +53207,9 @@
           "label": "social-media-agent"
         }
       ],
+      "used_by": [
+        "a2ui"
+      ],
       "areas": [
         "agentes"
       ],
@@ -73588,6 +73612,223 @@
       "discovery_text": " Documentos, presentaciones y conocimiento documentos pdf presentaciones rag conocimiento Memoria y contexto para agentes"
     },
     {
+      "id": "knowledge-compiler",
+      "name": "Knowledge Compiler",
+      "cat": 6,
+      "role": "app",
+      "exec": "hybrid",
+      "setup": "medium",
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "documentos",
+        "Markdown",
+        "búsqueda local",
+        "notas",
+        "grafos"
+      ],
+      "one": "Organiza notas y documentos en una biblioteca Markdown que puedes buscar, recorrer como grafo y contrastar con sus fuentes originales.",
+      "desc": "Organiza notas y documentos en una biblioteca Markdown que puedes buscar, recorrer como grafo y contrastar con sus fuentes originales.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Crear una carpeta de preguntas frecuentes ficticias y enlazar cada respuesta a la nota que la respalda.; Guardar apuntes públicos de un curso en Markdown y localizar referencias entre conceptos de dos unidades.",
+      "avoid_if": "necesitas una instalación sin cuentas ni dependencias adicionales",
+      "combines_with": [
+        "markitdown",
+        "docling",
+        "graphify"
+      ],
+      "alt": [],
+      "stack": "Python, Makefile, pyproject.toml",
+      "repo_url": "https://github.com/GoogleCloudPlatform/knowledge-compiler",
+      "doc": "human/fichas/knowledge-compiler.md",
+      "agent_tools": [],
+      "sub": "memoria",
+      "how": "Usa archivos Markdown con metadatos y enlaces del formato abierto OKF. Las herramientas locales leen, validan y buscan en esa carpeta.",
+      "why": "Usos propuestos: Crear una carpeta de preguntas frecuentes ficticias y enlazar cada respuesta a la nota que la respalda.; Guardar apuntes públicos de un curso en Markdown y localizar referencias entre conceptos de dos unidades..",
+      "cases": [
+        "Crear una carpeta de preguntas frecuentes ficticias y enlazar cada respuesta a la nota que la respalda.",
+        "Guardar apuntes públicos de un curso en Markdown y localizar referencias entre conceptos de dos unidades."
+      ],
+      "gh": "GoogleCloudPlatform/knowledge-compiler",
+      "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. Empieza con notas públicas o inventadas. Deja desactivada la sincronización y la importación de sesiones mientras verificas permisos y procedencia.",
+      "getting_started": {
+        "kind": "source",
+        "audience": "setup",
+        "prerequisites": [
+          "Un entorno de instalación o servidor y las dependencias indicadas por el README."
+        ],
+        "steps": [
+          "Abre la demostración oficial en el navegador y selecciona Search Hub. Busca BigQuery dentro del material de ejemplo y abre una nota para ver los términos y enlaces que usa.",
+          "Para instalar la CLI, prepara Git y Python 3.10 o posterior. Obtén la versión v1.4.6 desde el enlace de Fuentes, abre la carpeta del proyecto y crea un entorno virtual para aislar las dependencias.",
+          "Desde la raíz, sigue el comando de instalación del README. En Windows, el README indica py -3 en lugar de python3 para una instalación general. En un entorno virtual activo en Windows, invoca pip con el intérprete del entorno.",
+          "En esa terminal ejecuta vault-query \"BigQuery partition pruning\" --vault examples/starter-vault. Comprueba que devuelve notas de ejemplo. Abre una y verifica su referencia antes de importar documentos propios."
+        ],
+        "command": "python3 -m pip install -e \".[extract]\"",
+        "command_status": "documented",
+        "entry_url": "https://googlecloudplatform.github.io/knowledge-compiler/demo.html",
+        "source": "https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/main/README.md",
+        "checked_at": "2026-12-26",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Abre Search Hub en el grafo de ejemplo y busca BigQuery.",
+        "success": "Aparecen notas relacionadas que se pueden consultar sin vincular una cuenta.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Crear una carpeta de preguntas frecuentes ficticias y enlazar cada respuesta a la nota que la respalda.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Guardar apuntes públicos de un curso en Markdown y localizar referencias entre conceptos de dos unidades.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-26",
+        "source": "https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/main/README.md",
+        "source_blob_sha": "ec81a1d4272ad0ac863a4fb597ce82545e9249a8",
+        "previous_category": [
+          6,
+          "memoria"
+        ],
+        "category_verdict": "confirmed",
+        "note": "La demostración se abrió en Chromium y se consultó el grafo de ejemplo. El mantenedor publicó pruebas aprobadas en la revisión enlazada. El comando de inicio procede del README de v1.4.6.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "access": {
+        "api": "optional",
+        "local_model": "not_applicable",
+        "claude_code": "host",
+        "codex": "host",
+        "antigravity": "project_integration",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Demostración pública y búsqueda y validación de notas en una carpeta local.",
+        "api_note": "El grafo de ejemplo, la consulta local y la validación de Markdown funcionan sin clave de IA. Las tareas que delegues a un agente usan el acceso de ese agente.",
+        "subscription_note": "El repositorio documenta skills para Claude Code y Codex y un plugin para Antigravity. Revisa la configuración del cliente antes de darle acceso a otros archivos.",
+        "local_note": "Puedes conservar los archivos en disco y buscar en ellos sin un modelo. Si activas un agente o una sincronización, revisa qué datos envía.",
+        "cost_note": "La demostración y la CLI se pueden usar sin contratar un servicio. El uso de un agente hospedado puede consumir cuota o saldo de su plan.",
+        "hardware_note": "La demostración requiere un navegador. La guía de la CLI pide Git y Python 3.10 o posterior y recomienda 3.11.",
+        "checked_at": "2026-12-26",
+        "review": "documented",
+        "sources": [
+          "https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/main/README.md",
+          "https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/v1.4.6/README.md",
+          "https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/v1.4.6/pyproject.toml",
+          "https://github.com/GoogleCloudPlatform/knowledge-compiler/releases/tag/v1.4.6",
+          "https://github.com/GoogleCloudPlatform/knowledge-compiler/actions/runs/51650001267",
+          "https://googlecloudplatform.github.io/knowledge-compiler/demo.html"
+        ],
+        "mode": "software",
+        "source_blob_sha": "ec81a1d4272ad0ac863a4fb597ce82545e9249a8"
+      },
+      "routes": [
+        "no_api",
+        "claude",
+        "codex",
+        "antigravity",
+        "api"
+      ],
+      "goals": [
+        "documentos"
+      ],
+      "added_at": "2026-12-26",
+      "status": "",
+      "pick": false,
+      "stars": 812,
+      "license": "Apache-2.0",
+      "homepage": "https://googlecloudplatform.github.io/knowledge-compiler/",
+      "combina_con": [
+        {
+          "id": "markitdown",
+          "motivo": "Prepara copias Markdown de documentos admitidos antes de enlazarlos en una carpeta de prueba."
+        },
+        {
+          "id": "docling",
+          "motivo": "Extrae texto de PDF públicos complejos y revisa manualmente las tablas antes de incorporar las notas."
+        },
+        {
+          "id": "graphify",
+          "motivo": "Explora por separado cómo se relacionan módulos de código y manuales en un repositorio."
+        }
+      ],
+      "complejidad": {
+        "nivel": 2,
+        "nombre": "Intermedio",
+        "motivos": [
+          "preparación media"
+        ],
+        "origen": "auto"
+      },
+      "que_es": "Es una colección de herramientas y guías para mantener una base de conocimiento en archivos Markdown locales que conservan sus referencias.",
+      "que_hace": "Permite buscar notas, revisar enlaces y recorrer relaciones en un grafo. Se pueden utilizar las notas desde un editor normal.",
+      "como_lo_hace": "El formato OKF registra categorías, relaciones y procedencia. La búsqueda local lee esos archivos y clasifica coincidencias sin llamar a un modelo.",
+      "descripcion_fuentes": [
+        "https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/v1.4.6/README.md",
+        "https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/v1.4.6/pyproject.toml",
+        "https://github.com/GoogleCloudPlatform/knowledge-compiler/releases/tag/v1.4.6",
+        "https://github.com/GoogleCloudPlatform/knowledge-compiler/actions/runs/51650001267",
+        "https://googlecloudplatform.github.io/knowledge-compiler/demo.html"
+      ],
+      "descripcion_revision": {
+        "batch": "altas-drive-2026-12-26",
+        "checked_at": "2026-12-26",
+        "status": "source_reviewed",
+        "installation_tested": false
+      },
+      "descripcion_github": {
+        "name_with_owner": "GoogleCloudPlatform/knowledge-compiler",
+        "archived": false,
+        "pushed_at": "2026-12-24",
+        "license": "Apache-2.0",
+        "primary_language": "Python",
+        "checked_at": "2026-12-26",
+        "latest_release": "v1.4.6 (2026-12-22)"
+      },
+      "lead": "Organiza notas y documentos en una biblioteca Markdown que puedes buscar, recorrer como grafo y contrastar con sus fuentes originales.",
+      "body": "Organiza notas y documentos en una biblioteca Markdown que puedes buscar, recorrer como grafo y contrastar con sus fuentes originales.",
+      "install": {
+        "command": "python3 -m pip install -e \".[extract]\"",
+        "confidence": "ok",
+        "note": "Comando documentado en la fuente revisada; no equivale a una prueba de instalación."
+      },
+      "alt_refs": [],
+      "combine_refs": [
+        {
+          "id": "markitdown",
+          "label": "markitdown"
+        },
+        {
+          "id": "docling",
+          "label": "docling"
+        },
+        {
+          "id": "graphify",
+          "label": "graphify"
+        }
+      ],
+      "areas": [
+        "documentos"
+      ],
+      "topics": [
+        "docs-memoria"
+      ],
+      "discovery_text": " Documentos, presentaciones y conocimiento documentos pdf presentaciones rag conocimiento Memoria y contexto para agentes"
+    },
+    {
       "id": "kotaemon",
       "name": "kotaemon",
       "cat": 6,
@@ -81193,7 +81434,8 @@
         "tree-sitter",
         "ollama",
         "graphrag",
-        "dependency-cruiser"
+        "dependency-cruiser",
+        "knowledge-compiler"
       ],
       "alt": [
         "codegraph",
@@ -81340,6 +81582,12 @@
           "motivo": "Combinación recíproca: dependency-cruiser lo enlaza como «Consulta un mapa del proyecto antes de acordar qué dependencias se permiten».",
           "orden_instalacion": "Orden indicado desde dependency-cruiser: Prepara primero el mapa y después convierte una restricción acordada en regla comprobable.",
           "reciproca_de": "dependency-cruiser"
+        },
+        {
+          "id": "knowledge-compiler",
+          "motivo": "Combinación recíproca: Knowledge Compiler lo enlaza como «Explora por separado cómo se relacionan módulos de código y manuales en un repositorio».",
+          "orden_instalacion": "Orden indicado desde Knowledge Compiler: sin orden específico",
+          "reciproca_de": "knowledge-compiler"
         }
       ],
       "calidad": {
@@ -81460,6 +81708,10 @@
         {
           "id": "dependency-cruiser",
           "label": "dependency-cruiser"
+        },
+        {
+          "id": "knowledge-compiler",
+          "label": "knowledge-compiler"
         }
       ],
       "areas": [
@@ -86088,6 +86340,9 @@
           "id": "tla-ts",
           "label": "tla-ts"
         }
+      ],
+      "used_by": [
+        "a2ui"
       ],
       "areas": [
         "desarrollo"
@@ -95020,6 +95275,226 @@
       "discovery_text": " IA local, modelos y entrenamiento ia local modelos locales offline modelos abiertos Motores para modelos locales"
     },
     {
+      "id": "a2ui",
+      "name": "A2UI",
+      "cat": 9,
+      "role": "library",
+      "exec": "hybrid",
+      "setup": "medium",
+      "mcp": false,
+      "prov": [],
+      "tags": [
+        "interfaces",
+        "componentes",
+        "JSON",
+        "prototipos web"
+      ],
+      "one": "Convierte JSON en componentes de interfaz para que un agente muestre formularios y tarjetas interactivas dentro de una aplicación.",
+      "desc": "Convierte JSON en componentes de interfaz para que un agente muestre formularios y tarjetas interactivas dentro de una aplicación.",
+      "choose_if": "Tu objetivo encaja con estos ejemplos: Previsualizar un formulario de reservas ficticio y comprobar cómo se relacionan los campos con el JSON.; Diseñar una tarjeta de estado para un chat que muestre nombre y fecha de una tarea de prueba.",
+      "avoid_if": "buscas una aplicación lista y no quieres preparar un proyecto de código",
+      "combines_with": [
+        "copilotkit",
+        "vitest",
+        "langgraphjs"
+      ],
+      "alt": [],
+      "stack": "TypeScript, package.json, pyproject.toml",
+      "repo_url": "https://github.com/a2ui-project/a2ui",
+      "doc": "human/fichas/a2ui.md",
+      "agent_tools": [],
+      "sub": "ia-ui",
+      "how": "El cliente interpreta mensajes JSON con un catálogo definido de componentes. Dibuja los controles y conecta sus eventos con las acciones que la aplicación permite.",
+      "why": "Usos propuestos: Previsualizar un formulario de reservas ficticio y comprobar cómo se relacionan los campos con el JSON.; Diseñar una tarjeta de estado para un chat que muestre nombre y fecha de una tarea de prueba..",
+      "cases": [
+        "Previsualizar un formulario de reservas ficticio y comprobar cómo se relacionan los campos con el JSON.",
+        "Diseñar una tarjeta de estado para un chat que muestre nombre y fecha de una tarea de prueba."
+      ],
+      "gh": "a2ui-project/a2ui",
+      "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. El aviso GHSA-72qq-p3r5-f7wq afecta a @a2ui/web_core 0.9.0, 0.9.1, 0.9.2, 0.10.0 y 0.10.1. Usa una versión corregida compatible, valida los mensajes y limita las acciones del cliente.",
+      "getting_started": {
+        "kind": "source",
+        "audience": "developer",
+        "prerequisites": [
+          "Un entorno de desarrollo compatible con el lenguaje y los requisitos del README."
+        ],
+        "steps": [
+          "Abre A2UI Composer desde el enlace de la ficha. Si aparece la opción de añadir una clave de Gemini, déjala vacía. La muestra inicial se dibuja con datos de ejemplo.",
+          "En A2UI JSON Editor localiza un texto de la interfaz de ejemplo. En Rendered A2UI Preview comprueba dónde aparece y abre Component Tree para ver qué componente lo contiene.",
+          "Para usar A2UI en una web propia, prepara un proyecto de prueba con Node.js y React. Abre How to Integrate A2UI into a Client, elige React y sigue Step 1: Install dependencies. Comprueba qué versión de @a2ui/web_core queda en el archivo de dependencias antes de iniciar el proyecto.",
+          "Prueba primero con un mensaje JSON fijo y una acción que solo registre un evento de prueba. Mantén desactivados los enlaces externos y las acciones sobre datos reales mientras compruebas el comportamiento."
+        ],
+        "command": "",
+        "command_status": "readme",
+        "entry_url": "https://a2ui-project.github.io/composer/",
+        "source": "https://github.com/a2ui-project/a2ui/blob/main/README.md",
+        "checked_at": "2026-12-26",
+        "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
+      },
+      "first_try": {
+        "action": "Abre la muestra inicial de A2UI Composer y espera a que cargue Rendered A2UI Preview.",
+        "success": "La vista previa muestra un formulario y Component Tree identifica sus componentes.",
+        "execution": "proposed_not_executed"
+      },
+      "practical_examples": [
+        {
+          "scenario": "Previsualizar un formulario de reservas ficticio y comprobar cómo se relacionan los campos con el JSON.",
+          "status": "illustrative"
+        },
+        {
+          "scenario": "Diseñar una tarjeta de estado para un chat que muestre nombre y fecha de una tarea de prueba.",
+          "status": "illustrative"
+        }
+      ],
+      "editorial_review": {
+        "status": "source_reviewed",
+        "checked_at": "2026-12-26",
+        "source": "https://github.com/a2ui-project/a2ui/blob/main/README.md",
+        "source_blob_sha": "ce5c880ee81fa3734e7be8d5eb30a2467904d2f1",
+        "previous_category": [
+          9,
+          "ia-ui"
+        ],
+        "category_verdict": "confirmed",
+        "note": "La vista previa se cargó en Chromium sin introducir una clave. La revisión publicada de Composer fija @a2ui/web_core 0.15.0, fuera del rango afectado por el aviso citado. La CI web del mantenedor pasó en la revisión enlazada.",
+        "checks": [
+          "identity",
+          "category",
+          "examples",
+          "installation_source",
+          "api_costs",
+          "claude_code",
+          "codex",
+          "antigravity",
+          "local_model"
+        ],
+        "installation_tested": false
+      },
+      "access": {
+        "api": "optional",
+        "local_model": "not_applicable",
+        "claude_code": "not_documented",
+        "codex": "not_documented",
+        "antigravity": "not_documented",
+        "cost": "no_model_fee",
+        "hardware": "ordinary",
+        "scope": "Vista previa de Composer y renderizado de mensajes JSON preparados.",
+        "api_note": "La muestra y el renderizado de JSON fijo funcionan sin una clave. El asistente Gemini de Composer y un generador conectado a un proveedor de IA se configuran aparte.",
+        "subscription_note": "Puedes pedir ayuda para preparar el cliente a Claude Code, Codex o Antigravity. La documentación revisada describe el renderizador y el agente propio. El modelo que genere sus mensajes depende de tu integración.",
+        "local_note": "El renderizador puede recibir JSON preparado sin usar un modelo. Si construyes un agente, comprueba que el generador y el servidor que elijas respeten el esquema.",
+        "cost_note": "La demostración pública y el código abierto permiten una primera prueba sin costo. Si eliges generación mediante un proveedor, consulta sus cuotas antes de conectarlo.",
+        "hardware_note": "Un navegador basta para probar Composer. La integración web añade Node.js y las dependencias del framework descritas en la guía.",
+        "checked_at": "2026-12-26",
+        "review": "documented",
+        "sources": [
+          "https://github.com/a2ui-project/a2ui/blob/main/README.md",
+          "https://github.com/a2ui-project/a2ui/blob/dcc9f1820f6daacb2b8cd78ef2aa630c7f517651/README.md",
+          "https://a2ui.org/concepts/overview/",
+          "https://a2ui.org/guides/client-integration/",
+          "https://a2ui-project.github.io/composer/",
+          "https://github.com/a2ui-project/composer/blob/00a78e471b002deb2c9fa6a4e3e8fdc3db7deeee/package.json",
+          "https://github.com/a2ui-project/composer/commit/7668155342149e9d92dbe898ef7b7c534fe4e7b3",
+          "https://github.com/a2ui-project/a2ui/security/advisories/GHSA-72qq-p3r5-f7wq",
+          "https://github.com/a2ui-project/a2ui/actions/runs/51680989735"
+        ],
+        "mode": "software",
+        "source_blob_sha": "ce5c880ee81fa3734e7be8d5eb30a2467904d2f1"
+      },
+      "routes": [
+        "no_api",
+        "api"
+      ],
+      "goals": [
+        "web"
+      ],
+      "added_at": "2026-12-26",
+      "status": "",
+      "pick": false,
+      "stars": 20502,
+      "license": "Apache-2.0",
+      "homepage": "https://a2ui.org/",
+      "combina_con": [
+        {
+          "id": "copilotkit",
+          "motivo": "Explora el transporte de eventos de un agente por AG-UI si necesitas conectar el cliente a un flujo conversacional."
+        },
+        {
+          "id": "vitest",
+          "motivo": "Prueba con datos ficticios la validación de mensajes y el manejo de eventos de tu cliente."
+        },
+        {
+          "id": "langgraphjs",
+          "motivo": "Coordina un flujo con varios pasos que produzca datos para un cliente A2UI."
+        }
+      ],
+      "complejidad": {
+        "nivel": 2,
+        "nombre": "Intermedio",
+        "motivos": [
+          "preparación media",
+          "requiere programar con él"
+        ],
+        "origen": "auto"
+      },
+      "que_es": "A2UI es una especificación abierta con bibliotecas para dibujar interfaces a partir de datos estructurados. Sirve cuando un chat necesita mostrar controles además de texto.",
+      "que_hace": "Permite visualizar campos, tarjetas, botones y listas. El cliente conserva el control de los componentes y las acciones registradas.",
+      "como_lo_hace": "Un procesador recibe los mensajes y aplica cambios a cada superficie. El renderizador usa el catálogo y el modelo de datos del cliente para mostrar los componentes.",
+      "descripcion_fuentes": [
+        "https://github.com/a2ui-project/a2ui/blob/dcc9f1820f6daacb2b8cd78ef2aa630c7f517651/README.md",
+        "https://a2ui.org/concepts/overview/",
+        "https://a2ui.org/guides/client-integration/",
+        "https://a2ui-project.github.io/composer/",
+        "https://github.com/a2ui-project/composer/blob/00a78e471b002deb2c9fa6a4e3e8fdc3db7deeee/package.json",
+        "https://github.com/a2ui-project/composer/commit/7668155342149e9d92dbe898ef7b7c534fe4e7b3",
+        "https://github.com/a2ui-project/a2ui/security/advisories/GHSA-72qq-p3r5-f7wq",
+        "https://github.com/a2ui-project/a2ui/actions/runs/51680989735"
+      ],
+      "descripcion_revision": {
+        "batch": "altas-drive-2026-12-26",
+        "checked_at": "2026-12-26",
+        "status": "source_reviewed",
+        "installation_tested": false
+      },
+      "descripcion_github": {
+        "name_with_owner": "a2ui-project/a2ui",
+        "archived": false,
+        "pushed_at": "2026-12-25",
+        "license": "Apache-2.0",
+        "primary_language": "TypeScript",
+        "checked_at": "2026-12-26",
+        "latest_release": "cli-v0.8.0 (2026-12-22)"
+      },
+      "lead": "Convierte JSON en componentes de interfaz para que un agente muestre formularios y tarjetas interactivas dentro de una aplicación.",
+      "body": "Convierte JSON en componentes de interfaz para que un agente muestre formularios y tarjetas interactivas dentro de una aplicación.",
+      "install": {
+        "command": "Seguir la instalación original: https://github.com/a2ui-project/a2ui/blob/main/README.md",
+        "confidence": "clone",
+        "note": "No se adivina el paquete ni se ejecuta un despliegue por el nombre del repo."
+      },
+      "alt_refs": [],
+      "combine_refs": [
+        {
+          "id": "copilotkit",
+          "label": "copilotkit"
+        },
+        {
+          "id": "vitest",
+          "label": "vitest"
+        },
+        {
+          "id": "langgraphjs",
+          "label": "langgraphjs"
+        }
+      ],
+      "areas": [
+        "frontend"
+      ],
+      "topics": [
+        "web-ia"
+      ],
+      "discovery_text": " Frontend y creación de páginas web frontend paginas web crear una pagina web landing pages sitios web Interfaces y páginas con IA"
+    },
+    {
       "id": "ai-website-cloner-template",
       "name": "ai-website-cloner-template",
       "cat": 9,
@@ -96521,6 +96996,7 @@
         }
       ],
       "used_by": [
+        "a2ui",
         "claude-quickstarts",
         "langgraphjs",
         "openui"
@@ -122313,6 +122789,7 @@
         "book-to-skill",
         "deeptutor",
         "graphrag",
+        "knowledge-compiler",
         "kotaemon",
         "langextract",
         "lightrag",
@@ -123553,6 +124030,7 @@
         "annas-mcp",
         "anytype-ts",
         "appflowy",
+        "knowledge-compiler",
         "obsidian-importer",
         "ppt-master",
         "repomix",
@@ -280993,7 +281471,7 @@
     },
     "6/memoria": {
       "file": "llm/categoria-6-memoria.md",
-      "tokens": 6500,
+      "tokens": 6854,
       "parts": []
     },
     "6/rag": {
@@ -281008,12 +281486,12 @@
     },
     "6": {
       "file": "llm/categoria-6.md",
-      "tokens": 15321,
+      "tokens": 15678,
       "parts": []
     },
     "7/codigo": {
       "file": "llm/categoria-7-codigo.md",
-      "tokens": 4471,
+      "tokens": 4481,
       "parts": []
     },
     "7/calidad": {
@@ -281028,7 +281506,7 @@
     },
     "7": {
       "file": "llm/categoria-7.md",
-      "tokens": 14115,
+      "tokens": 14124,
       "parts": []
     },
     "8/motores": {
@@ -281073,12 +281551,12 @@
     },
     "9/ia-ui": {
       "file": "llm/categoria-9-ia-ui.md",
-      "tokens": 4521,
+      "tokens": 4889,
       "parts": []
     },
     "9": {
       "file": "llm/categoria-9.md",
-      "tokens": 15838,
+      "tokens": 16208,
       "parts": []
     },
     "10/producto": {

@@ -1,6 +1,6 @@
 # 📚 Catálogo de BL_Alexandria
 
-**1000 repos** de IA y automatización en **32 categorías**, con una línea por repo. Estrellas de GitHub al 2026-11-14.
+**1002 repos** de IA y automatización en **32 categorías**, con una línea por repo. Estrellas de GitHub al 2026-11-14.
 
 [🗺️ Guía humana](human/README.md) · [🔎 Explorador interactivo](docs/index.html) · [🧪 Recetas](human/playbooks/README.md) · [🆕 Novedades](human/novedades.md) · [🤖 Para agentes](AGENTS.md)
 
@@ -13,10 +13,10 @@
 3. [🕸️ Construir agentes y coordinar equipos de IA](#️-3-construir-agentes-y-coordinar-equipos-de-ia) — 36
 4. [🕷️ Buscar, extraer y monitorear información web](#️-4-buscar-extraer-y-monitorear-información-web) — 28
 5. [🔌 Conectar herramientas con MCP](#-5-conectar-herramientas-con-mcp) — 27
-6. [🧬 Memoria, RAG y búsqueda de conocimiento](#-6-memoria-rag-y-búsqueda-de-conocimiento) — 31
+6. [🧬 Memoria, RAG y búsqueda de conocimiento](#-6-memoria-rag-y-búsqueda-de-conocimiento) — 32
 7. [🧑‍💻 Entender código y comprobar su calidad](#-7-entender-código-y-comprobar-su-calidad) — 33
 8. [🏠 Chats, modelos locales y espacios privados](#-8-chats-modelos-locales-y-espacios-privados) — 33
-9. [🎨 Diseñar y construir interfaces web](#-9-diseñar-y-construir-interfaces-web) — 34
+9. [🎨 Diseñar y construir interfaces web](#-9-diseñar-y-construir-interfaces-web) — 35
 10. [📊 Dashboards, analítica y mapas](#-10-dashboards-analítica-y-mapas) — 36
 11. [🖼️ Generar y editar imágenes con IA](#️-11-generar-y-editar-imágenes-con-ia) — 13
 12. [🎬 Editar, grabar y generar video](#-12-editar-grabar-y-generar-video) — 24
@@ -299,6 +299,7 @@ _Memoria persistente, sistemas RAG y bases vectoriales. La memoria mantiene cont
 | [agentmemory](human/fichas/agentmemory.md) | Memoria persistente para agentes de código (Claude Code, Copilot CLI, Cursor, Gemini CLI, Codex…), construida sobre el motor iii y expuesta como capa común entre clientes. | API de IA opcional | 📚 librería/SDK | 🟢 fácil |
 | [Engram](human/fichas/engram.md) | Memoria persistente para agentes de código en un solo binario Go con SQLite, MCP, API y TUI. | Sin clave propia de API de IA en la ruta básica | 🧩 motor/runtime | 🟢 fácil |
 | [Letta](human/fichas/letta.md) | Harness de agentes con estado (Letta Code, antes MemGPT): memoria, identidad y skills que el propio agente reescribe con el tiempo. | Depende de la ruta elegida | ⚙️ plataforma | 🟡 medio |
+| [Knowledge Compiler](human/fichas/knowledge-compiler.md) | Organiza notas y documentos en una biblioteca Markdown que puedes buscar, recorrer como grafo y contrastar con sus fuentes originales. | API de IA opcional | 🖥️ app | 🟡 medio |
 | [dsh-noema](human/fichas/dsh-noema.md) | Plugin de memoria persistente para DeepSeek Harness con herramientas de consulta y opciones de configuración. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🟡 medio |
 
 ### RAG y motores de conocimiento
@@ -491,6 +492,7 @@ _Componentes, estilos, editores visuales y herramientas de UI con IA. Elige la b
 | ⭐ [CopilotKit](human/fichas/copilotkit.md) | Stack frontend para agentes y UI generativa en React, creadores del protocolo AG-UI. | Depende de la ruta elegida | 📚 librería/SDK | 🟢 fácil |
 | [screenshot-to-code](human/fichas/screenshot-to-code.md) | Convierte capturas, mockups o diseños de Figma en código limpio HTML, Tailwind, React o Vue. | Depende de la ruta elegida | 🖥️ app | 🟢 fácil |
 | [ai-website-cloner-template](human/fichas/ai-website-cloner-template.md) | Plantilla para que un agente de código estudie una web de referencia y prepare una implementación de su interfaz. | Sin clave propia de API de IA en la ruta básica | 📚 librería/SDK | 🟡 medio |
+| [A2UI](human/fichas/a2ui.md) | Convierte JSON en componentes de interfaz para que un agente muestre formularios y tarjetas interactivas dentro de una aplicación. | API de IA opcional | 📚 librería/SDK | 🟡 medio |
 | [json-render](human/fichas/json-render.md) | Framework para generar interfaces desde una representación JSON y un catálogo de componentes definido por el desarrollador. | API de IA opcional | 📚 librería/SDK | 🟡 medio |
 | [OpenUI](human/fichas/openui.md) | Estándar abierto de Thesys para UI generativa: el LLM responde con interfaces, no solo texto. | Depende de la ruta elegida | 📚 librería/SDK | 🟢 fácil |
 | [assistant-ui](human/fichas/assistant-ui.md) | Librería React y TypeScript para interfaces de chat con IA de calidad producción. | Depende de la ruta elegida | 📚 librería/SDK | 🟢 fácil |

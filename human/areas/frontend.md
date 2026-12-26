@@ -4,7 +4,7 @@
 
 Diseña una página, construye su interfaz y prepara su publicación. Empieza por el tipo de herramienta que necesitas.
 
-77 repos únicos · 10 subcategorías. [Ver en el explorador](../../docs/index.html#/area/frontend).
+78 repos únicos · 10 subcategorías. [Ver en el explorador](../../docs/index.html#/area/frontend).
 
 ## Qué usar para tu web
 
@@ -56,10 +56,11 @@ Piezas de interfaz y CSS para construir una web.
 
 Generar pantallas o añadir una experiencia de IA a tu aplicación.
 
-[Explorar 6 repos](../../docs/index.html#/explorar?area=frontend&topic=web-ia)
+[Explorar 7 repos](../../docs/index.html#/explorar?area=frontend&topic=web-ia)
 
 | Repositorio | Para qué sirve | API de IA |
 |---|---|---|
+| [A2UI](../fichas/a2ui.md) | Convierte JSON en componentes de interfaz para que un agente muestre formularios y tarjetas interactivas dentro de una aplicación. | API de IA opcional |
 | [assistant-ui](../fichas/assistant-ui.md) | Librería React y TypeScript para interfaces de chat con IA de calidad producción. | Depende de la ruta elegida |
 | [CopilotKit](../fichas/copilotkit.md) | Stack frontend para agentes y UI generativa en React, creadores del protocolo AG-UI. | Depende de la ruta elegida |
 | [json-render](../fichas/json-render.md) | Framework para generar interfaces desde una representación JSON y un catálogo de componentes definido por el desarrollador. | API de IA opcional |

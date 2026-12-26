@@ -1,0 +1,80 @@
+{
+ "batch": "altas-drive-2026-12-26",
+ "checked_at": "2026-12-26",
+ "method": "Identidad y licencias en GitHub, revisión de permisos y fuentes primarias, demostraciones públicas y resultados de CI en revisiones identificadas.",
+ "repos": {
+  "a2ui": {
+   "que_es": "A2UI es una especificación abierta con bibliotecas para dibujar interfaces a partir de datos estructurados. Sirve cuando un chat necesita mostrar controles además de texto.",
+   "que_hace": "Permite visualizar campos, tarjetas, botones y listas. El cliente conserva el control de los componentes y las acciones registradas.",
+   "como_lo_hace": "Un procesador recibe los mensajes y aplica cambios a cada superficie. El renderizador usa el catálogo y el modelo de datos del cliente para mostrar los componentes.",
+   "combina_con": [
+    {
+     "id": "copilotkit",
+     "motivo": "Explora el transporte de eventos de un agente por AG-UI si necesitas conectar el cliente a un flujo conversacional."
+    },
+    {
+     "id": "vitest",
+     "motivo": "Prueba con datos ficticios la validación de mensajes y el manejo de eventos de tu cliente."
+    },
+    {
+     "id": "langgraphjs",
+     "motivo": "Coordina un flujo con varios pasos que produzca datos para un cliente A2UI."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/a2ui-project/a2ui/blob/dcc9f1820f6daacb2b8cd78ef2aa630c7f517651/README.md",
+    "https://a2ui.org/concepts/overview/",
+    "https://a2ui.org/guides/client-integration/",
+    "https://a2ui-project.github.io/composer/",
+    "https://github.com/a2ui-project/composer/blob/00a78e471b002deb2c9fa6a4e3e8fdc3db7deeee/package.json",
+    "https://github.com/a2ui-project/composer/commit/7668155342149e9d92dbe898ef7b7c534fe4e7b3",
+    "https://github.com/a2ui-project/a2ui/security/advisories/GHSA-72qq-p3r5-f7wq",
+    "https://github.com/a2ui-project/a2ui/actions/runs/51680989735"
+   ],
+   "github": {
+    "name_with_owner": "a2ui-project/a2ui",
+    "archived": false,
+    "pushed_at": "2026-12-25",
+    "license": "Apache-2.0",
+    "primary_language": "TypeScript",
+    "checked_at": "2026-12-26",
+    "latest_release": "cli-v0.8.0 (2026-12-22)"
+   }
+  },
+  "knowledge-compiler": {
+   "que_es": "Es una colección de herramientas y guías para mantener una base de conocimiento en archivos Markdown locales que conservan sus referencias.",
+   "que_hace": "Permite buscar notas, revisar enlaces y recorrer relaciones en un grafo. Se pueden utilizar las notas desde un editor normal.",
+   "como_lo_hace": "El formato OKF registra categorías, relaciones y procedencia. La búsqueda local lee esos archivos y clasifica coincidencias sin llamar a un modelo.",
+   "combina_con": [
+    {
+     "id": "markitdown",
+     "motivo": "Prepara copias Markdown de documentos admitidos antes de enlazarlos en una carpeta de prueba."
+    },
+    {
+     "id": "docling",
+     "motivo": "Extrae texto de PDF públicos complejos y revisa manualmente las tablas antes de incorporar las notas."
+    },
+    {
+     "id": "graphify",
+     "motivo": "Explora por separado cómo se relacionan módulos de código y manuales en un repositorio."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/v1.4.6/README.md",
+    "https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/v1.4.6/pyproject.toml",
+    "https://github.com/GoogleCloudPlatform/knowledge-compiler/releases/tag/v1.4.6",
+    "https://github.com/GoogleCloudPlatform/knowledge-compiler/actions/runs/51650001267",
+    "https://googlecloudplatform.github.io/knowledge-compiler/demo.html"
+   ],
+   "github": {
+    "name_with_owner": "GoogleCloudPlatform/knowledge-compiler",
+    "archived": false,
+    "pushed_at": "2026-12-24",
+    "license": "Apache-2.0",
+    "primary_language": "Python",
+    "checked_at": "2026-12-26",
+    "latest_release": "v1.4.6 (2026-12-22)"
+   }
+  }
+ }
+}

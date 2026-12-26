@@ -1,6 +1,6 @@
 # Alexandría para agentes · Memoria, RAG y búsqueda de conocimiento
 
-Categoría 6 completa (31 repos, 3 subcategorías). Generado el 2026-12-24 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 6 completa (32 repos, 3 subcategorías). Generado el 2026-12-26 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=6 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -30,6 +30,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=6
 | `letta` | memoria | Harness de agentes con estado (Letta Code, antes MemGPT): memoria, identidad y… | 2 Intermedio | 59 | Apache-2.0 (OSI permisiva) | alternativa |
 | `agentmemory` | memoria | Memoria persistente para agentes de código (Claude Code, Copilot CLI, Cursor… | 2 Intermedio | 54 | Apache-2.0 (OSI permisiva) | alternativa |
 | `dsh-noema` | memoria | Plugin de memoria persistente para DeepSeek Harness con herramientas de… | 2 Intermedio | 44 | MIT (OSI permisiva) | sin grupo |
+| `knowledge-compiler` | memoria | Organiza notas y documentos en una biblioteca Markdown que puedes buscar… | 2 Intermedio | — | Apache-2.0 | sin grupo |
 | `ragflow` | rag | Motor de RAG con comprensión profunda de documentos, citas y agentes… | 3 Avanzado | 80 | Apache-2.0 (OSI permisiva) | recomendado |
 | `lightrag` | rag | RAG simple y rápido que combina grafo de conocimiento y vectores, de la… | 2 Intermedio | 71 | MIT (OSI permisiva) | alternativa |
 | `onyx` | rag | Plataforma de chat y búsqueda con IA sobre fuentes de una organización, con… | 2 Intermedio | 66 | MIT + Onyx Enterprise License (ee/) (open-core) | sin grupo |
@@ -198,6 +199,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Guarda un recuerdo ficticio desde DSH y comprueba que puedes verlo y eliminarlo desde ajustes Éxito: El recuerdo persiste y el panel muestra su contenido
 - **Combina con:** `claude-code` [20/terminal], `codex` [20/terminal], `hermes-agent` [21/asistentes], `deepseek-harness` [20/terminal]
 - **Riesgos y avisos:** Requiere DeepSeek Harness (deepseek-harness). Importar archivos de memoria de Claude, Codex o Antigravity no es una integración para ejecutar este plugin dentro de esos clientes.
+
+### Knowledge Compiler (`knowledge-compiler`)
+
+- **Repo:** https://github.com/GoogleCloudPlatform/knowledge-compiler · Apache-2.0 · nivel 2 · —/100
+- **Qué es:** Es una colección de herramientas y guías para mantener una base de conocimiento en archivos Markdown locales que conservan sus referencias.
+- **Cuándo elegirlo:** Casos: Crear una carpeta de preguntas frecuentes ficticias y enlazar cada respuesta a la nota que la respalda.; Guardar apuntes públicos de un curso en Markdown y localizar referencias entre….
+- **Requisitos:** nivel 2: preparación media; Python, Makefile, pyproject.toml; API de IA: opcional.
+- **Instalación (documentada en la fuente; no ejecutada):** `python3 -m pip install -e ".[extract]"` — fuente: https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/main/README.md
+- **Primera prueba propuesta (no ejecutada):** Abre Search Hub en el grafo de ejemplo y busca BigQuery. Éxito: Aparecen notas relacionadas que se pueden consultar sin vincular una cuenta.
+- **Combina con:** `markitdown` [13/conversion], `docling` [13/conversion], `graphify` [7/codigo]
 
 ### RAGFlow (`ragflow`)
 

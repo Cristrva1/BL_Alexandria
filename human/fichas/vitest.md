@@ -37,6 +37,12 @@ Ejecuta los módulos de prueba y compara el resultado observado con lo que afirm
 | [dependency-cruiser](dependency-cruiser.md) | Combinación recíproca: dependency-cruiser lo enlaza como «Verifica que quitar un ciclo no cambie el resultado que espera la aplicación». | Orden indicado desde dependency-cruiser: Ejecuta pruebas de comportamiento antes y después de corregir las importaciones. |
 | [TLA-ts](tla-ts.md) | Combinación recíproca: TLA-ts lo enlaza como «Comprueba casos de ejecución del código que complementan las propiedades del modelo». | Orden indicado desde TLA-ts: sin orden específico |
 
+## Usado por
+
+Repos que lo citan en sus combinaciones sin que figuren arriba (1). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
+
+[A2UI](a2ui.md)
+
 Estado en GitHub: activo · último push 2026-12-08 · última versión publicada v5.1.2 (2026-11-25) · licencia declarada MIT (consultado el 2026-12-08).
 
 <sub>Descripción redactada a partir de la documentación del autor (revisada el 2026-12-08); no se instaló ni ejecutó. Fuentes: [1](https://github.com/vitest-dev/vitest/blob/main/README.md) · [2](https://vitest.dev/guide/) · [3](https://github.com/vitest-dev/vitest/releases/tag/v5.1.2) · [4](https://www.npmjs.com/package/vitest/v/5.1.2) · [5](https://github.com/vitest-dev/vitest/security/advisories)</sub>

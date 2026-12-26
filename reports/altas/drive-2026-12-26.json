@@ -1,0 +1,78 @@
+{
+  "lote": "drive-2026-12-26",
+  "checked_at": "2026-12-26",
+  "added": [
+    {
+      "id": "a2ui",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "a2ui-project/a2ui",
+      "github_id": 1063641074,
+      "stars": 20502,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-25",
+      "archived": false,
+      "topics": [
+        "a2a",
+        "a2ui",
+        "agent",
+        "angular",
+        "flutter",
+        "generative-ui",
+        "jetpack-compose",
+        "lit",
+        "llm",
+        "mcp",
+        "react",
+        "swiftui"
+      ],
+      "homepage": "https://a2ui.org/",
+      "default_branch": "main",
+      "language": "TypeScript",
+      "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose."
+    },
+    {
+      "id": "knowledge-compiler",
+      "nivel": "completo",
+      "borrador": false,
+      "full_name": "GoogleCloudPlatform/knowledge-compiler",
+      "github_id": 1445864628,
+      "stars": 812,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-24",
+      "archived": false,
+      "topics": [
+        "agent-memory",
+        "agent-skills",
+        "ai-agents",
+        "antigravity",
+        "gemini-cli",
+        "knowledge-base",
+        "knowledge-graph",
+        "llm-wiki",
+        "markdown",
+        "obsidian",
+        "okf",
+        "open-knowledge-format",
+        "python",
+        "webgl",
+        "wikiskill"
+      ],
+      "homepage": "https://googlecloudplatform.github.io/knowledge-compiler/",
+      "default_branch": "main",
+      "language": "Python",
+      "description": "Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats into an OKF v0.3 Markdown wiki and 3D WebGL graph."
+    }
+  ],
+  "skipped": [],
+  "warnings": [],
+  "reciprocal": {
+    "graphify": [
+      "knowledge-compiler"
+    ]
+  },
+  "new_subs": [],
+  "notes": [
+    "Identidades consultadas en GitHub. Las pruebas de instalación se registran por separado."
+  ]
+}
