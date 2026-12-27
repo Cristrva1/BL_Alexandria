@@ -810,12 +810,13 @@ Prueba con documentos ficticios si tu buscador encuentra el fragmento correcto y
 5. Pregunta cuánto cuesta reservar la sala Olmo. El resultado esperado es que el sistema avise que ese dato falta. Guarda ambos casos y repítelos cuando cambies el índice, el modelo o las instrucciones.
 6. Si vas a cambiar de buscador, repite una consulta con el nombre exacto «Sala Olmo» y otra que use una descripción equivalente. Mantén los mismos documentos y cuenta en cuántos casos aparece el fragmento correcto antes de cambiar el modelo que redacta.
 7. Prueba dos formas de cortar un mismo documento ficticio. Coloca el título de la sala justo antes de un límite y su horario justo después. Compara el corte fijo frente al corte por sección y registra si la búsqueda devuelve ambos datos juntos, manteniendo iguales la pregunta y el modelo.
+8. Si tu buscador usa permisos, permite que dos cuentas ficticias consulten el documento de Olmo y guarda la respuesta de cada una. Quita el acceso a una cuenta, espera la sincronización de permisos y repite la pregunta desde ambas. En la cuenta sin acceso, revisa que el documento desaparezca de los resultados, de las citas y de las respuestas que el sistema haya guardado para reutilizar.
 
 **Por qué ayuda:** Permite localizar si hay que mejorar la búsqueda de documentos o el uso que hace el modelo de los fragmentos.
 
 **Antes de usarla:** Puedes revisar los resultados a mano con dos documentos de ejemplo. Si usas una API de IA o un evaluador alojado, revisa su tarifa por separado.
 
-Fuentes: [Microsoft: evaluar qué documentos recupera la búsqueda](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-information-retrieval) · [Microsoft: evaluar la respuesta usando su contexto](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-llm-evaluation-phase) · [Microsoft Learn, diseño de las fases de un sistema RAG](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-solution-design-and-evaluation-guide) · [Microsoft Learn, búsqueda por texto, por significado y combinada](https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview) · [Microsoft Learn, separar documentos por tamaño o por estructura](https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-chunk-documents)
+Fuentes: [Microsoft: evaluar qué documentos recupera la búsqueda](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-information-retrieval) · [Microsoft: evaluar la respuesta usando su contexto](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-llm-evaluation-phase) · [Microsoft Learn, diseño de las fases de un sistema RAG](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-solution-design-and-evaluation-guide) · [Microsoft Learn, búsqueda por texto, por significado y combinada](https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview) · [Microsoft Learn, separar documentos por tamaño o por estructura](https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-chunk-documents) · [Microsoft Learn, control de acceso por documento durante la búsqueda](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview)
 
 
 ## 🎨 Diseño e interfaces
@@ -919,12 +920,13 @@ Una app puede funcionar y aun así verse improvisada. Revisa la carga, la cantid
 2. Reduce opciones y texto por pantalla para no saturar a quien la usa (ley de Hick).
 3. Define tokens de diseño para colores, tipografía y jerarquía, y úsalos en todas las pantallas.
 4. Comprueba etiquetas en formularios, texto alternativo y contraste, y da respuesta inmediata en los botones para evitar dobles clics.
+5. Prueba un formulario con el teclado. Usa Tab y luego Shift+Tab para avanzar y retroceder. Comprueba que siempre ves qué control tiene el foco. Deja un campo obligatorio vacío, pulsa Enter en el botón de envío y comprueba que se indique por escrito el campo que debes corregir.
 
 **Por qué ayuda:** Son ajustes pequeños que cambian mucho la percepción de calidad.
 
 **Antes de usarla:** Son consejos generales, no una auditoría completa; valida la accesibilidad con herramientas específicas y con personas que usen lector de pantalla o teclado.
 
-Fuentes: [Nielsen Norman Group: pantallas esqueleto](https://www.nngroup.com/articles/skeleton-screens/) · [W3C: comprobaciones básicas de accesibilidad](https://www.w3.org/WAI/test-evaluate/easy-checks/)
+Fuentes: [Nielsen Norman Group: pantallas esqueleto](https://www.nngroup.com/articles/skeleton-screens/) · [W3C: comprobaciones básicas de accesibilidad](https://www.w3.org/WAI/test-evaluate/easy-checks/) · [W3C WCAG 2.2, foco visible al usar el teclado](https://www.w3.org/TR/WCAG22/#focus-visible) · [W3C WCAG 2.2, identificación de errores en formularios](https://www.w3.org/TR/WCAG22/#error-identification)
 
 ### Modern Web Guidance: que el agente use HTML y CSS actuales
 
@@ -1049,16 +1051,17 @@ El código generado por agentes suele dejar huecos conocidos en el inicio de ses
 
 1. Pide al agente que saque los tokens de sesión del localStorage, valide el rol de administrador en el servidor y limite los intentos en login y recuperación de contraseña.
 2. Activa verificación en dos pasos u OTP en las cuentas sensibles.
-3. Escanea el código con análisis estático (Semgrep, CodeQL) o con un escáner con IA como Codex Security.
-4. Usa revisores que intenten refutar cada hallazgo y quédate solo con lo comprobado.
-5. Con dos cuentas ficticias de tu app de prueba, verifica que cada cuenta pueda leer su propio registro y reciba una denegación al pedir el de la otra. Guarda ambos casos en la prueba automatizada del servidor.
-6. Abre la versión publicada de OWASP ASVS y elige el control de autorización que corresponda a ese recorrido. Anota la versión del estándar, el identificador del requisito y el enlace a tu prueba. Si cambia el requisito o la aplicación, vuelve a comprobar el caso.
+3. Si el agente añadió un paquete, compara el nombre exacto que figura en el cambio con el que indica la documentación oficial del proyecto. En el registro de paquetes, comprueba la versión y a qué repositorio está vinculada. Revisa la información de procedencia si está publicada y consulta los avisos conocidos de esa versión antes de instalar.
+4. Escanea el código con análisis estático (Semgrep, CodeQL) o con un escáner con IA como Codex Security.
+5. Usa revisores que intenten refutar cada hallazgo y quédate solo con lo comprobado.
+6. Con dos cuentas ficticias de tu app de prueba, verifica que cada cuenta pueda leer su propio registro y reciba una denegación al pedir el de la otra. Guarda ambos casos en la prueba automatizada del servidor.
+7. Abre la versión publicada de OWASP ASVS y elige el control de autorización que corresponda a ese recorrido. Anota la versión del estándar, el identificador del requisito y el enlace a tu prueba. Si cambia el requisito o la aplicación, vuelve a comprobar el caso.
 
 **Por qué ayuda:** Cierras los fallos más comunes antes de que otra persona los encuentre.
 
 **Antes de usarla:** Los pentesters autónomos como Shannon intentan explotar vulnerabilidades: úsalos solo en entornos de prueba autorizados y sobre sistemas propios.
 
-Fuentes: [Repositorio de Codex Security](https://github.com/openai/codex-security) · [Skill de auditoría de seguridad de Cloudflare](https://github.com/cloudflare/security-audit-skill) · [Repositorio de Shannon](https://github.com/KeygraphHQ/shannon) · [Repositorio de open-code-review](https://github.com/alibaba/open-code-review) · [OWASP: comprobar la autorización en cada solicitud](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html) · [OWASP, estándar público de verificación de aplicaciones](https://owasp.org/projects/asvs/)
+Fuentes: [Repositorio de Codex Security](https://github.com/openai/codex-security) · [Skill de auditoría de seguridad de Cloudflare](https://github.com/cloudflare/security-audit-skill) · [Repositorio de Shannon](https://github.com/KeygraphHQ/shannon) · [Repositorio de open-code-review](https://github.com/alibaba/open-code-review) · [OWASP: comprobar la autorización en cada solicitud](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html) · [OWASP, estándar público de verificación de aplicaciones](https://owasp.org/projects/asvs/) · [npm, cómo comprobar de dónde procede un paquete](https://docs.npmjs.com/generating-provenance-statements/) · [OSV-Scanner, avisos conocidos por versión de una dependencia](https://google.github.io/osv-scanner/)
 
 ### Lista de comprobación legal y básica antes de publicar una web
 
@@ -1275,13 +1278,14 @@ Dibuja dónde se limita una API y prueba con un servicio ficticio que su respues
 1. Dibuja tres cajas para cliente, puerta de entrada y servicio. Marca en la entrada el lugar donde se comprueba la cantidad de peticiones.
 2. En una copia local con datos ficticios, prepara una ruta de consulta que devuelva 200 normalmente y que pueda responder 429 al alcanzar el límite de prueba.
 3. Envía tres consultas en la prueba con un límite de dos. Registra cuáles llegaron al servicio y confirma que la tercera obtuvo 429.
-4. Comprueba en la aplicación cliente el mensaje que ve la persona. Si hay reintentos para la consulta, ponles un máximo y verifica que la aplicación se recupera cuando vuelve a haber capacidad.
+4. Cuenta por separado las peticiones que recibe la entrada, las que llegan al servicio y las que activan la operación más costosa de tu prueba. Confirma que la petición rechazada no activa esa operación. Si usas un servicio con cobro por uso, compara esos contadores con lo que factura el proveedor, como peticiones o tiempo de cómputo.
+5. Comprueba en la aplicación cliente el mensaje que ve la persona. Si hay reintentos para la consulta, ponles un máximo y verifica que la aplicación se recupera cuando vuelve a haber capacidad.
 
 **Por qué ayuda:** Separa verificar que se aplicó el límite de verificar que alguien puede seguir usando la aplicación después.
 
 **Antes de usarla:** El ejercicio funciona con un servicio local de prueba. Los límites de Amazon API Gateway son objetivos de mejor esfuerzo y el servicio alojado tiene precios propios.
 
-Fuentes: [AWS, cómo se limita la tasa y se responde con 429](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-request-throttling.html)
+Fuentes: [AWS, cómo se limita la tasa y se responde con 429](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-request-throttling.html) · [Cloudflare Workers, facturación por solicitudes y tiempo de CPU](https://developers.cloudflare.com/workers/platform/pricing/)
 
 ### Revisar un cambio grande siguiendo un recorrido
 
@@ -1292,12 +1296,13 @@ Divide una revisión de GitHub en recorridos que puedas entender y comprobar ant
 1. Lee el objetivo de la propuesta y elige un recorrido visible. Para un formulario ficticio, empieza por guardar y volver a abrir el dato.
 2. Abre Files changed. Localiza qué cambió en la pantalla, dónde se guarda el dato y qué prueba comprueba el resultado. Marca cada archivo como Viewed después de entenderlo.
 3. Anota la acción, el resultado esperado y la evidencia obtenida. Repite con un error sencillo, como enviar el formulario vacío. Deja una observación concreta si falta evidencia.
+4. Junto al resultado, anota el SHA, el identificador de la revisión de código que probaste. Si el recorrido se prueba en una vista previa, comprueba que se construyó con ese SHA. Si llega otra revisión que cambia el recorrido, vuelve a probarlo antes de aprobar.
 
 **Por qué ayuda:** Da un orden de lectura a cambios que mezclan interfaz, datos y pruebas. Deja comprobaciones claras para otra persona.
 
 **Antes de usarla:** Si el agente genera un resumen, comprueba los archivos y el resultado. El primer ejercicio puede hacerse con una propuesta local o pública y datos ficticios.
 
-Fuentes: [GitHub, revisar cambios y marcar archivos como vistos](https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-proposed-changes-in-a-pull-request) · [Ejemplo de recorrido de un repositorio de Google Cloud](https://github.com/GoogleCloudPlatform/devrel-demos/tree/main/agents/repo-walkthrough) · [Cursor, criterios observables y evidencia](https://github.com/cursor/plugins/blob/main/pstack/docs/guide/06-verify-and-ship.md)
+Fuentes: [GitHub, revisar cambios y marcar archivos como vistos](https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-proposed-changes-in-a-pull-request) · [Ejemplo de recorrido de un repositorio de Google Cloud](https://github.com/GoogleCloudPlatform/devrel-demos/tree/main/agents/repo-walkthrough) · [Cursor, criterios observables y evidencia](https://github.com/cursor/plugins/blob/main/pstack/docs/guide/06-verify-and-ship.md) · [GitHub, estados de comprobación asociados a cada commit](https://docs.github.com/en/rest/commits/statuses)
 
 
 ## 🏠 Modelos locales y APIs
@@ -1710,14 +1715,15 @@ Haz que las respuestas importantes sean fáciles de encontrar y comprueba cómo 
 3. Haz a un asistente con búsqueda las preguntas típicas de tus compradores y anota qué fuentes cita.
 4. Lleva una hoja con cada palabra clave, el prompt equivalente de un comprador y si apareces en Google, en IA o en ninguno.
 5. En Google Search Console, inspecciona una URL propia y confirma que la versión que puede rastrearse muestra la misma información que una persona lee en el navegador. Usa la guía específica de cada otro asistente para revisar sus requisitos.
-6. Si tu sitio ya usa IndexNow, verifica la propiedad y comunica una sola URL propia que acaba de cambiar a través de la integración. Guarda la respuesta del envío. Comprueba el rastreo y la aparición en resultados por separado.
-7. Si tienes un negocio local, compara su horario y datos de contacto en el sitio y en Google Business Profile. Corrige una discrepancia concreta y conserva la fecha de actualización para volver a comprobarla.
+6. Si la página incluye datos estructurados, como información de un producto que leen los buscadores, compara su nombre, precio y disponibilidad con lo que ve el visitante. Prueba una URL pública propia o un fragmento de código de ejemplo con la herramienta de resultados enriquecidos de Google.
+7. Si tu sitio ya usa IndexNow, verifica la propiedad y comunica una sola URL propia que acaba de cambiar a través de la integración. Guarda la respuesta del envío. Comprueba el rastreo y la aparición en resultados por separado.
+8. Si tienes un negocio local, compara su horario y datos de contacto en el sitio y en Google Business Profile. Corrige una discrepancia concreta y conserva la fecha de actualización para volver a comprobarla.
 
 **Por qué ayuda:** Relaciona cada cambio de contenido con una comprobación que puedes repetir y evita atribuirle efectos que aún no has medido.
 
 **Antes de usarla:** Google recomienda aplicar sus fundamentos de SEO en Search. La aparición en una respuesta varía por consulta y momento. Un envío a IndexNow comunica un cambio a motores participantes. El acuse no garantiza indexación ni aparición en una respuesta de IA.
 
-Fuentes: [Guía de Google para las funciones de búsqueda con IA](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) · [OpenAI: rastreadores, incluido OAI-SearchBot](https://developers.openai.com/api/docs/bots) · [Perplexity: rastreadores PerplexityBot y Perplexity-User](https://docs.perplexity.ai/docs/resources/perplexity-crawlers) · [IndexNow, documentación de envío de una URL propia](https://www.indexnow.org/documentation)
+Fuentes: [Guía de Google para las funciones de búsqueda con IA](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) · [OpenAI: rastreadores, incluido OAI-SearchBot](https://developers.openai.com/api/docs/bots) · [Perplexity: rastreadores PerplexityBot y Perplexity-User](https://docs.perplexity.ai/docs/resources/perplexity-crawlers) · [IndexNow, documentación de envío de una URL propia](https://www.indexnow.org/documentation) · [Google, directrices de datos estructurados](https://developers.google.com/search/docs/appearance/structured-data/sd-policies) · [Google, prueba de resultados enriquecidos](https://search.google.com/test/rich-results)
 
 ### Encontrar dónde abandonan los usuarios con exploraciones de GA4
 

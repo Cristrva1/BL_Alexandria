@@ -1679,7 +1679,8 @@
         "Usa pantallas de carga tipo esqueleto en lugar de pantallas en blanco.",
         "Reduce opciones y texto por pantalla para no saturar a quien la usa (ley de Hick).",
         "Define tokens de diseño para colores, tipografía y jerarquía, y úsalos en todas las pantallas.",
-        "Comprueba etiquetas en formularios, texto alternativo y contraste, y da respuesta inmediata en los botones para evitar dobles clics."
+        "Comprueba etiquetas en formularios, texto alternativo y contraste, y da respuesta inmediata en los botones para evitar dobles clics.",
+        "Prueba un formulario con el teclado. Usa Tab y luego Shift+Tab para avanzar y retroceder. Comprueba que siempre ves qué control tiene el foco. Deja un campo obligatorio vacío, pulsa Enter en el botón de envío y comprueba que se indique por escrito el campo que debes corregir."
       ],
       "why": "Son ajustes pequeños que cambian mucho la percepción de calidad.",
       "caution": "Son consejos generales, no una auditoría completa; valida la accesibilidad con herramientas específicas y con personas que usen lector de pantalla o teclado.",
@@ -1695,6 +1696,14 @@
         {
           "title": "W3C: comprobaciones básicas de accesibilidad",
           "url": "https://www.w3.org/WAI/test-evaluate/easy-checks/"
+        },
+        {
+          "title": "W3C WCAG 2.2, foco visible al usar el teclado",
+          "url": "https://www.w3.org/TR/WCAG22/#focus-visible"
+        },
+        {
+          "title": "W3C WCAG 2.2, identificación de errores en formularios",
+          "url": "https://www.w3.org/TR/WCAG22/#error-identification"
         }
       ],
       "commands": []
@@ -1886,6 +1895,7 @@
       "steps": [
         "Pide al agente que saque los tokens de sesión del localStorage, valide el rol de administrador en el servidor y limite los intentos en login y recuperación de contraseña.",
         "Activa verificación en dos pasos u OTP en las cuentas sensibles.",
+        "Si el agente añadió un paquete, compara el nombre exacto que figura en el cambio con el que indica la documentación oficial del proyecto. En el registro de paquetes, comprueba la versión y a qué repositorio está vinculada. Revisa la información de procedencia si está publicada y consulta los avisos conocidos de esa versión antes de instalar.",
         "Escanea el código con análisis estático (Semgrep, CodeQL) o con un escáner con IA como Codex Security.",
         "Usa revisores que intenten refutar cada hallazgo y quédate solo con lo comprobado.",
         "Con dos cuentas ficticias de tu app de prueba, verifica que cada cuenta pueda leer su propio registro y reciba una denegación al pedir el de la otra. Guarda ambos casos en la prueba automatizada del servidor.",
@@ -1931,6 +1941,14 @@
         {
           "title": "OWASP, estándar público de verificación de aplicaciones",
           "url": "https://owasp.org/projects/asvs/"
+        },
+        {
+          "title": "npm, cómo comprobar de dónde procede un paquete",
+          "url": "https://docs.npmjs.com/generating-provenance-statements/"
+        },
+        {
+          "title": "OSV-Scanner, avisos conocidos por versión de una dependencia",
+          "url": "https://google.github.io/osv-scanner/"
         }
       ],
       "commands": []
@@ -2903,6 +2921,7 @@
         "Haz a un asistente con búsqueda las preguntas típicas de tus compradores y anota qué fuentes cita.",
         "Lleva una hoja con cada palabra clave, el prompt equivalente de un comprador y si apareces en Google, en IA o en ninguno.",
         "En Google Search Console, inspecciona una URL propia y confirma que la versión que puede rastrearse muestra la misma información que una persona lee en el navegador. Usa la guía específica de cada otro asistente para revisar sus requisitos.",
+        "Si la página incluye datos estructurados, como información de un producto que leen los buscadores, compara su nombre, precio y disponibilidad con lo que ve el visitante. Prueba una URL pública propia o un fragmento de código de ejemplo con la herramienta de resultados enriquecidos de Google.",
         "Si tu sitio ya usa IndexNow, verifica la propiedad y comunica una sola URL propia que acaba de cambiar a través de la integración. Guarda la respuesta del envío. Comprueba el rastreo y la aparición en resultados por separado.",
         "Si tienes un negocio local, compara su horario y datos de contacto en el sitio y en Google Business Profile. Corrige una discrepancia concreta y conserva la fecha de actualización para volver a comprobarla."
       ],
@@ -2931,6 +2950,14 @@
         {
           "title": "IndexNow, documentación de envío de una URL propia",
           "url": "https://www.indexnow.org/documentation"
+        },
+        {
+          "title": "Google, directrices de datos estructurados",
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies"
+        },
+        {
+          "title": "Google, prueba de resultados enriquecidos",
+          "url": "https://search.google.com/test/rich-results"
         }
       ],
       "commands": []
@@ -4078,7 +4105,8 @@
         "Comprueba qué hora entrega la respuesta y abre su cita. Si la fuente aparece en la búsqueda pero la hora o la cita son incorrectas, revisa cómo el sistema entrega los fragmentos al modelo y cómo pide citar.",
         "Pregunta cuánto cuesta reservar la sala Olmo. El resultado esperado es que el sistema avise que ese dato falta. Guarda ambos casos y repítelos cuando cambies el índice, el modelo o las instrucciones.",
         "Si vas a cambiar de buscador, repite una consulta con el nombre exacto «Sala Olmo» y otra que use una descripción equivalente. Mantén los mismos documentos y cuenta en cuántos casos aparece el fragmento correcto antes de cambiar el modelo que redacta.",
-        "Prueba dos formas de cortar un mismo documento ficticio. Coloca el título de la sala justo antes de un límite y su horario justo después. Compara el corte fijo frente al corte por sección y registra si la búsqueda devuelve ambos datos juntos, manteniendo iguales la pregunta y el modelo."
+        "Prueba dos formas de cortar un mismo documento ficticio. Coloca el título de la sala justo antes de un límite y su horario justo después. Compara el corte fijo frente al corte por sección y registra si la búsqueda devuelve ambos datos juntos, manteniendo iguales la pregunta y el modelo.",
+        "Si tu buscador usa permisos, permite que dos cuentas ficticias consulten el documento de Olmo y guarda la respuesta de cada una. Quita el acceso a una cuenta, espera la sincronización de permisos y repite la pregunta desde ambas. En la cuenta sin acceso, revisa que el documento desaparezca de los resultados, de las citas y de las respuestas que el sistema haya guardado para reutilizar."
       ],
       "why": "Permite localizar si hay que mejorar la búsqueda de documentos o el uso que hace el modelo de los fragmentos.",
       "caution": "Puedes revisar los resultados a mano con dos documentos de ejemplo. Si usas una API de IA o un evaluador alojado, revisa su tarifa por separado.",
@@ -4108,6 +4136,10 @@
         {
           "title": "Microsoft Learn, separar documentos por tamaño o por estructura",
           "url": "https://learn.microsoft.com/en-us/azure/search/vector-search-how-to-chunk-documents"
+        },
+        {
+          "title": "Microsoft Learn, control de acceso por documento durante la búsqueda",
+          "url": "https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview"
         }
       ],
       "commands": []
@@ -4149,6 +4181,7 @@
         "Dibuja tres cajas para cliente, puerta de entrada y servicio. Marca en la entrada el lugar donde se comprueba la cantidad de peticiones.",
         "En una copia local con datos ficticios, prepara una ruta de consulta que devuelva 200 normalmente y que pueda responder 429 al alcanzar el límite de prueba.",
         "Envía tres consultas en la prueba con un límite de dos. Registra cuáles llegaron al servicio y confirma que la tercera obtuvo 429.",
+        "Cuenta por separado las peticiones que recibe la entrada, las que llegan al servicio y las que activan la operación más costosa de tu prueba. Confirma que la petición rechazada no activa esa operación. Si usas un servicio con cobro por uso, compara esos contadores con lo que factura el proveedor, como peticiones o tiempo de cómputo.",
         "Comprueba en la aplicación cliente el mensaje que ve la persona. Si hay reintentos para la consulta, ponles un máximo y verifica que la aplicación se recupera cuando vuelve a haber capacidad."
       ],
       "why": "Separa verificar que se aplicó el límite de verificar que alguien puede seguir usando la aplicación después.",
@@ -4162,6 +4195,10 @@
         {
           "title": "AWS, cómo se limita la tasa y se responde con 429",
           "url": "https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-request-throttling.html"
+        },
+        {
+          "title": "Cloudflare Workers, facturación por solicitudes y tiempo de CPU",
+          "url": "https://developers.cloudflare.com/workers/platform/pricing/"
         }
       ],
       "commands": []
@@ -4229,7 +4266,8 @@
       "steps": [
         "Lee el objetivo de la propuesta y elige un recorrido visible. Para un formulario ficticio, empieza por guardar y volver a abrir el dato.",
         "Abre Files changed. Localiza qué cambió en la pantalla, dónde se guarda el dato y qué prueba comprueba el resultado. Marca cada archivo como Viewed después de entenderlo.",
-        "Anota la acción, el resultado esperado y la evidencia obtenida. Repite con un error sencillo, como enviar el formulario vacío. Deja una observación concreta si falta evidencia."
+        "Anota la acción, el resultado esperado y la evidencia obtenida. Repite con un error sencillo, como enviar el formulario vacío. Deja una observación concreta si falta evidencia.",
+        "Junto al resultado, anota el SHA, el identificador de la revisión de código que probaste. Si el recorrido se prueba en una vista previa, comprueba que se construyó con ese SHA. Si llega otra revisión que cambia el recorrido, vuelve a probarlo antes de aprobar."
       ],
       "why": "Da un orden de lectura a cambios que mezclan interfaz, datos y pruebas. Deja comprobaciones claras para otra persona.",
       "caution": "Si el agente genera un resumen, comprueba los archivos y el resultado. El primer ejercicio puede hacerse con una propuesta local o pública y datos ficticios.",
@@ -4251,6 +4289,10 @@
         {
           "title": "Cursor, criterios observables y evidencia",
           "url": "https://github.com/cursor/plugins/blob/main/pstack/docs/guide/06-verify-and-ship.md"
+        },
+        {
+          "title": "GitHub, estados de comprobación asociados a cada commit",
+          "url": "https://docs.github.com/en/rest/commits/statuses"
         }
       ]
     },
