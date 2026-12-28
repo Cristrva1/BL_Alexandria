@@ -173,13 +173,14 @@ Nombrar el término técnico adecuado, como idempotencia, invariante o interrupt
 3. Para un cambio arriesgado, limita el radio de impacto (blast radius: lo que se rompería si algo falla) a un módulo y entrega el código detrás de un interruptor de función (feature flag) apagado por defecto, para activarlo o revertirlo sin volver a desplegar.
 4. Para refactorizar o probar, pide pruebas de referencia (golden tests) que congelen la salida actual antes de tocar el código; una costura (seam: un punto donde cambiar un servicio externo por uno falso sin editar el resto); un módulo profundo (deep module: mucha lógica detrás de una interfaz pequeña), y pruebas basadas en propiedades (property-based tests) que comprueben una regla con muchas entradas generadas.
 5. Para llamadas a otros servicios, pide reintentos con espera exponencial y una variación aleatoria (exponential backoff con jitter, para que los clientes no reintenten todos a la vez), con un máximo de intentos, y una clave de idempotencia (idempotency key: un identificador con el que el servidor reconoce una petición repetida) si la operación cobra o crea registros.
-6. Combina dos o tres términos en un mismo encargo y comprueba en el diff que se cumplen. Por ejemplo: «Haz idempotente el endpoint de reservas con una clave de idempotencia y añade una prueba que envíe dos veces la misma petición y verifique que solo queda una reserva».
+6. Para detectar reintentos acumulados, simula un servicio de lectura que siempre responda 503. Envía una sola solicitud a través del cliente y el servidor de una copia local. Decide qué capa puede reintentar, fija un máximo de intentos y registra cuántas llamadas vio el servicio simulado. Con un intento y dos reintentos, deben llegar tres llamadas como máximo.
+7. Combina dos o tres términos en un mismo encargo y comprueba en el diff que se cumplen. Por ejemplo: «Haz idempotente el endpoint de reservas con una clave de idempotencia y añade una prueba que envíe dos veces la misma petición y verifique que solo queda una reserva».
 
 **Por qué ayuda:** Un término preciso convierte una petición vaga en un criterio verificable y evita cambios tan grandes que nadie puede revisarlos.
 
 **Antes de usarla:** La lista procede de una publicación con ejemplos ilustrativos, sin resultados medidos. Si no conoces un término, pide primero al agente que te lo explique con un ejemplo de tu proyecto: nombrarlo no garantiza que el código lo cumpla.
 
-Fuentes: [Stripe: peticiones idempotentes](https://docs.stripe.com/api/idempotent_requests) · [AWS Builders’ Library: tiempos de espera, reintentos y backoff con jitter](https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter) · [Martin Fowler: Feature Toggles (feature flags)](https://martinfowler.com/articles/feature-toggles.html) · [Hypothesis: pruebas basadas en propiedades para Python](https://hypothesis.readthedocs.io/en/latest/) · [Publicación en X con doce términos y ejemplos de prompts](https://x.com/vineerpasam/status/2128536866387636702)
+Fuentes: [Stripe: peticiones idempotentes](https://docs.stripe.com/api/idempotent_requests) · [AWS Builders’ Library: tiempos de espera, reintentos y backoff con jitter](https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter) · [Martin Fowler: Feature Toggles (feature flags)](https://martinfowler.com/articles/feature-toggles.html) · [Hypothesis: pruebas basadas en propiedades para Python](https://hypothesis.readthedocs.io/en/latest/) · [Publicación en X con doce términos y ejemplos de prompts](https://x.com/vineerpasam/status/2128536866387636702) · [Google SRE, cómo evitar que los reintentos se multipliquen](https://sre.google/sre-book/addressing-cascading-failures/)
 
 ### Agentes siempre activos: eventos, memoria mínima y permisos fuera
 
@@ -225,20 +226,21 @@ Fuentes: [arXiv: Stop Comparing LLM Agents Without Disclosing the Harness](https
 Antes de soltar a uno o varios agentes, fija por escrito qué archivos pueden tocar, el presupuesto, los criterios de aceptación y la evidencia que deben entregar; después, otro agente intenta tumbar el resultado.
 
 1. Redacta un contrato de tarea con rutas permitidas, límite de costo, criterios de aceptación y evidencia requerida.
-2. Haz que cada agente trabaje en su propio git worktree; si son varios, con archivos que no se solapen y un contrato de tipos compartido.
-3. Asigna un subagente revisor que ataque el diff, sin que nadie pueda aprobar su propio trabajo.
-4. No aceptes un commit sin un comprobante con los resultados reales de las pruebas.
-5. Divide solo el trabajo que se pueda evaluar por separado. Por ejemplo, un agente revisa los requisitos de una guía y otro comprueba sus enlaces. Indica quién integra ambos informes y qué resultado debe comprobar.
-6. Si usas T3 Code con Git, abre dos hilos con New worktree. Pide a uno revisar un ejemplo y al otro corregir una guía distinta. Al terminar, comprueba en cada rama que solo cambien los archivos asignados.
-7. Prepara una pauta de revisión antes del cambio. Para cada criterio, da al revisor la rama y la prueba que debe reproducir. Si el criterio pide un mensaje de error, compruébalo con una entrada ficticia inválida y guarda el resultado observado.
-8. Si hay una especificación grande, prepara un primer ticket que cubra un recorrido completo y pequeño. Por ejemplo, crear una nota ficticia y verla en la lista. Declara el resultado que lo da por terminado y qué ticket depende de él antes de repartir trabajo.
-9. Si Codex trabaja en una subcarpeta, indica desde qué carpeta se inició la sesión y qué instrucciones de AGENTS.md se aplican allí. Pide al revisor que compruebe el criterio desde esa misma ruta.
+2. Antes de repartir un cambio, revisa la especificación con un ejemplo concreto. Para una lista de turnos, decide qué verá la persona si el último turno acaba de ocuparse. Escribe el resultado esperado en la especificación. Cuando esa duda esté resuelta, separa el plan técnico y las tareas que lo ejecutarán. Spec Kit tiene un paso de aclaración antes del plan.
+3. Haz que cada agente trabaje en su propio git worktree; si son varios, con archivos que no se solapen y un contrato de tipos compartido.
+4. Asigna un subagente revisor que ataque el diff, sin que nadie pueda aprobar su propio trabajo.
+5. No aceptes un commit sin un comprobante con los resultados reales de las pruebas.
+6. Divide solo el trabajo que se pueda evaluar por separado. Por ejemplo, un agente revisa los requisitos de una guía y otro comprueba sus enlaces. Indica quién integra ambos informes y qué resultado debe comprobar.
+7. Si usas T3 Code con Git, abre dos hilos con New worktree. Pide a uno revisar un ejemplo y al otro corregir una guía distinta. Al terminar, comprueba en cada rama que solo cambien los archivos asignados.
+8. Prepara una pauta de revisión antes del cambio. Para cada criterio, da al revisor la rama y la prueba que debe reproducir. Si el criterio pide un mensaje de error, compruébalo con una entrada ficticia inválida y guarda el resultado observado.
+9. Si hay una especificación grande, prepara un primer ticket que cubra un recorrido completo y pequeño. Por ejemplo, crear una nota ficticia y verla en la lista. Declara el resultado que lo da por terminado y qué ticket depende de él antes de repartir trabajo.
+10. Si Codex trabaja en una subcarpeta, indica desde qué carpeta se inició la sesión y qué instrucciones de AGENTS.md se aplican allí. Pide al revisor que compruebe el criterio desde esa misma ruta.
 
 **Por qué ayuda:** Acota el daño posible y obliga a demostrar que el trabajo funciona en lugar de solo afirmarlo.
 
 **Antes de usarla:** Más agentes multiplican el consumo de tokens y la revisión; divide solo cuando los trabajos no se solapen. El prompt y los scripts de las publicaciones originales no estaban disponibles.
 
-Fuentes: [Anthropic: entornos eficaces para agentes de larga duración](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents) · [Claude Code: sesiones en paralelo con git worktrees](https://code.claude.com/docs/en/worktrees) · [Diseñar sistemas de agentes con Anthropic](https://www.anthropic.com/research/building-effective-agents) · [Hilos independientes y New worktree en T3 Code](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md) · [Anthropic: criterios concretos y evaluación separada](https://www.anthropic.com/research/harness-design-long-running-apps) · [Matt Pocock, dividir una especificación en tickets con dependencias](https://github.com/mattpocock/skills/blob/v1.3.2/skills/engineering/to-tickets/SKILL.md) · [OpenAI, descubrimiento y alcance de AGENTS.md](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
+Fuentes: [Anthropic: entornos eficaces para agentes de larga duración](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents) · [Claude Code: sesiones en paralelo con git worktrees](https://code.claude.com/docs/en/worktrees) · [Diseñar sistemas de agentes con Anthropic](https://www.anthropic.com/research/building-effective-agents) · [Hilos independientes y New worktree en T3 Code](https://github.com/pingdotgg/t3code/blob/main/docs/user/thread-sidebar.md) · [Anthropic: criterios concretos y evaluación separada](https://www.anthropic.com/research/harness-design-long-running-apps) · [Matt Pocock, dividir una especificación en tickets con dependencias](https://github.com/mattpocock/skills/blob/v1.3.2/skills/engineering/to-tickets/SKILL.md) · [OpenAI, descubrimiento y alcance de AGENTS.md](https://learn.chatgpt.com/docs/agent-configuration/agents-md) · [GitHub Spec Kit, aclarar la especificación antes de planificar](https://github.github.io/spec-kit/quickstart.html)
 
 ### Un repositorio central para tus skills e instrucciones
 
@@ -1509,7 +1511,7 @@ Fuentes: [Reel sobre la estructura de nueve partes](https://www.instagram.com/re
 Un carrusel funciona cuando cada lámina tiene una sola idea, buen contraste, un recorrido de lectura predecible y una secuencia que invita a deslizar.
 
 1. Define la secuencia: gancho, ejemplo, diagrama, información práctica y llamada a la acción.
-2. Limita el estilo a dos fuentes, tres colores y un mismo tipo de imagen.
+2. Limita el estilo a dos fuentes y una paleta breve. Prueba un color de fondo, uno de apoyo para bloques y un acento para destacar una acción. Comprueba que el texto tenga contraste con su fondo en cada lámina. Usa 4.5:1 como referencia para texto de tamaño normal y añade una etiqueta si el significado depende del color.
 3. Revisa en cada lámina el contraste y el orden de lectura (patrón en F).
 4. Usa el formato vertical vigente de la plataforma y cierra con una lámina que valga la pena guardar.
 
@@ -1517,7 +1519,7 @@ Un carrusel funciona cuando cada lámina tiene una sola idea, buen contraste, un
 
 **Antes de usarla:** Instagram admite fotos de hasta 1080 px de ancho con proporciones entre 1,91:1 y 3:4 y recorta las demás; confirma las medidas en su ayuda antes de diseñar, porque cambian.
 
-Fuentes: [Ayuda de Instagram: resolución de las fotos](https://www.facebook.com/help/instagram/1631821640426723) · [Nielsen Norman Group: lectura en patrón F](https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content/)
+Fuentes: [Ayuda de Instagram: resolución de las fotos](https://www.facebook.com/help/instagram/1631821640426723) · [Nielsen Norman Group: lectura en patrón F](https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content/) · [W3C WCAG 2.2, contraste mínimo de texto](https://www.w3.org/TR/WCAG22/#contrast-minimum) · [W3C WCAG 2.2, alternativas a las señales que dependen del color](https://www.w3.org/TR/WCAG22/#use-of-color)
 
 ### Detectar publicaciones que superan el promedio de su cuenta
 

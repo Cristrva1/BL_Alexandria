@@ -474,12 +474,14 @@ Organiza trabajo con agentes en las superficies App, CLI o IDE de Google Antigra
 - Con Antigravity CLI 1.6.0 o posterior, abre Agent View y prueba Needs you en un proyecto ficticio. Revisa qué pide cada sesión antes de responder o aprobar una acción.
 - Para probar Remote Agents en la web, abre una conversación breve sin proyecto y usa texto ficticio. Revisa el plan y los permisos antes de conectar repositorios o archivos.
 - En Antigravity App, abre Customizations Marketplace y busca Scientific Literature en Science Shelf. Si tu cuenta ofrece el plugin, prueba Citation Checker con una referencia pública. Verifica en el documento original que el pasaje citado respalda la afirmación y deja pendiente lo que no puedas abrir.
+- Prueba Swarm en Antigravity App o CLI con dos documentos ficticios. Desde el cuadro de conversación, selecciona /swarm y pide que un agente revise cada documento y que el verificador contraste los hallazgos. Revisa los permisos antes de iniciar y conserva la tarea en modo de solo lectura. Abre el panel Swarm en App o el tablero de la CLI y comprueba quién revisó cada archivo.
 
 ### Límites
 
 - No intercambies configuraciones entre App, CLI e IDE sin comprobar que la documentación las comparte.
 - Si usabas Gemini CLI con una cuenta gratuita o Google AI Pro o Ultra, ese acceso pasó a Antigravity CLI (agy) el 18 de junio de 2026, según el README de Gemini CLI. Al abrir agy por primera vez ofrece importar skills, reglas (GEMINI.md y AGENTS.md) y servidores MCP; algunos temas visuales no se trasladan.
 - Agent View puede usar un servidor de sesiones local compartido. Remote Agents ejecuta tareas en la nube de Google. Verifica cuál de los dos entornos ve el proyecto antes de adjuntar archivos.
+- Google documenta Swarm como función en vista previa disponible en todos los planes de App y CLI, con posibles restricciones de administración en organizaciones. Cada agente usa parte de la cuota. Empieza por una tarea breve y comprueba el consumo en /usage.
 
 ### Comando: Comprobar la instalación de la CLI
 
@@ -505,6 +507,18 @@ Abre Agent View filtrado a conversaciones que esperan una aprobación, una decis
 
 [Fuente del comando](https://antigravity.google/docs/cli/agent-view/)
 
+### Comando: Ver el tablero de una sesión de Swarm
+
+Dónde: Cuadro de conversación de Antigravity CLI con una sesión de Swarm activa
+
+```text
+/swarm board
+```
+
+Abre el tablero con los miembros, mensajes y estados del trabajo.
+
+[Fuente del comando](https://antigravity.google/docs/swarm/)
+
 Fichas del catálogo: [antigravity-cli](fichas/antigravity-cli.md) · [antigravity-awesome-skills](fichas/antigravity-awesome-skills.md)
 
 ### Fuentes
@@ -516,6 +530,7 @@ Fichas del catálogo: [antigravity-cli](fichas/antigravity-cli.md) · [antigravi
 - [Google, Agent View y filtros de Antigravity CLI](https://antigravity.google/docs/cli/agent-view/) · 2026-12-22
 - [Google, planes compatibles y alcance de Remote Agents](https://antigravity.google/docs/remote-agents/) · 2026-12-22
 - [Google DeepMind: Scientific Literature y Citation Checker](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/) · 2026-12-26
+- [Google, Swarm en Antigravity App y CLI](https://antigravity.google/docs/swarm/) · 2026-12-28
 
 <a id="deepseek-harness"></a>
 
@@ -843,6 +858,7 @@ Una interfaz para manejar agentes y proyectos desde ordenador o teléfono; no su
 - Configura acceso remoto siguiendo su guía y prueba primero en tu red.
 - Identifica qué equipo debe permanecer encendido.
 - En un entorno enlazado, confirma que el proveedor esté autenticado antes de lanzar un flujo. La versión 0.1.16 corrige la comprobación de proveedores con sesión cerrada.
+- Con T3 Code de escritorio 0.1.18, abre un hilo en un proyecto web ficticio que ya esté funcionando en local. En el panel derecho, elige Browser o selecciona el servidor activo en Servers. Abre la vista, prueba una acción sencilla como pulsar un botón y anota qué cambió en la página.
 
 ### Límites
 
@@ -879,6 +895,7 @@ Fichas del catálogo: [t3code](fichas/t3code.md)
 - [Repositorio oficial de T3 Code](https://github.com/pingdotgg/t3code) · 2026-12-05
 - [T3 Code, instalación y terminal de escritorio](https://t3.codes/docs/install) · 2026-12-12
 - [T3 Code, notas de la versión 0.1.16](https://github.com/pingdotgg/t3code/releases/tag/v0.1.16) · 2026-12-12
+- [T3 Code 0.1.18, navegador integrado](https://github.com/pingdotgg/t3code/blob/v0.1.18/docs/user/browser.md) · 2026-12-28
 
 <a id="aider"></a>
 
@@ -2416,6 +2433,7 @@ Empaqueta aplicaciones y dependencias en contenedores para ejecutar un entorno r
 ### Mejoras después de la primera prueba
 
 - Fija versiones de imágenes y revisa actualizaciones.
+- Si publicas una imagen en un registro, anota el digest, la huella que identifica su contenido, de la imagen que pasó tus pruebas. En un entorno de ensayo con la misma arquitectura, despliega esa referencia por digest y comprueba que coincide con la aprobada. Si la huella difiere, detén el despliegue y revisa qué imagen seleccionó el entorno.
 - Guarda datos en volúmenes y prueba copias.
 - Revisa puertos expuestos y límites de recursos.
 - Si un servicio interno solo se usa desde el mismo equipo, revisa la salida de puertos del contenedor. Para una prueba local con una versión actual del motor, vincula el puerto a 127.0.0.1 y comprueba el acceso desde el host. Si solo lo necesitan otros contenedores, úsalo desde la red interna.
@@ -2430,6 +2448,7 @@ Empaqueta aplicaciones y dependencias en contenedores para ejecutar un entorno r
 - [Ruta oficial para empezar con contenedores](https://docs.docker.com/learn/paths/get-started-with-docker-containers/) · 2026-12-05
 - [Alcance de los puertos publicados en Docker](https://docs.docker.com/engine/network/port-publishing/) · 2026-12-05
 - [Instalar Docker Desktop o Docker Engine](https://docs.docker.com/get-docker/) · 2026-12-05
+- [Docker, cómo identificar una imagen por su digest](https://docs.docker.com/dhi/explore/security-concepts/digests/) · 2026-12-28
 
 <a id="compose"></a>
 
