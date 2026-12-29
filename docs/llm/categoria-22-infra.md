@@ -1,6 +1,6 @@
 # Alexandría para agentes · Infraestructura: sandboxes, herramientas y protocolos
 
-Categoría 22 «Infraestructura, despliegue y herramientas para agentes» › subcategoría `infra`. 13 repos. Generado el 2026-12-26 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 22 «Infraestructura, despliegue y herramientas para agentes» › subcategoría `infra`. 14 repos. Generado el 2026-12-29 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=22&sub=infra · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -24,6 +24,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=2
 | `e2b` | Sandboxes aislados en la nube para que tus agentes ejecuten código y usen… | 1 Básico | 65 | Apache-2.0 (OSI permisiva) | alternativa |
 | `nemoclaw` | Stack de referencia de NVIDIA para ejecutar agentes como OpenClaw o Hermes de… | 3 Avanzado | 65 | Apache-2.0 (OSI permisiva) | recomendado |
 | `kiri` | Ejecuta contenedores de desarrollo y permite verlos desde una aplicación de… | 2 Intermedio | 64 | Apache-2.0 (OSI permisiva) | sin grupo |
+| `a2a` | Define un protocolo abierto para que agentes de aplicaciones distintas se… | 2 Intermedio | 60 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `sandbox` | Entorno sandbox para agentes que reúne navegador, terminal, archivos, VSCode… | 2 Intermedio | 53 | Apache-2.0 (OSI permisiva) | alternativa |
 | `screen-relay` | Muestra en el navegador un escritorio de prueba para ver una aplicación gráfica… | 3 Avanzado | 51 | Apache-2.0 (OSI permisiva) | sin grupo |
 | `agent-protocol` | Especificación de LangChain para exponer cualquier agente con una API estándar… | 1 Básico | 47 | MIT (OSI permisiva) | sin grupo |
@@ -107,6 +108,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Instalación:** sin comando en el catálogo; ver README oficial. Fuente: https://github.com/libracoder/kiri/releases/tag/v0.2.2
 - **Primera prueba propuesta (no ejecutada):** En un equipo o entorno de prueba, ejecuta un contenedor de imagen conocida, sin montar archivos del anfitrión ni activar túneles. Éxito: La salida del contenedor es visible y el contexto seleccionado sigue siendo el de Kiri.
 - **Riesgos y avisos:** Los siete avisos publicados señalan v0.2.2 como corregida. El motor tiene permisos sobre red y volúmenes; también puede crear una CA para los dominios locales.
+
+### Agent2Agent (A2A) (`a2a`)
+
+- **Repo:** https://github.com/a2aproject/A2A · Apache-2.0 · nivel 2 · 60/100
+- **Qué es:** La especificación abierta Agent2Agent para comunicar aplicaciones que exponen agentes mediante una interfaz compartida.
+- **Cuándo elegirlo:** Casos: Enviar un mensaje de prueba desde un cliente local a un agente que confirma que lo recibió.; Consultar la tarjeta y el estado de un agente ficticio que genera un resumen de un catálogo. Evítalo si Si tu aplicación solo necesita ejecutar herramientas desde un cliente, empieza por un servidor MCP.
+- **Requisitos:** nivel 2: la prueba guiada requiere un entorno virtual de Python y conectar un cliente con un servidor local; Shell; API de IA: no; Python 3.10 o posterior, un entorno virtual y una copia del ejemplo Hello World..
+- **Instalación (documentada en la fuente; no ejecutada):** `python __main__.py` — fuente: https://github.com/a2aproject/a2a-samples/tree/81e5f1bec7f6e47ff3e48ad4c3d405479337e002/samples/python/agents/helloworld
+- **Primera prueba propuesta (no ejecutada):** Arranca el servidor Hello World y ejecuta el cliente del ejemplo en otra terminal. Éxito: El cliente muestra la tarjeta Hello World Agent y el resultado de la tarea con el texto enviado
+- **Combina con:** `adk-python` [3/py], `langgraph` [3/py], `fastmcp` [5/sdk]
 
 ### sandbox (`sandbox`)
 

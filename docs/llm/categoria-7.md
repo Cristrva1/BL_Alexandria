@@ -1,6 +1,6 @@
 # Alexandría para agentes · Entender código y comprobar su calidad
 
-Categoría 7 completa (33 repos, 3 subcategorías). Generado el 2026-12-26 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 7 completa (34 repos, 3 subcategorías). Generado el 2026-12-29 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=7 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -36,6 +36,7 @@ Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=7
 | `trufflehog` | calidad | Busca, clasifica, verifica y analiza credenciales filtradas en git, chats… | 1 Básico | 63 | AGPL-3.0 (OSI copyleft) | recomendado |
 | `gitleaks` | calidad | Detector de secretos (contraseñas, claves de API, tokens) en repositorios git… | 1 Básico | 62 | MIT (OSI permisiva) | alternativa |
 | `pre-commit` | calidad | Framework para gestionar y ejecutar hooks de git multilenguaje antes de cada… | 1 Básico | 62 | MIT (OSI permisiva) | sin grupo |
+| `bun` | calidad | Ejecuta JavaScript y TypeScript y reúne pruebas, análisis de código, formato y… | 1 Básico | 60 | MIT (sin licencia detectada) | sin grupo |
 | `dependency-cruiser` | calidad | Dibuja dependencias entre módulos de JavaScript o TypeScript y comprueba reglas… | 2 Intermedio | 56 | MIT (OSI permisiva) | sin grupo |
 | `sonarqube` | calidad | Plataforma de inspección continua de calidad y seguridad del código: análisis… | 2 Intermedio | 56 | LGPL-3.0 (OSI copyleft) | sin grupo |
 | `swe-bench` | calidad | Benchmark para evaluar si los modelos resuelven issues reales de GitHub. | 3 Avanzado | 50 | MIT (OSI permisiva) | sin grupo |
@@ -206,7 +207,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Requisitos:** nivel 1: preparación sencilla; TypeScript, package.json; API de IA: no; Node 24 para repetir el ejercicio y package.json en la carpeta de prueba..
 - **Instalación (documentada en la fuente; no ejecutada):** `npm run knip` — fuente: https://knip.dev/overview/getting-started
 - **Primera prueba propuesta (no ejecutada):** Analiza una carpeta con dos archivos JavaScript. Deja el auxiliar sin importar y repite después de utilizarlo desde la entrada. Éxito: Knip señala el auxiliar en la primera ejecución y deja de señalarlo en la segunda.
-- **Combina con:** `biome`, `vitest`, `pre-commit`
+- **Combina con:** `biome`, `vitest`, `pre-commit`, `bun`
 
 ### Vitest (`vitest`)
 
@@ -274,6 +275,16 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Primera prueba propuesta (no ejecutada):** Instala pre-commit, crea un .pre-commit-config.yaml con un hook de formato y ejecuta `pre-commit run --all-files`. Éxito: El hook se instala solo y formatea o señala los archivos del repositorio.
 - **Combina con:** `ruff`, `gitleaks`, `trufflehog`, `biome`, `semgrep` [16/defensa], `trivy` [16/nube-contenedores]
 - **Riesgos y avisos:** Los hooks se descargan de repositorios externos: fija revisiones y revisa su origen.
+
+### Bun (`bun`)
+
+- **Repo:** https://github.com/oven-sh/bun · MIT · nivel 1 · 60/100
+- **Qué es:** Un entorno de ejecución y un conjunto de herramientas de desarrollo para proyectos JavaScript y TypeScript. Desde la versión 1.5 incluye verificador de tipos, linter y formateador.
+- **Cuándo elegirlo:** Casos: Probar que un cálculo de totales con datos inventados devuelve el mismo importe antes y después de un cambio.; Comprobar el formato de un proyecto web en una rama de prueba sin reescribir los…. Evítalo si Conserva tu entorno actual si dependes de una extensión o regla sin equivalente comprobado en Bun.
+- **Requisitos:** nivel 1: preparación sencilla; Rust, Cargo.toml, package.json; API de IA: no; Un binario oficial de Bun para tu sistema, una terminal y una carpeta de prueba..
+- **Instalación (documentada en la fuente; no ejecutada):** `bun test` — fuente: https://bun.com/docs/test
+- **Primera prueba propuesta (no ejecutada):** Crea una prueba mínima con la guía oficial y ejecuta bun test desde la carpeta del ejemplo. Éxito: La prueba pasa con el resultado correcto. Con un resultado esperado incorrecto, falla e indica la diferencia
+- **Combina con:** `playwright` [32/bibliotecas], `knip`, `pre-commit`
 
 ### dependency-cruiser (`dependency-cruiser`)
 

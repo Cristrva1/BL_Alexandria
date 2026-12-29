@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-26",
+ "fecha": "2026-12-29",
  "max_tokens": 25000,
  "estimacion": "caracteres / 3.5",
  "archivos": [
@@ -162,8 +162,8 @@
    "titulo": "Servidores MCP destacados",
    "repos": 17,
    "archivo": "categoria-5-servidores.md",
-   "caracteres": 29420,
-   "tokens_estimados": 8406
+   "caracteres": 29447,
+   "tokens_estimados": 8414
   },
   {
    "cat": 5,
@@ -180,8 +180,8 @@
    "titulo": "Conectar herramientas con MCP",
    "repos": 27,
    "archivo": "categoria-5.md",
-   "caracteres": 44689,
-   "tokens_estimados": 12769
+   "caracteres": 44716,
+   "tokens_estimados": 12777
   },
   {
    "cat": 6,
@@ -232,10 +232,10 @@
    "cat": 7,
    "sub": "calidad",
    "titulo": "Calidad, seguridad y benchmarks de código",
-   "repos": 14,
+   "repos": 15,
    "archivo": "categoria-7-calidad.md",
-   "caracteres": 21878,
-   "tokens_estimados": 6251
+   "caracteres": 23262,
+   "tokens_estimados": 6647
   },
   {
    "cat": 7,
@@ -250,10 +250,10 @@
    "cat": 7,
    "sub": null,
    "titulo": "Entender código y comprobar su calidad",
-   "repos": 33,
+   "repos": 34,
    "archivo": "categoria-7.md",
-   "caracteres": 49433,
-   "tokens_estimados": 14124
+   "caracteres": 50827,
+   "tokens_estimados": 14523
   },
   {
    "cat": 8,
@@ -996,10 +996,10 @@
    "cat": 22,
    "sub": "infra",
    "titulo": "Infraestructura: sandboxes, herramientas y protocolos",
-   "repos": 13,
+   "repos": 14,
    "archivo": "categoria-22-infra.md",
-   "caracteres": 23697,
-   "tokens_estimados": 6771
+   "caracteres": 25170,
+   "tokens_estimados": 7192
   },
   {
    "cat": 22,
@@ -1032,10 +1032,10 @@
    "cat": 22,
    "sub": null,
    "titulo": "Infraestructura, despliegue y herramientas para agentes",
-   "repos": 32,
+   "repos": 33,
    "archivo": "categoria-22.md",
-   "caracteres": 52073,
-   "tokens_estimados": 14879
+   "caracteres": 53554,
+   "tokens_estimados": 15302
   },
   {
    "cat": 23,

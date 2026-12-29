@@ -4,7 +4,7 @@
 
 Elige un agente de código, comprende un proyecto y prepara su infraestructura, pruebas y seguimiento.
 
-121 repos únicos · 7 subcategorías. [Ver en el explorador](../../docs/index.html#/area/desarrollo).
+123 repos únicos · 7 subcategorías. [Ver en el explorador](../../docs/index.html#/area/desarrollo).
 
 ## Opciones para empezar
 
@@ -48,13 +48,14 @@ Herramientas de terminal, IDE y sesiones de desarrollo.
 
 Índices y análisis para orientarte dentro de repositorios.
 
-[Explorar 33 repos](../../docs/index.html#/explorar?area=desarrollo&topic=dev-comprender)
+[Explorar 34 repos](../../docs/index.html#/explorar?area=desarrollo&topic=dev-comprender)
 
 | Repositorio | Para qué sirve | API de IA |
 |---|---|---|
 | [APScheduler](../fichas/apscheduler.md) | Programa funciones Python para un horario, un intervalo o una fecha concreta dentro de una aplicación propia. | Sin clave propia de API de IA en la ruta básica |
 | [ast-grep](../fichas/ast-grep.md) | CLI en Rust para búsqueda estructural, lint y reescritura de código usando patrones que parecen código. | Sin clave propia de API de IA en la ruta básica |
 | [Biome](../fichas/biome.md) | Formateador y linter en un solo binario para JavaScript, TypeScript, JSX, JSON, CSS, GraphQL y más, usable por CLI y LSP. | Sin clave propia de API de IA en la ruta básica |
+| [Bun](../fichas/bun.md) | Ejecuta JavaScript y TypeScript y reúne pruebas, análisis de código, formato y revisión de tipos en una misma herramienta de terminal. | Sin clave propia de API de IA en la ruta básica |
 | [codebase-memory-mcp](../fichas/codebase-memory-mcp.md) | Motor local de inteligencia de código que conecta código, docs e infraestructura en un grafo persistente para agentes. | API de IA opcional |
 | [codegraph](../fichas/codegraph.md) | CLI que indexa tu código en local para que los asistentes de IA entiendan estructura y flujo sin leer cada archivo. | API de IA opcional |
 | [dependency-cruiser](../fichas/dependency-cruiser.md) | Dibuja dependencias entre módulos de JavaScript o TypeScript y comprueba reglas de arquitectura como evitar ciclos entre archivos. | Sin clave propia de API de IA en la ruta básica |
@@ -90,13 +91,14 @@ Herramientas de terminal, IDE y sesiones de desarrollo.
 
 Infraestructura, servicios y herramientas de operación.
 
-[Explorar 31 repos](../../docs/index.html#/explorar?area=desarrollo&topic=dev-infra)
+[Explorar 32 repos](../../docs/index.html#/explorar?area=desarrollo&topic=dev-infra)
 
 | Repositorio | Para qué sirve | API de IA |
 |---|---|---|
 | [Agent Protocol](../fichas/agent-protocol.md) | Especificación de LangChain para exponer cualquier agente con una API estándar de ejecuciones, hilos y estado. | Sin clave propia de API de IA en la ruta básica |
 | [Agent Substrate](../fichas/agent-substrate.md) | Aloja tareas con estado en Kubernetes y permite probar cómo se suspenden y reanudan dentro de entornos separados. | Sin clave propia de API de IA en la ruta básica |
 | [agent-desktop](../fichas/agent-desktop.md) | CLI y biblioteca que permiten a un agente leer el árbol de accesibilidad y operar aplicaciones de escritorio. | Sin clave propia de API de IA en la ruta básica |
+| [Agent2Agent (A2A)](../fichas/a2a.md) | Define un protocolo abierto para que agentes de aplicaciones distintas se descubran, intercambien mensajes y comuniquen el estado de sus tareas. | Sin clave propia de API de IA en la ruta básica |
 | [Appwrite](../fichas/appwrite.md) | Plataforma de backend abierta orientada a agentes y desarrolladores: autenticación, bases de datos, almacenamiento, funciones, mensajería, tiempo real y hosting, con MCP. | Sin clave propia de API de IA en la ruta básica |
 | [Caddy](../fichas/caddy.md) | Servidor web y proxy inverso extensible con HTTPS automático por defecto, configurable con Caddyfile o JSON y API. | Sin clave propia de API de IA en la ruta básica |
 | [CasaOS](../fichas/casaos.md) | Entorno para administrar un servidor personal, instalar aplicaciones y organizar servicios y archivos domésticos. | Sin clave propia de API de IA en la ruta básica |

@@ -33,6 +33,7 @@ Sigue puntos de entrada, importaciones y configuraciones de frameworks y reúne 
 | [Biome](biome.md) | Aplica reglas de calidad y formato al código que conserves. | Registra primero los hallazgos de Knip y aplica el formato en un cambio pequeño. |
 | [Vitest](vitest.md) | Comprueba que las funciones se comportan igual después de retirar código confirmado como sobrante. | Ejecuta las pruebas antes y después de cada retiro. |
 | [pre-commit](pre-commit.md) | Ejecuta verificaciones acordadas en el repositorio una vez que el informe tenga pocos falsos positivos. | Ajusta el análisis de Knip con datos de prueba antes de añadirlo al flujo de Git. |
+| [Bun](bun.md) | Combinación recíproca: Bun lo enlaza como «Localiza dependencias y exportaciones sin uso después de revisar los scripts». | Orden indicado desde Bun: sin orden específico |
 
 Estado en GitHub: activo · último push 2026-12-10 · última versión publicada knip@6.55.0 (2026-12-09) · licencia declarada ISC (consultado el 2026-12-10).
 

@@ -3,7 +3,7 @@
 Esta biblioteca es un menú curado de repos de IA y automatización, con datos completos para cada uno. Este archivo te dice cómo elegir los repos correctos **gastando el mínimo de tokens**. Es corto, así que léelo entero y luego abre solo lo que necesites.
 
 <!-- BL:STATS -->
-**1002 repos curados** · **14 áreas de trabajo** · **3 colecciones de configuración** · **134 subcategorías prácticas** · **32 categorías técnicas** · **118 subcategorías técnicas**
+**1004 repos curados** · **14 áreas de trabajo** · **3 colecciones de configuración** · **134 subcategorías prácticas** · **32 categorías técnicas** · **118 subcategorías técnicas**
 <!-- /BL:STATS -->
 
 ---
@@ -84,7 +84,7 @@ Las secciones técnicas siguientes conservan sus números y rutas. La lógica co
 | 4 | 🕷️ Buscar, extraer y monitorear información web | 28 | Crawlers y extracción para IA, Scraping guiado por LLM, Búsqueda, monitoreo y research web, Redes sociales y descarga de medios | `human/categorias/04-scraping-b-squeda-research-web.md` |
 | 5 | 🔌 Conectar herramientas con MCP | 27 | SDKs y frameworks para crear MCP, Servidores MCP destacados, Directorios, clientes y aprendizaje | `human/categorias/05-mcp-conectividad.md` |
 | 6 | 🧬 Memoria, RAG y búsqueda de conocimiento | 32 | Memoria persistente para agentes, RAG y motores de conocimiento, Bases vectoriales y búsqueda semántica | `human/categorias/06-memoria-rag-llm-ops.md` |
-| 7 | 🧑‍💻 Entender código y comprobar su calidad | 33 | Entender y empaquetar código para agentes, Calidad, seguridad y benchmarks de código, CLIs y SDKs de desarrollo | `human/categorias/07-inteligencia-de-c-digo-datos-entrenamiento.md` |
+| 7 | 🧑‍💻 Entender código y comprobar su calidad | 34 | Entender y empaquetar código para agentes, Calidad, seguridad y benchmarks de código, CLIs y SDKs de desarrollo | `human/categorias/07-inteligencia-de-c-digo-datos-entrenamiento.md` |
 | 8 | 🏠 Chats, modelos locales y espacios privados | 33 | Motores para correr modelos en local, Interfaces de chat auto-hospedadas, Workspaces privados y segundos cerebros, NotebookLM: alternativas y clientes | `human/categorias/08-ia-local-modelos-chats-workspaces.md` |
 | 9 | 🎨 Diseñar y construir interfaces web | 35 | Componentes, iconos y sistemas de diseño, CSS y estilos, Diseño visual, canvas y builders, UI generada con IA y frontends para agentes | `human/categorias/09-dise-o-ui-frontend.md` |
 | 10 | 📊 Dashboards, analítica y mapas | 36 | Analítica web y de producto, BI, dashboards y chat con datos, Librerías de gráficos, Recursos y casos de uso, Inteligencia de fuentes abiertas y mapas, Datos geoespaciales, fotogrametría y mapas | `human/categorias/10-anal-tica-visualizaci-n.md` |
@@ -99,7 +99,7 @@ Las secciones técnicas siguientes conservan sus números y rutas. La lógica co
 | 19 | 🧠 Aprender IA y escribir mejores prompts | 31 | Prompts y prompt engineering, Guías, cursos y cookbooks, Aprender LLMs desde cero | `human/categorias/19-aprender-ia-prompts.md` |
 | 20 | 🕸️ Programar con agentes de código | 21 | Agentes de terminal, Editores y extensiones de código, Agentes para issues y tareas de ingeniería, Interfaces para gestionar sesiones | `human/categorias/20-agentes-de-codigo.md` |
 | 21 | 🕸️ Asistentes e investigación con agentes | 17 | Asistentes autónomos y equipos de agentes, Agentes de research autónomo | `human/categorias/21-asistentes-investigacion.md` |
-| 22 | 🕸️ Infraestructura, despliegue y herramientas para agentes | 32 | Infraestructura: sandboxes, herramientas y protocolos, Dominios y recursos de infraestructura, Redes y transporte, Alojamiento y backend | `human/categorias/22-infraestructura-despliegue.md` |
+| 22 | 🕸️ Infraestructura, despliegue y herramientas para agentes | 33 | Infraestructura: sandboxes, herramientas y protocolos, Dominios y recursos de infraestructura, Redes y transporte, Alojamiento y backend | `human/categorias/22-infraestructura-despliegue.md` |
 | 23 | 🧬 Operar, evaluar y medir modelos de IA | 33 | Serving y gateways de LLM, Ahorro de contexto y tokens, Observabilidad, evaluación y guardrails | `human/categorias/23-operacion-evaluacion-modelos.md` |
 | 24 | 🧑‍💻 Modelos abiertos y entrenamiento | 25 | Entrenar y afinar modelos, Modelos abiertos y fundacionales | `human/categorias/24-modelos-entrenamiento.md` |
 | 25 | 🧑‍💻 Procesar datos y trabajar con notebooks | 21 | Datos y notebooks, Apps de datos en Python | `human/categorias/25-datos-notebooks.md` |

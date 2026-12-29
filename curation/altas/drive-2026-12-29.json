@@ -1,0 +1,141 @@
+{
+ "lote": "drive-2026-12-29",
+ "fecha": "2026-12-29",
+ "metodo": "Identidad, licencia y documentación oficial; primeras pruebas locales con datos ficticios y revisión de avisos públicos.",
+ "repos": [
+  {
+   "gh": "oven-sh/bun",
+   "id": "bun",
+   "name": "Bun",
+   "cat": 7,
+   "sub": "calidad",
+   "kind": "engine",
+   "setup": "easy",
+   "license": "MIT",
+   "goals": [
+    "programar",
+    "web"
+   ],
+   "url": "https://bun.com/docs/installation",
+   "tags": [
+    "JavaScript",
+    "TypeScript",
+    "pruebas unitarias",
+    "formato",
+    "lint",
+    "runtime"
+   ],
+   "one": "Ejecuta JavaScript y TypeScript y reúne pruebas, análisis de código, formato y revisión de tipos en una misma herramienta de terminal.",
+   "how": "El ejecutable ofrece comandos separados para ejecutar pruebas, revisar reglas y tipos y aplicar un formato uniforme. Puedes introducir un comando cada vez y comparar el resultado con tus scripts actuales.",
+   "steps": [
+    "Abre la guía oficial de instalación y elige tu sistema. Para repetir esta revisión, descarga el binario 1.5.0 apropiado para tu equipo desde GitHub Releases, compáralo con SHASUMS256.txt y descomprime el archivo en una carpeta tuya.",
+    "Comprueba la versión con bun --version. Si no está en PATH, abre la carpeta donde quedó el ejecutable e invócalo por su ruta.",
+    "En una carpeta vacía, sigue Run tests en la guía Test runner. Pon una suma sencilla dentro de la prueba y ejecuta bun test. Cambia el resultado esperado para ver cómo se detecta una regresión.",
+    "En tu propio proyecto, registra primero qué comprueban los scripts actuales. En una rama de prueba usa bun lint, bun check y bun fmt --check. Conserva las herramientas que detecten casos que aún necesites."
+   ],
+   "examples": [
+    "Probar que un cálculo de totales con datos inventados devuelve el mismo importe antes y después de un cambio.",
+    "Comprobar el formato de un proyecto web en una rama de prueba sin reescribir los archivos."
+   ],
+   "try": [
+    "Crea una prueba mínima con la guía oficial y ejecuta bun test desde la carpeta del ejemplo.",
+    "La prueba pasa con el resultado correcto. Con un resultado esperado incorrecto, falla e indica la diferencia"
+   ],
+   "access": {
+    "api": "not_required",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "local_model": "not_applicable",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "scope": "Herramientas locales para proyectos JavaScript y TypeScript.",
+    "api_note": "El ejecutable funciona sin clave de IA. Instalar dependencias de un proyecto puede requerir red y, para registros privados, sus propias credenciales.",
+    "subscription_note": "Claude Code, Codex y Antigravity pueden ayudarte a preparar pruebas y ejecutar una CLI cuando tengan permiso de terminal. Bun no usa sus planes para funcionar.",
+    "local_note": "Las comprobaciones se ejecutan en el equipo sin un modelo.",
+    "cost_note": "El binario y el primer ejercicio son gratuitos. El alojamiento, los registros privados y otros servicios tienen condiciones propias.",
+    "hardware_note": "Windows, macOS o Linux en las arquitecturas admitidas. El ZIP para Windows no exige Node.js para el ejercicio.",
+    "sources": [
+     "https://github.com/oven-sh/bun/blob/main/README.md",
+     "https://github.com/oven-sh/bun/releases/tag/bun-v1.5.0",
+     "https://bun.com/blog/bun-v1.5",
+     "https://bun.com/docs/installation",
+     "https://bun.com/docs/test",
+     "https://bun.com/docs/lint",
+     "https://bun.com/docs/runtime/check",
+     "https://bun.com/docs/format",
+     "https://github.com/oven-sh/bun/blob/bun-v1.5.0/LICENSE.md",
+     "https://github.com/oven-sh/bun/security/advisories"
+    ]
+   },
+   "note": "Probé el binario oficial Windows x64 de Bun 1.5.0 después de verificar SHA-256. Pasaron la prueba, el análisis y la comprobación de formato y tipos. Una asignación con tipo incorrecto produjo TS2322.",
+   "caveat": "El motor no garantiza equivalencia completa con tu configuración de Jest, Vitest, ESLint o Prettier. Los avisos de Bun consultados indican correcciones en 1.4.4 y 1.4.5. Revisa avisos vigentes y las licencias de las bibliotecas incluidas si vas a redistribuir el binario.",
+   "alt": [],
+   "avoid": "Conserva tu entorno actual si dependes de una extensión o regla sin equivalente comprobado en Bun."
+  },
+  {
+   "gh": "a2aproject/A2A",
+   "id": "a2a",
+   "name": "Agent2Agent (A2A)",
+   "cat": 22,
+   "sub": "infra",
+   "kind": "reference",
+   "setup": "medium",
+   "license": "Apache-2.0",
+   "goals": [
+    "agentes",
+    "aprender"
+   ],
+   "url": "https://github.com/a2aproject/a2a-samples/tree/81e5f1bec7f6e47ff3e48ad4c3d405479337e002/samples/python/agents/helloworld",
+   "tags": [
+    "agentes",
+    "interoperabilidad",
+    "protocolo",
+    "Python"
+   ],
+   "one": "Define un protocolo abierto para que agentes de aplicaciones distintas se descubran, intercambien mensajes y comuniquen el estado de sus tareas.",
+   "how": "Un agente describe sus capacidades en una tarjeta. Un cliente compatible descubre su interfaz, envía un mensaje y recibe el estado y el resultado según lo que admita el servidor.",
+   "steps": [
+    "Abre el ejemplo Hello World Agent enlazado. Prepara Python 3.10 o posterior, descarga ese ejemplo del repositorio oficial y abre su carpeta samples/python/agents/helloworld.",
+    "Crea un entorno virtual y actívalo en las dos terminales. Para repetir la revisión, instala en ese entorno a2a-sdk[http-server] en la versión 1.4.1, uvicorn y pytest. El archivo de requisitos del ejemplo fija una versión anterior del SDK.",
+    "En la primera terminal usa python __main__.py. El ejemplo escucha en 127.0.0.1:9999. En la segunda usa python test_client.py para leer la tarjeta y enviar un texto de prueba.",
+    "Comprueba el estado completado y el texto devuelto. Al terminar, detén la primera terminal con Ctrl+C. Mantén la muestra en 127.0.0.1 y usa solo datos ficticios."
+   ],
+   "examples": [
+    "Enviar un mensaje de prueba desde un cliente local a un agente que confirma que lo recibió.",
+    "Consultar la tarjeta y el estado de un agente ficticio que genera un resumen de un catálogo."
+   ],
+   "try": [
+    "Arranca el servidor Hello World y ejecuta el cliente del ejemplo en otra terminal.",
+    "El cliente muestra la tarjeta Hello World Agent y el resultado de la tarea con el texto enviado"
+   ],
+   "access": {
+    "api": "not_required",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "local_model": "not_applicable",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "scope": "Especificación y demostración local Hello World en Python.",
+    "api_note": "La demostración devuelve un texto fijo sin credenciales ni llamadas a un proveedor de IA. Cada agente real decide cómo genera su respuesta.",
+    "subscription_note": "No se requiere una suscripción de Claude Code, Codex ni Antigravity. Puedes usar uno para ayudarte a configurar el ejemplo. Las integraciones requieren un cliente o un servidor A2A y se revisan por separado.",
+    "local_note": "El ejemplo no carga modelos. Un agente implementado detrás del protocolo puede elegir su motor.",
+    "cost_note": "La especificación, el SDK y la prueba local se pueden usar gratis. Un agente externo o su alojamiento pueden tener costes propios.",
+    "hardware_note": "Python 3.10 o posterior, dos terminales y puerto local 9999 libre. La demostración no usa GPU.",
+    "sources": [
+     "https://github.com/a2aproject/A2A/blob/main/README.md",
+     "https://github.com/a2aproject/A2A/releases/tag/v1.0.1",
+     "https://github.com/a2aproject/a2a-samples/tree/81e5f1bec7f6e47ff3e48ad4c3d405479337e002/samples/python/agents/helloworld",
+     "https://github.com/a2aproject/a2a-python/releases/tag/v1.4.1",
+     "https://a2a-protocol.org/latest/specification/",
+     "https://github.com/a2aproject/a2a-python/security/advisories"
+    ]
+   },
+   "note": "El ejemplo oficial Hello World se ejecutó en Windows con Python 3.13 y a2a-sdk 1.4.1. La prueba del cliente pasó y cubrió descubrimiento de la tarjeta y respuestas con y sin streaming.",
+   "caveat": "El ejemplo escucha solo en la interfaz local. Antes de habilitar una red, revisa autenticación, autorización y datos de la tarjeta y los mensajes.",
+   "alt": [],
+   "avoid": "Si tu aplicación solo necesita ejecutar herramientas desde un cliente, empieza por un servidor MCP."
+  }
+ ]
+}

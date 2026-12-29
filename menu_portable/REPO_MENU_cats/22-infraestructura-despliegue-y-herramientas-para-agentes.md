@@ -3,6 +3,36 @@
 > Abre este archivo SOLO si tienes finalistas en esta categoría.
 > Cada entrada: desc, stack, instalación, choose/avoid, combina/compite.
 
+## `a2a`
+role=directory · exec=local · setup=medium · mcp=False · prov=— · tags=agentes,interoperabilidad,protocolo,Python
+
+**Qué es:** Define un protocolo abierto para que agentes de aplicaciones distintas se descubran, intercambien mensajes y comuniquen el estado de sus tareas.
+**Stack:** Shell
+**Acceso y costes:**
+- API de IA: Sin clave propia de API de IA en la ruta básica. La demostración devuelve un texto fijo sin credenciales ni llamadas a un proveedor de IA. Cada agente real decide cómo genera su respuesta.
+- Claude Code: Integración no documentada
+- Codex: Integración no documentada
+- Antigravity: Integración no documentada
+- Modelos locales: La función básica no necesita un modelo. El ejemplo no carga modelos. Un agente implementado detrás del protocolo puede elegir su motor.
+- Coste: Sin pago a un modelo en la ruta básica. La especificación, el SDK y la prueba local se pueden usar gratis. Un agente externo o su alojamiento pueden tener costes propios.
+- Equipo: Equipo normal; revisar dependencias. Python 3.10 o posterior, dos terminales y puerto local 9999 libre. La demostración no usa GPU.
+**Repo:** https://github.com/a2aproject/A2A
+
+**Instalación** [+]:
+
+```
+python __main__.py
+```
+
+_Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Enviar un mensaje de prueba desde un cliente local a un agente que confirma que lo recibió.; Consultar la tarjeta y el estado de un agente ficticio que genera un resumen de un catálogo.
+**Evita si:** Si tu aplicación solo necesita ejecutar herramientas desde un cliente, empieza por un servidor MCP.
+**Primera prueba propuesta:** Arranca el servidor Hello World y ejecuta el cliente del ejemplo en otra terminal.
+**Qué comprobar:** El cliente muestra la tarjeta Hello World Agent y el resultado de la tarea con el texto enviado
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `adk-python`, `langgraph`, `fastmcp`
+
 ## `agent-desktop`
 role=app · exec=local · setup=medium · mcp=True · prov=— · tags=infra,accessibility,accessibility-api,ai-agents,automation,cli,computer-use,computer-use-agent
 

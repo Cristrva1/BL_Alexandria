@@ -664,13 +664,13 @@ Herramientas de terminal, IDE y sesiones de desarrollo.
 
 Índices y análisis para orientarte dentro de repositorios.
 
-`apscheduler`, `ast-grep`, `biome`, `cli`, `codebase-memory-mcp`, `codegraph`, `dependency-cruiser`, `floorplan`, `fzf`, `gitleaks`, `gitnexus`, `graphify`, `hishel`, `knip`, `lazygit`, `lighthouse`, `npkill`, `open-code-review`, `openai-python`, `pake`, `pre-commit`, `pybreaker`, `repomix`, `requests-cache`, `ripgrep`, `ruff`, `sonarqube`, `spannercg`, `swe-bench`, `tla-ts`, `tree-sitter`, `trufflehog`, `vitest`
+`apscheduler`, `ast-grep`, `biome`, `bun`, `cli`, `codebase-memory-mcp`, `codegraph`, `dependency-cruiser`, `floorplan`, `fzf`, `gitleaks`, `gitnexus`, `graphify`, `hishel`, `knip`, `lazygit`, `lighthouse`, `npkill`, `open-code-review`, `openai-python`, `pake`, `pre-commit`, `pybreaker`, `repomix`, `requests-cache`, `ripgrep`, `ruff`, `sonarqube`, `spannercg`, `swe-bench`, `tla-ts`, `tree-sitter`, `trufflehog`, `vitest`
 
 ### Backend, alojamiento y despliegue
 
 Infraestructura, servicios y herramientas de operación.
 
-`agent-desktop`, `agent-protocol`, `agent-substrate`, `appwrite`, `caddy`, `casaos`, `claude-task-master`, `composio`, `coolify`, `dokploy`, `e2b`, `free-for-dev`, `freedomain`, `frp`, `headscale`, `kiri`, `libretranslate`, `masterdnsvpn`, `nemoclaw`, `netbird`, `nodeterm`, `pangolin`, `portainer`, `sandbox`, `screen-relay`, `shepherd`, `supabase`, `tailcat`, `traefik`, `uptime-kuma`, `wg-easy`
+`a2a`, `agent-desktop`, `agent-protocol`, `agent-substrate`, `appwrite`, `caddy`, `casaos`, `claude-task-master`, `composio`, `coolify`, `dokploy`, `e2b`, `free-for-dev`, `freedomain`, `frp`, `headscale`, `kiri`, `libretranslate`, `masterdnsvpn`, `nemoclaw`, `netbird`, `nodeterm`, `pangolin`, `portainer`, `sandbox`, `screen-relay`, `shepherd`, `supabase`, `tailcat`, `traefik`, `uptime-kuma`, `wg-easy`
 
 ### Evaluación, trazas y observabilidad
 

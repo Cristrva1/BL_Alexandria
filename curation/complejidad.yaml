@@ -37,3 +37,4 @@ correcciones:
   misp: {nivel: 3, motivo: "plataforma de inteligencia con Docker; requiere curar feeds"}
   opencti: {nivel: 3, motivo: "Docker Compose con varios servicios (Elastic, Redis, RabbitMQ)"}
   shuffle: {nivel: 3, motivo: "SOAR con Docker Compose; flujos visuales"}
+  a2a: {nivel: 2, motivo: "la prueba guiada requiere un entorno virtual de Python y conectar un cliente con un servidor local"}
