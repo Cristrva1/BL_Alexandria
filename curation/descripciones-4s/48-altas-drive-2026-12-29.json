@@ -1,0 +1,81 @@
+{
+ "batch": "altas-drive-2026-12-29",
+ "checked_at": "2026-12-29",
+ "method": "Identidad, licencia y documentación oficial; primeras pruebas locales con datos ficticios y revisión de avisos públicos.",
+ "repos": {
+  "bun": {
+   "que_es": "Un entorno de ejecución y un conjunto de herramientas de desarrollo para proyectos JavaScript y TypeScript. Desde la versión 1.5 incluye verificador de tipos, linter y formateador.",
+   "que_hace": "Ejecuta programas, instala paquetes y permite comprobar pruebas, reglas, tipos y formato desde una terminal.",
+   "como_lo_hace": "Usa JavaScriptCore para ejecutar código. El ejecutor busca archivos de prueba y los demás comandos leen la configuración de formato, reglas o tipos de cada proyecto.",
+   "combina_con": [
+    {
+     "id": "playwright",
+     "motivo": "Añade pruebas de navegación real para complementar las comprobaciones de código."
+    },
+    {
+     "id": "knip",
+     "motivo": "Localiza dependencias y exportaciones sin uso después de revisar los scripts."
+    },
+    {
+     "id": "pre-commit",
+     "motivo": "Ejecuta verificaciones acotadas antes de confirmar un cambio."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/oven-sh/bun/releases/tag/bun-v1.5.0",
+    "https://bun.com/blog/bun-v1.5",
+    "https://bun.com/docs/installation",
+    "https://bun.com/docs/test",
+    "https://bun.com/docs/lint",
+    "https://bun.com/docs/runtime/check",
+    "https://bun.com/docs/format",
+    "https://github.com/oven-sh/bun/blob/bun-v1.5.0/LICENSE.md",
+    "https://github.com/oven-sh/bun/security/advisories"
+   ],
+   "github": {
+    "name_with_owner": "oven-sh/bun",
+    "archived": false,
+    "pushed_at": "2026-12-29",
+    "license": "NOASSERTION",
+    "primary_language": "Rust",
+    "checked_at": "2026-12-29",
+    "latest_release": "bun-v1.5.0 (2026-12-18)"
+   }
+  },
+  "a2a": {
+   "que_es": "La especificación abierta Agent2Agent para comunicar aplicaciones que exponen agentes mediante una interfaz compartida.",
+   "que_hace": "Describe cómo descubrir un agente, enviarle mensajes y recibir estados, actualizaciones y resultados de una tarea.",
+   "como_lo_hace": "Usa tarjetas de agente, mensajes y tareas con formatos comunes. El ejemplo Hello World usa una interfaz JSON-RPC en la interfaz local del propio equipo.",
+   "combina_con": [
+    {
+     "id": "adk-python",
+     "motivo": "Construye un agente que puedas exponer mediante la integración A2A documentada por ADK."
+    },
+    {
+     "id": "langgraph",
+     "motivo": "Organiza los pasos de tu agente antes de exponerlo mediante una interfaz A2A compatible."
+    },
+    {
+     "id": "fastmcp",
+     "motivo": "Prepara las herramientas del agente con MCP y reserva A2A para los mensajes entre agentes."
+    }
+   ],
+   "fuentes": [
+    "https://github.com/a2aproject/A2A/releases/tag/v1.0.1",
+    "https://github.com/a2aproject/a2a-samples/tree/81e5f1bec7f6e47ff3e48ad4c3d405479337e002/samples/python/agents/helloworld",
+    "https://github.com/a2aproject/a2a-python/releases/tag/v1.4.1",
+    "https://a2a-protocol.org/latest/specification/",
+    "https://github.com/a2aproject/a2a-python/security/advisories"
+   ],
+   "github": {
+    "name_with_owner": "a2aproject/A2A",
+    "archived": false,
+    "pushed_at": "2026-12-16",
+    "license": "Apache-2.0",
+    "primary_language": "Shell",
+    "checked_at": "2026-12-29",
+    "latest_release": "v1.0.1 (2026-05-28)"
+   }
+  }
+ }
+}

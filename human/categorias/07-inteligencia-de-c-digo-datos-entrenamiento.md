@@ -4,7 +4,7 @@
 
 Índices de código, análisis, calidad, benchmarks y herramientas de desarrollo. Empieza por comprender el proyecto y después elige qué comprobaciones necesitas.
 
-33 repos · 3 secciones
+34 repos · 3 secciones
 
 ## Puntos de partida
 
@@ -19,7 +19,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 ## Secciones
 
 - [Entender y empaquetar código para agentes](#entender-y-empaquetar-código-para-agentes) — 8 repos
-- [Calidad, seguridad y benchmarks de código](#calidad-seguridad-y-benchmarks-de-código) — 14 repos
+- [Calidad, seguridad y benchmarks de código](#calidad-seguridad-y-benchmarks-de-código) — 15 repos
 - [CLIs y SDKs de desarrollo](#clis-y-sdks-de-desarrollo) — 11 repos
 
 ## Entender y empaquetar código para agentes
@@ -40,6 +40,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | Repo | Para qué sirve | Elígelo si… | API de IA |
 |---|---|---|---|
 | [ast-grep](../fichas/ast-grep.md) | CLI en Rust para búsqueda estructural, lint y reescritura de código usando patrones que parecen código. | Tu objetivo encaja con estos ejemplos: Migrar llamadas de una API; Aplicar reglas de lint personalizadas | Sin clave propia de API de IA en la ruta básica |
+| [Bun](../fichas/bun.md) | Ejecuta JavaScript y TypeScript y reúne pruebas, análisis de código, formato y revisión de tipos en una misma herramienta de terminal. | Tu objetivo encaja con estos ejemplos: Probar que un cálculo de totales con datos inventados devuelve el mismo importe antes y después de un cambio.; Comprobar el formato de un proyecto web en una rama de prueba sin reescribir los archivos. | Sin clave propia de API de IA en la ruta básica |
 | [Open Code Review](../fichas/open-code-review.md) | Revisa cambios de código con reglas y un informe guiado, usando su propio proveedor de IA o el asistente de programación que ya tienes. | Tu objetivo encaja con estos ejemplos: Revisar condiciones de error en un cambio de ejemplo.; Preparar una lista de comprobaciones para una PR de un proyecto propio. | API de IA opcional |
 | [Ruff](../fichas/ruff.md) | Linter y formateador de Python escrito en Rust, compatible con Flake8, isort y Black, con más de 900 reglas según su README. | Tu objetivo encaja con estos ejemplos: sustituir Flake8, isort y Black por una sola herramienta en un proyecto; revisar y corregir el código que genera un agente antes de cada commit | Sin clave propia de API de IA en la ruta básica |
 | [Lighthouse](../fichas/lighthouse.md) | Analiza una página web y genera un informe con comprobaciones de rendimiento, accesibilidad y prácticas para mejorarla. | Tu objetivo encaja con estos ejemplos: Revisar si los botones de una página de prueba tienen nombre accesible.; Medir si una imagen optimizada cambia el rendimiento del mismo sitio. | Sin clave propia de API de IA en la ruta básica |

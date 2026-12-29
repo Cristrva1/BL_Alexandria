@@ -2,7 +2,7 @@
 
 [Explorar por áreas prácticas y configuración de asistentes](REPO_AREAS.md).
 
-> Revisión del índice: 2026-12-26 · 1002 repos curados · Documento 100% para IA.
+> Revisión del índice: 2026-12-29 · 1004 repos curados · Documento 100% para IA.
 > COPIA esta carpeta (`menu_portable/`) a la raíz de tu proyecto y
 > referencia este archivo desde tu AGENTS.md / system prompt.
 
@@ -11,7 +11,7 @@
 ## INSTRUCCIONES PARA EL AGENTE (léeme entero, soy corto)
 
 Eres un agente que debe elegir qué repositorios instalar/usar para un
-proyecto concreto. Tienes un menú curado de **1002 repos** de IA y
+proyecto concreto. Tienes un menú curado de **1004 repos** de IA y
 automatización. Objeto: gastar MÍNIMOS tokens y NO visitar la web.
 
 PROTOCOLO (en orden):
@@ -412,12 +412,13 @@ Detalle: `REPO_MENU_cats/06-memoria-rag-y-b-squeda-de-conocimiento.md`
 - `txtai` [L|hyb|E|+] — Framework de IA para búsqueda semántica, RAG, pipelines con LLM, flujos y agentes sobre una base de embeddings — tags: rag,python,library,mcp
 - `weaviate` [P|hyb|M|+] — Base de datos vectorial nativa de la nube que guarda objetos y vectores, con búsqueda híbrida, filtros, RAG y — tags: vector-db,rag,go,docker — alt: qdrant,milvus
 
-### 7. Entender código y comprobar su calidad (33)
+### 7. Entender código y comprobar su calidad (34)
 Detalle: `REPO_MENU_cats/07-entender-c-digo-y-comprobar-su-calidad.md`
 
 - `apscheduler` [L|loc|M|?] — Programa funciones Python para un horario, un intervalo o una fecha concreta dentro de una aplicación propia.
 - `ast-grep` [A|loc|E|+] — CLI en Rust para búsqueda estructural, lint y reescritura de código usando patrones que parecen código. — tags: code,security,rust — alt: semgrep
 - `biome` [A|loc|E|+] — Formateador y linter en un solo binario para JavaScript, TypeScript, JSX, JSON, CSS, GraphQL y más, usable por — tags: code,javascript,typescript,rust
+- `bun` [R|loc|E|+] — Ejecuta JavaScript y TypeScript y reúne pruebas, análisis de código, formato y revisión de tipos en una misma — tags: JavaScript,TypeScript,pruebas unitarias,formato,lint,runtime
 - `cli` [A|cld|E|+] — CLI oficial de GitHub para trabajar con PRs, issues, Actions y repos desde la terminal. — tags: code,go
 - `codebase-memory-mcp` [R|loc|E|+] — Motor local de inteligencia de código que conecta código, docs e infraestructura en un grafo persistente para — tags: code,mcp,memory — prov: mcp — alt: codegraph,serena,graphify
 - `codegraph` [R|loc|E|+] — CLI que indexa tu código en local para que los asistentes de IA entiendan estructura y flujo sin leer cada arc — tags: code,typescript — alt: codebase-memory-mcp,serena,graphify,spannercg
@@ -1001,9 +1002,10 @@ Detalle: `REPO_MENU_cats/21-asistentes-e-investigaci-n-con-agentes.md`
 - `social-media-agent` [R|cld|M|+] — Agente de LangChain que convierte enlaces en publicaciones para redes sociales con revisión humana antes de pu — tags: asistentes,typescript
 - `storm` [R|hyb|M|+] — Sistema de Stanford que investiga un tema en la web y escribe un informe largo con citas, al estilo Wikipedia. — tags: research,agents,python — prov: openai — alt: gpt-researcher
 
-### 22. Infraestructura, despliegue y herramientas para agentes (32)
+### 22. Infraestructura, despliegue y herramientas para agentes (33)
 Detalle: `REPO_MENU_cats/22-infraestructura-despliegue-y-herramientas-para-agentes.md`
 
+- `a2a` [D|loc|M|+] — Define un protocolo abierto para que agentes de aplicaciones distintas se descubran, intercambien mensajes y c — tags: agentes,interoperabilidad,protocolo,Python
 - `agent-desktop` [A|loc|M|+] — CLI y biblioteca que permiten a un agente leer el árbol de accesibilidad y operar aplicaciones de escritorio. — tags: infra,accessibility,accessibility-api,ai-agents,automation,cli,computer-use,computer-use-agent
 - `agent-protocol` [D|loc|E|?] — Especificación de LangChain para exponer cualquier agente con una API estándar de ejecuciones, hilos y estado. — tags: agents,python
 - `agent-substrate` [P|loc|H|?] — Aloja tareas con estado en Kubernetes y permite probar cómo se suspenden y reanudan dentro de entornos separad

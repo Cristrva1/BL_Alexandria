@@ -136274,19 +136274,22 @@
     "local_model": "not_applicable",
     "claude_code": "connector",
     "codex": "connector",
-    "antigravity": "not_documented",
+    "antigravity": "connector",
     "cost": "host_plan",
     "hardware": "ordinary",
     "scope": "Función básica descrita en el README; modelos, servicios opcionales y despliegues se revisan por separado.",
     "api_note": "El servidor aporta herramientas a un cliente MCP; el cliente aporta el modelo. Revisar los servicios que usa cada herramienta.",
-    "subscription_note": "Configura este servidor en un cliente MCP compatible, incluido Claude Code o Codex. Sus servicios y permisos se preparan aparte.",
+    "subscription_note": "La documentación de Toolbox enumera Claude Code, Codex y Google Antigravity como clientes MCP. El modelo se usa desde el cliente. Puedes inspeccionar la conexión a una base ficticia con MCP Inspector sin una suscripción de IA.",
     "local_note": "La función básica no depende de un modelo de lenguaje. No se presenta como un asistente de IA autónomo.",
     "cost_note": "El modelo se consume en el cliente MCP. Programas, licencias y servicios conectados pueden tener requisitos y tarifas independientes.",
     "hardware_note": "Comprueba sistema operativo, memoria, disco y dependencias de la distribución elegida.",
-    "checked_at": "2026-11-16",
+    "checked_at": "2026-12-29",
     "review": "documented",
     "sources": [
-     "https://github.com/googleapis/mcp-toolbox/blob/main/README.md"
+     "https://github.com/googleapis/mcp-toolbox/blob/main/README.md",
+     "https://mcp-toolbox.dev/documentation/introduction/",
+     "https://mcp-toolbox.dev/documentation/connect-to/mcp-client/",
+     "https://mcp-toolbox.dev/v1.20.0/integrations/sqlite/prebuilt-configs/sqlite/"
     ],
     "mode": "agent_extension",
     "source_blob_sha": "c79e406067d56b2f053a885521f783e156036e3e"
@@ -136298,15 +136301,15 @@
      "Un cliente MCP compatible y el programa o servicio que va a controlar la herramienta."
     ],
     "steps": [
-     "Prepara el servidor y sus dependencias siguiendo la configuración del README.",
-     "Añade el comando o la URL en el cliente MCP y configura los permisos y credenciales de los servicios conectados.",
-     "Comprueba que aparecen sus herramientas y prueba una consulta pequeña antes de permitir modificaciones."
+     "Prepara una base de prueba con datos ficticios y crea tools.yaml con los pasos de la documentación. Si usas SQLite, apunta a una copia prescindible del archivo.",
+     "Abre la guía Conectar con un cliente MCP y empieza con STDIO. Con ese transporte el agente inicia el programa localmente. Con MCP Inspector puedes comprobar qué herramientas expone antes de conectar un agente.",
+     "Comprueba que aparece una herramienta de consulta y devuelve únicamente los datos de ejemplo. La configuración prefabricada de SQLite incluye execute_sql y requiere permisos de lectura y escritura en el archivo. Para datos reales, limita las consultas y los permisos en su origen."
     ],
     "command": "brew install mcp-toolbox",
     "command_status": "documented",
-    "entry_url": "",
+    "entry_url": "https://mcp-toolbox.dev/documentation/connect-to/mcp-client/",
     "source": "https://github.com/googleapis/mcp-toolbox/blob/main/README.md",
-    "checked_at": "2026-11-16",
+    "checked_at": "2026-12-29",
     "note": "Comando de entrada seleccionado y presente en la fuente revisada; consulta la instalación completa y sus requisitos. No se ha ejecutado este proyecto."
    },
    "first_step": "Prepara el servidor y sus dependencias siguiendo la configuración del README.",
@@ -136331,13 +136334,13 @@
     }
    ],
    "first_try": {
-    "action": "Prepara un tools.yaml contra una base de prueba, arranca el servidor y regístralo en tu cliente MCP.",
-    "success": "El cliente lista las herramientas y una consulta de solo lectura devuelve filas de la base de prueba.",
+    "action": "Configura tools.yaml para una copia local de una base ficticia. Usa MCP Inspector para listar las herramientas y elige una consulta de lectura.",
+    "success": "La herramienta devuelve las filas ficticias esperadas y la base conserva su contenido",
     "execution": "proposed_not_executed"
    },
    "editorial_review": {
     "status": "source_reviewed",
-    "checked_at": "2026-11-16",
+    "checked_at": "2026-12-29",
     "source": "https://github.com/googleapis/mcp-toolbox/blob/main/README.md",
     "source_blob_sha": "c79e406067d56b2f053a885521f783e156036e3e",
     "previous_category": [
@@ -136345,7 +136348,7 @@
      "servidores"
     ],
     "category_verdict": "confirmed",
-    "note": "El servidor aporta herramientas a un cliente MCP; el cliente aporta el modelo. Revisar los servicios que usa cada herramienta.",
+    "note": "Fuente oficial consultada el 29 de diciembre: Google incluye Antigravity entre los clientes MCP. La revisión es documental y no se probó una sesión de Antigravity.",
     "checks": [
      "identity",
      "category",
@@ -205546,7 +205549,8 @@
    "combines_with": [
     "biome",
     "vitest",
-    "pre-commit"
+    "pre-commit",
+    "bun"
    ],
    "alternatives": [],
    "repo": "https://github.com/webpro-nl/knip",
@@ -205668,6 +205672,12 @@
      "id": "pre-commit",
      "motivo": "Ejecuta verificaciones acordadas en el repositorio una vez que el informe tenga pocos falsos positivos.",
      "orden_instalacion": "Ajusta el análisis de Knip con datos de prueba antes de añadirlo al flujo de Git."
+    },
+    {
+     "id": "bun",
+     "motivo": "Combinación recíproca: Bun lo enlaza como «Localiza dependencias y exportaciones sin uso después de revisar los scripts».",
+     "orden_instalacion": "Orden indicado desde Bun: sin orden específico",
+     "reciproca_de": "bun"
     }
    ],
    "descripcion_fuentes": [
@@ -210380,6 +210390,393 @@
     ],
     "origen": "auto",
     "auto": 2
+   }
+  },
+  "bun": {
+   "name": "Bun",
+   "cat": 7,
+   "sub": "calidad",
+   "desc": "Ejecuta JavaScript y TypeScript y reúne pruebas, análisis de código, formato y revisión de tipos en una misma herramienta de terminal.",
+   "how": "El ejecutable ofrece comandos separados para ejecutar pruebas, revisar reglas y tipos y aplicar un formato uniforme. Puedes introducir un comando cada vez y comparar el resultado con tus scripts actuales.",
+   "install": "Sigue la instalación y el ejemplo mínimo en https://github.com/oven-sh/bun/blob/main/README.md",
+   "cases": [
+    "Probar que un cálculo de totales con datos inventados devuelve el mismo importe antes y después de un cambio.",
+    "Comprobar el formato de un proyecto web en una rama de prueba sin reescribir los archivos."
+   ],
+   "stack": "Rust, Cargo.toml, package.json",
+   "choose_if": "Tu objetivo encaja con estos ejemplos: Probar que un cálculo de totales con datos inventados devuelve el mismo importe antes y después de un cambio.; Comprobar el formato de un proyecto web en una rama de prueba sin reescribir los archivos.",
+   "avoid_if": "Conserva tu entorno actual si dependes de una extensión o regla sin equivalente comprobado en Bun.",
+   "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. El motor no garantiza equivalencia completa con tu configuración de Jest, Vitest, ESLint o Prettier. Los avisos de Bun consultados indican correcciones en 1.4.4 y 1.4.5. Revisa avisos vigentes y las licencias de las bibliotecas incluidas si vas a redistribuir el binario.",
+   "combines_with": [
+    "playwright",
+    "knip",
+    "pre-commit"
+   ],
+   "alternatives": [],
+   "repo": "https://github.com/oven-sh/bun",
+   "homepage": "https://bun.com",
+   "license": "MIT",
+   "lang": "Rust",
+   "updated": "2026-12-29",
+   "doc": "human/fichas/bun.md",
+   "access": {
+    "api": "not_required",
+    "local_model": "not_applicable",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "scope": "Herramientas locales para proyectos JavaScript y TypeScript.",
+    "api_note": "El ejecutable funciona sin clave de IA. Instalar dependencias de un proyecto puede requerir red y, para registros privados, sus propias credenciales.",
+    "subscription_note": "Claude Code, Codex y Antigravity pueden ayudarte a preparar pruebas y ejecutar una CLI cuando tengan permiso de terminal. Bun no usa sus planes para funcionar.",
+    "local_note": "Las comprobaciones se ejecutan en el equipo sin un modelo.",
+    "cost_note": "El binario y el primer ejercicio son gratuitos. El alojamiento, los registros privados y otros servicios tienen condiciones propias.",
+    "hardware_note": "Windows, macOS o Linux en las arquitecturas admitidas. El ZIP para Windows no exige Node.js para el ejercicio.",
+    "checked_at": "2026-12-29",
+    "review": "documented",
+    "sources": [
+     "https://github.com/oven-sh/bun/blob/main/README.md",
+     "https://github.com/oven-sh/bun/releases/tag/bun-v1.5.0",
+     "https://bun.com/blog/bun-v1.5",
+     "https://bun.com/docs/installation",
+     "https://bun.com/docs/test",
+     "https://bun.com/docs/lint",
+     "https://bun.com/docs/runtime/check",
+     "https://bun.com/docs/format",
+     "https://github.com/oven-sh/bun/blob/bun-v1.5.0/LICENSE.md",
+     "https://github.com/oven-sh/bun/security/advisories"
+    ],
+    "mode": "software",
+    "source_blob_sha": "59c54adabd9da252b7bd9959680bc08592202092"
+   },
+   "getting_started": {
+    "kind": "cli",
+    "audience": "developer",
+    "prerequisites": [
+     "Un binario oficial de Bun para tu sistema, una terminal y una carpeta de prueba."
+    ],
+    "steps": [
+     "Abre la guía oficial de instalación y elige tu sistema. Para repetir esta revisión, descarga el binario 1.5.0 apropiado para tu equipo desde GitHub Releases, compáralo con SHASUMS256.txt y descomprime el archivo en una carpeta tuya.",
+     "Comprueba la versión con bun --version. Si no está en PATH, abre la carpeta donde quedó el ejecutable e invócalo por su ruta.",
+     "En una carpeta vacía, sigue Run tests en la guía Test runner. Pon una suma sencilla dentro de la prueba y ejecuta bun test. Cambia el resultado esperado para ver cómo se detecta una regresión.",
+     "En tu propio proyecto, registra primero qué comprueban los scripts actuales. En una rama de prueba usa bun lint, bun check y bun fmt --check. Conserva las herramientas que detecten casos que aún necesites."
+    ],
+    "command": "bun test",
+    "command_status": "documented",
+    "entry_url": "https://bun.com/docs/installation",
+    "source": "https://bun.com/docs/test",
+    "checked_at": "2026-12-29",
+    "note": "El comando ejecuta las pruebas de la carpeta. El primer ejercicio se comprobó con Bun 1.5.0 en Windows x64."
+   },
+   "first_step": "Abre la guía oficial de instalación y elige tu sistema. Para repetir esta revisión, descarga el binario 1.5.0 apropiado para tu equipo desde GitHub Releases, compáralo con SHASUMS256.txt y descomprime el archivo en una carpeta tuya.",
+   "sources": {
+    "readme_blob_sha": "59c54adabd9da252b7bd9959680bc08592202092",
+    "root_tree_sha": "dab3439b11934ae6b0d43a7aa57f18eb7a420723",
+    "readme_url": "https://github.com/oven-sh/bun/blob/main/README.md",
+    "github_checked": "2026-12-29",
+    "collection": "altas-drive-2026-12-29"
+   },
+   "why": "Usos propuestos: Probar que un cálculo de totales con datos inventados devuelve el mismo importe antes y después de un cambio.; Comprobar el formato de un proyecto web en una rama de prueba sin reescribir los archivos..",
+   "models": "El ejecutable funciona sin clave de IA. Instalar dependencias de un proyecto puede requerir red y, para registros privados, sus propias credenciales.",
+   "source_archived": false,
+   "practical_examples": [
+    {
+     "scenario": "Probar que un cálculo de totales con datos inventados devuelve el mismo importe antes y después de un cambio.",
+     "status": "illustrative"
+    },
+    {
+     "scenario": "Comprobar el formato de un proyecto web en una rama de prueba sin reescribir los archivos.",
+     "status": "illustrative"
+    }
+   ],
+   "first_try": {
+    "action": "Crea una prueba mínima con la guía oficial y ejecuta bun test desde la carpeta del ejemplo.",
+    "success": "La prueba pasa con el resultado correcto. Con un resultado esperado incorrecto, falla e indica la diferencia",
+    "execution": "proposed_not_executed"
+   },
+   "editorial_review": {
+    "status": "source_reviewed",
+    "checked_at": "2026-12-29",
+    "source": "https://github.com/oven-sh/bun/blob/main/README.md",
+    "source_blob_sha": "59c54adabd9da252b7bd9959680bc08592202092",
+    "previous_category": [
+     7,
+     "calidad"
+    ],
+    "category_verdict": "confirmed",
+    "note": "Probé el binario oficial Windows x64 de Bun 1.5.0 después de verificar SHA-256. Pasaron la prueba, el análisis y la comprobación de formato y tipos. Una asignación con tipo incorrecto produjo TS2322.",
+    "checks": [
+     "identity",
+     "category",
+     "examples",
+     "installation_source",
+     "api_costs",
+     "claude_code",
+     "codex",
+     "antigravity",
+     "local_model"
+    ],
+    "installation_tested": false
+   },
+   "que_es": "Un entorno de ejecución y un conjunto de herramientas de desarrollo para proyectos JavaScript y TypeScript. Desde la versión 1.5 incluye verificador de tipos, linter y formateador.",
+   "que_hace": "Ejecuta programas, instala paquetes y permite comprobar pruebas, reglas, tipos y formato desde una terminal.",
+   "como_lo_hace": "Usa JavaScriptCore para ejecutar código. El ejecutor busca archivos de prueba y los demás comandos leen la configuración de formato, reglas o tipos de cada proyecto.",
+   "combina_con": [
+    {
+     "id": "playwright",
+     "motivo": "Añade pruebas de navegación real para complementar las comprobaciones de código."
+    },
+    {
+     "id": "knip",
+     "motivo": "Localiza dependencias y exportaciones sin uso después de revisar los scripts."
+    },
+    {
+     "id": "pre-commit",
+     "motivo": "Ejecuta verificaciones acotadas antes de confirmar un cambio."
+    }
+   ],
+   "descripcion_fuentes": [
+    "https://github.com/oven-sh/bun/releases/tag/bun-v1.5.0",
+    "https://bun.com/blog/bun-v1.5",
+    "https://bun.com/docs/installation",
+    "https://bun.com/docs/test",
+    "https://bun.com/docs/lint",
+    "https://bun.com/docs/runtime/check",
+    "https://bun.com/docs/format",
+    "https://github.com/oven-sh/bun/blob/bun-v1.5.0/LICENSE.md",
+    "https://github.com/oven-sh/bun/security/advisories"
+   ],
+   "descripcion_revision": {
+    "batch": "altas-drive-2026-12-29",
+    "checked_at": "2026-12-29",
+    "status": "source_reviewed",
+    "installation_tested": false
+   },
+   "descripcion_github": {
+    "name_with_owner": "oven-sh/bun",
+    "archived": false,
+    "pushed_at": "2026-12-29",
+    "license": "NOASSERTION",
+    "primary_language": "Rust",
+    "checked_at": "2026-12-29",
+    "latest_release": "bun-v1.5.0 (2026-12-18)"
+   },
+   "calidad": {
+    "puntuacion": 59.9,
+    "ejes": {
+     "adopcion": 18.0,
+     "mantenimiento": 14.4,
+     "madurez": 10.0,
+     "licencia": 5.0,
+     "respaldo": 8.0,
+     "seguridad": 2.5,
+     "encaje": 2.0
+    },
+    "licencia": "desconocida",
+    "notas": [
+     "Sin OpenSSF Scorecard publicado: seguridad neutral"
+    ],
+    "fecha": "2026-12-29"
+   },
+   "complejidad_detalle": {
+    "nivel": 1,
+    "nombre": "Básico",
+    "motivos": [
+     "preparación sencilla"
+    ],
+    "origen": "auto",
+    "auto": 1
+   }
+  },
+  "a2a": {
+   "name": "Agent2Agent (A2A)",
+   "cat": 22,
+   "sub": "infra",
+   "desc": "Define un protocolo abierto para que agentes de aplicaciones distintas se descubran, intercambien mensajes y comuniquen el estado de sus tareas.",
+   "how": "Un agente describe sus capacidades en una tarjeta. Un cliente compatible descubre su interfaz, envía un mensaje y recibe el estado y el resultado según lo que admita el servidor.",
+   "install": "Sigue la instalación y el ejemplo mínimo en https://github.com/a2aproject/A2A/blob/main/README.md",
+   "cases": [
+    "Enviar un mensaje de prueba desde un cliente local a un agente que confirma que lo recibió.",
+    "Consultar la tarjeta y el estado de un agente ficticio que genera un resumen de un catálogo."
+   ],
+   "stack": "Shell",
+   "choose_if": "Tu objetivo encaja con estos ejemplos: Enviar un mensaje de prueba desde un cliente local a un agente que confirma que lo recibió.; Consultar la tarjeta y el estado de un agente ficticio que genera un resumen de un catálogo.",
+   "avoid_if": "Si tu aplicación solo necesita ejecutar herramientas desde un cliente, empieza por un servidor MCP.",
+   "limits": "Revisar la versión, la licencia y los requisitos del README. La revisión es documental y no acredita una instalación ejecutada. El ejemplo escucha solo en la interfaz local. Antes de habilitar una red, revisa autenticación, autorización y datos de la tarjeta y los mensajes.",
+   "combines_with": [
+    "adk-python",
+    "langgraph",
+    "fastmcp"
+   ],
+   "alternatives": [],
+   "repo": "https://github.com/a2aproject/A2A",
+   "homepage": "https://a2a-protocol.org/",
+   "license": "Apache-2.0",
+   "lang": "Shell",
+   "updated": "2026-12-29",
+   "doc": "human/fichas/a2a.md",
+   "access": {
+    "api": "not_required",
+    "local_model": "not_applicable",
+    "claude_code": "not_documented",
+    "codex": "not_documented",
+    "antigravity": "not_documented",
+    "cost": "no_model_fee",
+    "hardware": "ordinary",
+    "scope": "Especificación y demostración local Hello World en Python.",
+    "api_note": "La demostración devuelve un texto fijo sin credenciales ni llamadas a un proveedor de IA. Cada agente real decide cómo genera su respuesta.",
+    "subscription_note": "No se requiere una suscripción de Claude Code, Codex ni Antigravity. Puedes usar uno para ayudarte a configurar el ejemplo. Las integraciones requieren un cliente o un servidor A2A y se revisan por separado.",
+    "local_note": "El ejemplo no carga modelos. Un agente implementado detrás del protocolo puede elegir su motor.",
+    "cost_note": "La especificación, el SDK y la prueba local se pueden usar gratis. Un agente externo o su alojamiento pueden tener costes propios.",
+    "hardware_note": "Python 3.10 o posterior, dos terminales y puerto local 9999 libre. La demostración no usa GPU.",
+    "checked_at": "2026-12-29",
+    "review": "documented",
+    "sources": [
+     "https://github.com/a2aproject/A2A/blob/main/README.md",
+     "https://github.com/a2aproject/A2A/releases/tag/v1.0.1",
+     "https://github.com/a2aproject/a2a-samples/tree/81e5f1bec7f6e47ff3e48ad4c3d405479337e002/samples/python/agents/helloworld",
+     "https://github.com/a2aproject/a2a-python/releases/tag/v1.4.1",
+     "https://a2a-protocol.org/latest/specification/",
+     "https://github.com/a2aproject/a2a-python/security/advisories"
+    ],
+    "mode": "reference",
+    "source_blob_sha": "d7c621c669e2c2961b9ecff27c79a466680e3084"
+   },
+   "getting_started": {
+    "kind": "cli",
+    "audience": "developer",
+    "prerequisites": [
+     "Python 3.10 o posterior, un entorno virtual y una copia del ejemplo Hello World."
+    ],
+    "steps": [
+     "Abre el ejemplo Hello World Agent enlazado. Prepara Python 3.10 o posterior, descarga ese ejemplo del repositorio oficial y abre su carpeta samples/python/agents/helloworld.",
+     "Crea un entorno virtual y actívalo en las dos terminales. Para repetir la revisión, instala en ese entorno a2a-sdk[http-server] en la versión 1.4.1, uvicorn y pytest. El archivo de requisitos del ejemplo fija una versión anterior del SDK.",
+     "En la primera terminal usa python __main__.py. El ejemplo escucha en 127.0.0.1:9999. En la segunda usa python test_client.py para leer la tarjeta y enviar un texto de prueba.",
+     "Comprueba el estado completado y el texto devuelto. Al terminar, detén la primera terminal con Ctrl+C. Mantén la muestra en 127.0.0.1 y usa solo datos ficticios."
+    ],
+    "command": "python __main__.py",
+    "command_status": "documented",
+    "entry_url": "https://github.com/a2aproject/a2a-samples/tree/81e5f1bec7f6e47ff3e48ad4c3d405479337e002/samples/python/agents/helloworld",
+    "source": "https://github.com/a2aproject/a2a-samples/tree/81e5f1bec7f6e47ff3e48ad4c3d405479337e002/samples/python/agents/helloworld",
+    "checked_at": "2026-12-29",
+    "note": "El ejemplo abre el puerto local 9999. Se revisó con el SDK Python 1.4.1 sin credenciales."
+   },
+   "first_step": "Abre el ejemplo Hello World Agent enlazado. Prepara Python 3.10 o posterior, descarga ese ejemplo del repositorio oficial y abre su carpeta samples/python/agents/helloworld.",
+   "sources": {
+    "readme_blob_sha": "d7c621c669e2c2961b9ecff27c79a466680e3084",
+    "root_tree_sha": "bdd9c9edfaeb11c33714fee059bd73c65ddda4d9",
+    "readme_url": "https://github.com/a2aproject/A2A/blob/main/README.md",
+    "github_checked": "2026-12-29",
+    "collection": "altas-drive-2026-12-29"
+   },
+   "why": "Usos propuestos: Enviar un mensaje de prueba desde un cliente local a un agente que confirma que lo recibió.; Consultar la tarjeta y el estado de un agente ficticio que genera un resumen de un catálogo..",
+   "models": "La demostración devuelve un texto fijo sin credenciales ni llamadas a un proveedor de IA. Cada agente real decide cómo genera su respuesta.",
+   "source_archived": false,
+   "practical_examples": [
+    {
+     "scenario": "Enviar un mensaje de prueba desde un cliente local a un agente que confirma que lo recibió.",
+     "status": "illustrative"
+    },
+    {
+     "scenario": "Consultar la tarjeta y el estado de un agente ficticio que genera un resumen de un catálogo.",
+     "status": "illustrative"
+    }
+   ],
+   "first_try": {
+    "action": "Arranca el servidor Hello World y ejecuta el cliente del ejemplo en otra terminal.",
+    "success": "El cliente muestra la tarjeta Hello World Agent y el resultado de la tarea con el texto enviado",
+    "execution": "proposed_not_executed"
+   },
+   "editorial_review": {
+    "status": "source_reviewed",
+    "checked_at": "2026-12-29",
+    "source": "https://github.com/a2aproject/A2A/blob/main/README.md",
+    "source_blob_sha": "d7c621c669e2c2961b9ecff27c79a466680e3084",
+    "previous_category": [
+     22,
+     "infra"
+    ],
+    "category_verdict": "confirmed",
+    "note": "El ejemplo oficial Hello World se ejecutó en Windows con Python 3.13 y a2a-sdk 1.4.1. La prueba del cliente pasó y cubrió descubrimiento de la tarjeta y respuestas con y sin streaming.",
+    "checks": [
+     "identity",
+     "category",
+     "examples",
+     "installation_source",
+     "api_costs",
+     "claude_code",
+     "codex",
+     "antigravity",
+     "local_model"
+    ],
+    "installation_tested": false
+   },
+   "que_es": "La especificación abierta Agent2Agent para comunicar aplicaciones que exponen agentes mediante una interfaz compartida.",
+   "que_hace": "Describe cómo descubrir un agente, enviarle mensajes y recibir estados, actualizaciones y resultados de una tarea.",
+   "como_lo_hace": "Usa tarjetas de agente, mensajes y tareas con formatos comunes. El ejemplo Hello World usa una interfaz JSON-RPC en la interfaz local del propio equipo.",
+   "combina_con": [
+    {
+     "id": "adk-python",
+     "motivo": "Construye un agente que puedas exponer mediante la integración A2A documentada por ADK."
+    },
+    {
+     "id": "langgraph",
+     "motivo": "Organiza los pasos de tu agente antes de exponerlo mediante una interfaz A2A compatible."
+    },
+    {
+     "id": "fastmcp",
+     "motivo": "Prepara las herramientas del agente con MCP y reserva A2A para los mensajes entre agentes."
+    }
+   ],
+   "descripcion_fuentes": [
+    "https://github.com/a2aproject/A2A/releases/tag/v1.0.1",
+    "https://github.com/a2aproject/a2a-samples/tree/81e5f1bec7f6e47ff3e48ad4c3d405479337e002/samples/python/agents/helloworld",
+    "https://github.com/a2aproject/a2a-python/releases/tag/v1.4.1",
+    "https://a2a-protocol.org/latest/specification/",
+    "https://github.com/a2aproject/a2a-python/security/advisories"
+   ],
+   "descripcion_revision": {
+    "batch": "altas-drive-2026-12-29",
+    "checked_at": "2026-12-29",
+    "status": "source_reviewed",
+    "installation_tested": false
+   },
+   "descripcion_github": {
+    "name_with_owner": "a2aproject/A2A",
+    "archived": false,
+    "pushed_at": "2026-12-16",
+    "license": "Apache-2.0",
+    "primary_language": "Shell",
+    "checked_at": "2026-12-29",
+    "latest_release": "v1.0.1 (2026-05-28)"
+   },
+   "calidad": {
+    "puntuacion": 60.0,
+    "ejes": {
+     "adopcion": 15.9,
+     "mantenimiento": 8.2,
+     "madurez": 8.3,
+     "licencia": 15.0,
+     "respaldo": 8.0,
+     "seguridad": 2.5,
+     "encaje": 2.0
+    },
+    "licencia": "osi_permisiva",
+    "notas": [
+     "Adopción: sin dato de descargas_mes (se reparte el peso)",
+     "Sin OpenSSF Scorecard publicado: seguridad neutral"
+    ],
+    "fecha": "2026-12-29"
+   },
+   "complejidad_detalle": {
+    "nivel": 2,
+    "nombre": "Intermedio",
+    "motivos": [
+     "la prueba guiada requiere un entorno virtual de Python y conectar un cliente con un servidor local"
+    ],
+    "origen": "manual",
+    "auto": 1
    }
   }
  },

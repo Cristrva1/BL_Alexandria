@@ -6,6 +6,8 @@ La fecha es la primera aparición del repo en el historial de esta biblioteca. N
 
 | Añadido | Repo | Qué hace | Acceso básico |
 |---|---|---|---|
+| 2026-12-29 | [Bun](fichas/bun.md) | Ejecuta JavaScript y TypeScript y reúne pruebas, análisis de código, formato y revisión de tipos en una misma herramienta de terminal. | Sin clave propia de API de IA en la ruta básica |
+| 2026-12-29 | [Agent2Agent (A2A)](fichas/a2a.md) | Define un protocolo abierto para que agentes de aplicaciones distintas se descubran, intercambien mensajes y comuniquen el estado de sus tareas. | Sin clave propia de API de IA en la ruta básica |
 | 2026-12-26 | [Knowledge Compiler](fichas/knowledge-compiler.md) | Organiza notas y documentos en una biblioteca Markdown que puedes buscar, recorrer como grafo y contrastar con sus fuentes originales. | API de IA opcional |
 | 2026-12-26 | [A2UI](fichas/a2ui.md) | Convierte JSON en componentes de interfaz para que un agente muestre formularios y tarjetas interactivas dentro de una aplicación. | API de IA opcional |
 | 2026-12-24 | [NVIDIA AutoFA](fichas/nvidia-autofa.md) | Examina ejecuciones de agentes que ya terminaron y organiza el informe para distinguir fallos del modelo, de la prueba y del sistema que lo coordina. | API de IA opcional |

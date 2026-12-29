@@ -22,6 +22,12 @@
      "id": "pre-commit",
      "motivo": "Ejecuta verificaciones acordadas en el repositorio una vez que el informe tenga pocos falsos positivos.",
      "orden_instalacion": "Ajusta el análisis de Knip con datos de prueba antes de añadirlo al flujo de Git."
+    },
+    {
+     "id": "bun",
+     "motivo": "Combinación recíproca: Bun lo enlaza como «Localiza dependencias y exportaciones sin uso después de revisar los scripts».",
+     "orden_instalacion": "Orden indicado desde Bun: sin orden específico",
+     "reciproca_de": "bun"
     }
    ],
    "fuentes": [

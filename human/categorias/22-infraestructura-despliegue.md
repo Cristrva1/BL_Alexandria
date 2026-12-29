@@ -4,7 +4,7 @@
 
 Sandboxes, herramientas de ejecución, backend y alojamiento. Son piezas de infraestructura: separa el coste del servidor, los servicios conectados y las llamadas al modelo.
 
-32 repos · 4 secciones
+33 repos · 4 secciones
 
 ## Puntos de partida
 
@@ -17,7 +17,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 
 ## Secciones
 
-- [Infraestructura: sandboxes, herramientas y protocolos](#infraestructura-sandboxes-herramientas-y-protocolos) — 13 repos
+- [Infraestructura: sandboxes, herramientas y protocolos](#infraestructura-sandboxes-herramientas-y-protocolos) — 14 repos
 - [Dominios y recursos de infraestructura](#dominios-y-recursos-de-infraestructura) — 2 repos
 - [Redes y transporte](#redes-y-transporte) — 7 repos
 - [Alojamiento y backend](#alojamiento-y-backend) — 10 repos
@@ -29,6 +29,7 @@ Opciones editoriales para empezar a comparar. Elige por tu objetivo y acceso; no
 | [Composio](../fichas/composio.md) | Plataforma de integraciones con autenticación gestionada para que tus agentes actúen en apps reales. | Tu objetivo encaja con estos ejemplos: Conectar un agente a un CRM; Explorar herramientas de consulta de un servicio | Sin clave propia de API de IA en la ruta básica |
 | [E2B](../fichas/e2b.md) | Sandboxes aislados en la nube para que tus agentes ejecuten código y usen herramientas. | Tu objetivo encaja con estos ejemplos: Ejecutar código aislado de una app; Preparar un entorno temporal para un agente | Sin clave propia de API de IA en la ruta básica |
 | [claude-task-master](../fichas/claude-task-master.md) | Sistema de gestión de tareas con IA que prepara y organiza trabajo de desarrollo mediante CLI y servidor MCP. | Tu objetivo encaja con estos ejemplos: Descomponer un proyecto web; Revisar orden y dependencias de tareas | API de IA opcional |
+| [Agent2Agent (A2A)](../fichas/a2a.md) | Define un protocolo abierto para que agentes de aplicaciones distintas se descubran, intercambien mensajes y comuniquen el estado de sus tareas. | Tu objetivo encaja con estos ejemplos: Enviar un mensaje de prueba desde un cliente local a un agente que confirma que lo recibió.; Consultar la tarjeta y el estado de un agente ficticio que genera un resumen de un catálogo. | Sin clave propia de API de IA en la ruta básica |
 | [agent-desktop](../fichas/agent-desktop.md) | CLI y biblioteca que permiten a un agente leer el árbol de accesibilidad y operar aplicaciones de escritorio. | Tu objetivo encaja con estos ejemplos: Inspeccionar una app de escritorio propia; Preparar una prueba de interfaz | Sin clave propia de API de IA en la ruta básica |
 | [NemoClaw](../fichas/nemoclaw.md) | Stack de referencia de NVIDIA para ejecutar agentes como OpenClaw o Hermes de forma más segura en sandboxes. | Tu objetivo encaja con estos ejemplos: Estudiar aislamiento para OpenClaw; Comparar políticas de ejecución de agentes | Depende de la ruta elegida |
 | [Kiri](../fichas/kiri.md) | Ejecuta contenedores de desarrollo y permite verlos desde una aplicación de escritorio que crea su propio contexto de Docker. | Tu objetivo encaja con estos ejemplos: Arrancar un contenedor de demostración sin montar carpetas personales.; Comprobar que un proyecto de ejemplo usa el contexto de Kiri en lugar del de Docker habitual. | Sin clave propia de API de IA en la ruta básica |

@@ -1,7 +1,7 @@
 {
  "$schema_version": "1.2",
  "meta": {
-  "title": "Índice IA — 1002 repos curados de IA, automatización y herramientas",
+  "title": "Índice IA — 1004 repos curados de IA, automatización y herramientas",
   "purpose": "Que una persona o un agente elija repos útiles con bajo gasto de tokens. Empieza por AGENTS.md.",
   "how_to_use": [
    "1. Lee solo este JSON. Filtra por cat/sub/tags/role/exec/setup/prov y la frase one.",
@@ -171,7 +171,7 @@
     ]
    }
   ],
-  "updated": "2026-12-26",
+  "updated": "2026-12-29",
   "local_inventory": {
    "checked_at": "2026-11-14",
    "status": "library_deleted_by_user",
@@ -445,7 +445,7 @@
    "title": "Entender código y comprobar su calidad",
    "desc": "Índices de código, análisis, calidad, benchmarks y herramientas de desarrollo. Empieza por comprender el proyecto y después elige qué comprobaciones necesitas.",
    "file": "human/categorias/07-inteligencia-de-c-digo-datos-entrenamiento.md",
-   "count": 33,
+   "count": 34,
    "subs": [
     {
      "key": "codigo",
@@ -897,7 +897,7 @@
      "title": "Alojamiento y backend"
     }
    ],
-   "count": 32
+   "count": 33
   },
   {
    "num": 23,
@@ -28059,7 +28059,8 @@
    "routes": [
     "no_api",
     "claude",
-    "codex"
+    "codex",
+    "antigravity"
    ],
    "puntuacion": 64,
    "complejidad": 2
@@ -42483,6 +42484,87 @@
     "antigravity",
     "api"
    ],
+   "complejidad": 2
+  },
+  {
+   "id": "bun",
+   "name": "Bun",
+   "cat": 7,
+   "sub": "calidad",
+   "role": "runtime",
+   "exec": "local",
+   "setup": "easy",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "JavaScript",
+    "TypeScript",
+    "pruebas unitarias",
+    "formato",
+    "lint",
+    "runtime"
+   ],
+   "stars": 97646,
+   "gh": "oven-sh/bun",
+   "lib": false,
+   "pick": false,
+   "one": "Ejecuta JavaScript y TypeScript y reúne pruebas, análisis de código, formato y revisión de tipos en una misma herramienta de terminal.",
+   "alt": [],
+   "doc": "human/fichas/bun.md",
+   "github_id": 357728969,
+   "lang": "Rust",
+   "license": "MIT",
+   "added_at": "2026-12-29",
+   "github_checked": "2026-12-29",
+   "goals": [
+    "programar",
+    "web"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api"
+   ],
+   "puntuacion": 60,
+   "complejidad": 1
+  },
+  {
+   "id": "a2a",
+   "name": "Agent2Agent (A2A)",
+   "cat": 22,
+   "sub": "infra",
+   "role": "directory",
+   "exec": "local",
+   "setup": "medium",
+   "mcp": false,
+   "prov": [],
+   "tags": [
+    "agentes",
+    "interoperabilidad",
+    "protocolo",
+    "Python"
+   ],
+   "stars": 27113,
+   "gh": "a2aproject/A2A",
+   "lib": false,
+   "pick": false,
+   "one": "Define un protocolo abierto para que agentes de aplicaciones distintas se descubran, intercambien mensajes y comuniquen el estado de sus tareas.",
+   "alt": [],
+   "doc": "human/fichas/a2a.md",
+   "github_id": 954873280,
+   "lang": "Shell",
+   "license": "Apache-2.0",
+   "added_at": "2026-12-29",
+   "github_checked": "2026-12-29",
+   "goals": [
+    "agentes",
+    "aprender"
+   ],
+   "source_archived": false,
+   "routes": [
+    "no_api",
+    "reference"
+   ],
+   "puntuacion": 60,
    "complejidad": 2
   }
  ],

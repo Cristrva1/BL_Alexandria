@@ -37,6 +37,12 @@ Python 3.11+ (`pip install google-adk`). Incluye ADK Web para desarrollar y se d
 | [Awesome LLM Apps](awesome-llm-apps.md) | Combinación recíproca: Awesome LLM Apps lo enlaza como «Framework de Google usado en otras plantillas (citado en el README)». | Orden indicado desde Awesome LLM Apps: Instálalo en el entorno de la plantilla correspondiente. |
 | [gemini-skills](gemini-skills.md) | Combinación recíproca: gemini-skills lo enlaza como «Construir agentes sobre la API de Gemini con el ADK (combinación por arquitectura)». | Orden indicado desde gemini-skills: Independientes. |
 
+## Usado por
+
+Repos que lo citan en sus combinaciones sin que figuren arriba (1). La lista se genera automáticamente; el motivo está en la ficha de cada uno.
+
+[Agent2Agent (A2A)](a2a.md)
+
 **Notas:** Alternativas (elige una): langgraph, openai-agents-python. Se quitó gemini-cli: no es una integración.
 
 Estado en GitHub: activo · último push 2026-11-14 · última versión publicada v2.14.1 (2026-11-12) · licencia declarada Apache-2.0 (consultado el 2026-11-15).

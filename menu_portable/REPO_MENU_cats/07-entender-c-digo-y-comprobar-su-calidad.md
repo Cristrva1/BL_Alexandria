@@ -93,6 +93,36 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `pre-commit`, `tailwindcss`, `claude-code`, `knip`
 
+## `bun`
+role=runtime · exec=local · setup=easy · mcp=False · prov=— · tags=JavaScript,TypeScript,pruebas unitarias,formato,lint,runtime
+
+**Qué es:** Ejecuta JavaScript y TypeScript y reúne pruebas, análisis de código, formato y revisión de tipos en una misma herramienta de terminal.
+**Stack:** Rust, Cargo.toml, package.json
+**Acceso y costes:**
+- API de IA: Sin clave propia de API de IA en la ruta básica. El ejecutable funciona sin clave de IA. Instalar dependencias de un proyecto puede requerir red y, para registros privados, sus propias credenciales.
+- Claude Code: Integración no documentada
+- Codex: Integración no documentada
+- Antigravity: Integración no documentada
+- Modelos locales: La función básica no necesita un modelo. Las comprobaciones se ejecutan en el equipo sin un modelo.
+- Coste: Sin pago a un modelo en la ruta básica. El binario y el primer ejercicio son gratuitos. El alojamiento, los registros privados y otros servicios tienen condiciones propias.
+- Equipo: Equipo normal; revisar dependencias. Windows, macOS o Linux en las arquitecturas admitidas. El ZIP para Windows no exige Node.js para el ejercicio.
+**Repo:** https://github.com/oven-sh/bun
+
+**Instalación** [+]:
+
+```
+bun test
+```
+
+_Comando documentado en la fuente revisada; no equivale a una prueba de instalación._
+
+**Elige si:** Tu objetivo encaja con estos ejemplos: Probar que un cálculo de totales con datos inventados devuelve el mismo importe antes y después de un cambio.; Comprobar el formato de un proyecto web en una rama de prueba sin reescribir los archivos.
+**Evita si:** Conserva tu entorno actual si dependes de una extensión o regla sin equivalente comprobado en Bun.
+**Primera prueba propuesta:** Crea una prueba mínima con la guía oficial y ejecuta bun test desde la carpeta del ejemplo.
+**Qué comprobar:** La prueba pasa con el resultado correcto. Con un resultado esperado incorrecto, falla e indica la diferencia
+Revisión documental individual; instalación no ejecutada por Alexandría.
+**Combina con:** `playwright`, `knip`, `pre-commit`
+
 ## `cli`
 role=app · exec=cloud · setup=easy · mcp=False · prov=— · tags=code,go
 
@@ -430,7 +460,7 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 **Primera prueba propuesta:** Analiza una carpeta con dos archivos JavaScript. Deja el auxiliar sin importar y repite después de utilizarlo desde la entrada.
 **Qué comprobar:** Knip señala el auxiliar en la primera ejecución y deja de señalarlo en la segunda.
 Revisión documental individual; instalación no ejecutada por Alexandría.
-**Combina con:** `biome`, `vitest`, `pre-commit`
+**Combina con:** `biome`, `vitest`, `pre-commit`, `bun`
 
 ## `lazygit`
 role=app · exec=local · setup=easy · mcp=False · prov=— · tags=cli,go,git,terminal

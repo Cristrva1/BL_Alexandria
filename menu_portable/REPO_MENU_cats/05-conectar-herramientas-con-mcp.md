@@ -556,7 +556,7 @@ role=runtime · exec=local · setup=medium · mcp=True · prov=— · tags=mcp,g
 - API de IA: Sin clave propia de API de IA en la ruta básica. El servidor aporta herramientas a un cliente MCP; el cliente aporta el modelo. Revisar los servicios que usa cada herramienta.
 - Claude Code: Herramienta MCP para el agente
 - Codex: Herramienta MCP para el agente
-- Antigravity: Integración no documentada
+- Antigravity: Herramienta MCP para el agente
 - Modelos locales: La función básica no necesita un modelo. La función básica no depende de un modelo de lenguaje. No se presenta como un asistente de IA autónomo.
 - Coste: Consumo del agente que ya utilizas. El modelo se consume en el cliente MCP. Programas, licencias y servicios conectados pueden tener requisitos y tarifas independientes.
 - Equipo: Equipo normal; revisar dependencias. Comprueba sistema operativo, memoria, disco y dependencias de la distribución elegida.
@@ -572,8 +572,8 @@ _Comando documentado en la fuente revisada; no equivale a una prueba de instalac
 
 **Elige si:** Tu objetivo encaja con estos ejemplos: consultar y explorar el esquema de una base PostgreSQL desde tu agente de código; dar a un agente en producción consultas parametrizadas en lugar de SQL libre
 **Evita si:** necesitas un producto autónomo y esta pieza requiere un cliente MCP
-**Primera prueba propuesta:** Prepara un tools.yaml contra una base de prueba, arranca el servidor y regístralo en tu cliente MCP.
-**Qué comprobar:** El cliente lista las herramientas y una consulta de solo lectura devuelve filas de la base de prueba.
+**Primera prueba propuesta:** Configura tools.yaml para una copia local de una base ficticia. Usa MCP Inspector para listar las herramientas y elige una consulta de lectura.
+**Qué comprobar:** La herramienta devuelve las filas ficticias esperadas y la base conserva su contenido
 Revisión documental individual; instalación no ejecutada por Alexandría.
 **Combina con:** `claude-code`, `gemini-cli`, `codex`, `langchain`, `llama-index`
 

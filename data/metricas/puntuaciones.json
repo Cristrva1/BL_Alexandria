@@ -214,6 +214,41 @@
    "fecha_metricas": "2026-12-15",
    "fecha_puntuacion": "2026-12-22"
   },
+  "a2a": {
+   "puntuacion": 60.0,
+   "ejes": {
+    "adopcion": 15.9,
+    "mantenimiento": 8.2,
+    "madurez": 8.3,
+    "licencia": 15.0,
+    "respaldo": 8.0,
+    "seguridad": 2.5,
+    "encaje": 2.0
+   },
+   "percentiles": {
+    "estrellas_anio": 0.667,
+    "estrellas": 0.561,
+    "commits_90d": 0.348,
+    "releases_365d": 0.152,
+    "primera_respuesta_dias": 0.248,
+    "ratio_cerradas": 0.371,
+    "bus_factor": 0.652
+   },
+   "licencia": {
+    "clase": "osi_permisiva",
+    "detalle": "Apache-2.0"
+   },
+   "respaldo": "organizacion",
+   "encaje": [
+    "se ejecuta en local"
+   ],
+   "notas": [
+    "Adopción: sin dato de descargas_mes (se reparte el peso)",
+    "Sin OpenSSF Scorecard publicado: seguridad neutral"
+   ],
+   "fecha_metricas": "2026-12-29",
+   "fecha_puntuacion": "2026-12-29"
+  },
   "accelerate": {
    "puntuacion": 64.0,
    "ejes": {
@@ -4459,6 +4494,41 @@
    "notas": [],
    "fecha_metricas": "2026-12-15",
    "fecha_puntuacion": "2026-12-22"
+  },
+  "bun": {
+   "puntuacion": 59.9,
+   "ejes": {
+    "adopcion": 18.0,
+    "mantenimiento": 14.4,
+    "madurez": 10.0,
+    "licencia": 5.0,
+    "respaldo": 8.0,
+    "seguridad": 2.5,
+    "encaje": 2.0
+   },
+   "percentiles": {
+    "estrellas_anio": 0.847,
+    "descargas_mes": 0.377,
+    "estrellas": 0.959,
+    "commits_90d": 0.838,
+    "releases_365d": 0.401,
+    "primera_respuesta_dias": 0.494,
+    "ratio_cerradas": 0.381,
+    "bus_factor": 0.566
+   },
+   "licencia": {
+    "clase": "desconocida",
+    "detalle": "NOASSERTION: texto de licencia no reconocido"
+   },
+   "respaldo": "organizacion",
+   "encaje": [
+    "se ejecuta en local"
+   ],
+   "notas": [
+    "Sin OpenSSF Scorecard publicado: seguridad neutral"
+   ],
+   "fecha_metricas": "2026-12-29",
+   "fecha_puntuacion": "2026-12-29"
   },
   "buzz": {
    "puntuacion": 61.6,

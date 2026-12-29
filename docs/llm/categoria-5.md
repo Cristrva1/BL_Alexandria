@@ -1,6 +1,6 @@
 # Alexandría para agentes · Conectar herramientas con MCP
 
-Categoría 5 completa (27 repos, 3 subcategorías). Generado el 2026-12-26 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
+Categoría 5 completa (27 repos, 3 subcategorías). Generado el 2026-12-29 desde `INDICE_IA.json` e `INDICE_IA.detalle.json` (Biblioteca de Alexandría, Binarias Labs).
 Explorador en línea: https://cristrva1.github.io/BL_Alexandria/#/explorar?cat=5 · Ficha de cada repo: `https://cristrva1.github.io/BL_Alexandria/#/repo/<id>`
 
 ## Instrucciones para el agente
@@ -187,7 +187,7 @@ Puntuación 0-100: adopción 25, mantenimiento 25, licencia 15, madurez 10, resp
 - **Cuándo elegirlo:** Casos: consultar y explorar el esquema de una base PostgreSQL desde tu agente de código; dar a un agente en producción consultas parametrizadas en lugar de SQL libre. Evítalo si necesitas un producto autónomo y esta pieza requiere un cliente MCP.
 - **Requisitos:** nivel 2: preparación media, se instala dentro de un agente (skill, plugin o MCP); Go, Dockerfile, go.mod; API de IA: no; Un cliente MCP compatible y el programa o servicio que va a controlar la herramienta..
 - **Instalación (documentada en la fuente; no ejecutada):** `brew install mcp-toolbox` — fuente: https://github.com/googleapis/mcp-toolbox/blob/main/README.md
-- **Primera prueba propuesta (no ejecutada):** Prepara un tools.yaml contra una base de prueba, arranca el servidor y regístralo en tu cliente MCP. Éxito: El cliente lista las herramientas y una consulta de solo lectura devuelve filas de la base de prueba.
+- **Primera prueba propuesta (no ejecutada):** Configura tools.yaml para una copia local de una base ficticia. Usa MCP Inspector para listar las herramientas y elige una consulta de lectura. Éxito: La herramienta devuelve las filas ficticias esperadas y la base conserva su contenido
 - **Combina con:** `claude-code` [20/terminal], `gemini-cli` [20/terminal], `codex` [20/terminal], `langchain` [3/py], `llama-index` [3/py]
 - **Riesgos y avisos:** Usa credenciales de solo lectura en las primeras pruebas: las herramientas genéricas pueden ejecutar SQL arbitrario.
 
