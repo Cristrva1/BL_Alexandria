@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-31",
   "areas": [
     {
       "id": "agentes",
@@ -4421,6 +4421,52 @@
         }
       ],
       "commands": [],
+      "featured": false
+    },
+    {
+      "id": "dns-protector-quad9",
+      "title": "Comprobar un DNS protector en Windows con Quad9",
+      "area": "lanzar",
+      "kind": "Técnica",
+      "level": "inicial",
+      "summary": "El DNS convierte nombres de sitios en direcciones. Quad9 ofrece un servicio gratuito que evita resolver dominios conocidos por distribuir malware o suplantar sitios.",
+      "steps": [
+        "Abre la guía de Windows 11. En un equipo personal, anota si la asignación de DNS del adaptador es automática o manual y guarda sus valores. Haz el cambio solo en ese equipo.",
+        "En la asignación de DNS del adaptador usa el perfil protector de la guía de Quad9. Si Windows lo admite, selecciona DNS over HTTPS y On (automatic template). Consulta el apartado de IPv6 si tu conexión lo usa.",
+        "Verifica el servicio entrando a on.quad9.net. En PowerShell ejecuta el comando de la ficha. Si configuraste DNS cifrado, la respuesta TXT debe indicar doh. Si indica do53-udp o do53-tcp, la consulta llegó a Quad9 sin cifrar.",
+        "Abre un sitio normal, por ejemplo example.com. Si se pierde la resolución o una red privada requiere su propio DNS, restaura la asignación previa del adaptador."
+      ],
+      "why": "Un DNS protector reduce la exposición a dominios conocidos. Comprobar la respuesta del resolver permite saber si la configuración que elegiste está activa.",
+      "caution": "La consulta directa de example.com a Quad9 se comprobó sin cambiar el DNS del equipo. Los pasos de configuración son una práctica guiada. El servicio no requiere cuenta, tarjeta, suscripción ni IA. En equipos de trabajo, la configuración corresponde a quien administra la red.",
+      "tools": [
+        "Quad9",
+        "Windows 11",
+        "PowerShell"
+      ],
+      "github": [],
+      "sources": [
+        {
+          "title": "Quad9, perfiles gratuitos y filtrado",
+          "url": "https://docs.quad9.net/services/"
+        },
+        {
+          "title": "Quad9, guía de Windows 11 con DNS cifrado",
+          "url": "https://docs.quad9.net/Setup_Guides/Windows/Windows_11_(Encrypted)/"
+        },
+        {
+          "title": "Quad9, comprobar el resolver y el protocolo",
+          "url": "https://docs.quad9.net/FAQs/"
+        }
+      ],
+      "commands": [
+        {
+          "title": "Identificar el protocolo de DNS recibido por Quad9",
+          "text": "Resolve-DnsName -Type txt proto.on.quad9.net.",
+          "where": "PowerShell en el equipo donde configuraste Quad9",
+          "effect": "Consulta un registro TXT de prueba de Quad9 y permite distinguir HTTPS, TLS y DNS sin cifrar. No cambia tu configuración.",
+          "source": "https://docs.quad9.net/FAQs/"
+        }
+      ],
       "featured": false
     }
   ],

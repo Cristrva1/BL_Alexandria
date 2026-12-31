@@ -2,7 +2,7 @@
 
 Generado desde `data/handbook.json`. Guías de orientación documental; no acreditan instalación ni rendimiento. Las plantillas son originales de Alexandría.
 
-Revisión: 2026-12-24. Los precios, planes y versiones pueden cambiar.
+Revisión: 2026-12-31. Los precios, planes y versiones pueden cambiar.
 
 ## Índice
 
@@ -121,6 +121,9 @@ Revisión: 2026-12-24. Los precios, planes y versiones pueden cambiar.
 - [Curso de LLM de Hugging Face](#huggingface-llm-course)
 - [Curso de agentes de IA de Hugging Face](#huggingface-agents-course)
 - [Stanford CS329Z: diseñar y evaluar agentes de IA](#stanford-cs329z)
+- [SEO para principiantes de Ahrefs](#ahrefs-seo-principiantes)
+- [Marketing Management de MIT OpenCourseWare](#mit-marketing-management)
+- [Software Engineering at Google](#software-engineering-at-google)
 
 ### Seguridad defensiva y análisis
 
@@ -4124,6 +4127,7 @@ Aprende qué pasa entre una frase de entrada y el resultado de un modelo con las
 ### Mejoras después de la primera prueba
 
 - Anota el nombre del modelo y del tokenizador cuando cambies de ejemplo para que se pueda repetir.
+- Abre Tokenizers y compara los ejemplos de Word-based y Subword tokenization. Identifica una palabra representada por varias piezas y explica cómo eso cambia lo que contamos como un token. Puedes hacerlo con las ilustraciones del capítulo.
 
 ### Límites
 
@@ -4135,6 +4139,7 @@ Fichas del catálogo: [transformers](fichas/transformers.md)
 
 - [Hugging Face: acceso y estructura del curso](https://huggingface.co/learn/llm-course/chapter1/1) · 2026-12-10
 - [Hugging Face: las etapas del pipeline](https://huggingface.co/learn/llm-course/chapter2/2) · 2026-12-10
+- [Hugging Face, cómo se divide texto en tokens](https://huggingface.co/learn/llm-course/chapter2/4) · 2026-12-31
 
 <a id="huggingface-agents-course"></a>
 
@@ -4252,6 +4257,117 @@ Modelo de unos 30.000 millones de parámetros para texto, imagen y video de entr
 
 - [Meta, ficha de Muse Glimmer 1.5 y cuantización](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) · 2026-12-20
 - [Pesos y archivos de la versión publicada](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/tree/main) · 2026-12-20
+
+<a id="ahrefs-seo-principiantes"></a>
+
+## SEO para principiantes de Ahrefs
+
+**Tipo:** Curso público
+
+Aprende a reconocer qué quiere encontrar quien hace una búsqueda y a preparar una página que responda a esa intención.
+
+### Antes de empezar
+
+- Navegador y una página de ejemplo. Puedes imaginar una tienda de bicicletas.
+
+### Primera prueba
+
+1. Abre la lección Keyword Research Pt 1: How to Analyze Searcher Intent.
+2. Escribe dos consultas para la tienda, como «ajustar los frenos de una bicicleta» y «comprar pastillas de freno». Observa qué tipo de página aparece en los resultados locales de cada consulta.
+3. Escribe un título y tres encabezados para la consulta informativa. En cada encabezado anota qué pregunta respondería la página.
+
+**Qué comprobar:** Tienes un esquema que corresponde al tipo de página que espera la persona y puedes explicar por qué una página de compra cumpliría un objetivo distinto.
+
+**Cuenta y compatibilidad:** El curso abre en el navegador sin cuenta. Para el ejercicio basta apuntar tus observaciones. Claude Code, Codex, Antigravity y los modelos locales son opcionales si quieres revisar el esquema.
+
+**Costes:** Las lecciones y esta práctica son gratuitas. Las herramientas comerciales de Ahrefs tienen sus propios planes.
+
+### Mejoras después de la primera prueba
+
+- Repite el ejercicio con una consulta local y compara si cambian los formatos de los resultados.
+
+### Límites
+
+- Las lecciones están en inglés. La posición de los resultados cambia según la consulta, el lugar y la fecha.
+
+### Fuentes
+
+- [Ahrefs Academy, curso y condiciones de acceso](https://ahrefs.com/academy/seo-training-course) · 2026-12-31
+- [Ahrefs Academy, intención de búsqueda](https://ahrefs.com/academy/seo-training-course/lesson-1-2) · 2026-12-31
+
+<a id="mit-marketing-management"></a>
+
+## Marketing Management de MIT OpenCourseWare
+
+**Tipo:** Material universitario abierto
+
+Practica cómo dividir un mercado en grupos, elegir a quién atender primero y explicar por qué ese grupo elegiría tu oferta.
+
+### Antes de empezar
+
+- Navegador o lector de PDF y un producto ficticio que puedas describir en una frase.
+
+### Primera prueba
+
+1. Abre el PDF de la sesión 6, Segmentation, targeting and positioning, desde MIT OpenCourseWare.
+2. Para un taller ficticio de bicicletas, distingue a quien usa la bicicleta para transportarse a diario de quien la usa el fin de semana. Describe una necesidad diferente de cada grupo.
+3. Elige un grupo y escribe una frase con el servicio, el problema que resuelve y un motivo que puedas comprobar para elegirlo.
+
+**Qué comprobar:** Puedes señalar el grupo elegido, su necesidad y una promesa que el taller ficticio pueda demostrar.
+
+**Cuenta y compatibilidad:** Las notas se consultan en un navegador y se pueden descargar en PDF. El ejercicio no requiere cuenta, API ni modelo de IA.
+
+**Costes:** Las notas de OpenCourseWare y el ejercicio son gratuitos.
+
+### Mejoras después de la primera prueba
+
+- Repite la frase para el segundo grupo e identifica qué tendría que cambiar en el servicio para sostenerla.
+
+### Límites
+
+- El material de 2010 está en inglés. Úsalo para trabajar conceptos de segmentación y posicionamiento.
+
+### Fuentes
+
+- [MIT OpenCourseWare, Marketing Management](https://ocw.mit.edu/courses/15-810-marketing-management-fall-2010/) · 2026-12-31
+- [MIT OpenCourseWare, notas de la sesión 6](https://ocw.mit.edu/courses/15-810-marketing-management-fall-2010/resources/mit15_810f10_lec06/) · 2026-12-31
+
+<a id="software-engineering-at-google"></a>
+
+## Software Engineering at Google
+
+**Tipo:** Libro público
+
+Lee cómo sostener un proyecto mientras cambia. El capítulo de pruebas sirve para convertir un fallo cotidiano en un ejercicio que puedas repetir.
+
+### Antes de empezar
+
+- Navegador y un ejemplo pequeño, como una tienda ficticia que calcula descuentos.
+
+### Primera prueba
+
+1. Abre el capítulo Testing Overview en la edición HTML de Abseil.
+2. Escribe un caso en el que una compra justo en el mínimo recibe un descuento y otro en el que una compra un peso por debajo conserva el precio original.
+3. Anota el resultado esperado en ambos casos. Si ya tienes código, ejecuta la comprobación antes y después de un cambio. Si estás empezando, compara los resultados a mano.
+
+**Qué comprobar:** Puedes detectar si cambiar el límite de descuento altera el caso que debía seguir pasando.
+
+**Cuenta y compatibilidad:** La edición HTML se lee en el navegador. El ejercicio se puede hacer en papel. Claude Code, Codex, Antigravity o una IA local pueden ayudarte a convertirlo en una prueba de código si decides programarla.
+
+**Costes:** La edición HTML y el ejercicio son gratuitos.
+
+### Mejoras después de la primera prueba
+
+- Si automatizas la prueba, usa importes ficticios y haz que se pueda repetir sin pedir datos a un servicio externo.
+
+### Límites
+
+- El libro está en inglés y describe experiencias de equipos de Google. Empieza por el capítulo de pruebas para aplicarlo a un proyecto pequeño.
+
+### Fuentes
+
+- [Abseil, edición digital del libro](https://abseil.io/resources/swe-book) · 2026-12-31
+- [Abseil, Testing Overview](https://abseil.io/resources/swe-book/html/ch11.html) · 2026-12-31
 
 ## Prompts
 

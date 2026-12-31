@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-31",
   "groups": [
     {
       "id": "agentes",
@@ -4328,7 +4328,8 @@
       "access": "La lectura de capítulos es pública. Seguir el código requiere un entorno Python compatible y acceso a los pesos que el ejemplo descarga.",
       "cost": "Hugging Face ofrece el curso gratuitamente. Una ejecución en un servicio de cómputo externo depende de ese servicio.",
       "improve": [
-        "Anota el nombre del modelo y del tokenizador cuando cambies de ejemplo para que se pueda repetir."
+        "Anota el nombre del modelo y del tokenizador cuando cambies de ejemplo para que se pueda repetir.",
+        "Abre Tokenizers y compara los ejemplos de Word-based y Subword tokenization. Identifica una palabra representada por varias piezas y explica cómo eso cambia lo que contamos como un token. Puedes hacerlo con las ilustraciones del capítulo."
       ],
       "limits": [
         "Empieza por la lectura si todavía no manejas Python. Comprueba recursos y licencias antes de ejecutar un ejemplo."
@@ -4343,6 +4344,11 @@
           "title": "Hugging Face: las etapas del pipeline",
           "url": "https://huggingface.co/learn/llm-course/chapter2/2",
           "checked_at": "2026-12-10"
+        },
+        {
+          "title": "Hugging Face, cómo se divide texto en tokens",
+          "url": "https://huggingface.co/learn/llm-course/chapter2/4",
+          "checked_at": "2026-12-31"
         }
       ],
       "repo_ids": [
@@ -4491,6 +4497,135 @@
         "Muse Glimmer 1.5",
         "meta-models/Muse-Glimmer-1.5-30B",
         "Glimmer local"
+      ],
+      "commands": []
+    },
+    {
+      "id": "ahrefs-seo-principiantes",
+      "name": "SEO para principiantes de Ahrefs",
+      "group": "aprendizaje",
+      "kind": "Curso público",
+      "summary": "Aprende a reconocer qué quiere encontrar quien hace una búsqueda y a preparar una página que responda a esa intención.",
+      "prepare": [
+        "Navegador y una página de ejemplo. Puedes imaginar una tienda de bicicletas."
+      ],
+      "steps": [
+        "Abre la lección Keyword Research Pt 1: How to Analyze Searcher Intent.",
+        "Escribe dos consultas para la tienda, como «ajustar los frenos de una bicicleta» y «comprar pastillas de freno». Observa qué tipo de página aparece en los resultados locales de cada consulta.",
+        "Escribe un título y tres encabezados para la consulta informativa. En cada encabezado anota qué pregunta respondería la página."
+      ],
+      "verify": "Tienes un esquema que corresponde al tipo de página que espera la persona y puedes explicar por qué una página de compra cumpliría un objetivo distinto.",
+      "access": "El curso abre en el navegador sin cuenta. Para el ejercicio basta apuntar tus observaciones. Claude Code, Codex, Antigravity y los modelos locales son opcionales si quieres revisar el esquema.",
+      "cost": "Las lecciones y esta práctica son gratuitas. Las herramientas comerciales de Ahrefs tienen sus propios planes.",
+      "improve": [
+        "Repite el ejercicio con una consulta local y compara si cambian los formatos de los resultados."
+      ],
+      "limits": [
+        "Las lecciones están en inglés. La posición de los resultados cambia según la consulta, el lugar y la fecha."
+      ],
+      "sources": [
+        {
+          "title": "Ahrefs Academy, curso y condiciones de acceso",
+          "url": "https://ahrefs.com/academy/seo-training-course",
+          "checked_at": "2026-12-31"
+        },
+        {
+          "title": "Ahrefs Academy, intención de búsqueda",
+          "url": "https://ahrefs.com/academy/seo-training-course/lesson-1-2",
+          "checked_at": "2026-12-31"
+        }
+      ],
+      "repo_ids": [],
+      "aliases": [
+        "intención de búsqueda",
+        "search intent",
+        "Ahrefs Academy"
+      ],
+      "commands": []
+    },
+    {
+      "id": "mit-marketing-management",
+      "name": "Marketing Management de MIT OpenCourseWare",
+      "group": "aprendizaje",
+      "kind": "Material universitario abierto",
+      "summary": "Practica cómo dividir un mercado en grupos, elegir a quién atender primero y explicar por qué ese grupo elegiría tu oferta.",
+      "prepare": [
+        "Navegador o lector de PDF y un producto ficticio que puedas describir en una frase."
+      ],
+      "steps": [
+        "Abre el PDF de la sesión 6, Segmentation, targeting and positioning, desde MIT OpenCourseWare.",
+        "Para un taller ficticio de bicicletas, distingue a quien usa la bicicleta para transportarse a diario de quien la usa el fin de semana. Describe una necesidad diferente de cada grupo.",
+        "Elige un grupo y escribe una frase con el servicio, el problema que resuelve y un motivo que puedas comprobar para elegirlo."
+      ],
+      "verify": "Puedes señalar el grupo elegido, su necesidad y una promesa que el taller ficticio pueda demostrar.",
+      "access": "Las notas se consultan en un navegador y se pueden descargar en PDF. El ejercicio no requiere cuenta, API ni modelo de IA.",
+      "cost": "Las notas de OpenCourseWare y el ejercicio son gratuitos.",
+      "improve": [
+        "Repite la frase para el segundo grupo e identifica qué tendría que cambiar en el servicio para sostenerla."
+      ],
+      "limits": [
+        "El material de 2010 está en inglés. Úsalo para trabajar conceptos de segmentación y posicionamiento."
+      ],
+      "sources": [
+        {
+          "title": "MIT OpenCourseWare, Marketing Management",
+          "url": "https://ocw.mit.edu/courses/15-810-marketing-management-fall-2010/",
+          "checked_at": "2026-12-31"
+        },
+        {
+          "title": "MIT OpenCourseWare, notas de la sesión 6",
+          "url": "https://ocw.mit.edu/courses/15-810-marketing-management-fall-2010/resources/mit15_810f10_lec06/",
+          "checked_at": "2026-12-31"
+        }
+      ],
+      "repo_ids": [],
+      "aliases": [
+        "segmentación",
+        "posicionamiento",
+        "MIT OCW"
+      ],
+      "commands": []
+    },
+    {
+      "id": "software-engineering-at-google",
+      "name": "Software Engineering at Google",
+      "group": "aprendizaje",
+      "kind": "Libro público",
+      "summary": "Lee cómo sostener un proyecto mientras cambia. El capítulo de pruebas sirve para convertir un fallo cotidiano en un ejercicio que puedas repetir.",
+      "prepare": [
+        "Navegador y un ejemplo pequeño, como una tienda ficticia que calcula descuentos."
+      ],
+      "steps": [
+        "Abre el capítulo Testing Overview en la edición HTML de Abseil.",
+        "Escribe un caso en el que una compra justo en el mínimo recibe un descuento y otro en el que una compra un peso por debajo conserva el precio original.",
+        "Anota el resultado esperado en ambos casos. Si ya tienes código, ejecuta la comprobación antes y después de un cambio. Si estás empezando, compara los resultados a mano."
+      ],
+      "verify": "Puedes detectar si cambiar el límite de descuento altera el caso que debía seguir pasando.",
+      "access": "La edición HTML se lee en el navegador. El ejercicio se puede hacer en papel. Claude Code, Codex, Antigravity o una IA local pueden ayudarte a convertirlo en una prueba de código si decides programarla.",
+      "cost": "La edición HTML y el ejercicio son gratuitos.",
+      "improve": [
+        "Si automatizas la prueba, usa importes ficticios y haz que se pueda repetir sin pedir datos a un servicio externo."
+      ],
+      "limits": [
+        "El libro está en inglés y describe experiencias de equipos de Google. Empieza por el capítulo de pruebas para aplicarlo a un proyecto pequeño."
+      ],
+      "sources": [
+        {
+          "title": "Abseil, edición digital del libro",
+          "url": "https://abseil.io/resources/swe-book",
+          "checked_at": "2026-12-31"
+        },
+        {
+          "title": "Abseil, Testing Overview",
+          "url": "https://abseil.io/resources/swe-book/html/ch11.html",
+          "checked_at": "2026-12-31"
+        }
+      ],
+      "repo_ids": [],
+      "aliases": [
+        "SWE Book",
+        "Testing Overview",
+        "pruebas automatizadas"
       ],
       "commands": []
     }
