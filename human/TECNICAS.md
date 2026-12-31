@@ -2,7 +2,7 @@
 
 Generado desde `data/techniques.json`. Textos propios de Alexandría a partir de publicaciones y documentación pública. Las cifras citadas por terceros se atribuyen a su fuente. Cada técnica probada indica el alcance de la comprobación.
 
-Revisión: 2026-12-25.
+Revisión: 2026-12-31.
 
 ## Diez reglas para empezar
 
@@ -1305,6 +1305,31 @@ Divide una revisión de GitHub en recorridos que puedas entender y comprobar ant
 **Antes de usarla:** Si el agente genera un resumen, comprueba los archivos y el resultado. El primer ejercicio puede hacerse con una propuesta local o pública y datos ficticios.
 
 Fuentes: [GitHub, revisar cambios y marcar archivos como vistos](https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-proposed-changes-in-a-pull-request) · [Ejemplo de recorrido de un repositorio de Google Cloud](https://github.com/GoogleCloudPlatform/devrel-demos/tree/main/agents/repo-walkthrough) · [Cursor, criterios observables y evidencia](https://github.com/cursor/plugins/blob/main/pstack/docs/guide/06-verify-and-ship.md) · [GitHub, estados de comprobación asociados a cada commit](https://docs.github.com/en/rest/commits/statuses)
+
+### Comprobar un DNS protector en Windows con Quad9
+
+*Técnica · nivel inicial*
+
+El DNS convierte nombres de sitios en direcciones. Quad9 ofrece un servicio gratuito que evita resolver dominios conocidos por distribuir malware o suplantar sitios.
+
+1. Abre la guía de Windows 11. En un equipo personal, anota si la asignación de DNS del adaptador es automática o manual y guarda sus valores. Haz el cambio solo en ese equipo.
+2. En la asignación de DNS del adaptador usa el perfil protector de la guía de Quad9. Si Windows lo admite, selecciona DNS over HTTPS y On (automatic template). Consulta el apartado de IPv6 si tu conexión lo usa.
+3. Verifica el servicio entrando a on.quad9.net. En PowerShell ejecuta el comando de la ficha. Si configuraste DNS cifrado, la respuesta TXT debe indicar doh. Si indica do53-udp o do53-tcp, la consulta llegó a Quad9 sin cifrar.
+4. Abre un sitio normal, por ejemplo example.com. Si se pierde la resolución o una red privada requiere su propio DNS, restaura la asignación previa del adaptador.
+
+**Por qué ayuda:** Un DNS protector reduce la exposición a dominios conocidos. Comprobar la respuesta del resolver permite saber si la configuración que elegiste está activa.
+
+**Antes de usarla:** La consulta directa de example.com a Quad9 se comprobó sin cambiar el DNS del equipo. Los pasos de configuración son una práctica guiada. El servicio no requiere cuenta, tarjeta, suscripción ni IA. En equipos de trabajo, la configuración corresponde a quien administra la red.
+
+**Comando — Identificar el protocolo de DNS recibido por Quad9** (PowerShell en el equipo donde configuraste Quad9):
+
+```text
+Resolve-DnsName -Type txt proto.on.quad9.net.
+```
+
+Consulta un registro TXT de prueba de Quad9 y permite distinguir HTTPS, TLS y DNS sin cifrar. No cambia tu configuración.
+
+Fuentes: [Quad9, perfiles gratuitos y filtrado](https://docs.quad9.net/services/) · [Quad9, guía de Windows 11 con DNS cifrado](https://docs.quad9.net/Setup_Guides/Windows/Windows_11_(Encrypted)/) · [Quad9, comprobar el resolver y el protocolo](https://docs.quad9.net/FAQs/)
 
 
 ## 🏠 Modelos locales y APIs
