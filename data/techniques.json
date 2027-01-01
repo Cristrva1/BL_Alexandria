@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "areas": [
     {
       "id": "agentes",
@@ -524,7 +524,7 @@
       "summary": "Con el mismo modelo, cambiar solo el entorno del agente (herramientas, límites, verificación) puede cambiar mucho el resultado. Se recomienda crecer por niveles y quedarse en el que resuelve el problema.",
       "steps": [
         "Da al agente pocas herramientas, estrechas y bien documentadas, en vez de muchas que se solapan.",
-        "Escribe la verificación antes del código y comprueba que falla una vez.",
+        "Si se escapó un error, anota qué dato lo activa y qué resultado debía dar. Pide una prueba que lo reproduzca con datos ficticios. Por ejemplo, si un formulario aceptó un correo vacío, comprueba que la prueba falle por ese resultado antes de corregir el código. Después repite la misma prueba y ejecuta las del formulario para comprobar que una dirección válida todavía se acepta.",
         "Detén el bucle si el agente obtiene el mismo resultado dos veces seguidas.",
         "Pide aprobación humana solo en los pasos que no se pueden deshacer.",
         "Si tus solicitudes se dividen en tipos claros, prueba un enrutador sencillo. Usa tres solicitudes ficticias, como cambiar un horario, pedir una factura y preguntar algo ambiguo. Comprueba que las dos primeras lleguen a la ruta correcta y que la tercera pida una aclaración.",
@@ -561,9 +561,21 @@
         {
           "title": "Anthropic, elegir patrones simples antes de añadir coordinación",
           "url": "https://www.anthropic.com/research/building-effective-agents"
+        },
+        {
+          "title": "pytest, ejecutar una sola prueba y comprobar su resultado",
+          "url": "https://docs.pytest.org/en/stable/how-to/usage.html"
         }
       ],
-      "commands": []
+      "commands": [
+        {
+          "title": "Repetir una sola prueba en pytest",
+          "text": "pytest tests/test_mod.py::test_func",
+          "where": "Terminal en la raíz de un proyecto Python con pytest en el entorno activo. El archivo y la función son nombres de ejemplo.",
+          "effect": "Selecciona una prueba del módulo. En tu proyecto, sustituye la ruta y el nombre de la función por los de la prueba que reproduce el error.",
+          "source": "https://docs.pytest.org/en/stable/how-to/usage.html"
+        }
+      ]
     },
     {
       "id": "contrato-de-tarea-y-agentes-en-paralelo",

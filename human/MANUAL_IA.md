@@ -2,7 +2,7 @@
 
 Generado desde `data/handbook.json`. Guías de orientación documental; no acreditan instalación ni rendimiento. Las plantillas son originales de Alexandría.
 
-Revisión: 2026-12-31. Los precios, planes y versiones pueden cambiar.
+Revisión: 2027-01-01. Los precios, planes y versiones pueden cambiar.
 
 ## Índice
 
@@ -32,6 +32,7 @@ Revisión: 2026-12-31. Los precios, planes y versiones pueden cambiar.
 - [Jev de TypeSafe AI](#jev-typesafe)
 - [Gemini 4 Carbon](#gemini-carbon)
 - [OpenAI Responses API en segundo plano](#openai-background)
+- [Priors: comparar modelos y recibir avisos](#priors-benchmarks)
 
 ### Agentes personales y trabajo delegado
 
@@ -270,6 +271,7 @@ Trabaja sobre un proyecto desde CLI, editor o escritorio; las superficies y perm
 - Si Skydive aparece en la barra lateral de ChatGPT para Windows o Mac, abre antes un documento ficticio y pide que señale un botón sin pulsarlo. Revisa los permisos de pantalla y control de aplicaciones antes de solicitar cambios.
 - Si mantienes un proyecto de código abierto, consulta los criterios de Codex for Open Source. Verifica si el proyecto cumple los requisitos y solicita el beneficio desde la página oficial. La elegibilidad y la aprobación determinan el acceso.
 - Desde Codex CLI 0.180.0, los comandos de ejecución y revisión admiten --effort por tarea. Para probarlo, localiza la opción en la ayuda de ambos comandos. Después elige un nivel compatible con tu modelo y pruébalo en una copia con un cambio pequeño.
+- Para una tarea con varios pasos, prueba a pedir que un formulario de ejemplo rechace un campo vacío y acepte uno válido. Incluye el comando de pruebas de tu proyecto, las carpetas que puede tocar y qué debe dejar listo para tu revisión. En escritorio, si tu selector admite Persistent, actívalo desde Settings > General y usa el botón ∞. En la CLI interactiva, abre Goal mode con /goal y tu objetivo. Al revisar el resultado, contrasta las pruebas que se ejecutaron con las que pediste.
 
 ### Límites
 
@@ -278,6 +280,7 @@ Trabaja sobre un proyecto desde CLI, editor o escritorio; las superficies y perm
 - Codex Cloud trabaja en una máquina remota de OpenAI: no pongas claves ni datos personales en una tarea de prueba. Browser Use y Computer Use no están disponibles en todas las tareas en la nube, y OpenAI planea retirar la experiencia Codex Cloud (Legacy). La tabla de máquinas de la documentación solo incluye planes de pago (Plus, Pro, Business, Enterprise y Edu): comprueba que el tuyo incluye Codex Cloud.
 - La disponibilidad en el selector depende de tu cuenta y superficie. El acceso y la facturación de la API se comprueban por separado.
 - Ajustar el esfuerzo cambia el razonamiento solicitado al modelo. Comprueba qué niveles admite el modelo de esa sesión y revisa el consumo de esa tarea en el método de acceso activo.
+- Persistent conserva los permisos y las aprobaciones habituales, y puede alcanzar antes el límite de uso. Si necesitas detener una sesión de escritorio, usa Pause. En la CLI, consulta los controles del objetivo dentro de esa misma sesión.
 
 ### Comando: Comprobar el método de autenticación activo
 
@@ -303,6 +306,18 @@ Inicia una sesión interactiva que solicita GPT-6.3 Astra.
 
 [Fuente del comando](https://learn.chatgpt.com/docs/models)
 
+### Comando: Consultar un objetivo de Codex
+
+Dónde: Campo de mensaje de la CLI interactiva de Codex, en la sesión donde ya tienes un objetivo.
+
+```text
+/goal
+```
+
+Muestra el objetivo activo y su estado. El modo de escritorio tiene controles distintos.
+
+[Fuente del comando](https://developers.openai.com/cookbook/examples/codex/goals/readme)
+
 Fichas del catálogo: [codex](fichas/codex.md)
 
 ### Fuentes
@@ -319,6 +334,8 @@ Fichas del catálogo: [codex](fichas/codex.md)
 - [OpenAI, beneficios y criterios de Codex for Open Source](https://learn.chatgpt.com/community/codex-for-oss) · 2026-12-22
 - [OpenAI, condiciones del programa Codex for Open Source](https://learn.chatgpt.com/docs/codex-for-oss-terms) · 2026-12-22
 - [Notas de Codex CLI 0.180.0 y opción de esfuerzo por ejecución](https://github.com/openai/codex/releases/tag/rust-v0.180.0) · 2026-12-24
+- [OpenAI, trabajo prolongado en escritorio, CLI y editor](https://learn.chatgpt.com/docs/long-running-work) · 2027-01-01
+- [OpenAI, verificar el resultado y gestionar un objetivo en Codex](https://developers.openai.com/cookbook/examples/codex/goals/readme) · 2027-01-01
 
 <a id="claude-code"></a>
 
@@ -4368,6 +4385,62 @@ Lee cómo sostener un proyecto mientras cambia. El capítulo de pruebas sirve pa
 
 - [Abseil, edición digital del libro](https://abseil.io/resources/swe-book) · 2026-12-31
 - [Abseil, Testing Overview](https://abseil.io/resources/swe-book/html/ch11.html) · 2026-12-31
+
+<a id="priors-benchmarks"></a>
+
+## Priors: comparar modelos y recibir avisos
+
+**Tipo:** Servicio web de comparación
+
+Consulta resultados de modelos de IA en pruebas públicas y sigue los cambios de las mediciones que te interesan.
+
+### Antes de empezar
+
+- Un navegador para consultar resultados. Para la consulta desde terminal, curl.
+- Solo para recibir avisos, una URL HTTPS pública de prueba que controles y un servidor que reciba mensajes.
+
+### Primera prueba
+
+1. Abre Best models en la documentación. Elige coding para ver qué modelos aparecen en ese tema.
+2. Abre Benchmarks y escoge una prueba que entiendas. Mira qué mide y compara las versiones exactas de dos modelos evaluados en esa misma prueba.
+3. Si quieres usar los datos en tu aplicación, ejecuta la consulta de lectura de la ficha. Busca la lista models y la fecha date.
+
+**Qué comprobar:** La consulta de lectura devuelve una fecha y una lista de modelos. Puedes identificar la prueba que sustenta al menos una de tus comparaciones.
+
+**Cuenta y compatibilidad:** Sitio web y API de lectura del servicio. La consulta documentada funciona sin clave, suscripción de IA, GPU ni instalación de un modelo.
+
+**Costes:** La web pública y la consulta inicial son gratuitas. Priors documenta que registrar un webhook es gratuito y sin clave de API. El alojamiento del servidor receptor puede tener coste.
+
+### Mejoras después de la primera prueba
+
+- Un webhook es un aviso que el sitio envía a tu servidor. Si ya tienes una ruta HTTPS de prueba, abre Create one y suscríbete solo a leader.changed. El registro envía un mensaje de prueba y muestra un secreto una sola vez. Guarda el secreto en el gestor de tu servidor.
+- Verifica la firma con una biblioteca de Standard Webhooks antes de usar los datos. Usa webhook-id para reconocer reintentos y añade una prueba que descarte un mensaje sin firma. Cuando termines, borra la suscripción desde Test and delete.
+
+### Límites
+
+- La consulta de lectura se comprobó en la revisión. El alta y la recepción de avisos se describen a partir de la documentación pública.
+- Los resultados provienen de cada prueba publicada. Usa una tarea pequeña propia antes de elegir un modelo.
+- La política de privacidad indica que el asistente de búsqueda puede enviar mensajes y adjuntos a proveedores externos. Para comparar, usa los datos públicos y evita subir archivos del trabajo.
+
+### Comando: Consultar resultados de modelos para programación
+
+Dónde: Terminal con curl. En Windows PowerShell 5, usa una terminal que ejecute curl y no el alias Invoke-WebRequest.
+
+```text
+curl -s "https://mypriors.com/api/v1/top?topic=coding&top=5"
+```
+
+Pide hasta cinco resultados de programación a la API pública y muestra el JSON. La consulta es de lectura.
+
+[Fuente del comando](https://mypriors.com/docs)
+
+### Fuentes
+
+- [Priors, API pública y consulta de modelos](https://mypriors.com/docs) · 2027-01-01
+- [Priors, crear un webhook y recibir su primer aviso](https://mypriors.com/docs/webhooks) · 2027-01-01
+- [Priors, firma y reintentos de mensajes](https://mypriors.com/docs/webhook-message) · 2027-01-01
+- [Priors, comprobar y eliminar un webhook](https://mypriors.com/docs/webhook-manage) · 2027-01-01
+- [Priors, privacidad de la consulta y el asistente](https://mypriors.com/privacy) · 2027-01-01
 
 ## Prompts
 

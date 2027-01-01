@@ -2,7 +2,7 @@
 
 Generado desde `data/techniques.json`. Textos propios de Alexandría a partir de publicaciones y documentación pública. Las cifras citadas por terceros se atribuyen a su fuente. Cada técnica probada indica el alcance de la comprobación.
 
-Revisión: 2026-12-31.
+Revisión: 2027-01-01.
 
 ## Diez reglas para empezar
 
@@ -207,7 +207,7 @@ Fuentes: [Artículo de Anthropic sobre agentes siempre activos](https://claude.c
 Con el mismo modelo, cambiar solo el entorno del agente (herramientas, límites, verificación) puede cambiar mucho el resultado. Se recomienda crecer por niveles y quedarse en el que resuelve el problema.
 
 1. Da al agente pocas herramientas, estrechas y bien documentadas, en vez de muchas que se solapan.
-2. Escribe la verificación antes del código y comprueba que falla una vez.
+2. Si se escapó un error, anota qué dato lo activa y qué resultado debía dar. Pide una prueba que lo reproduzca con datos ficticios. Por ejemplo, si un formulario aceptó un correo vacío, comprueba que la prueba falle por ese resultado antes de corregir el código. Después repite la misma prueba y ejecuta las del formulario para comprobar que una dirección válida todavía se acepta.
 3. Detén el bucle si el agente obtiene el mismo resultado dos veces seguidas.
 4. Pide aprobación humana solo en los pasos que no se pueden deshacer.
 5. Si tus solicitudes se dividen en tipos claros, prueba un enrutador sencillo. Usa tres solicitudes ficticias, como cambiar un horario, pedir una factura y preguntar algo ambiguo. Comprueba que las dos primeras lleguen a la ruta correcta y que la tercera pida una aclaración.
@@ -217,7 +217,15 @@ Con el mismo modelo, cambiar solo el entorno del agente (herramientas, límites,
 
 **Antes de usarla:** El artículo de arXiv argumenta que el entorno de ejecución cambia el resultado de un mismo modelo y pide declararlo en cada comparación; no ofrece una receta. La configuración que mejor funciona varía de un modelo a otro, así que mide con tus tareas.
 
-Fuentes: [arXiv: Stop Comparing LLM Agents Without Disclosing the Harness](https://arxiv.org/abs/2605.23950) · [Anthropic: escribir herramientas eficaces para agentes](https://www.anthropic.com/research/writing-tools-for-agents) · [Lista de patrones de harness engineering](https://github.com/ai-boost/awesome-harness-engineering) · [Anthropic: enrutamiento y cuándo conviene usarlo](https://www.anthropic.com/research/building-effective-agents#workflow-routing) · [Anthropic, elegir patrones simples antes de añadir coordinación](https://www.anthropic.com/research/building-effective-agents)
+**Comando — Repetir una sola prueba en pytest** (Terminal en la raíz de un proyecto Python con pytest en el entorno activo. El archivo y la función son nombres de ejemplo.):
+
+```text
+pytest tests/test_mod.py::test_func
+```
+
+Selecciona una prueba del módulo. En tu proyecto, sustituye la ruta y el nombre de la función por los de la prueba que reproduce el error.
+
+Fuentes: [arXiv: Stop Comparing LLM Agents Without Disclosing the Harness](https://arxiv.org/abs/2605.23950) · [Anthropic: escribir herramientas eficaces para agentes](https://www.anthropic.com/research/writing-tools-for-agents) · [Lista de patrones de harness engineering](https://github.com/ai-boost/awesome-harness-engineering) · [Anthropic: enrutamiento y cuándo conviene usarlo](https://www.anthropic.com/research/building-effective-agents#workflow-routing) · [Anthropic, elegir patrones simples antes de añadir coordinación](https://www.anthropic.com/research/building-effective-agents) · [pytest, ejecutar una sola prueba y comprobar su resultado](https://docs.pytest.org/en/stable/how-to/usage.html)
 
 ### Contrato de tarea, worktrees y revisor escéptico para agentes
 
