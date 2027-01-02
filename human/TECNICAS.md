@@ -2,7 +2,7 @@
 
 Generado desde `data/techniques.json`. Textos propios de Alexandría a partir de publicaciones y documentación pública. Las cifras citadas por terceros se atribuyen a su fuente. Cada técnica probada indica el alcance de la comprobación.
 
-Revisión: 2027-01-01.
+Revisión: 2027-01-02.
 
 ## Diez reglas para empezar
 
@@ -646,24 +646,25 @@ Fuentes: [Claude Code: reducir el uso de tokens](https://code.claude.com/docs/en
 
 *Técnica · nivel intermedio*
 
-Guardar la memoria automática dentro del repositorio permite que Claude Code y Codex compartan lo aprendido entre equipos y sesiones. Revisarla contra los registros originales evita perpetuar recuerdos falsos.
+Guarda las observaciones de una sesión en notas locales. Comparte en Git solo las reglas de trabajo que otra persona pueda comprobar y usar en el mismo proyecto.
 
-1. Indica en .claude/settings.local.json que la memoria automática se guarde en una carpeta del repositorio, como .agents/memory.
-2. Excluye secretos de esa carpeta y añade una nota en AGENTS.md y CLAUDE.md para que ambos agentes la usen.
-3. Programa una revisión semanal que proponga los cambios de memoria como pull request.
-4. Compara de vez en cuando las notas con los registros originales y corrige las que no coincidan.
+1. Empieza en un repositorio de prueba con una nota para ti, como notas-locales.md. Antes de guardar contenido personal, verifica que el archivo aún no esté versionado y añade su nombre a .git/info/exclude para omitirlo en este repositorio.
+2. Anota el problema y la acción que funcionó. Por ejemplo, si una tarea anunció que la web estaba lista al terminar el build, escribe qué comprobación faltó en el navegador y qué viste al repetirla.
+3. Si la observación sirve al equipo, redacta una regla que alguien pueda comprobar. Para el ejemplo, pide abrir una ruta directa y comprobar su título antes de dar por lista la web. Copia la regla revisada a AGENTS.md o a un documento breve que ese archivo indique.
+4. Para una primera prueba sin IA, prepara una regla compartida con datos inventados y una observación local. En la lista de cambios de Git debe aparecer la regla, mientras la nota local queda omitida. Una regla que ya no coincide con el proyecto se corrige o se retira.
+5. Si usas Claude Code, puedes conservar su memoria automática en una ubicación local con autoMemoryDirectory. Comprueba en una sesión nueva qué instrucciones del proyecto lee. Si CLAUDE.md tiene prioridad sobre AGENTS.md, la documentación explica cómo importarlo.
 
-**Por qué ayuda:** Una memoria compartida y auditada evita repetir explicaciones y errores.
+**Por qué ayuda:** El equipo puede aprender de un error y comprobar la corrección con el siguiente cambio sin publicar el historial completo de trabajo.
 
-**Antes de usarla:** Un recuerdo guardado no es necesariamente cierto, y la memoria automática solo carga las primeras 200 líneas o 25 KB de MEMORY.md, así que mantenla corta y sin claves ni tokens.
+**Antes de usarla:** La exclusión de Git solo afecta archivos que aún no se rastrean. Conserva credenciales en su gestor y omite datos personales de las notas. Claude Code documenta un límite de carga inicial para MEMORY.md. El resultado de esa memoria se comprueba por separado en cada agente.
 
-**Comando — Guardar la memoria dentro del repositorio** (Archivo .claude/settings.local.json del proyecto):
+**Comando — Elegir dónde Claude Code guarda su memoria** (Archivo .claude/settings.local.json del proyecto):
 
 ```text
 {"autoMemoryDirectory": "~/my-custom-memory-dir"}
 ```
 
-Hace que la memoria automática de Claude Code se guarde en esa ruta. Sustituye ~/my-custom-memory-dir por la ruta absoluta de la carpeta .agents/memory de tu repositorio: el valor debe ser absoluto o empezar por ~/. En un proyecto, el ajuste se aplica solo si confías en la carpeta. No instala nada.
+Define la ruta de la memoria de Claude Code. Este ejemplo apunta a tu carpeta de usuario. Usa una ruta absoluta o que empiece por ~/ y comprueba las reglas de confianza y permisos del proyecto.
 
 **Comando — Programar la revisión semanal** (Dentro de una sesión de Claude Code):
 
@@ -671,9 +672,17 @@ Hace que la memoria automática de Claude Code se guarde en esa ruta. Sustituye 
 /schedule
 ```
 
-Crea una tarea programada en la nube (planes Pro, Max, Ultra, Team y Enterprise); aquí, una revisión semanal que deriva reglas nuevas de los commits y abre un PR.
+Abre la configuración de una tarea programada en la nube. Una opción es revisar periódicamente las reglas compartidas. Comprueba el acceso de tu plan y limita los archivos que puede leer antes de guardarla.
 
-Fuentes: [Claude Code: memoria automática y autoMemoryDirectory](https://code.claude.com/docs/en/memory) · [Anthropic: componentes de la memoria de agentes](https://www.anthropic.com/research/components-of-agent-memory) · [Claude Code: tareas programadas con /schedule](https://code.claude.com/docs/en/routines) · [Publicación en X sobre memoria compartida entre Claude Code y Codex](https://x.com/Voxyz_ai/status/2118448272742486490)
+**Comando — Consultar las instrucciones que cargó Claude Code** (Dentro de una sesión nueva de Claude Code, en el proyecto de prueba.):
+
+```text
+/context all
+```
+
+Muestra el uso de contexto y los archivos de instrucciones cargados. Comprueba la lista en Memory files antes de atribuirle una regla al agente.
+
+Fuentes: [Claude Code: memoria automática y autoMemoryDirectory](https://code.claude.com/docs/en/memory) · [Anthropic: componentes de la memoria de agentes](https://www.anthropic.com/research/components-of-agent-memory) · [Claude Code: tareas programadas con /schedule](https://code.claude.com/docs/en/routines) · [Napkin, conservar acciones reutilizables en una nota breve](https://github.com/blader/napkin/blob/27fa60a895de4383b26a539136bc983155cb979c/SKILL.md) · [Git, reglas locales de exclusión y archivos ya rastreados](https://git-scm.com/docs/gitignore) · [Codex, instrucciones del proyecto y alcance de AGENTS.md](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
 
 ### Llevar un registro de decisiones con su origen
 

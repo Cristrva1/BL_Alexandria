@@ -4880,7 +4880,7 @@
   },
   "handbook": {
     "schema_version": 1,
-    "updated_at": "2027-01-01",
+    "updated_at": "2027-01-02",
     "groups": [
       {
         "id": "agentes",
@@ -10156,28 +10156,28 @@
         "topic": "mejorar",
         "level": "avanzado",
         "technique": "Memoria versionada en el repositorio",
-        "when": "Cuando usas Claude Code y Codex en el mismo repositorio y cada uno olvida lo que aprendió el otro.",
+        "when": "Cuando varios agentes trabajan en el mismo proyecto y quieres compartir una regla comprobada sin copiar sus notas completas.",
         "inputs": [
-          "Repositorio con Git",
-          "Ubicación actual de la memoria de cada agente"
+          "Repositorio de prueba con Git",
+          "Una corrección reutilizable, con un ejemplo ficticio"
         ],
-        "body": "Quiero que [Claude Code y Codex] compartan lo aprendido en [repositorio]. Localiza dónde guarda cada uno sus notas de memoria de este proyecto y muéstrame la lista sin moverla.\nAntes de copiar nada al repositorio, busca tokens, claves, correos u otros datos personales y enséñamelos para dejarlos fuera.\nPropón una carpeta común dentro del repo, por ejemplo [.agents/memory/], con un índice breve, y una línea para AGENTS.md que pida leer ese índice al empezar y anotar ahí lo nuevo. Si existe CLAUDE.md, añade en él la importación @AGENTS.md para que Claude Code cargue esa línea.\nIndica qué supones sobre cómo carga la memoria cada herramienta y cita la documentación cuando la uses.\nNo borres la memoria original hasta que yo confirme que la nueva funciona.\nPara verificar, abre una sesión nueva en cada agente y comprueba que ambos citan una nota del índice. Sugiere además una revisión periódica que una duplicados y marque notas viejas.",
-        "expect": "Una carpeta de memoria común sin secretos, enlazada desde las instrucciones y comprobada en sesiones nuevas de ambos agentes.",
+        "body": "Quiero compartir una regla de trabajo entre [Claude Code y Codex] en [repositorio]. Empieza con esta observación ficticia: [qué pasó, qué resultado esperaba y cómo lo comprobé].\nRedacta una regla que el equipo pueda comprobar y propón dónde ponerla en el proyecto. Especifica qué prueba mostraría que la regla sigue siendo válida. Si hay observaciones de una sola sesión, conserva su resumen fuera de los archivos compartidos.\nDeja fuera credenciales, datos personales y copias de chats. Si ves un indicio de información sensible, indica solo el tipo y el archivo, sin reproducir la cadena ni un fragmento. Conserva las notas originales.\nExplica qué archivos de instrucciones leería cada agente, cita la documentación y prepara una prueba con una sesión nueva. Muestra el texto propuesto antes de editar y comprueba en Git que la lista de cambios solo incluiría archivos aptos para compartir.",
+        "expect": "Una regla de proyecto que se puede comprobar y un listado de cambios aptos para Git. Las notas de trabajo quedan en su ubicación local.",
         "works_with": [
           "Claude Code",
           "Codex"
         ],
         "inspired_by": {
-          "title": "Memoria compartida entre Claude Code y Codex",
-          "url": "https://x.com/Voxyz_ai/status/2118448272742486490"
+          "title": "Napkin, notas breves con una acción para repetir",
+          "url": "https://github.com/blader/napkin/blob/27fa60a895de4383b26a539136bc983155cb979c/SKILL.md"
         },
         "reference": {
           "title": "Claude Code: memoria, AGENTS.md e importaciones",
           "url": "https://code.claude.com/docs/en/memory",
-          "checked_at": "2026-12-05"
+          "checked_at": "2027-01-02"
         },
         "authorship": "Plantilla original de Alexandría",
-        "checked_at": "2026-12-05"
+        "checked_at": "2027-01-02"
       },
       {
         "id": "repo-central",
@@ -11326,7 +11326,7 @@
   },
   "techniques": {
     "schema_version": 1,
-    "updated_at": "2027-01-01",
+    "updated_at": "2027-01-02",
     "areas": [
       {
         "id": "agentes",
@@ -12649,15 +12649,16 @@
         "area": "contexto",
         "kind": "Técnica",
         "level": "intermedio",
-        "summary": "Guardar la memoria automática dentro del repositorio permite que Claude Code y Codex compartan lo aprendido entre equipos y sesiones. Revisarla contra los registros originales evita perpetuar recuerdos falsos.",
+        "summary": "Guarda las observaciones de una sesión en notas locales. Comparte en Git solo las reglas de trabajo que otra persona pueda comprobar y usar en el mismo proyecto.",
         "steps": [
-          "Indica en .claude/settings.local.json que la memoria automática se guarde en una carpeta del repositorio, como .agents/memory.",
-          "Excluye secretos de esa carpeta y añade una nota en AGENTS.md y CLAUDE.md para que ambos agentes la usen.",
-          "Programa una revisión semanal que proponga los cambios de memoria como pull request.",
-          "Compara de vez en cuando las notas con los registros originales y corrige las que no coincidan."
+          "Empieza en un repositorio de prueba con una nota para ti, como notas-locales.md. Antes de guardar contenido personal, verifica que el archivo aún no esté versionado y añade su nombre a .git/info/exclude para omitirlo en este repositorio.",
+          "Anota el problema y la acción que funcionó. Por ejemplo, si una tarea anunció que la web estaba lista al terminar el build, escribe qué comprobación faltó en el navegador y qué viste al repetirla.",
+          "Si la observación sirve al equipo, redacta una regla que alguien pueda comprobar. Para el ejemplo, pide abrir una ruta directa y comprobar su título antes de dar por lista la web. Copia la regla revisada a AGENTS.md o a un documento breve que ese archivo indique.",
+          "Para una primera prueba sin IA, prepara una regla compartida con datos inventados y una observación local. En la lista de cambios de Git debe aparecer la regla, mientras la nota local queda omitida. Una regla que ya no coincide con el proyecto se corrige o se retira.",
+          "Si usas Claude Code, puedes conservar su memoria automática en una ubicación local con autoMemoryDirectory. Comprueba en una sesión nueva qué instrucciones del proyecto lee. Si CLAUDE.md tiene prioridad sobre AGENTS.md, la documentación explica cómo importarlo."
         ],
-        "why": "Una memoria compartida y auditada evita repetir explicaciones y errores.",
-        "caution": "Un recuerdo guardado no es necesariamente cierto, y la memoria automática solo carga las primeras 200 líneas o 25 KB de MEMORY.md, así que mantenla corta y sin claves ni tokens.",
+        "why": "El equipo puede aprender de un error y comprobar la corrección con el siguiente cambio sin publicar el historial completo de trabajo.",
+        "caution": "La exclusión de Git solo afecta archivos que aún no se rastrean. Conserva credenciales en su gestor y omite datos personales de las notas. Claude Code documenta un límite de carga inicial para MEMORY.md. El resultado de esa memoria se comprueba por separado en cada agente.",
         "tools": [
           "Claude Code",
           "Codex"
@@ -12677,24 +12678,39 @@
             "url": "https://code.claude.com/docs/en/routines"
           },
           {
-            "title": "Publicación en X sobre memoria compartida entre Claude Code y Codex",
-            "url": "https://x.com/Voxyz_ai/status/2118448272742486490"
+            "title": "Napkin, conservar acciones reutilizables en una nota breve",
+            "url": "https://github.com/blader/napkin/blob/27fa60a895de4383b26a539136bc983155cb979c/SKILL.md"
+          },
+          {
+            "title": "Git, reglas locales de exclusión y archivos ya rastreados",
+            "url": "https://git-scm.com/docs/gitignore"
+          },
+          {
+            "title": "Codex, instrucciones del proyecto y alcance de AGENTS.md",
+            "url": "https://learn.chatgpt.com/docs/agent-configuration/agents-md"
           }
         ],
         "commands": [
           {
-            "title": "Guardar la memoria dentro del repositorio",
+            "title": "Elegir dónde Claude Code guarda su memoria",
             "text": "{\"autoMemoryDirectory\": \"~/my-custom-memory-dir\"}",
             "where": "Archivo .claude/settings.local.json del proyecto",
-            "effect": "Hace que la memoria automática de Claude Code se guarde en esa ruta. Sustituye ~/my-custom-memory-dir por la ruta absoluta de la carpeta .agents/memory de tu repositorio: el valor debe ser absoluto o empezar por ~/. En un proyecto, el ajuste se aplica solo si confías en la carpeta. No instala nada.",
+            "effect": "Define la ruta de la memoria de Claude Code. Este ejemplo apunta a tu carpeta de usuario. Usa una ruta absoluta o que empiece por ~/ y comprueba las reglas de confianza y permisos del proyecto.",
             "source": "https://code.claude.com/docs/en/memory"
           },
           {
             "title": "Programar la revisión semanal",
             "text": "/schedule",
             "where": "Dentro de una sesión de Claude Code",
-            "effect": "Crea una tarea programada en la nube (planes Pro, Max, Ultra, Team y Enterprise); aquí, una revisión semanal que deriva reglas nuevas de los commits y abre un PR.",
+            "effect": "Abre la configuración de una tarea programada en la nube. Una opción es revisar periódicamente las reglas compartidas. Comprueba el acceso de tu plan y limita los archivos que puede leer antes de guardarla.",
             "source": "https://code.claude.com/docs/en/routines"
+          },
+          {
+            "title": "Consultar las instrucciones que cargó Claude Code",
+            "text": "/context all",
+            "where": "Dentro de una sesión nueva de Claude Code, en el proyecto de prueba.",
+            "effect": "Muestra el uso de contexto y los archivos de instrucciones cargados. Comprueba la lista en Memory files antes de atribuirle una regla al agente.",
+            "source": "https://code.claude.com/docs/en/memory"
           }
         ],
         "repo_ids": []

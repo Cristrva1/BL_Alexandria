@@ -2,7 +2,7 @@
 
 Generado desde `data/handbook.json`. Guías de orientación documental; no acreditan instalación ni rendimiento. Las plantillas son originales de Alexandría.
 
-Revisión: 2027-01-01. Los precios, planes y versiones pueden cambiar.
+Revisión: 2027-01-02. Los precios, planes y versiones pueden cambiar.
 
 ## Índice
 
@@ -4845,22 +4845,20 @@ Referencia oficial: [Claude Code: CLAUDE.md y AGENTS.md son contexto; los hooks 
 
 ### Compartir la memoria del proyecto entre agentes
 
-Cuando usas Claude Code y Codex en el mismo repositorio y cada uno olvida lo que aprendió el otro.
+Cuando varios agentes trabajan en el mismo proyecto y quieres compartir una regla comprobada sin copiar sus notas completas.
 
 ```text
-Quiero que [Claude Code y Codex] compartan lo aprendido en [repositorio]. Localiza dónde guarda cada uno sus notas de memoria de este proyecto y muéstrame la lista sin moverla.
-Antes de copiar nada al repositorio, busca tokens, claves, correos u otros datos personales y enséñamelos para dejarlos fuera.
-Propón una carpeta común dentro del repo, por ejemplo [.agents/memory/], con un índice breve, y una línea para AGENTS.md que pida leer ese índice al empezar y anotar ahí lo nuevo. Si existe CLAUDE.md, añade en él la importación @AGENTS.md para que Claude Code cargue esa línea.
-Indica qué supones sobre cómo carga la memoria cada herramienta y cita la documentación cuando la uses.
-No borres la memoria original hasta que yo confirme que la nueva funciona.
-Para verificar, abre una sesión nueva en cada agente y comprueba que ambos citan una nota del índice. Sugiere además una revisión periódica que una duplicados y marque notas viejas.
+Quiero compartir una regla de trabajo entre [Claude Code y Codex] en [repositorio]. Empieza con esta observación ficticia: [qué pasó, qué resultado esperaba y cómo lo comprobé].
+Redacta una regla que el equipo pueda comprobar y propón dónde ponerla en el proyecto. Especifica qué prueba mostraría que la regla sigue siendo válida. Si hay observaciones de una sola sesión, conserva su resumen fuera de los archivos compartidos.
+Deja fuera credenciales, datos personales y copias de chats. Si ves un indicio de información sensible, indica solo el tipo y el archivo, sin reproducir la cadena ni un fragmento. Conserva las notas originales.
+Explica qué archivos de instrucciones leería cada agente, cita la documentación y prepara una prueba con una sesión nueva. Muestra el texto propuesto antes de editar y comprueba en Git que la lista de cambios solo incluiría archivos aptos para compartir.
 ```
 
-**Resultado esperado:** Una carpeta de memoria común sin secretos, enlazada desde las instrucciones y comprobada en sesiones nuevas de ambos agentes.
+**Resultado esperado:** Una regla de proyecto que se puede comprobar y un listado de cambios aptos para Git. Las notas de trabajo quedan en su ubicación local.
 
-Idea de partida: [Memoria compartida entre Claude Code y Codex](https://x.com/Voxyz_ai/status/2118448272742486490). Texto reescrito por Alexandría.
+Idea de partida: [Napkin, notas breves con una acción para repetir](https://github.com/blader/napkin/blob/27fa60a895de4383b26a539136bc983155cb979c/SKILL.md). Texto reescrito por Alexandría.
 
-Referencia oficial: [Claude Code: memoria, AGENTS.md e importaciones](https://code.claude.com/docs/en/memory) · 2026-12-05.
+Referencia oficial: [Claude Code: memoria, AGENTS.md e importaciones](https://code.claude.com/docs/en/memory) · 2027-01-02.
 
 ### Crear un repositorio central para skills y guías
 
